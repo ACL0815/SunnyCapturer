@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationManifest>../../src/KairosCapture/app.manifest</ApplicationManifest>
+    <NoWarn>WFO0003</NoWarn>
+    <KairosAssembly Condition="'$(KairosAssembly)' == ''">$(MSBuildThisFileDirectory)..\..\docs\diagnostics\2026-10-22-toolbar-implementation\bin\KairosCapture.dll</KairosAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="KairosCapture">
+      <HintPath>$(KairosAssembly)</HintPath>
+    </Reference>
+  </ItemGroup>
+  <Target Name="RequireIsolatedProductBuild" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(KairosAssembly)')" Text="Run docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 first, or pass KairosAssembly from an isolated Release build." />
+  </Target>
+</Project>

@@ -4,6 +4,7 @@ using System.IO;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
+using System.Threading.Tasks;
 using KairosCapture.Capture;
 
 namespace KairosCapture;
@@ -11,6 +12,56 @@ namespace KairosCapture;
 public partial class App
 {
     internal const int OverlayLogLimit = 8 * 1024 * 1024;
+    internal const int OverlaySessionLogLimit = 1024 * 1024;
+    private static readonly object SessionQueueGate = new();
+    private static Task _sessionWrites = Task.CompletedTask;
+    private static int _pendingSessionWrites;
+    internal static RegionOverlay.LogWriteResult LastSessionWrite { get; private set; } = new(RegionOverlay.LogWriteStatus.Suppressed);
+    internal static long SessionWriteFailures, SessionWriteSuppressions;
+
+    internal static Task<RegionOverlay.LogWriteResult> QueueOverlaySession(string row,
+        Func<string, RegionOverlay.LogWriteResult>? sink = null)
+    {
+        lock (SessionQueueGate)
+        {
+            if (_pendingSessionWrites >= 64)
+            {
+                SessionWriteFailures++;
+                LastSessionWrite = new(RegionOverlay.LogWriteStatus.Failed, 8);
+                return Task.FromResult(LastSessionWrite);
+            }
+            _pendingSessionWrites++;
+            Task<RegionOverlay.LogWriteResult> next = _sessionWrites.ContinueWith(_ =>
+            {
+                RegionOverlay.LogWriteResult result;
+                try { result = (sink ?? TryLogOverlaySession)(row); }
+                catch (Exception error) { result = new(RegionOverlay.LogWriteStatus.Failed, error.HResult); }
+                lock (SessionQueueGate)
+                {
+                    LastSessionWrite = result;
+                    if (result.Status == RegionOverlay.LogWriteStatus.Failed) SessionWriteFailures++;
+                    if (result.Status == RegionOverlay.LogWriteStatus.Suppressed) SessionWriteSuppressions++;
+                    _pendingSessionWrites--;
+                }
+                return result;
+            }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);
+            _sessionWrites = next;
+            return next;
+        }
+    }
+
+    internal static bool DrainOverlaySessions(TimeSpan timeout)
+    {
+        Task pending;
+        lock (SessionQueueGate) pending = _sessionWrites;
+        return pending.Wait(timeout);
+    }
+
+    internal static RegionOverlay.LogWriteResult TryLogOverlaySession(string row) => Current is App { _diagnostics: true }
+        ? new(RegionOverlay.LogWriteStatus.Suppressed) : AppendOverlaySession(DiagnosticLogDirectory, row);
+
+    internal static RegionOverlay.LogWriteResult AppendOverlaySession(string directory, string row) =>
+        AppendOverlayRows(directory, ImmutableArray.Create(row), "overlay-sessions.log", OverlaySessionLogLimit, "Sessions");
     internal static string DiagnosticLogDirectory => Environment.GetEnvironmentVariable("KAIROS_DIAGNOSTIC_LOG_DIRECTORY") ??
         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KairosCapture", "logs");
 
@@ -21,6 +72,9 @@ public partial class App
     }
 
     internal static RegionOverlay.LogWriteResult AppendOverlayTraceSnapshot(string directory, ImmutableArray<string> rows)
+        => AppendOverlayRows(directory, rows, "overlay-diagnostics.log", OverlayLogLimit, "Log");
+
+    private static RegionOverlay.LogWriteResult AppendOverlayRows(string directory, ImmutableArray<string> rows, string file, int limit, string lockName)
     {
         try
         {
@@ -30,7 +84,7 @@ public partial class App
             foreach (string row in rows)
             {
                 byteCount += Encoding.UTF8.GetByteCount(row) + Environment.NewLine.Length;
-                if (byteCount > OverlayLogLimit || row.Contains('\r') || row.Contains('\n'))
+                if (byteCount > limit || row.Contains('\r') || row.Contains('\n'))
                     return new(RegionOverlay.LogWriteStatus.Failed, 87);
                 batch.AppendLine(row);
             }
@@ -38,7 +92,7 @@ public partial class App
             if (string.IsNullOrWhiteSpace(directory)) return new(RegionOverlay.LogWriteStatus.Failed, 87);
             string target = Path.TrimEndingDirectorySeparator(Path.GetFullPath(directory));
             string key = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(target.ToUpperInvariant())));
-            using var gate = new Mutex(false, @"Global\KairosOverlayLog-" + key);
+            using var gate = new Mutex(false, @"Global\KairosOverlay" + lockName + "-" + key);
             bool acquired;
             try { acquired = gate.WaitOne(100); }
             catch (AbandonedMutexException) { acquired = true; }
@@ -46,8 +100,8 @@ public partial class App
             try
             {
                 Directory.CreateDirectory(target);
-                string path = Path.Combine(target, "overlay-diagnostics.log");
-                if (File.Exists(path) && new FileInfo(path).Length + bytes.Length > OverlayLogLimit)
+                string path = Path.Combine(target, file);
+                if (File.Exists(path) && new FileInfo(path).Length + bytes.Length > limit)
                     File.Move(path, path + ".previous", true);
                 using var stream = new FileStream(path, FileMode.OpenOrCreate, FileAccess.Write, FileShare.Read);
                 stream.Seek(0, SeekOrigin.End);

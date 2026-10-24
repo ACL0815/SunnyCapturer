@@ -213,6 +213,7 @@ public partial class App : Application
 
     protected override void OnExit(ExitEventArgs e)
     {
+        if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250));
         IsExiting = true;
         ClosePins();
         _countdown?.Stop();

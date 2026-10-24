@@ -32,7 +32,7 @@ internal sealed partial class RegionOverlay : Window
     private enum OverlayEvent { Created, Activated, Deactivated, ContentRendered, GestureBegan, GestureEnded, GestureCancelled,
         ReleasedMove, CaptureRequested, CaptureGained, CaptureLost, RegionChanged, ToolbarMeasured, PointerUpIdle, SecondPress, CursorReadFailed, Closing, Closed,
         SourceInitialized, Loaded, DpiChanged, PlacementApplied, PlacementFailed, LayoutChanged, VisibilityChanged, ElementSizeChanged,
-        Rendered, EditorChanged, ToolChanged, OutputPending, OutputCompleted, OutputFailed, SnapshotRequested, WindowClosed }
+        Rendered, EditorChanged, ToolChanged, OutputPending, OutputCompleted, OutputFailed, SnapshotRequested, WindowClosed, ToolbarProbed }
     private enum InputSource { None, Overlay, Editor, Control, Other }
     private static int _nextTraceId;
     private readonly int _traceId = Interlocked.Increment(ref _nextTraceId);
@@ -58,6 +58,7 @@ internal sealed partial class RegionOverlay : Window
     private readonly Canvas _scene;
     private readonly FrameChrome _chrome;
     private readonly Border _toolbar;
+    private readonly Border _toolbarSurface;
     private readonly TextBlock _label, _error;
     private readonly Button _undo, _redo;
     private IntPtr _handle;
@@ -88,7 +89,9 @@ internal sealed partial class RegionOverlay : Window
         Action<string>? logState = null, Func<Point?>? readCursor = null, Func<MouseButtonState>? readLeftButton = null,
         Func<bool>? captureMouse = null, Func<bool>? hasCapture = null, Action? releaseCapture = null,
         Func<ImmutableArray<string>, LogWriteResult>? appendTraceSnapshot = null, Func<IntPtr, NativeOverlaySnapshot>? readNativeSnapshot = null,
-        Func<ModifierKeys>? readDiagnosticModifiers = null)
+        Func<ModifierKeys>? readDiagnosticModifiers = null, Func<string, LogWriteResult>? appendSessionSummary = null,
+        Func<ToolbarScreenProbe.Request, Task<ToolbarScreenProbe.Result>>? runToolbarProbe = null,
+        Func<long, ToolbarScreenProbe.Request>? createToolbarReference = null)
     {
         ArgumentNullException.ThrowIfNull(screenshot);
         CaptureGeometry.ValidateSize(bounds.Width, bounds.Height);
@@ -191,7 +194,7 @@ internal sealed partial class RegionOverlay : Window
         var actions = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
         AddButton(actions, "Ocr", "Text erkennen · O", () => _ = CompleteAsync(CaptureCompletion.Ocr));
         AddDivider(actions);
-        AddButton(actions, "Close", "Abbrechen · Esc", Cancel);
+        AddButton(actions, "Close", "Abbrechen · Esc", () => Cancel("CancelButton"));
         AddButton(actions, "Pin", "Anpinnen · I", () => _ = CompleteAsync(CaptureCompletion.Pinned));
         Button save = AddButton(actions, "Download", "Speichern · Strg+S", () => _ = CompleteAsync(CaptureCompletion.Saved));
         save.Tag = "Save";
@@ -211,8 +214,8 @@ internal sealed partial class RegionOverlay : Window
         var backdrop = new Canvas { IsHitTestVisible = false };
         backdrop.Children.Add(_glassImage);
         grid.Children.Add(backdrop);
-        var glass = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
-        grid.Children.Add(glass);
+        _toolbarSurface = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
+        grid.Children.Add(_toolbarSurface);
         _toolbar = new Border { Child = grid, CornerRadius = new CornerRadius(24),
             Width = Math.Min(1020, Math.Max(1, bounds.Width - 24)), MaxHeight = Math.Max(1, bounds.Height - 16),
             Visibility = Visibility.Collapsed };
@@ -223,6 +226,7 @@ internal sealed partial class RegionOverlay : Window
         Editor.Changed += OnEditorChanged;
         UpdateTools();
         InitializeDiagnostics(appendTraceSnapshot, readNativeSnapshot);
+        InitializeToolbarDiagnostics(appendSessionSummary, runToolbarProbe, createToolbarReference);
         TraceState(OverlayEvent.Created);
     }
 
@@ -300,7 +304,7 @@ internal sealed partial class RegionOverlay : Window
         {
             Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Das Overlay konnte nicht über dem Desktop platziert werden.");
             TraceLiveOnly(OverlayEvent.PlacementFailed, data: ((Win32Exception)Failure).NativeErrorCode);
-            Cancel();
+            Cancel("PlacementFailed");
             return;
         }
         var origin = new NativePoint();
@@ -310,7 +314,7 @@ internal sealed partial class RegionOverlay : Window
             Failure = new InvalidOperationException("Das Overlay deckt das Desktopraster nicht pixelgenau ab.");
         TraceLiveOnly(Failure == null ? OverlayEvent.PlacementApplied : OverlayEvent.PlacementFailed,
             data: Failure is Win32Exception nativeFailure ? nativeFailure.NativeErrorCode : Failure?.HResult ?? 0);
-        if (Failure != null) Cancel();
+        if (Failure != null) Cancel("PlacementFailed");
     }
 
     // An ancestry guard also works before a presentation source exists (offscreen route checks).
@@ -337,7 +341,7 @@ internal sealed partial class RegionOverlay : Window
         Focus();
         bool captured = _captureMouse();
         TraceState(OverlayEvent.CaptureRequested, data: Convert.ToInt32(captured));
-        if (!captured) Cancel();
+        if (!captured) Cancel("MouseCaptureFailed");
     }
 
     protected override void OnPreviewMouseMove(MouseEventArgs e)
@@ -386,7 +390,7 @@ internal sealed partial class RegionOverlay : Window
     {
         base.OnPreviewMouseRightButtonDown(e);
         e.Handled = true;
-        if (!_outputPending) Cancel();
+        if (!_outputPending) Cancel("RightClick");
     }
 
     protected override void OnPreviewKeyDown(KeyEventArgs e)
@@ -409,9 +413,9 @@ internal sealed partial class RegionOverlay : Window
         if (Editor.IsEditingText) return false;
         if (key == Key.Escape)
         {
-            if (!_editing) Cancel();
+            if (!_editing) Cancel("Escape");
             else if (_gesture != FrameGesture.None) FinishFrameGesture(GestureEnd.Escape);
-            else if (!Editor.HandleKey(Key.Escape)) Cancel();
+            else if (!Editor.HandleKey(Key.Escape)) Cancel("Escape");
             return true;
         }
         if (Selection.IsEmpty) return false;
@@ -528,6 +532,7 @@ internal sealed partial class RegionOverlay : Window
         if (!_editing && !cancel && !Selection.IsEmpty)
         {
             _rawAccepted = true;
+            ObserveCloseIntent("RawAccepted");
             Close();
             return;
         }
@@ -651,6 +656,7 @@ internal sealed partial class RegionOverlay : Window
                 { Screenshot = _screenshot, Bounds = _bounds, Image = completion is CaptureCompletion.Ocr or CaptureCompletion.Pinned ? image : null,
                     SavedPath = _savedPath, ReturnToPreviousForeground = returnToPreviousForeground };
             TraceLiveOnly(OverlayEvent.OutputCompleted, data: (int)completion);
+            ObserveCloseIntent("OutputCompleted");
             Close();
             return true;
         }
@@ -667,17 +673,20 @@ internal sealed partial class RegionOverlay : Window
         TraceLiveOnly(OverlayEvent.OutputFailed, data: exception.HResult);
     }
 
-    internal void Cancel()
+    internal void Cancel() => Cancel("ProgrammaticCancel");
+
+    internal void Cancel(string intent)
     {
         if (_closed) return;
         Result = new CaptureSessionResult(CaptureCompletion.Cancelled);
+        ObserveCloseIntent(intent);
         Close();
     }
 
     protected override void OnClosing(CancelEventArgs e)
     {
         base.OnClosing(e);
-        if (!e.Cancel) PrepareClose();
+        if (!e.Cancel) { ObserveCloseIntent("WindowClose"); PrepareClose(); }
     }
 
     private void PrepareClose()
@@ -686,6 +695,7 @@ internal sealed partial class RegionOverlay : Window
         _traceAnomaly |= _gesture != FrameGesture.None ||
             (ChromeState == FrameChromeState.Ready && (!ToolbarVisible || _chip.Visibility != Visibility.Visible));
         TraceState(OverlayEvent.Closing);
+        CloseToolbarDiagnostics();
         AdvanceDiagnosticRevision();
         _closed = true;
         _toolbar.Visibility = _chip.Visibility = Visibility.Collapsed;
@@ -710,6 +720,7 @@ internal sealed partial class RegionOverlay : Window
         _trace.Clear();
         base.OnClosed(e);
         TraceLiveOnly(OverlayEvent.WindowClosed);
+        QueueToolbarSummary();
         DetachDiagnostics();
     }
 
@@ -741,7 +752,7 @@ internal sealed partial class RegionOverlay : Window
             cursor = _lastPoint;
             if (useLastPoint) return true;
             Failure = new Win32Exception(error, "Die Zeigerposition konnte nicht gelesen werden.");
-            Cancel();
+            Cancel("CursorReadFailed");
             return false;
         }
         cursor = point;

@@ -88,6 +88,7 @@ internal static class AppDiagnostics
         RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
+        RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "openai", OpenAiSelfChecks.Run);
         RunCheck(results, "shell", CheckShell);
         RunCheck(results, "settings", CheckSettings);

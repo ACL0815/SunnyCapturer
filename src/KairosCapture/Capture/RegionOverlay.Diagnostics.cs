@@ -86,7 +86,7 @@ internal sealed partial class RegionOverlay
         _readNativeSnapshot = nativeReader ?? ReadNativeSnapshot;
         _liveTrace = new(_traceId, appendSnapshot ?? App.TryLogOverlayTraceSnapshot);
         CommandBindings.Add(new CommandBinding(DiagnosticSnapshotCommand,
-            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); e.Handled = true; },
+            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); MarkToolbarProbe(); e.Handled = true; },
             (_, e) => { e.CanExecute = !_liveTrace.Terminal; e.Handled = true; }));
         Loaded += OnDiagnosticLoaded;
         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
@@ -100,6 +100,7 @@ internal sealed partial class RegionOverlay
     private void DetachDiagnostics()
     {
         if (_liveTrace == null) return;
+        DetachToolbarWait();
         Loaded -= OnDiagnosticLoaded;
         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
         {
@@ -167,8 +168,23 @@ internal sealed partial class RegionOverlay
             InputSource origin = source == null ? InputSource.None : source == this ? InputSource.Overlay :
                 source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;
             _liveTrace.Record(reason, origin, data, values);
+            AccumulateToolbarSession(snapshot, reason);
+            if (reason is not (OverlayEvent.Closing or OverlayEvent.SnapshotRequested or OverlayEvent.ToolbarProbed)) ScheduleToolbarProbe(snapshot);
         }
         finally { _diagnosticReading = false; }
+    }
+
+    private void TraceToolbarResult(ToolbarScreenProbe.Result result)
+    {
+        if (_liveTrace == null || _liveTrace.Terminal) return;
+        _liveTrace.Record(OverlayEvent.ToolbarProbed, InputSource.None, (int)result.Verdict,
+            FormatSnapshot(ReadDiagnosticSnapshot()).Add(Row("ToolbarProbe", json =>
+            {
+                json.WriteNumber("sequence", result.Sequence); json.WriteString("verdict", result.Verdict.ToString());
+                json.WriteString("reason", result.Reason.ToString()); json.WriteNumber("code", result.Code);
+                json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present);
+                json.WriteNumber("absent", result.Absent); json.WriteNumber("controlsMatched", result.ControlsMatched);
+            })));
     }
 
     private DiagnosticRect SelectionRect() => DiagnosticRect.Known(new(Selection.X, Selection.Y, Selection.Width, Selection.Height));
@@ -273,11 +289,23 @@ internal sealed partial class RegionOverlay
         private long _sequence, _writeFailures;
         private int _lastWriteCode;
         internal bool Terminal { get; private set; }
+        internal long Sequence => _sequence;
+        internal DateTimeOffset LastUtc { get; private set; }
+        internal long LastTicks { get; private set; }
+        internal long WriteFailures => _writeFailures;
+        internal int LastWriteCode => _lastWriteCode;
+        internal void WriteIdentity(Utf8JsonWriter json)
+        {
+            json.WriteString("run", Run); json.WriteString("build", Build);
+            json.WriteNumber("process", Environment.ProcessId); json.WriteString("processStartUtc", Start);
+            json.WriteNumber("capture", captureId);
+        }
 
         internal void Record(OverlayEvent reason, InputSource source, int data, ImmutableArray<string> values)
         {
             long sequence = ++_sequence, ticks = Stopwatch.GetTimestamp();
             DateTimeOffset utc = DateTimeOffset.UtcNow;
+            LastUtc = utc; LastTicks = ticks;
             var rows = ImmutableArray.CreateBuilder<string>(values.Length + 1);
             for (int part = 0; part <= values.Length; part++)
             {
@@ -418,7 +446,7 @@ internal sealed partial class RegionOverlay
         return rows.ToImmutable();
     }
 
-    private static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
+    internal static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
     {
         DiagnosticRect window = new(ObservationStatus.NoPresentationSource), client = window, screen = window;
         DiagnosticNumber visible = new(ObservationStatus.NoPresentationSource), iconic = visible, dpi = visible;

@@ -1177,6 +1177,7 @@ public static class OverlaySelfChecks
             "Clip" => "role depth clipToBounds isVisible opacity accuracy",
             "Handle" => "handle wanted parentVisible parentOpacity renderNumber renderRevision",
             "Monitor" => "index primary",
+            "ToolbarProbe" => "sequence verdict reason code discriminative present absent controlsMatched",
             "Complete" => "",
             _ => throw new SelfCheckFailure("Unknown diagnostic row type.")
         };
