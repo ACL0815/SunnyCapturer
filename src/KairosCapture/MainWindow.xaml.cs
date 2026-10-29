@@ -55,6 +55,7 @@ public partial class MainWindow : Window
         _shutdown = shutdown ?? (() => ((App)Application.Current).ExitApplication());
         InitializeComponent();
         HotkeyBox.Text = Settings.Hotkey;
+        RefreshCheckReturnSetting();
         FolderText.Text = Settings.SaveFolder;
         AskSave.IsChecked = Settings.SaveWithoutDialog;
         SaveCopy.IsChecked = Settings.SaveOnCopy;
@@ -70,7 +71,7 @@ public partial class MainWindow : Window
         SourceInitialized += (_, _) => GlassWindow.Apply(this);
         IsVisibleChanged += async (_, _) =>
         {
-            if (IsVisible) RefreshAccounts();
+            if (IsVisible) { RefreshCheckReturnSetting(); RefreshAccounts(); }
             if (IsVisible && !_diagnosticsMode && OpenAi.ActiveAccount?.IsSignedIn == true && _models.Count == 0)
                 await RunAccountActionAsync(LoadModelsAsync);
         };
@@ -165,6 +166,26 @@ public partial class MainWindow : Window
         HotkeyBox.Text = Settings.Hotkey = gesture.ToString();
         SaveSettings();
         SetStatus("Tastenkürzel ist sofort aktiv: " + Settings.Hotkey);
+    }
+
+    private void CheckReturnApply_Click(object sender, RoutedEventArgs e)
+    {
+        if (!ReturnChord.TryParse(CheckReturnHotkeyBox.Text, out ReturnChord chord))
+        {
+            CheckReturnError.Text = "Ungültige Kombination. Beispiel: LeftAlt+Tab oder Strg+Umschalt+F8.";
+            CheckReturnError.Visibility = Visibility.Visible;
+            return;
+        }
+        CheckReturnHotkeyBox.Text = Settings.CheckReturnHotkey = chord.ToString();
+        CheckReturnError.Visibility = Visibility.Collapsed;
+        SaveSettings();
+    }
+
+    internal void RefreshCheckReturnSetting()
+    {
+        CheckReturnHotkeyBox.Text = Settings.CheckReturnDisplayText;
+        CheckReturnError.Text = Settings.CheckReturnDiagnostic ?? "";
+        CheckReturnError.Visibility = Settings.CheckReturnDiagnostic == null ? Visibility.Collapsed : Visibility.Visible;
     }
 
     private void Folder_Click(object sender, RoutedEventArgs e)

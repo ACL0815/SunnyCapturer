@@ -26,13 +26,15 @@ public partial class App : Application
 
     protected override void OnStartup(StartupEventArgs e)
     {
+        if (e.Args.Length == 2 && e.Args[0] is "--self-test" or "--self-check" or "--self-test-safe")
+            AppDiagnostics.IsolateLogs(e.Args[1]);
         AppRestart.Gate gate = AppRestart.PrepareStartup(e.Args, out string[] startupArgs);
         if (gate is not (AppRestart.Gate.Normal or AppRestart.Gate.Ready))
         {
             IsExiting = true; Shutdown(2); return;
         }
         base.OnStartup(e);
-        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
+        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--self-test-safe" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
         DispatcherUnhandledException += OnDispatcherException;
         AppDomain.CurrentDomain.UnhandledException += (_, args) =>
         {
@@ -245,6 +247,7 @@ public partial class App : Application
 
     internal static void LogOpenAiDiagnostic(string diagnostic) => AppendLog("OpenAI: " + diagnostic);
     internal static void LogRestartGate(string diagnostic) => AppendLog("Restart startup " + diagnostic);
+    internal static void LogCheckReturn(string diagnostic) => AppendLog("Check return " + diagnostic);
 
     internal static void LogOverlayDiagnostic(string diagnostic)
     {

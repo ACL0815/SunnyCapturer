@@ -1,6 +1,8 @@
 using System;
 using System.IO;
+using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using KairosCapture.Capture;
 
 namespace KairosCapture;
@@ -20,6 +22,42 @@ internal sealed class AppSettings
     }
 
     public string Hotkey { get; set; } = "Strg+Alt+A";
+    internal ReturnChord CheckReturnChord { get; private set; } = ReturnChord.Default;
+    internal string? CheckReturnDiagnostic { get; private set; }
+    private JsonElement _checkReturnValue = JsonSerializer.SerializeToElement("LeftAlt+Tab");
+    internal string CheckReturnDisplayText => _checkReturnValue.ValueKind == JsonValueKind.String
+        ? _checkReturnValue.GetString()! : _checkReturnValue.ValueKind == JsonValueKind.Null ? "" : _checkReturnValue.GetRawText();
+
+    [JsonPropertyName("CheckReturnHotkey")]
+    public JsonElement CheckReturnValue
+    {
+        get => _checkReturnValue;
+        set
+        {
+            if (value.ValueKind is JsonValueKind.String or JsonValueKind.Null)
+                CheckReturnHotkey = value.ValueKind == JsonValueKind.String ? value.GetString() : null;
+            else
+            {
+                _checkReturnValue = value.Clone();
+                CheckReturnChord = ReturnChord.Disabled;
+                CheckReturnDiagnostic = "Gespeichertes Rückkehr-Tastenkürzel ist ungültig. Rückkehr ist deaktiviert.";
+            }
+        }
+    }
+
+    [JsonIgnore]
+    [AllowNull]
+    public string CheckReturnHotkey
+    {
+        get => CheckReturnChord.ToString();
+        set
+        {
+            bool valid = ReturnChord.TryParse(value, out ReturnChord chord);
+            CheckReturnChord = chord;
+            _checkReturnValue = JsonSerializer.SerializeToElement(valid ? chord.ToString() : value);
+            CheckReturnDiagnostic = valid ? null : "Gespeichertes Rückkehr-Tastenkürzel ist ungültig. Rückkehr ist deaktiviert.";
+        }
+    }
     public string SaveFolder { get; set; } = DefaultSaveFolder;
     public bool SaveWithoutDialog { get; set; }
     public bool SaveOnCopy { get; set; }
@@ -40,6 +78,7 @@ internal sealed class AppSettings
             value.Model ??= "";
             value.AccountKey ??= "";
             value.RecentFiles ??= Array.Empty<string>();
+            if (value.CheckReturnDiagnostic is { } diagnostic) App.LogCheckReturn(diagnostic);
             return value;
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or ArgumentException or NotSupportedException)

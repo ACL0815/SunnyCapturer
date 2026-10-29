@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
-using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Text;
@@ -20,10 +19,12 @@ using DrawingRectangle = System.Drawing.Rectangle;
 
 namespace KairosCapture.Capture;
 
-/// <summary>STA only: real WPF editor, routed control events and offscreen rendering. Never shows a window.</summary>
+/// <summary>STA only. All checks stay offscreen and use injected output sinks.</summary>
 public static class OverlaySelfChecks
 {
-    public static void Run()
+    public static void Run() => RunSafe();
+
+    public static void RunSafe()
     {
         Require(Thread.CurrentThread.GetApartmentState() == ApartmentState.STA, "Overlay checks require STA.");
         BitmapSource background = Pattern(1024, 768);
@@ -39,7 +40,6 @@ public static class OverlaySelfChecks
         CheckCopyRoutes(background);
         CheckSaveDialog(background);
         CheckPins(background);
-        CheckNativePinBounds();
         CheckResume(background);
         CheckOcrMode(background);
         CheckGestureEscape(background);
@@ -1962,41 +1962,11 @@ public static class OverlaySelfChecks
                     "Zoom must preserve aspect, minimum size and the image pixel underneath the cursor, including clamping.");
             }
         }
+        CheckLargePinGeometry();
     }
 
-    private static void CheckNativePinBounds()
+    private static void CheckLargePinGeometry()
     {
-        // EnsureHandle creates only hidden, app-owned HWNDs; no Show, focus change or desktop input.
-        foreach (Size size in new[] { new Size(1000, 1600), new Size(16000, 1000) })
-        {
-            int width = (int)size.Width, height = (int)size.Height;
-            var source = BitmapSource.Create(width, height, 96, 96, PixelFormats.Bgra32, null, new byte[width * height * 4], width * 4);
-            source.Freeze();
-            var pin = new PinWindow(source, new DrawingRectangle(-20000, -20000, width, height), new Int32Rect(0, 0, width, height), new AppSettings());
-            try
-            {
-                IntPtr handle = new System.Windows.Interop.WindowInteropHelper(pin).EnsureHandle();
-                var origin = new NativePoint();
-                Require(!IsWindowVisible(handle) && GetClientRect(handle, out NativeRect client) && ClientToScreen(handle, ref origin) &&
-                    client.Right == width + 2 * PinWindow.ShadowPixels && client.Bottom == height + 2 * PinWindow.ShadowPixels &&
-                    origin.X == -20000 - PinWindow.ShadowPixels && origin.Y == -20000 - PinWindow.ShadowPixels,
-                    "Hidden native pin bounds must match large/tall source pixels plus outside shadow without desktop MaxTrack clipping.");
-                DpiScale dpi = VisualTreeHelper.GetDpi(pin);
-                var view = (FrameworkElement)pin.Content;
-                var layout = new Size((width + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleX, (height + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleY);
-                pin.Measure(layout); pin.Arrange(new Rect(layout)); pin.UpdateLayout();
-                view.Measure(layout); view.Arrange(new Rect(layout)); view.UpdateLayout();
-                var image = ((Canvas)pin.PreviewRoot).Children.OfType<Image>().Single();
-                Rect drawn = image.TransformToAncestor(view).TransformBounds(new Rect(image.RenderSize));
-                Require(Math.Abs(drawn.Width * dpi.DpiScaleX - width) < .00001 && Math.Abs(drawn.Height * dpi.DpiScaleY - height) < .00001 &&
-                    !pin.IsVisible && !IsWindowVisible(handle), "Native pin layout must retain 1:1 source dimensions without WPF MaxTrack clipping or showing the HWND.");
-                pin.ZoomAt(pin.ImageBounds.TopLeft + new Vector(width / 2d, height / 2d), 1.12);
-                Require(GetClientRect(handle, out client) && client.Right == Math.Round(pin.ImageBounds.Width) + 2 * PinWindow.ShadowPixels &&
-                    client.Bottom == Math.Round(pin.ImageBounds.Height) + 2 * PinWindow.ShadowPixels,
-                    "Native resized pin client bounds must remain synchronized with zoom geometry.");
-            }
-            finally { pin.Close(); }
-        }
         var wide = new Rect(0, 0, 20000, 1000);
         Rect larger = PinGeometry.Zoom(wide, new Point(10000, 500), 1.12);
         Require(larger.Width > wide.Width && Math.Abs(larger.Width - 22400) < .00001 && Math.Abs(larger.Height - 1120) < .00001,
@@ -2005,15 +1975,6 @@ public static class OverlaySelfChecks
         Require(PinGeometry.Zoom(maximum, maximum.TopLeft, 1.12).Width == maximum.Width,
             "Zoom at the supported maximum may stay fixed but must never reverse direction.");
     }
-
-    [StructLayout(LayoutKind.Sequential)] private struct NativePoint { public int X, Y; }
-    [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool GetClientRect(IntPtr handle, out NativeRect rectangle);
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool ClientToScreen(IntPtr handle, ref NativePoint point);
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool IsWindowVisible(IntPtr handle);
 
     private static void CheckRendering(BitmapSource background)
     {

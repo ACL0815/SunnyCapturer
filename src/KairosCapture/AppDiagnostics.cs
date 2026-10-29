@@ -39,6 +39,8 @@ internal static class AppDiagnostics
 
     internal static int Run(string[] args)
     {
+        if (args.Length == 2 && args[0] is "--self-test" or "--self-check" or "--self-test-safe")
+            IsolateLogs(args[1]);
         if (args.Length == 2 && args[0] == "--openai-ocr-probe" && !string.IsNullOrWhiteSpace(args[1]))
         {
             string path = Path.GetFullPath(args[1]);
@@ -81,18 +83,19 @@ internal static class AppDiagnostics
             File.WriteAllBytes(previewPath, ImageOutput.EncodePng(EditorSelfChecks.RenderPreview(CreateDemoBitmap())));
             return 0;
         }
-        if (args[0] is not ("--self-test" or "--self-check")) return 2;
+        if (args[0] is not ("--self-test" or "--self-check" or "--self-test-safe")) return 2;
         string directory = Path.GetFullPath(args[1]);
         Directory.CreateDirectory(directory);
         var results = new List<CheckResult>();
         RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
-        RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
+        RunCheck(results, "overlay", () => { OverlaySelfChecks.RunSafe(); return Array.Empty<string>(); });
         RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "openai", OpenAiSelfChecks.Run);
         RunCheck(results, "shell", CheckShell);
         RunCheck(results, "settings", CheckSettings);
         RunCheck(results, "hotkey", CheckHotkey);
+        RunCheck(results, "check-return", () => { CheckReturnSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "ocr-result", CheckOcrResult);
         RunCheck(results, "tray", CheckTray);
         RunCheck(results, "restart", () => { RestartSelfChecks.Run(); return Array.Empty<string>(); });
@@ -102,6 +105,9 @@ internal static class AppDiagnostics
             schemaVersion = 1,
             timestampUtc = DateTimeOffset.UtcNow,
             passed,
+            mode = "safe-offscreen",
+            nativeChecks = new[] { new { name = "native-pin-z-order", status = "pending (idle window)", reason = "Requires a separate idle-gated native run and user acceptance." },
+                new { name = "check-return-foreground", status = "pending (idle window)", reason = "Injected checks do not prove native foreground behavior." } },
             exitCode = passed ? 0 : 1,
             checks = results,
             limitations = new[] { "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
@@ -109,6 +115,9 @@ internal static class AppDiagnostics
         });
         return passed ? 0 : 1;
     }
+
+    internal static void IsolateLogs(string outputDirectory) => Environment.SetEnvironmentVariable(
+        "KAIROS_DIAGNOSTIC_LOG_DIRECTORY", Path.Combine(Path.GetFullPath(outputDirectory), "logs"));
 
     internal static void RunCheck(List<CheckResult> results, string name, Func<IReadOnlyList<string>> check)
     {
@@ -540,7 +549,7 @@ internal static class AppDiagnostics
         return Array.Empty<string>();
     }
 
-    private static void AwaitOnDispatcher(Task operation)
+    internal static void AwaitOnDispatcher(Task operation)
     {
         var frame = new DispatcherFrame();
         var watch = Stopwatch.StartNew();
