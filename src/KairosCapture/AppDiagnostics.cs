@@ -95,6 +95,7 @@ internal static class AppDiagnostics
         RunCheck(results, "hotkey", CheckHotkey);
         RunCheck(results, "ocr-result", CheckOcrResult);
         RunCheck(results, "tray", CheckTray);
+        RunCheck(results, "restart", () => { RestartSelfChecks.Run(); return Array.Empty<string>(); });
         bool passed = results.All(result => result.Status == "passed");
         WriteJson(Path.Combine(directory, "self-test.json"), new
         {
@@ -559,14 +560,15 @@ internal static class AppDiagnostics
         try
         {
             var entries = tray.Menu.Items.OfType<System.Windows.Forms.ToolStripMenuItem>().ToArray();
-            Require(entries.Length == 10 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
+            Require(entries.Length == 11 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
                 entries[2].DropDownItems.Count == 3 && entries[3].Text == "Text erkennen…" && entries[4].Text == "Letzte Aufnahme fortsetzen" &&
-                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Beenden", "Tray menu must expose all requested actions in order.");
+                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Neu starten" && entries[10].Text == "Beenden", "Tray menu must expose all requested actions in order.");
             Require(!entries[5].Available, "Close pins entry must be hidden with no pins.");
             tray.Refresh(false, true, 2);
             Require(entries[5].Available && entries[5].Text == "Angepinnte Bilder schließen (2)", "Close pins entry must appear with the live count.");
             tray.Refresh(false, false); Require(!entries[4].Enabled && entries.Take(4).All(i => i.Enabled), "Resume must be disabled without a session.");
-            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && entries.Skip(5).All(i => i.Enabled), "Capture entries must disable during active capture.");
+            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && !entries[9].Enabled &&
+                entries.Skip(5).Where(i => i != entries[9]).All(i => i.Enabled), "Capture and restart entries must disable during active capture.");
             tray.Refresh(false, true); Require(entries.Take(5).All(i => i.Enabled) && entries.All(i => i.Image != null), "Idle tray must expose resumed session and glyph icons.");
             using var icon = TrayMenu.RenderGlyph(settings, "Capture", 40);
             Require(icon.Width == 40 && icon.Height == 40, "Tray glyphs must render at requested DPI resolution.");

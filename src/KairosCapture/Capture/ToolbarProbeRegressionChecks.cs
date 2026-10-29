@@ -1,6 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Collections.Immutable;
+using System.Diagnostics;
+using System.IO;
+using System.Text;
 using System.Linq;
 using System.Reflection;
 using System.Text.Json;
@@ -23,7 +26,7 @@ internal static class ToolbarProbeRegressionChecks
     internal static void Run()
     {
         var failures = new List<string>();
-        foreach (Action test in new Action[] { ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
+        foreach (Action test in new Action[] { ToolbarProbeMaximumChecks.Run, EvidenceRetention, EvidenceIdentity, MissingRepeatCases, MissingRepeatInteractionDuringCapture, MissingRepeatUnavailable, EvidenceSerialization, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
             PreparingLatestChange, PreparingClose, PreparingManualPriority, PendingRequestLimit, PendingDeadline, HoverAndFocusDoNotRetry })
         {
             try { test(); }
@@ -39,6 +42,7 @@ internal static class ToolbarProbeRegressionChecks
         internal readonly List<string> Trace = new();
         internal Verdict Next = Verdict.Drawn;
         internal Action? BeforeReference;
+        internal Func<Request, Request>? ReferenceChange;
         internal Func<Request, Task<Result>>? Capture;
         internal readonly List<KairosCapture.Editor.EditorTool> CapturedTools = new();
         internal string? Summary;
@@ -51,7 +55,8 @@ internal static class ToolbarProbeRegressionChecks
                 appendTraceSnapshot: rows => { Trace.AddRange(rows); return new(LogWriteStatus.Written); },
                 readNativeSnapshot: _ => ToolbarProbeSelfChecks.Facts().Geometry,
                 appendSessionSummary: row => { Summary = row; return new(LogWriteStatus.Written); },
-                createToolbarReference: sequence => { BeforeReference?.Invoke(); return ToolbarProbeSelfChecks.Fixture(sequence); },
+                createToolbarReference: sequence => { BeforeReference?.Invoke(); Request request = ToolbarProbeSelfChecks.Fixture(sequence) with
+                    { Revision = (long)Field("_visualRevision").GetValue(Overlay!)! }; return ReferenceChange?.Invoke(request) ?? request; },
                 runToolbarProbe: request =>
                 {
                     Requests.Add(request);
@@ -59,7 +64,9 @@ internal static class ToolbarProbeRegressionChecks
                     if (Capture != null) return Capture(request);
                     var observation = new Observation(Next == Verdict.Missing ? request.Absent : request.Present,
                         request.Controls.Select(c => c.Expected).ToImmutableArray(), ToolbarProbeSelfChecks.Facts(), ToolbarProbeSelfChecks.Facts(), 0, 1);
-                    return Task.FromResult(Classify(request, observation));
+                    long ticks = Stopwatch.GetTimestamp();
+                    Result result = Classify(request, observation with { StartedTicks = ticks, EndedTicks = ticks + 1, CaptureUtc = DateTimeOffset.UtcNow });
+                    return Task.FromResult(Next == Verdict.Ambiguous ? result with { Verdict = Verdict.Ambiguous, Reason = Reason.MixedPixels } : result);
                 });
             Ready();
         }
@@ -75,6 +82,299 @@ internal static class ToolbarProbeRegressionChecks
             return JsonDocument.Parse(Summary!);
         }
         public void Dispose() { Overlay.Cancel(); Overlay.SummaryWrite?.Wait(3000); }
+    }
+
+    private static void EvidenceRetention()
+    {
+        using var s = new Session(); Frames(s.Overlay); Drain();
+        long drawn = s.Requests.Single().Sequence;
+        s.Ready(110); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
+        long missing = s.Requests.Last().Sequence;
+        Mark(s.Overlay); Frames(s.Overlay); Drain();
+        long marked = s.Requests.Last().Sequence;
+        s.Next = Verdict.Drawn;
+        for (int i = 0; i < 5; i++) { s.Ready(120 + i); Mark(s.Overlay); Frames(s.Overlay); Drain(); }
+        s.Ready(150);
+        using JsonDocument json = s.Close();
+        JsonElement root = json.RootElement;
+        Require(root.TryGetProperty("firstDrawn", out JsonElement firstDrawn) && firstDrawn.ValueKind == JsonValueKind.Object,
+            "First Drawn must survive later revisions and Closed with its original evidence.");
+        Check(root, firstDrawn, drawn, 100);
+        Check(root, root.GetProperty("firstMissing"), missing, 110);
+        Check(root, root.GetProperty("firstMarkedMissing"), marked, 110);
+        foreach (JsonElement mark in root.GetProperty("marks").EnumerateArray())
+            Require(Evidence(root, mark.GetProperty("result")).GetProperty("Sequence").GetInt64() == mark.GetProperty("seq").GetInt64(),
+                "Each retained mark must keep its own evidence identity.");
+        Require(root.GetProperty("marks").GetArrayLength() == 4 && root.GetProperty("markOverflow").GetInt32() == 2,
+            "Evidence must retain the existing finite mark budget.");
+
+        static void Check(JsonElement root, JsonElement probe, long sequence, int selectionX)
+        {
+            JsonElement evidence = Evidence(root, probe), before = evidence.GetProperty("BeforeReference"), recheck = evidence.GetProperty("BeforeRecheck");
+            Require(probe.GetProperty("seq").GetInt64() == sequence && evidence.GetProperty("Sequence").GetInt64() == sequence &&
+                evidence.GetProperty("Generation").GetInt64() > 0 && evidence.GetProperty("Revision").GetInt64() == probe.GetProperty("revision").GetInt64(),
+                "Probe identity must bind sequence, generation and revision.");
+            Require(Context(root, evidence, "BeforeReference").GetProperty("Snapshot").GetProperty("Selection")[1].GetInt32() == selectionX &&
+                Context(root, evidence, "BeforeRecheck").GetProperty("Snapshot").GetProperty("Selection")[1].GetInt32() == selectionX &&
+                before.GetProperty("Ticks").GetInt64() <= recheck.GetProperty("Ticks").GetInt64(),
+                "Retained evidence must keep time-correct reference and recheck geometry.");
+            JsonElement frames = evidence.GetProperty("Frames");
+            Require(frames.GetArrayLength() == 3 && frames[0].GetProperty("RenderingTicks").GetInt64() == TimeSpan.FromMilliseconds(16).Ticks &&
+                frames[0].GetProperty("CallbackTicks").GetInt64() <= before.GetProperty("Ticks").GetInt64(),
+                "Evidence must retain the three observed composition times and monotonic callback times.");
+            Require(Context(root, evidence, "BeforeReference").GetProperty("ChildClip").GetProperty("RadiusX")[1].GetInt32() == 24 &&
+                Context(root, evidence, "BeforeReference").GetProperty("Glass").GetProperty("SourceType").GetString() == "CroppedBitmap",
+                "Evidence must include the child clip and actual glass bitmap.");
+        }
+    }
+
+    private static JsonElement Evidence(JsonElement root, JsonElement probe) => root.GetProperty("evidence").EnumerateArray()
+        .Single(e => e.GetProperty("Generation").GetInt64() == probe.GetProperty("evidenceId").GetInt64());
+    private static JsonElement Context(JsonElement root, JsonElement evidence, string phase) =>
+        root.GetProperty("probeContexts")[evidence.GetProperty(phase).GetProperty("ContextId").GetInt32()];
+
+    private static void Repeat(Session s, bool realDelay = false)
+    {
+        object session = Field("_toolbarSession").GetValue(s.Overlay)!;
+        object repeat = session.GetType().GetField("MissingRepeat", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(session)!;
+        if (realDelay)
+        {
+            long due = (long)repeat.GetType().GetProperty("PlannedTicks")!.GetValue(repeat)!;
+            while (Stopwatch.GetTimestamp() <= due) { Drain(); Thread.Sleep(5); }
+            Drain();
+        }
+        else
+        {
+            repeat.GetType().GetProperty("PlannedTicks")!.SetValue(repeat, 0L);
+            s.Overlay.ExpireToolbarProbe();
+        }
+        Frames(s.Overlay); Drain();
+    }
+
+    private static void MissingRepeatInteractionDuringCapture()
+    {
+        foreach (string flag in new[] { "IsMouseOverCache", "IsKeyboardFocusWithinCache" })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
+            long original = s.Requests.Single().Sequence;
+            s.Capture = request =>
+            {
+                MethodInfo write = typeof(UIElement).GetMethod("WriteFlag", BindingFlags.Instance | BindingFlags.NonPublic)!;
+                write.Invoke(s.Overlay.Toolbar, new[] { Enum.Parse(write.GetParameters()[0].ParameterType, flag), (object)true });
+                return Task.FromResult(new Result(request.Sequence, Verdict.Drawn, Reason.None, Revision: request.Revision));
+            };
+            Repeat(s);
+            using JsonDocument json = s.Close();
+            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat").GetProperty("observation");
+            Require(s.Requests.Count == 2 && repeat.GetProperty("Status").GetString() == "Aborted" &&
+                repeat.GetProperty("Abort").GetString() == "Changed" && repeat.GetProperty("Relation").GetString() == "Changed" &&
+                root.GetProperty("firstMissing").GetProperty("seq").GetInt64() == original &&
+                root.GetProperty("lastProbe").GetProperty("seq").GetInt64() == original &&
+                !Timer(s.Overlay) && Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null,
+                "Interaction during repeat capture must remain Changed without replacing the original or retrying. " + flag);
+        }
+    }
+
+    private static void MissingRepeatCases()
+    {
+        foreach (Verdict next in new[] { Verdict.Missing, Verdict.Drawn })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing;
+            Mark(s.Overlay); Frames(s.Overlay); Drain();
+            long original = s.Requests.Single().Sequence;
+            Require(Timer(s.Overlay) && !s.Overlay.ToolbarFrameWaitAttached, "Missing must wait passively on the existing timer.");
+            s.Overlay.ExpireToolbarProbe(); Frames(s.Overlay);
+            Require(s.Requests.Count == 1, "Early timer notification must not bypass the nominal delay.");
+            s.Next = next; Repeat(s, realDelay: next == Verdict.Drawn);
+            Require(s.Requests.Count == 2 && s.Requests[1].Sequence != original, "The single repeat needs its own sequence.");
+            Frames(s.Overlay); Drain();
+            using JsonDocument json = s.Close();
+            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat"), observation = repeat.GetProperty("observation");
+            Require(observation.GetProperty("Status").GetString() == "Completed" && observation.GetProperty("Relation").GetString() == "Same" &&
+                observation.GetProperty("OriginalSequence").GetInt64() == original &&
+                observation.GetProperty("Generation").GetInt64() != observation.GetProperty("OriginalGeneration").GetInt64() &&
+                repeat.GetProperty("result").GetProperty("verdict").GetString() == next.ToString() &&
+                root.GetProperty("firstMarkedMissing").GetProperty("seq").GetInt64() == original &&
+                root.GetProperty("marks")[0].GetProperty("result").GetProperty("seq").GetInt64() == original &&
+                root.GetProperty("lastProbe").GetProperty("seq").GetInt64() == original && s.Requests.Count == 2,
+                "Repeat must preserve the original Missing, Last and F12 mark with separate outcome and identity.");
+            if (next == Verdict.Drawn)
+                Require(observation.GetProperty("CaptureIntervalTicks").GetInt64() >= Stopwatch.Frequency,
+                    "Actual monotonic capture distance must include the nominal one-second passive wait.");
+            Require(Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null, "Terminal repeat must release original pixel arrays.");
+        }
+        foreach (string change in new[] { "geometry", "revision", "hover", "focus", "present", "absent", "mask", "controlArea", "controlPixels" })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
+            if (change == "geometry") Canvas.SetLeft(s.Overlay.Toolbar, Canvas.GetLeft(s.Overlay.Toolbar) + 1);
+            else if (change == "revision") Field("_visualRevision").SetValue(s.Overlay, (long)Field("_visualRevision").GetValue(s.Overlay)! + 1);
+            else if (change is "hover" or "focus")
+            {
+                MethodInfo write = typeof(UIElement).GetMethod("WriteFlag", BindingFlags.Instance | BindingFlags.NonPublic)!;
+                write.Invoke(s.Overlay.Toolbar, new[] { Enum.Parse(write.GetParameters()[0].ParameterType,
+                    change == "hover" ? "IsMouseOverCache" : "IsKeyboardFocusWithinCache"), (object)true });
+            }
+            else s.ReferenceChange = r => change switch
+            {
+                "present" => r with { Present = r.Present with { Bgra = r.Present.Bgra.SetItem(0, 1) } },
+                "absent" => r with { Absent = r.Absent with { Bgra = r.Absent.Bgra.SetItem(0, 1) } },
+                "mask" => r with { Included = r.Included.SetItem(0, 0) },
+                "controlArea" => r with { Controls = r.Controls.SetItem(0, r.Controls[0] with { Area = new(-1399, -700, 3, 3) }) },
+                _ => r with { Controls = r.Controls.SetItem(0, r.Controls[0] with { Expected = r.Controls[0].Expected with { Bgra = r.Controls[0].Expected.Bgra.SetItem(0, 1) } }) }
+            };
+            Repeat(s);
+            using JsonDocument json = s.Close();
+            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat").GetProperty("observation");
+            Require(s.Requests.Count == 1 && repeat.GetProperty("Abort").GetString() == "Changed" &&
+                repeat.GetProperty("Relation").GetString() == "Changed" && root.GetProperty("firstMissing").GetProperty("verdict").GetString() == "Missing",
+                "Repeat must terminate on the full original key or reference change without recapturing another geometry. " + change);
+        }
+        foreach (string stop in new[] { "busy", "close", "shutdown", "superseded", "lostReady", "deadline", "autoLimit" })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing;
+            if (stop == "autoLimit")
+            {
+                object session = Field("_toolbarSession").GetValue(s.Overlay)!;
+                session.GetType().GetField("AutoRequests", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(session, 6);
+            }
+            Frames(s.Overlay); Drain();
+            if (stop == "busy")
+            {
+                Field("_toolbarProbePhase").SetValue(s.Overlay, Enum.Parse(Field("_toolbarProbePhase").FieldType, "Preparing"));
+                Invoke(s.Overlay, "StartMissingRepeat");
+                Field("_toolbarProbePhase").SetValue(s.Overlay, Enum.Parse(Field("_toolbarProbePhase").FieldType, "Idle"));
+            }
+            else if (stop == "close") s.Overlay.Cancel();
+            else if (stop == "shutdown") Invoke(s.Overlay, "OnToolbarDispatcherShutdown", null, EventArgs.Empty);
+            else if (stop == "superseded") Mark(s.Overlay);
+            else if (stop == "lostReady") Invoke(s.Overlay, "InvalidateToolbarProbe", Reason.LostReady, 0);
+            else if (stop == "deadline")
+            {
+                object session = Field("_toolbarSession").GetValue(s.Overlay)!;
+                object repeat = session.GetType().GetField("MissingRepeat", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(session)!;
+                repeat.GetType().GetProperty("PlannedTicks")!.SetValue(repeat, 0L);
+                s.Overlay.ExpireToolbarProbe(); s.Overlay.ExpireToolbarProbe();
+            }
+            using JsonDocument json = s.Close();
+            string expected = stop switch { "autoLimit" => "AutoLimit", "lostReady" => "LostReady", _ => char.ToUpperInvariant(stop[0]) + stop[1..] };
+            Require(json.RootElement.GetProperty("missingRepeat").GetProperty("observation").GetProperty("Abort").GetString() == expected && s.Requests.Count == 1 &&
+                Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null && !Timer(s.Overlay),
+                "Repeat stop must be terminal and release owned data. " + stop);
+        }
+        foreach (bool timeout in new[] { false, true })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
+            var pending = new TaskCompletionSource<Result>(); s.Capture = _ => pending.Task;
+            Repeat(s); Require(s.Requests.Count == 2, "Late-worker case must start the repeat.");
+            if (timeout) s.Overlay.ExpireToolbarProbe();
+            using JsonDocument json = s.Close(); string frozen = s.Summary!;
+            pending.SetResult(new(s.Requests[1].Sequence, Verdict.Missing, Reason.None)); Drain(); Frames(s.Overlay);
+            Require(s.Summary == frozen && s.Requests.Count == 2 && !Timer(s.Overlay), "Late repeat worker must not publish or start follow-up work.");
+        }
+    }
+
+    private static void EvidenceSerialization()
+    {
+        using var s = new Session(); s.Next = Verdict.Ambiguous; Frames(s.Overlay); Drain();
+        s.Next = Verdict.Drawn;
+        long originalRender = -1;
+        s.Capture = request =>
+        {
+            object render = Field("_lastChromeRender").GetValue(s.Overlay)!;
+            originalRender = (long)render.GetType().GetProperty("Number")!.GetValue(render)!;
+            render.GetType().GetProperty("Number")!.SetValue(render, 77L);
+            long ticks = Stopwatch.GetTimestamp();
+            return Task.FromResult(Classify(request, new(request.Present, request.Controls.Select(c => c.Expected).ToImmutableArray(),
+                ToolbarProbeSelfChecks.Facts(), ToolbarProbeSelfChecks.Facts(), 0, 1, ticks, ticks + 1, DateTimeOffset.UtcNow)));
+        };
+        s.Ready(110); Frames(s.Overlay); Drain(); s.Capture = null;
+        s.Next = Verdict.Missing; s.Ready(120); Frames(s.Overlay); Drain();
+        s.Next = Verdict.Drawn; Repeat(s);
+        s.Next = Verdict.Ambiguous; Mark(s.Overlay); Frames(s.Overlay); Drain();
+        s.Next = Verdict.Missing; Mark(s.Overlay); Frames(s.Overlay); Drain();
+        s.Next = Verdict.Drawn;
+        for (int i = 0; i < 4; i++) { Mark(s.Overlay); Frames(s.Overlay); Drain(); }
+        s.Ready(130);
+        using JsonDocument json = s.Close(); JsonElement root = json.RootElement;
+        string? output = Environment.GetEnvironmentVariable("KAIROS_DIAGNOSTIC_LOG_DIRECTORY");
+        if (output != null) File.WriteAllText(Path.Combine(output, "maximum-toolbar-summary.json"), s.Summary);
+        JsonElement[] slots = new[] { "lastProbe", "firstDrawn", "firstNonDrawn", "firstMissing", "firstMarkedNonDrawn", "firstMarkedMissing" }
+            .Select(root.GetProperty).Concat(root.GetProperty("marks").EnumerateArray().Select(m => m.GetProperty("result")))
+            .Append(root.GetProperty("missingRepeat").GetProperty("result")).ToArray();
+        Require(slots.Length == 11 && slots.Select(p => p.GetProperty("evidenceId").GetInt64()).Distinct().Count() == 11 &&
+            root.GetProperty("evidence").GetArrayLength() == 11, "Maximal retention must exercise eleven distinct retained results including four marks and the repeat.");
+        foreach (JsonElement slot in slots)
+        {
+            JsonElement evidence = Evidence(root, slot);
+            Require(evidence.GetProperty("Sequence").GetInt64() == slot.GetProperty("seq").GetInt64() &&
+                evidence.GetProperty("Revision").GetInt64() == slot.GetProperty("revision").GetInt64() && !slot.TryGetProperty("evidence", out _),
+                "Every retained result must resolve exactly one time-correct evidence ID without embedding it again.");
+        }
+        JsonElement drawn = Evidence(root, root.GetProperty("firstDrawn"));
+        Require(drawn.GetProperty("BeforeReference").GetProperty("ContextId").GetInt32() != drawn.GetProperty("BeforeRecheck").GetProperty("ContextId").GetInt32() &&
+            Context(root, drawn, "BeforeReference").GetProperty("Snapshot").GetProperty("Render").GetProperty("Number").GetInt64() == originalRender &&
+            Context(root, drawn, "BeforeRecheck").GetProperty("Snapshot").GetProperty("Render").GetProperty("Number").GetInt64() == 77,
+            "Different before/after contexts must retain their own identities while equal contexts share one finite entry.");
+        JsonElement rendering = Context(root, drawn, "BeforeReference").GetProperty("Rendering");
+        Require(rendering.GetProperty("UsesPerPixelOpacity")[0].GetString() == "NoPresentationSource" &&
+            rendering.GetProperty("MaxHardwareTextureWidth")[0].GetString() == "Known" &&
+            rendering.GetProperty("MaxHardwareTextureHeight")[0].GetString() == "Known" &&
+            Context(root, drawn, "BeforeReference").GetProperty("Surface").GetProperty("EffectType").GetString() == "DropShadowEffect",
+            "Sparse rendering additions must include per-pixel opacity status, both hardware dimensions and the surface effect.");
+        Require(!s.Summary!.Contains("\"Bgra\""), "Probe evidence must not contain raw pixels.");
+    }
+
+    private static void MissingRepeatUnavailable()
+    {
+        foreach (bool recheck in new[] { false, true })
+        {
+            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
+            long original = s.Requests.Single().Sequence;
+            int calls = 0;
+            s.BeforeReference = () =>
+            {
+                if (++calls == (recheck ? 2 : 1)) throw new InvalidOperationException("controlled reference failure");
+            };
+            Repeat(s);
+            using JsonDocument json = s.Close();
+            JsonElement root = json.RootElement, observation = root.GetProperty("missingRepeat").GetProperty("observation");
+            File.WriteAllText(Path.Combine(App.DiagnosticLogDirectory, "repeat-unavailable-" + (recheck ? "recheck" : "build") + ".json"), s.Summary);
+            Require(observation.GetProperty("Status").GetString() == "Aborted" &&
+                observation.GetProperty("Relation").GetString() == "Unavailable" &&
+                observation.GetProperty("Abort").GetString() == "Unavailable" &&
+                root.GetProperty("firstMissing").GetProperty("seq").GetInt64() == original &&
+                s.Requests.Count == (recheck ? 2 : 1) && !Timer(s.Overlay) &&
+                root.GetProperty("missingRepeat").GetProperty("result").GetProperty("code").GetInt32() != 0 &&
+                Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null,
+                "A reference exception must remain Unavailable without claiming a successful Changed comparison or retry. recheck=" + recheck);
+        }
+    }
+
+    private static void EvidenceIdentity()
+    {
+        foreach (bool wrongSequence in new[] { false, true })
+        {
+            using var s = new Session();
+            s.Overlay.BeginFrameGesture(new Point(100, 100));
+            s.Overlay.UpdateFrameGesture(new Point(400, 300)); s.Overlay.EndFrameGesture();
+            s.Capture = request => Task.FromResult(new Result(request.Sequence + (wrongSequence ? 1 : 0), Verdict.Drawn, Reason.None,
+                Revision: request.Revision + (wrongSequence ? 0 : 1)));
+            Frames(s.Overlay); Drain();
+            using JsonDocument json = s.Close();
+            JsonElement root = json.RootElement, last = root.GetProperty("lastProbe"), evidence = Evidence(root, last);
+            Require(last.GetProperty("reason").GetString() == "ReferenceInvalid" && root.GetProperty("firstDrawn").ValueKind == JsonValueKind.Null &&
+                last.GetProperty("seq").GetInt64() == evidence.GetProperty("Sequence").GetInt64(),
+                "A mismatched worker identity must not publish a concrete verdict or steal another probe context.");
+            JsonElement timing = evidence.GetProperty("Timing"), rendering = Context(root, evidence, "BeforeReference").GetProperty("Rendering");
+            Require(timing.GetProperty("ReadyTicks").GetInt64() > 0 && timing.GetProperty("RevisionTicks").GetInt64() > 0 &&
+                timing.GetProperty("GestureEndTicks").GetInt64() > 0 &&
+                timing.GetProperty("GestureEndTicks").GetInt64() <= evidence.GetProperty("BeforeReference").GetProperty("Ticks").GetInt64(),
+                "Evidence must retain observed Ready, revision and gesture-end timing before reference work.");
+            Require(rendering.GetProperty("Style")[0].GetString() == "NoPresentationSource" &&
+                rendering.GetProperty("ExStyle")[0].GetString() == "NoPresentationSource" &&
+                rendering.GetProperty("HwndRenderMode")[0].GetString() == "NoPresentationSource",
+                "Unavailable render mode, style and exstyle must retain separate statuses and codes.");
+        }
     }
 
     private static void ActionLayoutSummary()

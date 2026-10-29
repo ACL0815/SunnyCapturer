@@ -1044,7 +1044,7 @@ public static class OverlaySelfChecks
             hasCapture: () => false, appendTraceSnapshot: batch => { rows.AddRange(batch); return new(RegionOverlay.LogWriteStatus.Written); }, readNativeSnapshot: _ => native);
         try
         {
-            overlay.SetRegion(new(1540, 540, 400, 1080));
+            overlay.SetRegion(new(1540, 540, 1200, 1080));
             RenderScene(overlay, background);
             RegionOverlay.DiagnosticSnapshotCommand.Execute(null, overlay.Editor);
             var monitors = DiagnosticRows(rows, "Monitor", "SnapshotRequested").Select(r => r.GetProperty("value")).ToArray();
@@ -2040,6 +2040,7 @@ public static class OverlaySelfChecks
 
     private static void CheckToolbarReachability()
     {
+        CheckToolbarRightAlignment();
         foreach (int width in new[] { 800, 1024, 1440 })
         {
             BitmapSource background = Pattern(width, 768);
@@ -2083,6 +2084,35 @@ public static class OverlaySelfChecks
                 }
             }
             overlay.Cancel();
+        }
+    }
+
+    private static void CheckToolbarRightAlignment()
+    {
+        foreach (int width in new[] { 800, 1440, 2400 })
+        {
+            var overlay = Create(Pattern(width, 768));
+            try
+            {
+                foreach (Int32Rect crop in new[] { new Int32Rect(100, 100, 200, 200),
+                    new Int32Rect(width - 500, 650, 400, 100), new Int32Rect(0, 0, width, 768) })
+                {
+                    overlay.SetRegion(crop); RemeasureToolbar(overlay); Layout(overlay.PreviewRoot, width, 768);
+                    Rect bar = overlay.ToolbarBounds;
+                    double expectedX = Math.Clamp((double)crop.X + crop.Width - bar.Width, 0, Math.Max(0, width - bar.Width));
+                    Require(bar.X == expectedX, $"Toolbar right alignment at width {width}, crop {crop}: expected X={expectedX}, actual={bar.X}.");
+                    double expectedY = crop.Y + crop.Height + 12;
+                    if (expectedY + bar.Height > 768) expectedY = crop.Y - bar.Height - 12;
+                    expectedY = Math.Clamp(expectedY, 0, Math.Max(0, 768 - bar.Height));
+                    Require(bar.Y == expectedY, "Right alignment must retain vertical flip and clamps.");
+                    Require(Descendant<Image>(overlay.Toolbar)!.Source is CroppedBitmap bitmap &&
+                        bitmap.SourceRect == new Int32Rect((int)expectedX, (int)expectedY,
+                            Math.Min((int)Math.Ceiling(bar.Width), width - (int)expectedX),
+                            Math.Min((int)Math.Ceiling(bar.Height), 768 - (int)expectedY)),
+                        "Glass crop must use the final clamped toolbar position and wrapped size.");
+                }
+            }
+            finally { overlay.Cancel(); }
         }
     }
 

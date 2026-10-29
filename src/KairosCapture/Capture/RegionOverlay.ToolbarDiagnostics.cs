@@ -17,11 +17,12 @@ internal sealed partial class RegionOverlay
 {
     private sealed record ReadySummary(long Sequence, DateTimeOffset Utc, string Visibility, bool IsVisible, double EffectiveOpacity,
         DiagnosticRect Calculated, DiagnosticRect MeasuredScreen, double ActualWidth, double ActualHeight);
-    private sealed record ManualMark(long Sequence, DateTimeOffset Utc, Result? Result);
+    private sealed record ManualMark(long Sequence, DateTimeOffset Utc, ProbeEvidence? Result);
     private sealed class ToolbarSession
     {
         internal DateTimeOffset StartUtc;
         internal long StartTicks;
+        internal long ReadyTicks;
         internal ReadySummary? LastReady;
         internal OverlaySnapshot? Latest, PreClose;
         internal bool WasReady, Closed, Queued;
@@ -31,12 +32,20 @@ internal sealed partial class RegionOverlay
         internal int ReferenceCallbackOverflow, ReferenceRenderedPixels;
         internal string? CloseIntent;
         internal DateTimeOffset CloseStartedUtc;
-        internal Result? Last, FirstNonDrawn, FirstMarkedNonDrawn, FirstMissing, FirstMarkedMissing;
+        internal ProbeEvidence? Last, FirstDrawn, FirstNonDrawn, FirstMarkedNonDrawn, FirstMissing, FirstMarkedMissing;
         internal readonly int[] VerdictCounts = new int[4];
         internal readonly List<ToolbarProbeReference.CallbackCost> ReferenceCallbacks = new();
         internal readonly List<ManualMark> Marks = new(4);
+        internal MissingRepeat? MissingRepeat;
     }
-    private enum ToolbarProbePhase { Idle, WaitingFrames, Preparing, Capturing, Rechecking }
+    private enum RepeatStatus { Delayed, Running, Completed, Aborted }
+    private enum RepeatAbort { None, Changed, Unavailable, Busy, LostReady, Close, Shutdown, Superseded, Deadline, AutoLimit }
+    private enum ReferenceRelation { Unavailable, Same, Changed }
+    private sealed record MissingRepeat(long OriginalSequence, long OriginalGeneration, long Revision, long OriginalCaptureTicks,
+        long PlannedTicks, long Sequence, long Generation, RepeatStatus Status = RepeatStatus.Delayed,
+        RepeatAbort Abort = RepeatAbort.None, ReferenceRelation Relation = ReferenceRelation.Unavailable,
+        long? CaptureIntervalTicks = null, long FinishedTicks = 0, [property: JsonIgnore] ProbeEvidence? Result = null);
+    private enum ToolbarProbePhase { Idle, RepeatDelay, WaitingFrames, Preparing, Capturing, Rechecking }
     private ToolbarSession? _toolbarSession;
     private Func<string, LogWriteResult>? _appendSessionSummary;
     private Func<Request, Task<Result>>? _runToolbarProbe;
@@ -49,6 +58,9 @@ internal sealed partial class RegionOverlay
     private bool _renderingSubscribed;
     private DispatcherTimer? _toolbarProbeTimer;
     private Request? _pendingToolbarRequest;
+    private Request? _missingRepeatOriginalRequest;
+    private string? _missingRepeatKey;
+    private bool MissingRepeatActive => _toolbarSession?.MissingRepeat is { Status: RepeatStatus.Delayed or RepeatStatus.Running };
     internal Task<LogWriteResult>? SummaryWrite { get; private set; }
     internal bool ToolbarFrameWaitAttached => _renderingSubscribed;
     private static readonly JsonSerializerOptions SummaryJson = new() { Converters = { new JsonStringEnumConverter() } };
@@ -67,10 +79,14 @@ internal sealed partial class RegionOverlay
         if (_toolbarSession is not { } session) return;
         if (session.Latest == null) { session.StartUtc = _liveTrace!.LastUtc; session.StartTicks = _liveTrace.LastTicks; }
         session.Latest = snapshot;
+        if (_observedRevision != snapshot.State.Revision)
+        {
+            _observedRevision = snapshot.State.Revision; _revisionObservedTicks = _liveTrace!.LastTicks;
+        }
         bool ready = snapshot.State.Chrome == FrameChromeState.Ready;
         if (ready)
         {
-            if (!session.WasReady) session.ReadyEntries++;
+            if (!session.WasReady) { session.ReadyEntries++; session.ReadyTicks = _liveTrace!.LastTicks; }
             ElementObservation toolbar = snapshot.Elements.Single(e => e.Role == ElementRole.Toolbar);
             session.LastReady = new(_liveTrace!.Sequence, _liveTrace.LastUtc, toolbar.Visibility.ToString(), toolbar.IsVisible,
                 toolbar.EffectiveOpacity, toolbar.Calculated, toolbar.MeasuredScreen, toolbar.ActualWidth, toolbar.ActualHeight);
@@ -92,6 +108,12 @@ internal sealed partial class RegionOverlay
     private void ScheduleToolbarProbe(OverlaySnapshot snapshot)
     {
         if (_toolbarSession is not { Closed: false } session) return;
+        if (MissingRepeatActive)
+        {
+            if (snapshot.State.Chrome != FrameChromeState.Ready) InvalidateToolbarProbe(Reason.LostReady);
+            else if (_missingRepeatKey != ToolbarValidityKey(snapshot)) InvalidateChangedToolbarProbe();
+            return;
+        }
         if (snapshot.State.Chrome != FrameChromeState.Ready)
         {
             _pendingAutoProbeKey = null;
@@ -136,7 +158,10 @@ internal sealed partial class RegionOverlay
         if (session.Marks.Count == 4) { session.Marks.RemoveAt(0); session.MarkOverflow++; }
         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Superseded);
         session.Marks.Add(new(sequence, utc, null));
-        if (ChromeState != FrameChromeState.Ready) { PublishToolbarResult(Unknown(sequence, Reason.LostReady)); return; }
+        if (ChromeState != FrameChromeState.Ready)
+        {
+            PublishToolbarResult(Unknown(sequence, Reason.LostReady), NewProbeEvidence(sequence, ++_probeGeneration)); return;
+        }
         BeginToolbarWait(sequence, ToolbarValidityKey(ReadDiagnosticSnapshot()));
     }
 
@@ -144,6 +169,7 @@ internal sealed partial class RegionOverlay
     {
         DetachToolbarWait(); _probeGeneration++;
         _probeSequence = sequence; _toolbarProbeKey = key;
+        _activeProbeEvidence = NewProbeEvidence(sequence, _probeGeneration);
         _lastAutoProbeKey = ToolbarValidityKey(ReadDiagnosticSnapshot(), false);
         _distinctProbeFrames = 0; _lastCompositionTime = null;
         _toolbarProbePhase = ToolbarProbePhase.WaitingFrames;
@@ -167,9 +193,17 @@ internal sealed partial class RegionOverlay
         session.CompositionCallbacks++;
         if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }
         string key = ToolbarValidityKey(ReadDiagnosticSnapshot());
-        if (key != _toolbarProbeKey) BeginToolbarWait(_probeSequence, key);
+        if (key != _toolbarProbeKey)
+        {
+            if (MissingRepeatActive) { InvalidateChangedToolbarProbe(); return; }
+            BeginToolbarWait(_probeSequence, key);
+        }
         if (_lastCompositionTime == timestamp) return;
         _lastCompositionTime = timestamp; session.DistinctCompositionTimestamps++;
+        _activeProbeEvidence = _activeProbeEvidence! with
+        {
+            Frames = _activeProbeEvidence.Frames.Add(new(timestamp.Ticks, Stopwatch.GetTimestamp()))
+        };
         if (++_distinctProbeFrames < 3) return;
         DetachToolbarWait(stopDeadline: false);
         long generation = _probeGeneration;
@@ -197,6 +231,8 @@ internal sealed partial class RegionOverlay
     }
     internal void ExpireToolbarProbe()
     {
+        if (_toolbarSession == null) return;
+        if (_toolbarProbePhase == ToolbarProbePhase.RepeatDelay) { StartMissingRepeat(); return; }
         if (_toolbarProbePhase != ToolbarProbePhase.Idle)
             InvalidateToolbarProbe(_toolbarProbePhase == ToolbarProbePhase.WaitingFrames ? Reason.NoFrames : Reason.Deadline);
     }
@@ -228,8 +264,11 @@ internal sealed partial class RegionOverlay
         try
         {
             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
-            if (_createToolbarReference != null) return _createToolbarReference(sequence);
             snapshot = ReadDiagnosticSnapshot();
+            ProbeContext context = ReadProbeContext(snapshot);
+            _activeProbeEvidence = recheck ? _activeProbeEvidence! with { BeforeRecheck = context }
+                : _activeProbeEvidence! with { BeforeReference = context };
+            if (_createToolbarReference != null) return _createToolbarReference(sequence);
             if (snapshot.Dpi.SceneToClient.Status != ObservationStatus.Known || snapshot.Dpi.ToDevice.Status != ObservationStatus.Known)
                 throw new InvalidOperationException("Physical mapping is unavailable.");
             Matrix mapping = snapshot.Dpi.SceneToClient.Matrix; mapping.Append(snapshot.Dpi.ToDevice.Matrix);
@@ -251,6 +290,7 @@ internal sealed partial class RegionOverlay
         DetachToolbarWait();
         _toolbarProbePhase = ToolbarProbePhase.Preparing;
         long generation = ++_probeGeneration;
+        _activeProbeEvidence = _activeProbeEvidence! with { Generation = generation };
         _probeDeadline = DeadlineAfter(1200);
         ArmToolbarDeadline(1200);
         _ = RunToolbarProbeAsync(generation, _probeSequence);
@@ -263,6 +303,8 @@ internal sealed partial class RegionOverlay
             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
             Request request = await CreateToolbarReferenceAsync(sequence, generation, false);
             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+            if (request.Sequence != sequence || request.Revision != _activeProbeEvidence!.Revision) throw new OperationCanceledException();
+            if (MissingRepeatActive && !CheckRepeatReference(request)) { InvalidateToolbarProbe(Reason.ReferenceInvalid); return; }
             _pendingToolbarRequest = request with { DeadlineTicks = _probeDeadline };
             _toolbarProbePhase = ToolbarProbePhase.Capturing;
             _toolbarSession!.Started++;
@@ -270,18 +312,39 @@ internal sealed partial class RegionOverlay
             try { result = await _runToolbarProbe!(_pendingToolbarRequest); }
             catch (Exception error) { result = Unknown(sequence, Reason.WorkerFailure, error.HResult); }
             await Dispatcher.InvokeAsync(() => { }, DispatcherPriority.Background);
+            if (_toolbarSession is { Closed: false } && generation == _probeGeneration)
+                _activeProbeEvidence = _activeProbeEvidence! with { Result = result };
             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
             _toolbarProbePhase = ToolbarProbePhase.Rechecking;
             Request rechecked = await CreateToolbarReferenceAsync(sequence, generation, true);
             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+            if (result.Sequence != sequence || (result.Reason == Reason.None && result.Revision != request.Revision))
+                result = Unknown(sequence, Reason.ReferenceInvalid);
             if (!ToolbarProbeReference.SameReference(request, rechecked))
             {
                 _toolbarSession!.Stale++;
                 result = result with { Verdict = Verdict.Unknown, Reason = Reason.ReferenceInvalid };
             }
+            if (MissingRepeatActive && !CheckRepeatReference(rechecked)) { InvalidateToolbarProbe(Reason.ReferenceInvalid); return; }
             DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
             _toolbarSession!.Completed++;
-            PublishToolbarResult(result);
+            if (MissingRepeatActive)
+            {
+                if (result.Reason is Reason.Deadline or Reason.Superseded or Reason.Closed or Reason.LostReady or Reason.DispatcherShutdown)
+                    AbortMissingRepeat(result.Reason switch
+                    {
+                        Reason.Deadline => RepeatAbort.Deadline, Reason.Superseded => RepeatAbort.Superseded,
+                        Reason.Closed => RepeatAbort.Close, Reason.LostReady => RepeatAbort.LostReady, _ => RepeatAbort.Shutdown
+                    }, _activeProbeEvidence);
+                else CompleteMissingRepeat(result, _activeProbeEvidence!);
+                _activeProbeEvidence = null;
+                return;
+            }
+            PublishToolbarResult(result, _activeProbeEvidence);
+            ProbeEvidence original = _activeProbeEvidence!;
+            _activeProbeEvidence = null;
+            if (result.Verdict == Verdict.Missing && _toolbarSession.MissingRepeat == null)
+                ScheduleMissingRepeat(original, request, result);
             DrainPendingToolbarProbe();
         }
         catch (OperationCanceledException)
@@ -289,7 +352,11 @@ internal sealed partial class RegionOverlay
             if (_toolbarSession is { Closed: false } session && generation == _probeGeneration)
             {
                 session.Stale++;
-                InvalidateToolbarProbe(Stopwatch.GetTimestamp() > _probeDeadline ? Reason.Deadline : Reason.ReferenceInvalid);
+                if (Stopwatch.GetTimestamp() > _probeDeadline) InvalidateToolbarProbe(Reason.Deadline);
+                else if (ChromeState != FrameChromeState.Ready) InvalidateToolbarProbe(Reason.LostReady);
+                else if (MissingRepeatActive && _missingRepeatKey != ToolbarValidityKey(ReadDiagnosticSnapshot()))
+                    InvalidateChangedToolbarProbe();
+                else InvalidateToolbarProbe(Reason.ReferenceInvalid);
             }
         }
         catch (Exception error)
@@ -301,28 +368,136 @@ internal sealed partial class RegionOverlay
 
     private void InvalidateToolbarProbe(Reason reason, int code = 0)
     {
+        ProbeEvidence? evidence = _activeProbeEvidence;
         DetachToolbarWait(); _probeGeneration++;
         _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
-        PublishToolbarResult(Unknown(_probeSequence, reason, code));
+        if (MissingRepeatActive)
+        {
+            if (evidence != null && code != 0)
+                evidence = evidence with { Result = (evidence.Result ?? Unknown(evidence.Sequence, reason)) with { Code = code } };
+            AbortMissingRepeat(reason switch
+            {
+                Reason.LostReady => RepeatAbort.LostReady, Reason.Closed => RepeatAbort.Close,
+                Reason.DispatcherShutdown => RepeatAbort.Shutdown, Reason.Superseded => RepeatAbort.Superseded,
+                Reason.Deadline or Reason.NoFrames => RepeatAbort.Deadline,
+                _ => _toolbarSession!.MissingRepeat!.Relation == ReferenceRelation.Changed ? RepeatAbort.Changed : RepeatAbort.Unavailable
+            }, evidence);
+            _activeProbeEvidence = null;
+            _pendingAutoProbeKey = null;
+            return;
+        }
+        PublishToolbarResult(Unknown(_probeSequence, reason, code), evidence);
+        _activeProbeEvidence = null;
         DrainPendingToolbarProbe();
     }
 
-    private void PublishToolbarResult(Result result)
+    private void ScheduleMissingRepeat(ProbeEvidence original, Request request, Result result)
+    {
+        if (_toolbarSession is not { Closed: false, MissingRepeat: null } session) return;
+        long due = DeadlineAfter(1000);
+        session.MissingRepeat = new(original.Sequence, original.Generation, original.Revision, result.StartedTicks,
+            due, -original.Sequence, _probeGeneration + 1);
+        if (session.AutoRequests >= 6) { AbortMissingRepeat(RepeatAbort.AutoLimit); return; }
+        session.AutoRequests++;
+        if (_pendingAutoProbeKey != null || _toolbarProbePhase != ToolbarProbePhase.Idle) { AbortMissingRepeat(RepeatAbort.Busy); return; }
+        _missingRepeatOriginalRequest = request;
+        _missingRepeatKey = _toolbarProbeKey;
+        _toolbarProbePhase = ToolbarProbePhase.RepeatDelay;
+        _activeProbeEvidence = null;
+        ArmToolbarDeadline(1000);
+    }
+
+    private void StartMissingRepeat()
+    {
+        if (_toolbarSession is not { Closed: false, MissingRepeat: { Status: RepeatStatus.Delayed } repeat }) return;
+        if (_toolbarProbePhase != ToolbarProbePhase.RepeatDelay) { AbortMissingRepeat(RepeatAbort.Busy); return; }
+        if (Dispatcher.HasShutdownStarted) { InvalidateToolbarProbe(Reason.DispatcherShutdown); return; }
+        if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }
+        if (_missingRepeatKey != ToolbarValidityKey(ReadDiagnosticSnapshot())) { InvalidateChangedToolbarProbe(); return; }
+        long remaining = repeat.PlannedTicks - Stopwatch.GetTimestamp();
+        if (remaining > 0) { ArmToolbarDeadline(Math.Max(1, (int)Math.Ceiling(1000d * remaining / Stopwatch.Frequency))); return; }
+        BeginToolbarWait(repeat.Sequence, _missingRepeatKey!);
+        _toolbarSession.MissingRepeat = repeat with { Status = RepeatStatus.Running, Generation = _probeGeneration };
+    }
+
+    private bool CheckRepeatReference(Request request)
+    {
+        if (_missingRepeatOriginalRequest is not { } original)
+        {
+            _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = ReferenceRelation.Unavailable };
+            return false;
+        }
+        bool same = original.Revision == request.Revision && ToolbarProbeReference.SameReference(original, request);
+        _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = same ? ReferenceRelation.Same : ReferenceRelation.Changed };
+        return same;
+    }
+
+    private void InvalidateChangedToolbarProbe()
+    {
+        if (MissingRepeatActive)
+            _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = ReferenceRelation.Changed };
+        InvalidateToolbarProbe(Reason.ReferenceInvalid);
+    }
+
+    private void CompleteMissingRepeat(Result result, ProbeEvidence evidence)
+    {
+        if (result.Verdict == Verdict.Unknown) result = result with { Revision = evidence.Revision };
+        MissingRepeat repeat = _toolbarSession!.MissingRepeat!;
+        _toolbarSession.MissingRepeat = repeat with
+        {
+            Generation = evidence.Generation, Status = RepeatStatus.Completed, FinishedTicks = Stopwatch.GetTimestamp(),
+            CaptureIntervalTicks = repeat.OriginalCaptureTicks > 0 && result.StartedTicks >= repeat.OriginalCaptureTicks
+                ? result.StartedTicks - repeat.OriginalCaptureTicks : null,
+            Result = evidence with { Result = result }
+        };
+        _toolbarSession.VerdictCounts[(int)result.Verdict]++;
+        TraceToolbarResult(result);
+        _missingRepeatOriginalRequest = null; _missingRepeatKey = null;
+    }
+
+    private void AbortMissingRepeat(RepeatAbort reason, ProbeEvidence? evidence = null)
+    {
+        if (_toolbarSession?.MissingRepeat is not { } repeat) return;
+        _toolbarSession.MissingRepeat = repeat with
+        {
+            Status = RepeatStatus.Aborted, Abort = reason, FinishedTicks = Stopwatch.GetTimestamp(),
+            Generation = evidence?.Generation ?? repeat.Generation,
+            Relation = reason == RepeatAbort.Unavailable ? ReferenceRelation.Unavailable : repeat.Relation,
+            CaptureIntervalTicks = repeat.OriginalCaptureTicks > 0 && evidence?.Result is { StartedTicks: > 0 } captured && captured.StartedTicks >= repeat.OriginalCaptureTicks
+                ? captured.StartedTicks - repeat.OriginalCaptureTicks : null,
+            Result = evidence == null ? null : evidence with { Result = (evidence.Result ?? Unknown(repeat.Sequence, Reason.ReferenceInvalid)) with
+            { Sequence = repeat.Sequence, Verdict = Verdict.Unknown, Reason = reason switch
+            {
+                RepeatAbort.Close => Reason.Closed, RepeatAbort.Shutdown => Reason.DispatcherShutdown,
+                RepeatAbort.LostReady => Reason.LostReady, RepeatAbort.Superseded => Reason.Superseded,
+                RepeatAbort.Deadline => Reason.Deadline, _ => Reason.ReferenceInvalid
+            }, Revision = evidence.Revision } }
+        };
+        _missingRepeatOriginalRequest = null; _missingRepeatKey = null;
+        _pendingAutoProbeKey = null;
+        DetachToolbarWait(); _toolbarProbePhase = ToolbarProbePhase.Idle;
+    }
+
+    private void PublishToolbarResult(Result result, ProbeEvidence? evidence = null)
     {
         if (_toolbarSession is not { Closed: false } session) return;
-        session.Last = result;
+        evidence ??= NewProbeEvidence(result.Sequence, _probeGeneration);
+        if (result.Verdict == Verdict.Unknown) result = result with { Revision = evidence.Revision };
+        evidence = evidence with { Result = result };
+        session.Last = evidence;
         session.VerdictCounts[(int)result.Verdict]++;
-        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstNonDrawn ??= result;
+        if (result.Verdict == Verdict.Drawn) session.FirstDrawn ??= evidence;
+        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstNonDrawn ??= evidence;
         TraceToolbarResult(result);
         int mark = session.Marks.FindIndex(m => m.Sequence == result.Sequence);
         if (mark < 0)
         {
-            if (result.Verdict == Verdict.Missing) session.FirstMissing ??= result;
+            if (result.Verdict == Verdict.Missing) session.FirstMissing ??= evidence;
             return;
         }
-        if (result.Verdict == Verdict.Missing) session.FirstMarkedMissing ??= result;
-        session.Marks[mark] = session.Marks[mark] with { Result = result };
-        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstMarkedNonDrawn ??= result;
+        if (result.Verdict == Verdict.Missing) session.FirstMarkedMissing ??= evidence;
+        session.Marks[mark] = session.Marks[mark] with { Result = evidence };
+        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstMarkedNonDrawn ??= evidence;
     }
 
     private void CloseToolbarDiagnostics()
@@ -346,6 +521,9 @@ internal sealed partial class RegionOverlay
     {
         if (_toolbarSession is not { Queued: false } session) return;
         session.Queued = true;
+        var contexts = new List<string>();
+        var evidenceOptions = new JsonSerializerOptions(EvidenceJson);
+        evidenceOptions.Converters.Add(new CompactEvidence(contexts));
         string row = Row("OverlaySession", json =>
         {
             json.WriteNumber("schema", 1); _liveTrace!.WriteIdentity(json);
@@ -373,7 +551,32 @@ internal sealed partial class RegionOverlay
             json.WriteNumber("stale", session.Stale); json.WriteNumber("abandonedAtClose", session.AbandonedAtClose);
             json.WriteNumber("autoSuppressed", session.AutoSuppressed); json.WriteNumber("markOverflow", session.MarkOverflow);
             json.WriteNumber("referenceBuildMs", session.ReferenceBuildMs); json.WriteNumber("referenceRecheckMs", session.ReferenceRecheckMs);
+            json.WritePropertyName("evidence");
+            JsonSerializer.Serialize(json, new[] { session.Last, session.FirstDrawn, session.FirstNonDrawn, session.FirstMissing,
+                session.FirstMarkedNonDrawn, session.FirstMarkedMissing, session.MissingRepeat?.Result }
+                .Concat(session.Marks.Select(m => m.Result)).OfType<ProbeEvidence>().DistinctBy(e => e.Generation), evidenceOptions);
+            json.WritePropertyName("probeContexts"); json.WriteStartArray();
+            foreach (string context in contexts) json.WriteRawValue(context);
+            json.WriteEndArray();
+            json.WritePropertyName("probeContextProjection");
+            JsonSerializer.Serialize(json, new
+            {
+                kind = "TargetedFields",
+                omitted = new[] { "HistoricalFullNativeSnapshot", "ChipAndFrameChromeElements", "SubmittedHandleRectangles",
+                    "LayoutWantedLoadedHitTestVisible", "LayoutActualDesiredSize", "LayoutCanvasCoordinates",
+                    "LayoutCalculatedRevisionAndCurrent", "LayoutObservedSceneAndExpectedScreen", "NeutralAncestorClips", "ChildClipDuplicate" },
+                native = "Result before/after retain selected native facts; nativeAtEnd is not historical probe geometry",
+                pixels = "NotCollected"
+            }, SummaryJson);
+            json.WritePropertyName("missingRepeat");
+            if (session.MissingRepeat is not { } repeat) json.WriteNullValue();
+            else
+            {
+                json.WriteStartObject(); json.WritePropertyName("observation"); JsonSerializer.Serialize(json, repeat, SummaryJson);
+                json.WritePropertyName("result"); WriteProbeResult(json, repeat.Result); json.WriteEndObject();
+            }
             json.WritePropertyName("lastProbe"); WriteProbeResult(json, session.Last);
+            json.WritePropertyName("firstDrawn"); WriteProbeResult(json, session.FirstDrawn);
             json.WritePropertyName("firstNonDrawn"); WriteProbeResult(json, session.FirstNonDrawn);
             json.WritePropertyName("firstMissing"); WriteProbeResult(json, session.FirstMissing);
             json.WritePropertyName("verdictCounts"); json.WriteStartObject();
@@ -400,15 +603,16 @@ internal sealed partial class RegionOverlay
         SummaryWrite = App.QueueOverlaySession(row, _appendSessionSummary);
     }
 
-    private static void WriteProbeResult(Utf8JsonWriter json, Result? result, bool native = true)
+    private static void WriteProbeResult(Utf8JsonWriter json, ProbeEvidence? evidence, bool native = true)
     {
-        if (result == null) { json.WriteNullValue(); return; }
+        if (evidence?.Result is not { } result) { json.WriteNullValue(); return; }
         json.WriteStartObject();
         json.WriteNumber("seq", result.Sequence); json.WriteString("verdict", result.Verdict.ToString()); json.WriteString("reason", result.Reason.ToString());
         json.WritePropertyName("drawn"); JsonSerializer.Serialize(json, result.Drawn);
         json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present); json.WriteNumber("absent", result.Absent);
         json.WriteNumber("controlsMatched", result.ControlsMatched); json.WriteNumber("code", result.Code); json.WriteNumber("captureMs", result.CaptureMs);
         json.WriteNumber("revision", result.Revision); json.WriteNumber("captureStartedTicks", result.StartedTicks); json.WriteNumber("captureEndedTicks", result.EndedTicks);
+        json.WriteNumber("evidenceId", evidence.Generation);
         if (result.CaptureUtc.HasValue) json.WriteString("captureUtc", result.CaptureUtc.Value);
         if (result.SampleArea is { } area) WriteRect(json, "sample", new(ObservationStatus.Known, area.X, area.Y, area.Width, area.Height));
         foreach (var pair in new[] { ("before", result.Before), ("after", result.After) })

@@ -1,5 +1,6 @@
 using System;
 using System.ComponentModel;
+using System.Diagnostics;
 using System.Globalization;
 using System.Runtime.InteropServices;
 using System.Threading;
@@ -522,6 +523,7 @@ internal sealed partial class RegionOverlay : Window
         _traceAnomaly |= reason is GestureEnd.Deactivated or GestureEnd.CaptureLost or GestureEnd.ReleasedMove;
         if (!cancel && position is Point point) UpdateFrameGesture(point);
         _lastGestureEnd = reason;
+        if (_liveTrace != null) _gestureEndObservedTicks = Stopwatch.GetTimestamp();
         if (reason == GestureEnd.ReleasedMove) TraceState(OverlayEvent.ReleasedMove);
         _gesture = FrameGesture.None;
         if (cancel) Selection = _before;
@@ -577,7 +579,7 @@ internal sealed partial class RegionOverlay : Window
         Size size = _toolbar.DesiredSize;
         _glassImage.Width = size.Width;
         _glassImage.Height = size.Height;
-        double x = Math.Clamp(Selection.X, 0, Math.Max(0, _bounds.Width - size.Width));
+        double x = Math.Clamp((double)Selection.X + Selection.Width - size.Width, 0, Math.Max(0, _bounds.Width - size.Width));
         double y = Selection.Y + Selection.Height + 12;
         if (y + size.Height > _bounds.Height) y = Selection.Y - size.Height - 12;
         y = Math.Clamp(y, 0, Math.Max(0, _bounds.Height - size.Height));

@@ -32,7 +32,8 @@ internal sealed partial class RegionOverlay
     internal readonly record struct DiagnosticMatrix(ObservationStatus Status, double M11 = 0, double M12 = 0, double M21 = 0,
         double M22 = 0, double OffsetX = 0, double OffsetY = 0)
     {
-        internal static DiagnosticMatrix Known(Matrix m) => new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY);
+        internal static DiagnosticMatrix Known(Matrix m) => double.IsFinite(m.M11 + m.M12 + m.M21 + m.M22 + m.OffsetX + m.OffsetY)
+            ? new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY) : new(ObservationStatus.NotObserved);
         internal Matrix Matrix => new(M11, M12, M21, M22, OffsetX, OffsetY);
     }
     internal sealed record MonitorObservation(int Index, bool Primary, DiagnosticRect Bounds, DiagnosticRect Workarea,
@@ -70,6 +71,7 @@ internal sealed partial class RegionOverlay
     private Func<IntPtr, NativeOverlaySnapshot>? _readNativeSnapshot;
     private readonly Func<ModifierKeys> _readDiagnosticModifiers;
     private long _visualRevision, _calculatedRevision;
+    private long _observedRevision = -1, _revisionObservedTicks, _gestureEndObservedTicks;
     private Int32Rect _calculatedSelection;
     private RegionObservation? _lastRegionObservation;
     private DiagnosticRect _calculatedToolbar = new(ObservationStatus.NotObserved);

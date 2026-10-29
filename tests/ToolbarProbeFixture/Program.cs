@@ -82,6 +82,8 @@ internal static class Program
             overlay.HandlePointerMove(new Point(width - 140, 370), MouseButtonState.Released);
             Pump();
             Require(overlay.ToolbarVisible && overlay.Selection == new Int32Rect(140, 120, width - 280, 250), "Baseline gesture did not settle.");
+            Require(overlay.ToolbarBounds.X == Math.Clamp((double)width - 140 - overlay.ToolbarBounds.Width, 0,
+                Math.Max(0, width - overlay.ToolbarBounds.Width)), "Native fixture must retain the clamped right-aligned toolbar.");
             var native = RegionOverlay.ReadNativeSnapshot(handle);
             DiagnosticGeometry(host, overlay, native, out RegionOverlay.DiagnosticRect toolbarScreen, out RegionOverlay.DiagnosticRect sceneScreen);
             Evidence["physicalBounds"] = bounds;

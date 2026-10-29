@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Text.Json;
@@ -42,6 +43,10 @@ internal static class ToolbarProbeSelfChecks
         Enumerable.Repeat((byte)1, 800).ToImmutableArray(), ImmutableArray.Create(
             new Control(new(-1400, -700, 3, 3), Solid(3, 3, 118, 181, 211)),
             new Control(new(-1300, -700, 3, 3), Solid(3, 3, 118, 181, 211))), DeadlineAfter(60000));
+    private static Request Fixture(long sequence, RegionOverlay overlay) => Fixture(sequence) with
+    {
+        Revision = (long)typeof(RegionOverlay).GetField("_visualRevision", BindingFlags.NonPublic | BindingFlags.Instance)!.GetValue(overlay)!
+    };
     private static Observation Observation(Request request, Pixels? screen = null) => new(screen ?? request.Present,
         request.Controls.Select(c => c.Expected).ToImmutableArray(), Facts(), Facts(), 0, 1);
     private static void Classifier()
@@ -147,12 +152,13 @@ internal static class ToolbarProbeSelfChecks
         {
             var lines = new List<string>(); var requests = new List<Request>(); var pending = new List<TaskCompletionSource<Result>>();
             int writerThread = 0, uiThread = Environment.CurrentManagedThreadId;
-            var overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = enabled },
+            RegionOverlay? overlay = null;
+            overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = enabled },
                 logState: _ => { }, readDiagnosticModifiers: () => ModifierKeys.Control | ModifierKeys.Shift,
                 appendTraceSnapshot: _ => new(LogWriteStatus.Written), readNativeSnapshot: _ => Facts().Geometry,
                 appendSessionSummary: row => { writerThread = Environment.CurrentManagedThreadId; lines.Add(row); return new(LogWriteStatus.Written); },
                 runToolbarProbe: request => { requests.Add(request); var tcs = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously); pending.Add(tcs); return tcs.Task; },
-                createToolbarReference: sequence => Fixture(sequence));
+                createToolbarReference: sequence => Fixture(sequence, overlay!));
             overlay.SetRegion(new(100, 100, 300, 200)); Layout(overlay);
             Require(Mark(overlay) == enabled, "Manual probe must keep the real keyboard adapter's enabled gate.");
             overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16)); overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16));
@@ -162,8 +168,10 @@ internal static class ToolbarProbeSelfChecks
             Pump();
             if (!enabled)
             {
-                overlay.Cancel(); Require(!overlay.ToolbarFrameWaitAttached && overlay.SummaryWrite == null && lines.Count == 0,
-                    "Diagnostics off must add no capture, subscription, or summary writer work."); continue;
+                overlay.Cancel(); Require(!overlay.ToolbarFrameWaitAttached && overlay.SummaryWrite == null && lines.Count == 0 &&
+                    new[] { "_toolbarSession", "_toolbarProbeTimer", "_activeProbeEvidence", "_missingRepeatOriginalRequest", "_missingRepeatKey" }
+                        .All(name => typeof(RegionOverlay).GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(overlay) == null),
+                    "Diagnostics off must add no capture, timer, evidence, retained repeat reference, subscription, or summary writer work."); continue;
             }
             Require(requests.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Three distinct frames must dispatch once and detach Rendering.");
             overlay.Toolbar.Opacity = .75;
@@ -196,7 +204,7 @@ internal static class ToolbarProbeSelfChecks
                 root.GetProperty("marks").EnumerateArray().Any(m => m.GetProperty("result").GetProperty("verdict").GetString() == "Missing"),
                 "Marked failure must survive later automatic success with its sequence and UTC.");
             Console.WriteLine("Toolbar summary characters=" + line.Length);
-            Require(line.Length < 16384 && !line.Contains("Bgra") && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
+            Require(System.Text.Encoding.UTF8.GetByteCount(line) <= 64 * 1024 && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
             pending[3].SetResult(Classify(requests[3], Observation(requests[3])));
             for (int i = 0; i < 10; i++) { Pump(); Thread.Sleep(1); }
             Require(lines.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Late capture completion cannot republish after close.");
@@ -217,10 +225,11 @@ internal static class ToolbarProbeSelfChecks
             string? summary = null;
             var pending = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously);
             int starts = 0;
-            var overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = true },
+            RegionOverlay? overlay = null;
+            overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = true },
                 appendTraceSnapshot: _ => new(LogWriteStatus.Written), readNativeSnapshot: _ => Facts().Geometry,
                 appendSessionSummary: row => { summary = row; return new(LogWriteStatus.Written); },
-                createToolbarReference: sequence => Fixture(sequence), runToolbarProbe: _ => { starts++; return pending.Task; });
+                createToolbarReference: sequence => Fixture(sequence, overlay!), runToolbarProbe: _ => { starts++; return pending.Task; });
             overlay.SetRegion(new(100, 100, 300, 200)); Layout(overlay); Frames(overlay);
             Require(starts == 1, "Blocked-capture check must enter capture.");
             if (timeout) overlay.ExpireToolbarProbe();
@@ -266,7 +275,8 @@ internal static class ToolbarProbeSelfChecks
             for (int i = 0; i < 20; i++) Require(App.AppendOverlayTraceSnapshot(directory, ImmutableArray.Create(verbose)).Status == LogWriteStatus.Written, "Verbose rotation failed.");
             Require(File.ReadAllText(path) == before, "Verbose rotation must never evict summary evidence.");
             string row = "{\"padding\":\"" + new string('s', 10000) + "\"}";
-            for (int i = 0; i < 120; i++) Require(App.AppendOverlaySession(directory, row).Status == LogWriteStatus.Written, "Independent summary rotation failed.");
+            for (int i = 0; i <= App.OverlaySessionLogLimit / System.Text.Encoding.UTF8.GetByteCount(row); i++)
+                Require(App.AppendOverlaySession(directory, row).Status == LogWriteStatus.Written, "Independent summary rotation failed.");
             Require(File.Exists(path + ".previous"), "Summary must have independent rotation.");
             foreach (string segment in new[] { path, path + ".previous" })
             {

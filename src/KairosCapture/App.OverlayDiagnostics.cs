@@ -12,7 +12,7 @@ namespace KairosCapture;
 public partial class App
 {
     internal const int OverlayLogLimit = 8 * 1024 * 1024;
-    internal const int OverlaySessionLogLimit = 1024 * 1024;
+    internal const int OverlaySessionLogLimit = 4 * 1024 * 1024;
     private static readonly object SessionQueueGate = new();
     private static Task _sessionWrites = Task.CompletedTask;
     private static int _pendingSessionWrites;

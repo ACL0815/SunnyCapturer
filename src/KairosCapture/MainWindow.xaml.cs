@@ -28,24 +28,31 @@ public partial class MainWindow : Window
     private Exception? _loadError;
     private string? _loadFailure;
     private readonly Func<string, bool> _confirmReset;
+    private readonly Action _saveForRestart, _launchRestart, _shutdown;
+    internal bool IsExiting => _exiting;
     internal AppSettings Settings { get; }
     internal OpenAiService OpenAi { get; }
     internal Task OpenAiInitialization { get; }
     internal event Action? SettingsChanged;
     internal event Action<CaptureCompletion, string?>? CaptureCompleted;
+    internal event Action<string>? RestartFailed;
     internal string OcrStatus => OpenAi.StoredSessionUnreadable ? "OCR: gespeicherte Anmeldung nicht lesbar · Einstellungen öffnen" :
         !OpenAi.IsLoaded ? (_loadingAccounts > 0 ? "OCR: OpenAI-Konto wird geladen…" : "OCR: Konto nicht geladen · erneut versuchen") : OpenAi.ActiveAccount is { IsSignedIn: true } account
         ? $"OCR: {(account.Email.Length > 0 ? account.Email : account.Label)} · {(!OpenAi.CanUsePlan ? "Planfreigabe fehlt" : Settings.Model.Length > 0 ? Settings.Model : "Modell fehlt")}" : "OCR: nicht verbunden";
 
     public MainWindow(bool diagnosticsMode = false) : this(diagnosticsMode, null) { }
 
-    internal MainWindow(bool diagnosticsMode, OpenAiService? openAi, Func<string, bool>? confirmReset = null)
+    internal MainWindow(bool diagnosticsMode, OpenAiService? openAi, Func<string, bool>? confirmReset = null,
+        Action? saveForRestart = null, Action? launchRestart = null, Action? shutdown = null)
     {
         _diagnosticsMode = diagnosticsMode;
         _confirmReset = confirmReset ?? (diagnosticsMode ? _ => false : message =>
             MessageBox.Show(this, message, "Gespeicherte Anmeldung zurücksetzen", MessageBoxButton.YesNo,
                 MessageBoxImage.Warning, MessageBoxResult.No) == MessageBoxResult.Yes);
         Settings = diagnosticsMode ? new() : AppSettings.Load();
+        _saveForRestart = saveForRestart ?? (() => { if (!_diagnosticsMode) Settings.Save(); });
+        _launchRestart = launchRestart ?? AppRestart.Launch;
+        _shutdown = shutdown ?? (() => ((App)Application.Current).ExitApplication());
         InitializeComponent();
         HotkeyBox.Text = Settings.Hotkey;
         FolderText.Text = Settings.SaveFolder;
@@ -333,7 +340,7 @@ public partial class MainWindow : Window
 
     internal async Task CaptureAsync(CaptureMode mode = CaptureMode.Region)
     {
-        if (_closed || _diagnosticsMode || CaptureService.IsCapturing) return;
+        if (_closed || _exiting || _diagnosticsMode || CaptureService.IsCapturing) return;
         try
         {
             CaptureSessionResult result = await CaptureService.CaptureEditedAsync(this, Settings, mode, _lifetime.Token);
@@ -376,9 +383,34 @@ public partial class MainWindow : Window
     internal void ShowUnexpectedError() => SetStatus("Die Aktion konnte nicht abgeschlossen werden. Details stehen im Protokoll.");
     public Task RequestExitAsync()
     {
-        _exiting = true; _lifetime.Cancel(); _accountCts?.Cancel();
-        Close(); ((App)Application.Current).ExitApplication();
+        if (_exiting) return Task.CompletedTask;
+        _exiting = true;
+        FinishExit();
         return Task.CompletedTask;
+    }
+    internal Task RequestRestartAsync()
+    {
+        if (_exiting || _closed || CaptureService.IsCapturing) return Task.CompletedTask;
+        _exiting = true;
+        try { _saveForRestart(); _launchRestart(); }
+        catch (Exception ex)
+        {
+            _exiting = false;
+            ReportError("Neustart fehlgeschlagen", ex);
+            RestartFailed?.Invoke("Die Anwendung läuft weiter. Details stehen im Protokoll.");
+            return Task.CompletedTask;
+        }
+        FinishExit();
+        return Task.CompletedTask;
+    }
+    private void FinishExit()
+    {
+        try
+        {
+            App.Cleanup(() => _lifetime.Cancel()); App.Cleanup(() => _accountCts?.Cancel());
+            App.Cleanup(Close);
+        }
+        finally { _shutdown(); }
     }
     protected override void OnClosing(CancelEventArgs e)
     {
@@ -387,7 +419,12 @@ public partial class MainWindow : Window
     }
     protected override void OnClosed(EventArgs e)
     {
-        _closed = true; _lifetime.Cancel(); _accountCts?.Cancel(); _hotkey?.Dispose(); OpenAi.Dispose();
-        base.OnClosed(e);
+        _closed = true;
+        try
+        {
+            App.Cleanup(() => _lifetime.Cancel()); App.Cleanup(() => _accountCts?.Cancel());
+            App.Cleanup(() => _hotkey?.Dispose()); App.Cleanup(OpenAi.Dispose);
+        }
+        finally { base.OnClosed(e); }
     }
 }
