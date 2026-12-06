@@ -1,0 +1,12 @@
+# Behandlung des Belegaudits
+
+Der Belegaudit von Claude Opus 5.5 ist in `trail-audit.md` erhalten. Seine Hinweise werden nicht als zusätzliche P0/P1-Produktfunde umgedeutet.
+
+1. Die Übergabe kennzeichnet R1-Prüfer, Dispatch und Binäridentitäten jetzt ausdrücklich als historisch. Release und Commit sind bis zum Endverifier als ausstehend bezeichnet. Die vollständige Ausschlussliste ist angelegt und wird nach dem Release aktualisiert.
+2. `decisions.tsv` enthält den Abschluss des ursprünglichen Off-Nachweises. Bedingung 1 ist dort PASS. Sein getrennter Schutzcheck meldet FAIL mit Exitcode 2 wegen der autorisierten Entfernung von 49 Pfaden aus dem gemeinsamen Index. Der Runner hat diese Aktion selbst protokolliert. Der Off-Worker hat keine Produktdatei verändert. Die noch laufende Evidenzaufbereitung dieses Workers lag ausschließlich in dessen eigenem Verzeichnis. Der abschließende Verifier verwendet eigene Quellen-, Index- und Prozesssnapshots.
+3. Die wörtliche Off-Bedingung führte zum einzigen erlaubten Produktpatch. Der unbedingte Exit-Drain nimmt im alten Stand auch bei CompletedTask eine Sperre. `off-exit-fix/RED.md` reproduziert das. Der Guard in `App.xaml.cs:216` beseitigt diesen Zugriff für abgeschlossene Queues. `off-exit-fix/GREEN.md` belegt den Erfolg sowie erhaltenen Pending-Drain. Der erste Endverifier wurde vor dem Patch bestätigt gestoppt. `verifier-final` ist der danach frisch beauftragte unabhängige Prüfer.
+4. Die P2 bleiben ungefixt. Der abschließende Verifier prüft negative Runnerpfade, tatsächliche Ergebnisse und Artefakte. Ein Exitcode 0 allein wird nicht als Nachweis akzeptiert. Der explizit angegebene SDK-Pfad ist eine lokale Voraussetzung und kein portabler Standard.
+5. `opus-orchestration.json` ist die maßgebliche T3-Metadatenquelle für das Reviewziel. Die Selbstauskunft des Reviewers über nicht gesetzte Optionen bleibt im Originalreport erhalten. Das abschließende Orchestrierungsinventar ergänzt Task-IDs und Status aller Delegationen.
+6. Die Commitliste umfasst genau sieben öffentliche aktive Diagnose-Runner. Unabhängige einmalige Testharnesses und ihre Build-/Hilfsskripte sind lokale Rundenartefakte und bleiben außerhalb des Commits. Vor dem Commit werden die drei Berichte erneut gezielt gestagt. Der erlaubte Umfang wird gegen die vollständige Indexliste geprüft.
+
+Der Belegaudit hat keinen Commit und keinen Release freigegeben. Maßgeblich bleibt das Urteil des frischen Endverifiers auf dem Endstand.

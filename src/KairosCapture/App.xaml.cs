@@ -26,8 +26,15 @@ public partial class App : Application
 
     protected override void OnStartup(StartupEventArgs e)
     {
+        if (e.Args.Length == 2 && e.Args[0] is "--self-test" or "--self-check" or "--self-test-safe")
+            AppDiagnostics.IsolateLogs(e.Args[1]);
+        AppRestart.Gate gate = AppRestart.PrepareStartup(e.Args, out string[] startupArgs);
+        if (gate is not (AppRestart.Gate.Normal or AppRestart.Gate.Ready))
+        {
+            IsExiting = true; Shutdown(2); return;
+        }
         base.OnStartup(e);
-        _diagnostics = e.Args.Length > 0 && (e.Args[0] is "--self-test" or "--self-check" or "--openai-probe" or "--openai-ocr-probe" || e.Args[0].StartsWith("--render-", StringComparison.Ordinal));
+        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--self-test-safe" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
         DispatcherUnhandledException += OnDispatcherException;
         AppDomain.CurrentDomain.UnhandledException += (_, args) =>
         {
@@ -42,19 +49,19 @@ public partial class App : Application
         {
             if (_diagnostics)
             {
-                int exit = AppDiagnostics.Run(e.Args);
+                int exit = AppDiagnostics.Run(startupArgs);
                 IsExiting = true;
                 Shutdown(exit);
                 return;
             }
-            if (e.Args.Length > 1 || (e.Args.Length == 1 && e.Args[0] is not ("--demo" or "--settings")))
+            if (startupArgs.Length > 1 || (startupArgs.Length == 1 && startupArgs[0] is not ("--demo" or "--settings")))
                 throw new ArgumentException("Aufruf: KairosCapture [--demo | --self-test <Ordner> | --render-preview <PNG-Datei> | --render-overlay-preview <PNG-Datei>]");
             RefreshAutostartPath();
             var window = new MainWindow();
             MainWindow = window;
             InitializeTray(window);
             window.InitializeHotkey();
-            if (e.Args.Length == 1) window.ShowFromTray();
+            if (startupArgs.Length == 1) window.ShowFromTray();
             if (!window.Settings.WelcomeShown)
             {
                 _tray?.ShowBalloonTip(4000, "Kairos Capture ist bereit", "Linksklick nimmt einen Bereich auf. Rechtsklick öffnet Aufnahmen und Einstellungen. Tastenkürzel: " + window.Settings.Hotkey, Forms.ToolTipIcon.Info);
@@ -87,16 +94,31 @@ public partial class App : Application
         catch (Exception ex) { LogException("Autostart path update", ex); }
     }
 
-    // Debug builds, worktrees and old versioned folders must not take over autostart.
+    // Debug builds, git checkouts/worktrees and old versioned folders must not take over autostart.
     internal static bool IsStableInstall(string? processPath)
     {
         if (processPath is null ||
             !string.Equals(Path.GetFileName(processPath), "KairosCapture.exe", StringComparison.OrdinalIgnoreCase)) return false;
         string? folder = Path.GetDirectoryName(processPath);
-        if (!string.Equals(Path.GetFileName(folder), "KairosCapture-win-x64", StringComparison.OrdinalIgnoreCase)) return false;
-        // A linked git worktree has a .git file at its root; its publish folder is temporary.
-        string? root = Path.GetDirectoryName(Path.GetDirectoryName(folder));
-        return root is null || !File.Exists(Path.Combine(root, ".git"));
+        if (string.IsNullOrEmpty(folder)) return false;
+        string folderName = Path.GetFileName(folder);
+        bool isProgramsInstall = string.Equals(folderName, "KairosCapture", StringComparison.OrdinalIgnoreCase) &&
+            string.Equals(Path.GetFileName(Path.GetDirectoryName(folder)), "Programs", StringComparison.OrdinalIgnoreCase);
+        bool isPublishFolder = string.Equals(folderName, "KairosCapture-win-x64", StringComparison.OrdinalIgnoreCase);
+        if (!isProgramsInstall && !isPublishFolder) return false;
+        return !PathHasGitRoot(folder);
+    }
+
+    private static bool PathHasGitRoot(string folder)
+    {
+        string? current = folder;
+        for (int depth = 0; depth <= 4 && !string.IsNullOrEmpty(current); depth++)
+        {
+            string gitPath = Path.Combine(current, ".git");
+            if (Directory.Exists(gitPath) || File.Exists(gitPath)) return true;
+            current = Path.GetDirectoryName(current);
+        }
+        return false;
     }
 
     private void InitializeTray(MainWindow window)
@@ -127,6 +149,11 @@ public partial class App : Application
             _balloonFolder = path == null ? null : Path.GetDirectoryName(path);
             string text = path != null ? "Gespeichert – klicken öffnet den Ordner." : "Aufnahme in die Zwischenablage kopiert.";
             _tray.ShowBalloonTip(2000, completion == Capture.CaptureCompletion.Copied ? "Kopiert" : "Gespeichert", text, Forms.ToolTipIcon.None);
+        };
+        window.RestartFailed += message =>
+        {
+            _balloonFolder = null;
+            _tray.ShowBalloonTip(5000, "Neustart fehlgeschlagen", message, Forms.ToolTipIcon.Error);
         };
         Capture.CaptureService.CaptureStateChanged += (_, _) =>
         {
@@ -214,22 +241,28 @@ public partial class App : Application
     protected override void OnExit(ExitEventArgs e)
     {
         IsExiting = true;
-        ClosePins();
-        _countdown?.Stop();
-        if (_tray is not null)
+        try
         {
-            _tray.Visible = false;
-            _trayMenu?.Dispose();
-            _tray.Dispose();
+            Cleanup(() => { if (!_sessionWrites.IsCompleted || !_telemetryWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250)); });
+            Cleanup(ClosePins); Cleanup(() => _countdown?.Stop());
+            Cleanup(() => { if (_tray != null) _tray.Visible = false; });
+            Cleanup(() => _trayMenu?.Dispose()); Cleanup(() => _tray?.Dispose()); Cleanup(() => _trayIcon?.Dispose());
         }
-        _trayIcon?.Dispose();
-        base.OnExit(e);
+        finally { base.OnExit(e); }
+    }
+
+    internal static void Cleanup(Action action)
+    {
+        try { action(); }
+        catch (Exception ex) { LogException("Shutdown cleanup", ex); }
     }
 
     internal static void LogException(string action, Exception exception)
         => AppendLog($"{action}: {OpenAiDiagnostics.Describe(exception)}{Environment.NewLine}{new StackTrace(exception, false)}");
 
     internal static void LogOpenAiDiagnostic(string diagnostic) => AppendLog("OpenAI: " + diagnostic);
+    internal static void LogRestartGate(string diagnostic) => AppendLog("Restart startup " + diagnostic);
+    internal static void LogCheckReturn(string diagnostic) => AppendLog("Check return " + diagnostic);
 
     internal static void LogOverlayDiagnostic(string diagnostic)
     {

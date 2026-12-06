@@ -1,0 +1,11 @@
+  Wiederherzustellende Projekte werden ermittelt...
+  "C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-7f234c8e\src\KairosCapture\KairosCapture.csproj" wiederhergestellt (in 9,82 Sek.).
+  KairosCapture -> C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-7f234c8e\docs\diagnostics\2026-10-22-toolbar-baseline\bin\KairosCapture.dll
+
+Der Buildvorgang wurde erfolgreich ausgeführt.
+    0 Warnung(en)
+    0 Fehler
+
+BinaryLogger hat folgendes geschrieben: C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-7f234c8e\docs\diagnostics\2026-10-22-toolbar-baseline\build.binlog
+
+Verstrichene Zeit 00:00:22.79

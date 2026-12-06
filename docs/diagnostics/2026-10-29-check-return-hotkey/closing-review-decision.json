@@ -1,0 +1,12 @@
+{
+  "utc": "2026-10-29T18:16:13.104Z",
+  "astra": "no findings",
+  "sol": "descriptive-contract warning retained as Consider",
+  "opus": "descriptive-contract warning retained as Consider",
+  "evidence": "final-review-decision.md; final-verifier-r2 schema-validation proof",
+  "actualFinalSchema": "PASS without optional stale packaging field",
+  "fixroundsUsed": 3,
+  "reviewGate": "approved by runner within scoped authorization",
+  "native": "pending (idle window)",
+  "userAcceptance": "pending user acceptance"
+}

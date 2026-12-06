@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-baseline",
+    "Count": 23
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2",
+    "Count": 21
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2-integration.json",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-comment-review-final-r3.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-comment-review-origin.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-comment-review.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-decisions.tsv",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-design-decision.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-design-review.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence",
+    "Count": 8
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-dispatch.tsv",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-escalation.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3",
+    "Count": 17
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3-integration.json",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-final-handoff-identity.json",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-grounding.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-implementation",
+    "Count": 19
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-integration.json",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-origin-integration",
+    "Count": 33
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-performance-diagnosis.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1",
+    "Count": 21
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-opus-integrated-r2-blocked.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-opus-r1.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-sol-integrated-r2.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-review-sol-r1.md",
+    "Count": 1
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-verification-input",
+    "Count": 2
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-22-toolbar-verifier",
+    "Count": 266
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-24-toolbar-opus-review",
+    "Count": 3
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-24-toolbar-r2",
+    "Count": 1458
+  },
+  {
+    "Name": "docs/diagnostics/2026-10-24-toolbar-review-addendum.md",
+    "Count": 1
+  }
+]

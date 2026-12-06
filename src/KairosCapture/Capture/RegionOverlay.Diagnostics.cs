@@ -32,7 +32,8 @@ internal sealed partial class RegionOverlay
     internal readonly record struct DiagnosticMatrix(ObservationStatus Status, double M11 = 0, double M12 = 0, double M21 = 0,
         double M22 = 0, double OffsetX = 0, double OffsetY = 0)
     {
-        internal static DiagnosticMatrix Known(Matrix m) => new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY);
+        internal static DiagnosticMatrix Known(Matrix m) => double.IsFinite(m.M11 + m.M12 + m.M21 + m.M22 + m.OffsetX + m.OffsetY)
+            ? new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY) : new(ObservationStatus.NotObserved);
         internal Matrix Matrix => new(M11, M12, M21, M22, OffsetX, OffsetY);
     }
     internal sealed record MonitorObservation(int Index, bool Primary, DiagnosticRect Bounds, DiagnosticRect Workarea,
@@ -70,6 +71,7 @@ internal sealed partial class RegionOverlay
     private Func<IntPtr, NativeOverlaySnapshot>? _readNativeSnapshot;
     private readonly Func<ModifierKeys> _readDiagnosticModifiers;
     private long _visualRevision, _calculatedRevision;
+    private long _observedRevision = -1, _revisionObservedTicks, _gestureEndObservedTicks;
     private Int32Rect _calculatedSelection;
     private RegionObservation? _lastRegionObservation;
     private DiagnosticRect _calculatedToolbar = new(ObservationStatus.NotObserved);
@@ -79,6 +81,13 @@ internal sealed partial class RegionOverlay
         new(ObservationStatus.NotObserved), ImmutableArray<SubmittedHandle>.Empty);
     private string? _lastDiagnosticValues;
     private bool _diagnosticReading;
+    private int _emptyFocusTransitions;
+    private const int MaxEmptyFocusTraceEvents = 32;
+    private static readonly DateTime TelemetryProcessStartUtc = Process.GetCurrentProcess().StartTime.ToUniversalTime();
+    private PreCloseTelemetry? _preCloseTelemetry;
+    private sealed record PreCloseTelemetry(FrameChromeState ChromeState, Int32Rect Selection, bool ToolbarVisible,
+        bool ToolbarIsVisible, double ToolbarOpacity, Rect ToolbarBounds, Size ToolbarActualSize, string HwndRenderMode, int WindowDpi);
+    private readonly record struct TelemetryMonitor(int X, int Y, int Width, int Height, int DpiX, int DpiY);
 
     private void InitializeDiagnostics(Func<ImmutableArray<string>, LogWriteResult>? appendSnapshot, Func<IntPtr, NativeOverlaySnapshot>? nativeReader)
     {
@@ -86,7 +95,7 @@ internal sealed partial class RegionOverlay
         _readNativeSnapshot = nativeReader ?? ReadNativeSnapshot;
         _liveTrace = new(_traceId, appendSnapshot ?? App.TryLogOverlayTraceSnapshot);
         CommandBindings.Add(new CommandBinding(DiagnosticSnapshotCommand,
-            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); e.Handled = true; },
+            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); MarkToolbarProbe(); e.Handled = true; },
             (_, e) => { e.CanExecute = !_liveTrace.Terminal; e.Handled = true; }));
         Loaded += OnDiagnosticLoaded;
         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
@@ -100,6 +109,7 @@ internal sealed partial class RegionOverlay
     private void DetachDiagnostics()
     {
         if (_liveTrace == null) return;
+        DetachToolbarWait();
         Loaded -= OnDiagnosticLoaded;
         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
         {
@@ -156,6 +166,8 @@ internal sealed partial class RegionOverlay
     private void TraceLiveOnly(OverlayEvent reason, DependencyObject? source = null, int data = 0, bool onlyIfChanged = false)
     {
         if (_liveTrace == null || _liveTrace.Terminal || _diagnosticReading) return;
+        if (reason is OverlayEvent.Activated or OverlayEvent.Deactivated && Selection.IsEmpty && ++_emptyFocusTransitions > MaxEmptyFocusTraceEvents)
+            return;
         _diagnosticReading = true;
         try
         {
@@ -167,8 +179,23 @@ internal sealed partial class RegionOverlay
             InputSource origin = source == null ? InputSource.None : source == this ? InputSource.Overlay :
                 source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;
             _liveTrace.Record(reason, origin, data, values);
+            AccumulateToolbarSession(snapshot, reason);
+            if (reason is not (OverlayEvent.Closing or OverlayEvent.SnapshotRequested or OverlayEvent.ToolbarProbed)) ScheduleToolbarProbe(snapshot);
         }
         finally { _diagnosticReading = false; }
+    }
+
+    private void TraceToolbarResult(ToolbarScreenProbe.Result result)
+    {
+        if (_liveTrace == null || _liveTrace.Terminal) return;
+        _liveTrace.Record(OverlayEvent.ToolbarProbed, InputSource.None, (int)result.Verdict,
+            FormatSnapshot(ReadDiagnosticSnapshot()).Add(Row("ToolbarProbe", json =>
+            {
+                json.WriteNumber("sequence", result.Sequence); json.WriteString("verdict", result.Verdict.ToString());
+                json.WriteString("reason", result.Reason.ToString()); json.WriteNumber("code", result.Code);
+                json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present);
+                json.WriteNumber("absent", result.Absent); json.WriteNumber("controlsMatched", result.ControlsMatched);
+            })));
     }
 
     private DiagnosticRect SelectionRect() => DiagnosticRect.Known(new(Selection.X, Selection.Y, Selection.Width, Selection.Height));
@@ -273,11 +300,23 @@ internal sealed partial class RegionOverlay
         private long _sequence, _writeFailures;
         private int _lastWriteCode;
         internal bool Terminal { get; private set; }
+        internal long Sequence => _sequence;
+        internal DateTimeOffset LastUtc { get; private set; }
+        internal long LastTicks { get; private set; }
+        internal long WriteFailures => _writeFailures;
+        internal int LastWriteCode => _lastWriteCode;
+        internal void WriteIdentity(Utf8JsonWriter json)
+        {
+            json.WriteString("run", Run); json.WriteString("build", Build);
+            json.WriteNumber("process", Environment.ProcessId); json.WriteString("processStartUtc", Start);
+            json.WriteNumber("capture", captureId);
+        }
 
         internal void Record(OverlayEvent reason, InputSource source, int data, ImmutableArray<string> values)
         {
             long sequence = ++_sequence, ticks = Stopwatch.GetTimestamp();
             DateTimeOffset utc = DateTimeOffset.UtcNow;
+            LastUtc = utc; LastTicks = ticks;
             var rows = ImmutableArray.CreateBuilder<string>(values.Length + 1);
             for (int part = 0; part <= values.Length; part++)
             {
@@ -418,7 +457,7 @@ internal sealed partial class RegionOverlay
         return rows.ToImmutable();
     }
 
-    private static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
+    internal static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
     {
         DiagnosticRect window = new(ObservationStatus.NoPresentationSource), client = window, screen = window;
         DiagnosticNumber visible = new(ObservationStatus.NoPresentationSource), iconic = visible, dpi = visible;
@@ -462,7 +501,153 @@ internal sealed partial class RegionOverlay
             thread >= 0 ? new(ObservationStatus.Known, thread) : new(ObservationStatus.NativeFailure),
             context != IntPtr.Zero ? new(ObservationStatus.Known, AreDpiAwarenessContextsEqual(context, new IntPtr(-4)) ? 1 : 0) : new(ObservationStatus.NativeFailure));
     }
+    private static string DescribeTelemetryError(Exception exception) => exception is System.ComponentModel.Win32Exception win32
+        ? $"{win32.GetType().Name} (win32={win32.NativeErrorCode}, 0x{win32.HResult:X8})"
+        : $"{exception.GetType().Name} (0x{exception.HResult:X8})";
+
+    private void CapturePreCloseTelemetry()
+    {
+        if (_handle == IntPtr.Zero && _appendTelemetry == null) return;
+        HwndTarget? target = (_hwndSource ?? PresentationSource.FromVisual(this) as HwndSource)?.CompositionTarget;
+        string renderMode = target == null ? "None" : target.RenderMode.ToString();
+        int windowDpi = _handle != IntPtr.Zero
+            ? (int)GetDpiForWindow(_handle)
+            : (int)Math.Round(VisualTreeHelper.GetDpi(this).PixelsPerInchX);
+        double effectiveOpacity = 1;
+        for (DependencyObject? node = _toolbar; node != null; node = ParentOf(node))
+        {
+            if (node is UIElement ui) effectiveOpacity *= ui.Opacity;
+            if (node == this) break;
+        }
+        _preCloseTelemetry = new(ChromeState, Selection, _toolbar.Visibility == Visibility.Visible, _toolbar.IsVisible,
+            effectiveOpacity, ToolbarBounds, new Size(_toolbar.ActualWidth, _toolbar.ActualHeight), renderMode, windowDpi);
+    }
+
+    private ImmutableArray<TelemetryMonitor> QueryTelemetryMonitors()
+    {
+        if (_handle == IntPtr.Zero && !_monitors.IsDefaultOrEmpty)
+        {
+            var synthetic = ImmutableArray.CreateBuilder<TelemetryMonitor>(_monitors.Length);
+            foreach (System.Drawing.Rectangle m in _monitors)
+                synthetic.Add(new(m.X, m.Y, m.Width, m.Height, 96, 96));
+            return synthetic.ToImmutable();
+        }
+        var result = ImmutableArray.CreateBuilder<TelemetryMonitor>();
+        EnumDisplayMonitors(IntPtr.Zero, IntPtr.Zero, (IntPtr monitor, IntPtr _, ref NativeRect _, IntPtr _) =>
+        {
+            var info = new MonitorInfo { Size = Marshal.SizeOf<MonitorInfo>() };
+            if (!GetMonitorInfo(monitor, ref info)) return true;
+            int hr = GetDpiForMonitor(monitor, 0, out uint dx, out uint dy);
+            result.Add(new(info.Monitor.Left, info.Monitor.Top, info.Monitor.Right - info.Monitor.Left,
+                info.Monitor.Bottom - info.Monitor.Top, hr == 0 ? (int)dx : 0, hr == 0 ? (int)dy : 0));
+            return true;
+        }, IntPtr.Zero);
+        return result.ToImmutable();
+    }
+
+    private void QueueSessionTelemetry()
+    {
+        if (_telemetryQueued || (_handle == IntPtr.Zero && _appendTelemetry == null)) return;
+        _telemetryQueued = true;
+        PreCloseTelemetry pre = _preCloseTelemetry ?? new(ChromeState, Selection, _toolbar.Visibility == Visibility.Visible,
+            _toolbar.IsVisible, _toolbar.Opacity, ToolbarBounds, new Size(_toolbar.ActualWidth, _toolbar.ActualHeight),
+            "None", (int)Math.Round(VisualTreeHelper.GetDpi(this).PixelsPerInchX));
+        DateTimeOffset endUtc = DateTimeOffset.UtcNow;
+        double durationMs = Math.Round(1000d * (Stopwatch.GetTimestamp() - _sessionStartTicks) / Stopwatch.Frequency, 1);
+        double uptimeSec = Math.Round(Math.Max(0, (DateTime.UtcNow - TelemetryProcessStartUtc).TotalSeconds), 1);
+        ImmutableArray<TelemetryMonitor> monitors = QueryTelemetryMonitors();
+        bool hasBar = pre.ToolbarVisible && pre.ToolbarBounds.Width > 0 && pre.ToolbarBounds.Height > 0;
+        DiagnosticRect? screenBar = hasBar
+            ? DiagnosticRect.Known(new Rect(_bounds.X + pre.ToolbarBounds.X, _bounds.Y + pre.ToolbarBounds.Y,
+                pre.ToolbarBounds.Width, pre.ToolbarBounds.Height))
+            : null;
+        bool monitorCovered = false;
+        if (screenBar is { Status: ObservationStatus.Known } barRect && monitors.Length > 0)
+        {
+            var obs = ImmutableArray.CreateBuilder<MonitorObservation>(monitors.Length);
+            for (int i = 0; i < monitors.Length; i++)
+            {
+                TelemetryMonitor m = monitors[i];
+                var r = new DiagnosticRect(ObservationStatus.Known, m.X, m.Y, m.Width, m.Height);
+                obs.Add(new(i, false, r, r, new(ObservationStatus.Known, m.DpiX), new(ObservationStatus.Known, m.DpiY)));
+            }
+            monitorCovered = ToolbarScreenProbe.Covered(ToolbarScreenProbe.RoundOut(barRect), obs.ToImmutable());
+        }
+        double privateMemoryMb = 0;
+        uint gdiObjects = 0, userObjects = 0;
+        try
+        {
+            using Process proc = Process.GetCurrentProcess();
+            privateMemoryMb = Math.Round(proc.PrivateMemorySize64 / (1024d * 1024d), 1);
+            gdiObjects = GetGuiResources(proc.Handle, 0);
+            userObjects = GetGuiResources(proc.Handle, 1);
+        }
+        catch (Exception) { /* Telemetry resource read must never fail session close. */ }
+        string? lastError = Failure != null ? DescribeTelemetryError(Failure) : _lastOutputError;
+        using var buffer = new MemoryStream();
+        using (var json = new Utf8JsonWriter(buffer))
+        {
+            json.WriteStartObject();
+            json.WriteString("startUtc", _sessionStartUtc);
+            json.WriteString("endUtc", endUtc);
+            json.WriteNumber("durationMs", durationMs);
+            json.WriteNumber("process", Environment.ProcessId);
+            json.WriteNumber("uptimeSec", uptimeSec);
+            json.WriteNumber("capture", _traceId);
+            json.WriteString("completion", Result.Completion.ToString());
+            if (_closeIntent != null) json.WriteString("closeIntent", _closeIntent); else json.WriteNull("closeIntent");
+            json.WriteString("chromeState", pre.ChromeState.ToString());
+            json.WritePropertyName("selection");
+            json.WriteStartObject();
+            json.WriteNumber("x", pre.Selection.X); json.WriteNumber("y", pre.Selection.Y);
+            json.WriteNumber("width", pre.Selection.Width); json.WriteNumber("height", pre.Selection.Height);
+            json.WriteEndObject();
+            json.WriteBoolean("toolbarVisible", pre.ToolbarVisible);
+            json.WriteBoolean("toolbarIsVisible", pre.ToolbarIsVisible);
+            json.WriteNumber("toolbarOpacity", pre.ToolbarOpacity);
+            json.WritePropertyName("toolbarBoundsScreen");
+            if (screenBar is { Status: ObservationStatus.Known } sb)
+            {
+                json.WriteStartObject();
+                json.WriteNumber("x", sb.X); json.WriteNumber("y", sb.Y);
+                json.WriteNumber("width", sb.Width); json.WriteNumber("height", sb.Height);
+                json.WriteEndObject();
+            }
+            else json.WriteNullValue();
+            json.WritePropertyName("toolbarActualSize");
+            json.WriteStartObject();
+            json.WriteNumber("width", pre.ToolbarActualSize.Width); json.WriteNumber("height", pre.ToolbarActualSize.Height);
+            json.WriteEndObject();
+            json.WriteBoolean("toolbarMonitorCovered", monitorCovered);
+            json.WriteString("hwndRenderMode", pre.HwndRenderMode);
+            json.WriteNumber("windowDpi", pre.WindowDpi);
+            json.WritePropertyName("desktopBounds");
+            json.WriteStartObject();
+            json.WriteNumber("x", _bounds.X); json.WriteNumber("y", _bounds.Y);
+            json.WriteNumber("width", _bounds.Width); json.WriteNumber("height", _bounds.Height);
+            json.WriteEndObject();
+            json.WritePropertyName("monitors");
+            json.WriteStartArray();
+            foreach (TelemetryMonitor m in monitors)
+            {
+                json.WriteStartObject();
+                json.WriteNumber("x", m.X); json.WriteNumber("y", m.Y);
+                json.WriteNumber("width", m.Width); json.WriteNumber("height", m.Height);
+                json.WriteNumber("dpiX", m.DpiX); json.WriteNumber("dpiY", m.DpiY);
+                json.WriteEndObject();
+            }
+            json.WriteEndArray();
+            json.WriteNumber("privateMemoryMb", privateMemoryMb);
+            json.WriteNumber("gdiObjects", gdiObjects);
+            json.WriteNumber("userObjects", userObjects);
+            if (lastError != null) json.WriteString("lastError", lastError); else json.WriteNull("lastError");
+            json.WriteEndObject();
+        }
+        TelemetryWrite = App.QueueSessionTelemetry(Encoding.UTF8.GetString(buffer.ToArray()), _appendTelemetry);
+    }
+
     private static DiagnosticRect NativeBounds(NativeRect r) => DiagnosticRect.Known(new(r.Left, r.Top, r.Right - r.Left, r.Bottom - r.Top));
+    [DllImport("user32.dll")] private static extern uint GetGuiResources(IntPtr process, uint flags);
     [StructLayout(LayoutKind.Sequential)] private struct MonitorInfo { public int Size; public NativeRect Monitor, Work; public uint Flags; }
     private delegate bool MonitorCallback(IntPtr monitor, IntPtr dc, ref NativeRect rectangle, IntPtr data);
     [DllImport("user32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool GetWindowRect(IntPtr hwnd, out NativeRect rectangle);

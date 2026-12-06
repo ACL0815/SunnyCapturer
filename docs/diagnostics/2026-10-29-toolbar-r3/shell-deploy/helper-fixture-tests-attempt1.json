@@ -1,0 +1,65 @@
+[
+  {
+    "name": "process-new-single-standard",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-none",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-duplicate",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-same-pid",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-wrong-path",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-native-path-disagreement",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-old-start",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-native-cim-mismatch",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-same-phase-with-unusable-terminal",
+    "expected": true,
+    "actual": false,
+    "passed": false,
+    "source": "SyntheticFixture"
+  }
+]

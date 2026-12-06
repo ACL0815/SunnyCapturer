@@ -1,0 +1,37 @@
+[
+  {
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+    "startedUtc": "2026-10-22T17:50:35.5199143+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\pixel-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\pixel-build.stderr.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T17:50:47.6514741+00:00"
+  },
+  {
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\bin\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "--owned-synthetic-only",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+    "startedUtc": "2026-10-22T17:50:47.7363785+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\pixel-run.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\red\\fixture\\pixel-run.stderr.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T17:51:40.5966218+00:00"
+  }
+]

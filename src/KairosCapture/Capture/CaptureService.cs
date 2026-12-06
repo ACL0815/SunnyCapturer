@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Immutable;
 using System.Drawing;
 using System.Drawing.Imaging;
 using System.Runtime.InteropServices;
@@ -25,8 +26,12 @@ public static class CaptureService
             LastSession = result;
     }
 
-    internal static async Task<CaptureSessionResult> CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode,
+    internal static Task<CaptureSessionResult> CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode,
         CancellationToken cancellationToken = default)
+        => CaptureEditedAsync(owner, settings, mode, cancellationToken, null);
+
+    internal static async Task<CaptureSessionResult> CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode,
+        CancellationToken cancellationToken, CaptureTestInputs? testInputs)
     {
         ArgumentNullException.ThrowIfNull(owner);
         owner.Dispatcher.VerifyAccess();
@@ -34,67 +39,80 @@ public static class CaptureService
         if (Interlocked.CompareExchange(ref _capturing, 1, 0) != 0)
             return new(CaptureCompletion.Cancelled);
 
-        Visibility visibility = owner.Visibility;
-        WindowState state = owner.WindowState;
-        bool ownerClosed = false;
-        IntPtr previousForeground = GetForegroundWindow();
-        RegionOverlay? overlay = null;
-        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-        void OnOwnerClosed(object? sender, EventArgs args)
-        {
-            ownerClosed = true;
-            lifetime.Cancel();
-            overlay?.Cancel();
-        }
-        owner.Closed += OnOwnerClosed;
         try
         {
-            CaptureStateChanged?.Invoke(null, EventArgs.Empty);
-            owner.Hide();
-            if (visibility == Visibility.Visible) await Task.Delay(100, lifetime.Token);
-            if (ownerClosed)
-                return new(CaptureCompletion.Cancelled);
-
-            lifetime.Token.ThrowIfCancellationRequested();
-            // A tray action may have shown the owner during the delay. Hide again without
-            // yielding, then wait for this application's queued compositor work to finish.
-            owner.Hide();
-            Marshal.ThrowExceptionForHR(DwmFlush());
-            CaptureSessionResult? previous = mode == CaptureMode.Resume ? LastSession : null;
-            if (mode == CaptureMode.Resume && previous == null) return new(CaptureCompletion.Cancelled);
-            Rectangle bounds = previous?.Bounds ?? GetVirtualBounds();
-            BitmapSource screenshot = previous?.Screenshot ?? CaptureDesktop(bounds);
-            lifetime.Token.ThrowIfCancellationRequested();
-            overlay = new RegionOverlay(screenshot, bounds, settings: settings, ocrMode: mode == CaptureMode.Ocr, editor: previous?.Editor) { Owner = owner };
-            if (previous != null) overlay.SetRegion(previous.Region);
-            else if (mode == CaptureMode.Fullscreen)
+            Visibility visibility = Visibility.Hidden;
+            WindowState state = WindowState.Normal;
+            bool ownerClosed = false;
+            IntPtr previousForeground = IntPtr.Zero;
+            CheckReturnSession? checkReturn = null;
+            RegionOverlay? overlay = null;
+            using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            void OnOwnerClosed(object? sender, EventArgs args)
             {
-                var monitor = System.Windows.Forms.Screen.FromPoint(System.Windows.Forms.Cursor.Position).Bounds;
-                Rectangle selected = Rectangle.Intersect(bounds, monitor);
-                overlay.SetRegion(new Int32Rect(selected.X - bounds.X, selected.Y - bounds.Y, selected.Width, selected.Height));
+                ownerClosed = true;
+                lifetime.Cancel();
+                overlay?.Cancel();
             }
-            using CancellationTokenRegistration cancelSelection = lifetime.Token.Register(() =>
-            {
-                if (!owner.Dispatcher.HasShutdownStarted)
-                    owner.Dispatcher.BeginInvoke(new Action(() => overlay.Cancel()));
-            });
-            lifetime.Token.ThrowIfCancellationRequested();
-            overlay.ShowDialog();
-            lifetime.Token.ThrowIfCancellationRequested();
-            if (ownerClosed)
-                return new(CaptureCompletion.Cancelled);
-            if (overlay.Failure is not null)
-                throw overlay.Failure;
-            Remember(overlay.Result);
-            return overlay.Result;
-        }
-        catch (OperationCanceledException) when (ownerClosed && !cancellationToken.IsCancellationRequested)
-        {
-            return new(CaptureCompletion.Cancelled);
-        }
-        finally
-        {
             try
+            {
+                owner.Closed += OnOwnerClosed;
+                visibility = owner.Visibility;
+                state = owner.WindowState;
+                previousForeground = GetForegroundWindow();
+                checkReturn = new(settings.CheckReturnChord, testInputs?.ReturnDesktop ?? new NativeCheckReturnDesktop(owner.Dispatcher));
+                CaptureStateChanged?.Invoke(null, EventArgs.Empty);
+                owner.Hide();
+                if (visibility == Visibility.Visible) await Task.Delay(100, lifetime.Token);
+                if (ownerClosed)
+                    return new(CaptureCompletion.Cancelled);
+
+                lifetime.Token.ThrowIfCancellationRequested();
+                // A tray action may have shown the owner during the delay. Hide again without
+                // yielding, then wait for this application's queued compositor work to finish.
+                owner.Hide();
+                Marshal.ThrowExceptionForHR(DwmFlush());
+                checkReturn.FreezeSource();
+                CaptureSessionResult? previous = mode == CaptureMode.Resume ? LastSession : null;
+                if (mode == CaptureMode.Resume && previous == null) return new(CaptureCompletion.Cancelled);
+                Rectangle bounds = previous?.Bounds ?? testInputs?.Bounds ?? GetVirtualBounds();
+                BitmapSource screenshot = previous?.Screenshot ?? testInputs?.Screenshot ?? CaptureDesktop(bounds);
+                lifetime.Token.ThrowIfCancellationRequested();
+                ImmutableArray<Rectangle> monitors = testInputs?.Monitors ?? QueryMonitorBounds();
+                overlay = new RegionOverlay(screenshot, bounds, settings: settings, ocrMode: mode == CaptureMode.Ocr, editor: previous?.Editor,
+                    copyImage: testInputs?.CopyImage, monitors: monitors);
+                if (previous != null) overlay.SetRegion(previous.Region);
+                else if (mode == CaptureMode.Fullscreen)
+                {
+                    var monitor = System.Windows.Forms.Screen.FromPoint(System.Windows.Forms.Cursor.Position).Bounds;
+                    Rectangle selected = Rectangle.Intersect(bounds, monitor);
+                    overlay.SetRegion(new Int32Rect(selected.X - bounds.X, selected.Y - bounds.Y, selected.Width, selected.Height));
+                }
+                using CancellationTokenRegistration cancelSelection = lifetime.Token.Register(() =>
+                {
+                    if (!owner.Dispatcher.HasShutdownStarted)
+                        owner.Dispatcher.BeginInvoke(new Action(() => overlay.Cancel()));
+                });
+                lifetime.Token.ThrowIfCancellationRequested();
+                if (testInputs?.ShowOverlay is { } show) show(owner, overlay);
+                else
+                {
+                    overlay.Owner = owner;
+                    overlay.ShowDialog();
+                }
+                lifetime.Token.ThrowIfCancellationRequested();
+                if (ownerClosed)
+                    return new(CaptureCompletion.Cancelled);
+                if (overlay.Failure is not null)
+                    throw overlay.Failure;
+                Remember(overlay.Result);
+                return overlay.Result;
+            }
+            catch (OperationCanceledException) when (ownerClosed && !cancellationToken.IsCancellationRequested)
+            {
+                return new(CaptureCompletion.Cancelled);
+            }
+            finally
             {
                 overlay?.Cancel();
                 owner.Closed -= OnOwnerClosed;
@@ -115,15 +133,24 @@ public static class CaptureService
                         owner.Visibility = visibility;
                     }
                 }
-                // The overlay activated itself. Return the user's focus before showing a nonactivating pin.
-                if (overlay?.Result.Completion == CaptureCompletion.Pinned && previousForeground != IntPtr.Zero && IsWindow(previousForeground))
-                    SetForegroundWindow(previousForeground);
+                if (overlay?.Result.Completion == CaptureCompletion.Pinned)
+                {
+                    if (testInputs != null) testInputs.RestorePin(previousForeground);
+                    else if (previousForeground != IntPtr.Zero && IsWindow(previousForeground)) SetForegroundWindow(previousForeground);
+                }
+                if (checkReturn != null && overlay is { Result.Completion: CaptureCompletion.Copied, Result.ReturnToPreviousForeground: true })
+                {
+                    CheckReturnOutcome outcome = await checkReturn.CompleteAsync(overlay.Result, lifetime.Token);
+                    if (testInputs != null) testInputs.ReturnOutcome = outcome;
+                    App.LogCheckReturn($"{outcome.Status}; reason={outcome.Reason}; accepted={outcome.Delivery?.Accepted}; expected={outcome.Delivery?.Expected}; " +
+                        $"cleanup={outcome.Delivery?.CleanupSucceeded}; observedKind={outcome.Observed?.Kind}; observed={outcome.Observed?.Window.Handle}");
+                }
             }
-            finally
-            {
-                Interlocked.Exchange(ref _capturing, 0);
-                CaptureStateChanged?.Invoke(null, EventArgs.Empty);
-            }
+        }
+        finally
+        {
+            Interlocked.Exchange(ref _capturing, 0);
+            CaptureStateChanged?.Invoke(null, EventArgs.Empty);
         }
     }
 
@@ -184,8 +211,42 @@ public static class CaptureService
     [return: MarshalAs(UnmanagedType.Bool)]
     private static extern bool AreDpiAwarenessContextsEqual(IntPtr first, IntPtr second);
 
+    internal static ImmutableArray<Rectangle> QueryMonitorBounds()
+    {
+        var monitors = ImmutableArray.CreateBuilder<Rectangle>();
+        EnumDisplayMonitors(IntPtr.Zero, IntPtr.Zero, (IntPtr monitor, IntPtr _, ref NativeRect _, IntPtr _) =>
+        {
+            var info = new MonitorInfo { Size = Marshal.SizeOf<MonitorInfo>() };
+            if (GetMonitorInfo(monitor, ref info))
+                monitors.Add(Rectangle.FromLTRB(info.Monitor.Left, info.Monitor.Top, info.Monitor.Right, info.Monitor.Bottom));
+            return true;
+        }, IntPtr.Zero);
+        return monitors.ToImmutable();
+    }
+
+    [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
+    [StructLayout(LayoutKind.Sequential)] private struct MonitorInfo { public int Size; public NativeRect Monitor, Work; public uint Flags; }
+    private delegate bool MonitorEnumProc(IntPtr monitor, IntPtr dc, ref NativeRect rect, IntPtr data);
+
+    [DllImport("user32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool EnumDisplayMonitors(IntPtr dc, IntPtr clip, MonitorEnumProc callback, IntPtr data);
+
+    [DllImport("user32.dll", EntryPoint = "GetMonitorInfoW", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool GetMonitorInfo(IntPtr monitor, ref MonitorInfo info);
+
     [DllImport("dwmapi.dll")]
     private static extern int DwmFlush();
+}
+
+internal sealed record CaptureTestInputs(Rectangle Bounds, BitmapSource Screenshot, Action<BitmapSource> CopyImage, ICheckReturnDesktop ReturnDesktop)
+{
+    // An unshown WPF owner cannot own a modal HWND. Safe checks replace only this boundary.
+    internal Action<Window, RegionOverlay>? ShowOverlay { get; init; }
+    internal Action<IntPtr> RestorePin { get; init; } = _ => { };
+    internal ImmutableArray<Rectangle>? Monitors { get; init; }
+    internal CheckReturnOutcome? ReturnOutcome { get; set; }
 }
 
 internal static class CaptureGeometry

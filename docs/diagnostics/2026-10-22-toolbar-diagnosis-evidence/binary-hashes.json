@@ -1,0 +1,67 @@
+[
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\KairosCapture.dll",
+    "bytes": 1015296,
+    "sha256": "5F2F23CC833854AEFF4D4269649CBD2A3425123D83F90A37F54D273D25B5B6CF"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\KairosCapture.pdb",
+    "bytes": 181468,
+    "sha256": "E32DAC2CEDFEC2AEA7B66881AD7ED814082B6836EBA99D5CC262C7B85B082225"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "bytes": 64288,
+    "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+    "bytes": 65184,
+    "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+    "bytes": 19264,
+    "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+    "bytes": 174384,
+    "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.IdentityModel.Logging.dll",
+    "bytes": 38192,
+    "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\Microsoft.IdentityModel.Tokens.dll",
+    "bytes": 416024,
+    "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.deps.json",
+    "bytes": 3274,
+    "sha256": "223CC0DA79EBF41FAC0A079F5872698748149CB0BA0915D189320EF752E9E3D3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.dll",
+    "bytes": 103936,
+    "sha256": "8E57E8DA12A01AEBA8AB077DCC4A6CC81118E6B8C9BC83C38AED8177BFE1B814"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.exe",
+    "bytes": 163328,
+    "sha256": "E45A136EC1F3D9736B42E8123F8A4E0806D5CCC758C305EA69C96DCCFD45E724"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.pdb",
+    "bytes": 28268,
+    "sha256": "A95259B4B038D247D26F20908F06C6A15C478AF3EF9646CA69800A6B4D972C64"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+  }
+]

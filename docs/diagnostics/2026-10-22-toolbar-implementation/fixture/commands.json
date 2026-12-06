@@ -1,0 +1,36 @@
+[
+  {
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+    "startedUtc": "2026-10-22T15:52:14.6233886+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stderr.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T15:52:18.9327074+00:00"
+  },
+  {
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "--owned-synthetic-only",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+    "startedUtc": "2026-10-22T15:52:18.9567292+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-run.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-run.stderr.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T15:52:22.5431137+00:00"
+  }
+]

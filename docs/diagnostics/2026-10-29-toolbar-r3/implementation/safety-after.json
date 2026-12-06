@@ -1,0 +1,11 @@
+{
+  "timeUtc": "2026-10-29T00:15:50.9986177+00:00",
+  "settingsHash": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+  "snapshotHash": "900CD1D7C02007C44C8C5BD5970608CE10535FA3B8198CCC289177CBB5CDB7D8",
+  "process": {
+    "Id": 33224,
+    "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "StartTime": "2026-10-28T22:10:52.7014749+01:00"
+  },
+  "autostart": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\""
+}

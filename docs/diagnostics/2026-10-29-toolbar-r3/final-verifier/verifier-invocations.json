@@ -1,0 +1,32 @@
+[
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\identity.ps1' -Phase before",
+    "exit": 0
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\verify.ps1'",
+    "exit": 0
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\regenerate-patch.ps1'",
+    "exit": 0
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\inspect-results.ps1' -RunDirectory 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e'",
+    "exit": 0
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\identity.ps1' -Phase after",
+    "exit": 1,
+    "note": "Timestamp coercion in own helper; preserved attempt1 evidence."
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\identity.ps1' -Phase after",
+    "exit": 0,
+    "note": "DateKind String in own helper."
+  },
+  {
+    "command": "& 'docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\write-report.ps1'",
+    "exit": 0
+  }
+]

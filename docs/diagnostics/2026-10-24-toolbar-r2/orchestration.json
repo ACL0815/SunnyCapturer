@@ -1,0 +1,162 @@
+[
+  {
+    "role": "Codepfad",
+    "clientRequestId": "toolbar-r2-how-off-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-how-off-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-how-off-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "high"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Kommentarprüfung",
+    "clientRequestId": "toolbar-r2-comments-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-comments-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-comments-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Opus-Code-Review",
+    "clientRequestId": "toolbar-r2-opus-integrated-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-opus-integrated-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-opus-integrated-20261024",
+    "providerInstanceId": "claudeAgent",
+    "model": "claude-opus-5-5",
+    "options": [
+      {
+        "id": "effort",
+        "value": "high"
+      },
+      {
+        "id": "fastMode",
+        "value": false
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Diagnose-Off-Laufzeit",
+    "clientRequestId": "toolbar-r2-off-proof-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-off-proof-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-off-proof-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Endverifier vor Guard, gestoppt",
+    "clientRequestId": "toolbar-r2-final-verifier-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "interrupted",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Belegaudit",
+    "clientRequestId": "toolbar-r2-trail-audit-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-trail-audit-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-trail-audit-20261024",
+    "providerInstanceId": "claudeAgent",
+    "model": "claude-opus-5-5",
+    "options": [
+      {
+        "id": "effort",
+        "value": "high"
+      },
+      {
+        "id": "fastMode",
+        "value": false
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Off-Exit-Guard",
+    "clientRequestId": "toolbar-r2-off-exit-fix-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-off-exit-fix-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-off-exit-fix-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "completed",
+    "hasPendingChildRuns": false
+  },
+  {
+    "role": "Frischer Endverifier nach Guard",
+    "clientRequestId": "toolbar-r2-final-verifier-after-off-fix-20261024",
+    "taskId": "node:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-after-off-fix-20261024",
+    "childThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-after-off-fix-20261024",
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "status": "running",
+    "hasPendingChildRuns": false
+  }
+]

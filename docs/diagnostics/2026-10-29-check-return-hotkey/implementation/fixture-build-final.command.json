@@ -1,0 +1,16 @@
+{
+  "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "args": [
+    "build",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+    "-c",
+    "Release",
+    "--nologo",
+    "-warnaserror"
+  ],
+  "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+  "exitCode": 0,
+  "error": null,
+  "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+  "diagnosticLogs": null
+}

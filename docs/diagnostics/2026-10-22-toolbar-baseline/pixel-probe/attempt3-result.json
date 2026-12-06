@@ -1,0 +1,23 @@
+{
+  "startedUtc": "2026-10-22T15:08:28.3384634+00:00",
+  "processId": 66324,
+  "baselineDllSha256": "CDE485485BD929956423A0179FB128AC6995DA680CC100415D76ADE4CC731C19",
+  "limitations": [
+    "The product overlay HWND is never created. Its visual tree is hosted in an owned nonactivating WPF window.",
+    "Gestures call the product\u0027s internal pointer methods. No native pointer events, input injection, real mouse capture, or product activation are tested.",
+    "One monitor and one current desktop DPI are tested. Mixed-DPI and full-desktop placement are not tested."
+  ],
+  "threadDesktop": "Default",
+  "inputDesktop": "Default",
+  "hostExtendedStyles": "0x80800A8",
+  "physicalBounds": {
+    "left": 24,
+    "top": 24,
+    "width": 1024,
+    "height": 640
+  },
+  "dpi": 96,
+  "error": "System.ComponentModel.InvalidEnumArgumentException: The value of argument \u0027copyPixelOperation\u0027 (1087111200) is invalid for Enum type \u0027CopyPixelOperation\u0027. (Parameter \u0027copyPixelOperation\u0027)\r\n   at System.Drawing.Graphics.CopyFromScreen(Int32 sourceX, Int32 sourceY, Int32 destinationX, Int32 destinationY, Size blockRegionSize, CopyPixelOperation copyPixelOperation)\r\n   at Program.Capture(Int32 left, Int32 top, Int32 width, Int32 height) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\Program.cs:line 217\r\n   at Program.Main() in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\Program.cs:line 88",
+  "exitCode": 1,
+  "finishedUtc": "2026-10-22T15:08:29.2875145+00:00"
+}

@@ -1,0 +1,120 @@
+{
+  "argvExit": 0,
+  "command": {
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workdir": "C:/Users/Axel_desktop/.t3/projects/kapture",
+    "startedUtc": "2026-10-22T19:56:36.1804147+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\pixel-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\pixel-build.stderr.log",
+    "pid": 41956,
+    "startTimeUtc": "2026-10-22T19:56:36.2258548Z",
+    "exited": true,
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T19:56:42.2540682+00:00"
+  },
+  "sdk": {
+    "Sdk": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "Version": "10.0.401",
+    "Output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces",
+    "Environment": {
+      "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+      "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\dotnet-home",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_NOLOGO": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp",
+      "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-packages",
+      "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-http",
+      "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-plugins",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\diagnostic-logs",
+      "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp",
+      "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp"
+    }
+  },
+  "nativeExecuted": false,
+  "productSha256": "5BEDF7E14EEC75A265B2D804636B4D94487107870A632357EF5E459F93F4105E",
+  "fixtureProductSha256": "5BEDF7E14EEC75A265B2D804636B4D94487107870A632357EF5E459F93F4105E",
+  "binaries": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\KairosCapture.dll",
+      "bytes": 1042432,
+      "sha256": "5BEDF7E14EEC75A265B2D804636B4D94487107870A632357EF5E459F93F4105E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\KairosCapture.pdb",
+      "bytes": 185988,
+      "sha256": "5F9523C85864E71B2707B2CC3EFBD7E6D81814050AD8AA044AAC36F4A4E5957C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.deps.json",
+      "bytes": 3274,
+      "sha256": "223CC0DA79EBF41FAC0A079F5872698748149CB0BA0915D189320EF752E9E3D3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.dll",
+      "bytes": 88064,
+      "sha256": "4EB992A4C603AE88D19BC8E58AC4F970EAD4B1A5B41926CBD721C61A43C7B3CF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "bytes": 163328,
+      "sha256": "07C5E387BA3F2CC3DDCDCCA6767B151009D4ED34B2550FA33F393CDE4B7BB4CC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.pdb",
+      "bytes": 25836,
+      "sha256": "D5AA664DB8AEB4E737DD071FCFB5AD48B7FD81AEA3C43ACAB5393A68EEDB0BD1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    }
+  ]
+}

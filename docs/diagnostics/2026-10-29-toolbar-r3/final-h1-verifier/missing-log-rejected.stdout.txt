@@ -1,0 +1,5 @@
+{
+  "status": "NOT ACCEPTED",
+  "error": "Ausnahme beim Aufrufen von "ReadAllBytes" mit "1" Argument(en): "Could not find file 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\intentionally-absent.log'."",
+  "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\intentionally-absent.log"
+}

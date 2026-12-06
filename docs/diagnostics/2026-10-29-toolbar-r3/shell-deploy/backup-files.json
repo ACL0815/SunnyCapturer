@@ -1,0 +1,74 @@
+[
+  {
+    "path": "KairosCapture.deps.json",
+    "directory": false,
+    "bytes": 5584,
+    "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+  },
+  {
+    "path": "KairosCapture.dll",
+    "directory": false,
+    "bytes": 915968,
+    "sha256": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18"
+  },
+  {
+    "path": "KairosCapture.exe",
+    "directory": false,
+    "bytes": 262656,
+    "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10"
+  },
+  {
+    "path": "KairosCapture.pdb",
+    "directory": false,
+    "bytes": 160712,
+    "sha256": "C6870923641820D027A210D68BA612C5D0E6F840E5AE1737D9F97B4C1978DCED"
+  },
+  {
+    "path": "KairosCapture.runtimeconfig.json",
+    "directory": false,
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+  },
+  {
+    "path": "Microsoft.Bcl.Cryptography.dll",
+    "directory": false,
+    "bytes": 19248,
+    "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+  },
+  {
+    "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "directory": false,
+    "bytes": 64288,
+    "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+  },
+  {
+    "path": "Microsoft.Extensions.Logging.Abstractions.dll",
+    "directory": false,
+    "bytes": 65184,
+    "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+  },
+  {
+    "path": "Microsoft.IdentityModel.Abstractions.dll",
+    "directory": false,
+    "bytes": 19264,
+    "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+  },
+  {
+    "path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+    "directory": false,
+    "bytes": 174384,
+    "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+  },
+  {
+    "path": "Microsoft.IdentityModel.Logging.dll",
+    "directory": false,
+    "bytes": 38192,
+    "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+  },
+  {
+    "path": "Microsoft.IdentityModel.Tokens.dll",
+    "directory": false,
+    "bytes": 416024,
+    "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+  }
+]

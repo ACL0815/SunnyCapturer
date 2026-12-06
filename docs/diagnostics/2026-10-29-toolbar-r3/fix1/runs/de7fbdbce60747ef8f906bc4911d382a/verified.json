@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "mode": "Full",
+  "runner": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\fix1\\verify.ps1",
+  "runnerSha256": "02D1B529A6BD702D3791DC69023C2A96D8D9831201207402F1605EEAA6D67AE5",
+  "repositoryRoot": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+  "staging": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-toolbar-r3-fix1-staging",
+  "build": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\de7fbdbce60747ef8f906bc4911d382a",
+  "suites": 11,
+  "processRuns": [
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\fix1\\runs\\de7fbdbce60747ef8f906bc4911d382a\\process-cases\\run-cd4816881c8041de837e47c7cbbddaa3",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\fix1\\runs\\de7fbdbce60747ef8f906bc4911d382a\\process-cases\\run-5fe40ffc850b4ce9926e191d33241569"
+  ],
+  "sourceUnchanged": true,
+  "productUiStarted": false
+}

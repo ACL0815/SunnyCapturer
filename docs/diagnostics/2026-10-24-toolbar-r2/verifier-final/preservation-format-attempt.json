@@ -1,0 +1,2959 @@
+{
+  "passed": false,
+  "protectedCount": 196,
+  "changed": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.deps.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.deps.json",
+        "bytes": 5584,
+        "lastWriteUtc": "2026-10-21T10:45:13.778641Z",
+        "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.deps.json",
+        "bytes": 5584,
+        "lastWriteUtc": "2026-10-21T10:45:13.7786410Z",
+        "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.dll",
+        "bytes": 915968,
+        "lastWriteUtc": "2026-10-21T10:45:13.507147Z",
+        "sha256": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.dll",
+        "bytes": 915968,
+        "lastWriteUtc": "2026-10-21T10:45:13.5071470Z",
+        "sha256": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "bytes": 262656,
+        "lastWriteUtc": "2026-10-21T10:45:13.5728842Z",
+        "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "bytes": 262656,
+        "lastWriteUtc": "2026-10-21T10:45:13.5728842Z",
+        "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.pdb",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.pdb",
+        "bytes": 160712,
+        "lastWriteUtc": "2026-10-21T10:45:13.2361837Z",
+        "sha256": "C6870923641820D027A210D68BA612C5D0E6F840E5AE1737D9F97B4C1978DCED"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.pdb",
+        "bytes": 160712,
+        "lastWriteUtc": "2026-10-21T10:45:13.2361837Z",
+        "sha256": "C6870923641820D027A210D68BA612C5D0E6F840E5AE1737D9F97B4C1978DCED"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.runtimeconfig.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.runtimeconfig.json",
+        "bytes": 519,
+        "lastWriteUtc": "2026-10-20T16:58:35.1139965Z",
+        "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.runtimeconfig.json",
+        "bytes": 519,
+        "lastWriteUtc": "2026-10-20T16:58:35.1139965Z",
+        "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Bcl.Cryptography.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Bcl.Cryptography.dll",
+        "bytes": 19248,
+        "lastWriteUtc": "2025-12-12T16:48:42Z",
+        "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Bcl.Cryptography.dll",
+        "bytes": 19248,
+        "lastWriteUtc": "2025-12-12T16:48:42.0000000Z",
+        "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "bytes": 64288,
+        "lastWriteUtc": "2023-10-31T14:58:56Z",
+        "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "bytes": 64288,
+        "lastWriteUtc": "2023-10-31T14:58:56.0000000Z",
+        "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.Logging.Abstractions.dll",
+        "bytes": 65184,
+        "lastWriteUtc": "2023-10-31T14:59:12Z",
+        "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.Logging.Abstractions.dll",
+        "bytes": 65184,
+        "lastWriteUtc": "2023-10-31T14:59:12.0000000Z",
+        "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Abstractions.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Abstractions.dll",
+        "bytes": 19264,
+        "lastWriteUtc": "2026-09-14T19:16:32Z",
+        "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Abstractions.dll",
+        "bytes": 19264,
+        "lastWriteUtc": "2026-09-14T19:16:32.0000000Z",
+        "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.JsonWebTokens.dll",
+        "bytes": 174384,
+        "lastWriteUtc": "2026-09-14T19:16:32Z",
+        "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.JsonWebTokens.dll",
+        "bytes": 174384,
+        "lastWriteUtc": "2026-09-14T19:16:32.0000000Z",
+        "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Logging.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Logging.dll",
+        "bytes": 38192,
+        "lastWriteUtc": "2026-09-14T19:16:32Z",
+        "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Logging.dll",
+        "bytes": 38192,
+        "lastWriteUtc": "2026-09-14T19:16:32.0000000Z",
+        "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Tokens.dll",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Tokens.dll",
+        "bytes": 416024,
+        "lastWriteUtc": "2026-09-14T19:16:32Z",
+        "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Tokens.dll",
+        "bytes": 416024,
+        "lastWriteUtc": "2026-09-14T19:16:32.0000000Z",
+        "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\run-series.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\run-series.ps1",
+        "bytes": 5062,
+        "lastWriteUtc": "2026-10-22T19:28:26.4241516Z",
+        "sha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\run-series.ps1",
+        "bytes": 5062,
+        "lastWriteUtc": "2026-10-22T19:28:26.4241516Z",
+        "sha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\argv-echo.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\argv-echo.ps1",
+        "bytes": 293,
+        "lastWriteUtc": "2026-10-22T19:27:54.2960355Z",
+        "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\argv-echo.ps1",
+        "bytes": 293,
+        "lastWriteUtc": "2026-10-22T19:27:54.2960355Z",
+        "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\compile-fixture.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\compile-fixture.ps1",
+        "bytes": 2159,
+        "lastWriteUtc": "2026-10-22T19:29:49.9339346Z",
+        "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\compile-fixture.ps1",
+        "bytes": 2159,
+        "lastWriteUtc": "2026-10-22T19:29:49.9339346Z",
+        "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\test-runner-arguments.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\test-runner-arguments.ps1",
+        "bytes": 3728,
+        "lastWriteUtc": "2026-10-22T19:28:51.3080845Z",
+        "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\test-runner-arguments.ps1",
+        "bytes": 3728,
+        "lastWriteUtc": "2026-10-22T19:28:51.3080845Z",
+        "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1",
+        "bytes": 3187,
+        "lastWriteUtc": "2026-10-22T19:28:26.4231515Z",
+        "sha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1",
+        "bytes": 3187,
+        "lastWriteUtc": "2026-10-22T19:28:26.4231515Z",
+        "sha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+        "bytes": 4437,
+        "lastWriteUtc": "2026-10-22T19:28:26.4231515Z",
+        "sha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+        "bytes": 4437,
+        "lastWriteUtc": "2026-10-22T19:28:26.4231515Z",
+        "sha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1",
+        "bytes": 4412,
+        "lastWriteUtc": "2026-10-22T19:28:51.3070838Z",
+        "sha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1",
+        "bytes": 4412,
+        "lastWriteUtc": "2026-10-22T19:28:51.3070838Z",
+        "sha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\app.manifest",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\app.manifest",
+        "bytes": 1018,
+        "lastWriteUtc": "2026-10-21T06:56:59.9686258Z",
+        "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\app.manifest",
+        "bytes": 1018,
+        "lastWriteUtc": "2026-10-21T06:56:59.9686258Z",
+        "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+        "bytes": 6112,
+        "lastWriteUtc": "2026-10-22T18:27:39.74336Z",
+        "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+        "bytes": 6112,
+        "lastWriteUtc": "2026-10-22T18:27:39.7433600Z",
+        "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml",
+        "bytes": 563,
+        "lastWriteUtc": "2026-10-21T06:56:59.8980423Z",
+        "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml",
+        "bytes": 563,
+        "lastWriteUtc": "2026-10-21T06:56:59.8980423Z",
+        "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml.cs",
+        "bytes": 10895,
+        "lastWriteUtc": "2026-10-24T01:26:18.0328259Z",
+        "sha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml.cs",
+        "bytes": 10895,
+        "lastWriteUtc": "2026-10-24T01:26:18.0328259Z",
+        "sha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppDiagnostics.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppDiagnostics.cs",
+        "bytes": 49880,
+        "lastWriteUtc": "2026-10-22T18:27:39.7473611Z",
+        "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppDiagnostics.cs",
+        "bytes": 49880,
+        "lastWriteUtc": "2026-10-22T18:27:39.7473611Z",
+        "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppSettings.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppSettings.cs",
+        "bytes": 2752,
+        "lastWriteUtc": "2026-10-21T06:56:59.9015493Z",
+        "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppSettings.cs",
+        "bytes": 2752,
+        "lastWriteUtc": "2026-10-21T06:56:59.9015493Z",
+        "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+        "bytes": 5952,
+        "lastWriteUtc": "2026-10-21T06:56:59.9035494Z",
+        "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+        "bytes": 5952,
+        "lastWriteUtc": "2026-10-21T06:56:59.9035494Z",
+        "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureService.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureService.cs",
+        "bytes": 8738,
+        "lastWriteUtc": "2026-10-22T18:30:22.1264698Z",
+        "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureService.cs",
+        "bytes": 8738,
+        "lastWriteUtc": "2026-10-22T18:30:22.1264698Z",
+        "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+        "bytes": 685,
+        "lastWriteUtc": "2026-10-22T18:30:22.1274738Z",
+        "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+        "bytes": 685,
+        "lastWriteUtc": "2026-10-22T18:30:22.1274738Z",
+        "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+        "bytes": 8203,
+        "lastWriteUtc": "2026-10-21T06:56:59.9070554Z",
+        "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+        "bytes": 8203,
+        "lastWriteUtc": "2026-10-21T06:56:59.9070554Z",
+        "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+        "bytes": 2514,
+        "lastWriteUtc": "2026-10-21T06:56:59.9080559Z",
+        "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+        "bytes": 2514,
+        "lastWriteUtc": "2026-10-21T06:56:59.9080559Z",
+        "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ImageOutput.cs",
+        "bytes": 5741,
+        "lastWriteUtc": "2026-10-21T06:56:59.9090564Z",
+        "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ImageOutput.cs",
+        "bytes": 5741,
+        "lastWriteUtc": "2026-10-21T06:56:59.9090564Z",
+        "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+        "bytes": 151960,
+        "lastWriteUtc": "2026-10-22T18:30:23.2588568Z",
+        "sha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+        "bytes": 151960,
+        "lastWriteUtc": "2026-10-22T18:30:23.2588568Z",
+        "sha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\PinWindow.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\PinWindow.cs",
+        "bytes": 15842,
+        "lastWriteUtc": "2026-10-21T06:56:59.9127586Z",
+        "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\PinWindow.cs",
+        "bytes": 15842,
+        "lastWriteUtc": "2026-10-21T06:56:59.9127586Z",
+        "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+        "bytes": 44363,
+        "lastWriteUtc": "2026-10-22T18:30:22.6841924Z",
+        "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+        "bytes": 44363,
+        "lastWriteUtc": "2026-10-22T18:30:22.6841924Z",
+        "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+        "bytes": 37106,
+        "lastWriteUtc": "2026-10-22T18:29:07.3247715Z",
+        "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+        "bytes": 37106,
+        "lastWriteUtc": "2026-10-22T18:29:07.3247715Z",
+        "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+        "bytes": 25071,
+        "lastWriteUtc": "2026-10-22T19:27:09.0746527Z",
+        "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+        "bytes": 25071,
+        "lastWriteUtc": "2026-10-22T19:27:09.0746527Z",
+        "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+        "bytes": 10986,
+        "lastWriteUtc": "2026-10-22T18:28:25.3592562Z",
+        "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+        "bytes": 10986,
+        "lastWriteUtc": "2026-10-22T18:28:25.3592562Z",
+        "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+        "bytes": 18954,
+        "lastWriteUtc": "2026-10-22T19:30:49.4365894Z",
+        "sha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+        "bytes": 18954,
+        "lastWriteUtc": "2026-10-22T19:30:49.4365894Z",
+        "sha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+        "bytes": 21769,
+        "lastWriteUtc": "2026-10-22T18:29:07.3291506Z",
+        "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+        "bytes": 21769,
+        "lastWriteUtc": "2026-10-22T18:29:07.3291506Z",
+        "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+        "bytes": 18535,
+        "lastWriteUtc": "2026-10-22T18:28:25.3730246Z",
+        "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+        "bytes": 18535,
+        "lastWriteUtc": "2026-10-22T18:28:25.3730246Z",
+        "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+        "bytes": 34840,
+        "lastWriteUtc": "2026-10-21T06:56:59.9256504Z",
+        "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+        "bytes": 34840,
+        "lastWriteUtc": "2026-10-21T06:56:59.9256504Z",
+        "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+        "bytes": 44017,
+        "lastWriteUtc": "2026-10-21T06:56:59.9276505Z",
+        "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+        "bytes": 44017,
+        "lastWriteUtc": "2026-10-21T06:56:59.9276505Z",
+        "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Glass.xaml",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Glass.xaml",
+        "bytes": 11685,
+        "lastWriteUtc": "2026-10-21T06:56:59.9301566Z",
+        "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Glass.xaml",
+        "bytes": 11685,
+        "lastWriteUtc": "2026-10-21T06:56:59.9301566Z",
+        "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\GlassWindow.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\GlassWindow.cs",
+        "bytes": 2591,
+        "lastWriteUtc": "2026-10-21T06:56:59.9311594Z",
+        "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\GlassWindow.cs",
+        "bytes": 2591,
+        "lastWriteUtc": "2026-10-21T06:56:59.9311594Z",
+        "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Icons.xaml",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Icons.xaml",
+        "bytes": 14930,
+        "lastWriteUtc": "2026-10-21T06:56:59.9321596Z",
+        "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Icons.xaml",
+        "bytes": 14930,
+        "lastWriteUtc": "2026-10-21T06:56:59.9321596Z",
+        "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+        "bytes": 1135,
+        "lastWriteUtc": "2026-10-22T18:34:05.2547927Z",
+        "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+        "bytes": 1135,
+        "lastWriteUtc": "2026-10-22T18:34:05.2547927Z",
+        "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.ico",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.ico",
+        "bytes": 99044,
+        "lastWriteUtc": "2026-10-21T06:56:59.9381617Z",
+        "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.ico",
+        "bytes": 99044,
+        "lastWriteUtc": "2026-10-21T06:56:59.9381617Z",
+        "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml",
+        "bytes": 8268,
+        "lastWriteUtc": "2026-10-21T06:56:59.9391617Z",
+        "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml",
+        "bytes": 8268,
+        "lastWriteUtc": "2026-10-21T06:56:59.9391617Z",
+        "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml.cs",
+        "bytes": 19721,
+        "lastWriteUtc": "2026-10-21T06:56:59.9404854Z",
+        "sha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml.cs",
+        "bytes": 19721,
+        "lastWriteUtc": "2026-10-21T06:56:59.9404854Z",
+        "sha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\OcrResultWindow.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\OcrResultWindow.cs",
+        "bytes": 13197,
+        "lastWriteUtc": "2026-10-21T06:56:59.9409882Z",
+        "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\OcrResultWindow.cs",
+        "bytes": 13197,
+        "lastWriteUtc": "2026-10-21T06:56:59.9409882Z",
+        "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+        "bytes": 9948,
+        "lastWriteUtc": "2026-10-21T06:56:59.943993Z",
+        "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+        "bytes": 9948,
+        "lastWriteUtc": "2026-10-21T06:56:59.9439930Z",
+        "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcr.cs",
+        "bytes": 1959,
+        "lastWriteUtc": "2026-10-21T06:56:59.9449935Z",
+        "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcr.cs",
+        "bytes": 1959,
+        "lastWriteUtc": "2026-10-21T06:56:59.9449935Z",
+        "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+        "bytes": 6996,
+        "lastWriteUtc": "2026-10-21T06:56:59.9464643Z",
+        "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+        "bytes": 6996,
+        "lastWriteUtc": "2026-10-21T06:56:59.9464643Z",
+        "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+        "bytes": 2689,
+        "lastWriteUtc": "2026-10-21T06:56:59.9474741Z",
+        "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+        "bytes": 2689,
+        "lastWriteUtc": "2026-10-21T06:56:59.9474741Z",
+        "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProbe.cs",
+        "bytes": 4005,
+        "lastWriteUtc": "2026-10-21T06:56:59.9487997Z",
+        "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProbe.cs",
+        "bytes": 4005,
+        "lastWriteUtc": "2026-10-21T06:56:59.9487997Z",
+        "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+        "bytes": 19962,
+        "lastWriteUtc": "2026-10-21T06:56:59.9508078Z",
+        "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+        "bytes": 19962,
+        "lastWriteUtc": "2026-10-21T06:56:59.9508078Z",
+        "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+        "bytes": 153747,
+        "lastWriteUtc": "2026-10-21T06:56:59.9533828Z",
+        "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+        "bytes": 153747,
+        "lastWriteUtc": "2026-10-21T06:56:59.9533828Z",
+        "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiService.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiService.cs",
+        "bytes": 51559,
+        "lastWriteUtc": "2026-10-21T06:56:59.9543909Z",
+        "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiService.cs",
+        "bytes": 51559,
+        "lastWriteUtc": "2026-10-21T06:56:59.9543909Z",
+        "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiStorage.cs",
+        "bytes": 14299,
+        "lastWriteUtc": "2026-10-21T06:56:59.957392Z",
+        "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiStorage.cs",
+        "bytes": 14299,
+        "lastWriteUtc": "2026-10-21T06:56:59.9573920Z",
+        "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiUserException.cs",
+        "bytes": 2193,
+        "lastWriteUtc": "2026-10-21T06:56:59.9586192Z",
+        "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiUserException.cs",
+        "bytes": 2193,
+        "lastWriteUtc": "2026-10-21T06:56:59.9586192Z",
+        "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Theme.xaml",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Theme.xaml",
+        "bytes": 7169,
+        "lastWriteUtc": "2026-10-21T06:56:59.9606241Z",
+        "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Theme.xaml",
+        "bytes": 7169,
+        "lastWriteUtc": "2026-10-21T06:56:59.9606241Z",
+        "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\TrayMenu.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\TrayMenu.cs",
+        "bytes": 9797,
+        "lastWriteUtc": "2026-10-21T06:56:59.9676261Z",
+        "sha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\TrayMenu.cs",
+        "bytes": 9797,
+        "lastWriteUtc": "2026-10-21T06:56:59.9676261Z",
+        "sha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+        "bytes": 10741,
+        "lastWriteUtc": "2026-10-22T18:28:25.388172Z",
+        "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+        "bytes": 10741,
+        "lastWriteUtc": "2026-10-22T18:28:25.3881720Z",
+        "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+        "bytes": 5837,
+        "lastWriteUtc": "2026-10-22T18:28:25.389172Z",
+        "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+        "bytes": 5837,
+        "lastWriteUtc": "2026-10-22T18:28:25.3891720Z",
+        "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Program.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Program.cs",
+        "bytes": 29096,
+        "lastWriteUtc": "2026-10-22T18:31:49.195279Z",
+        "sha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Program.cs",
+        "bytes": 29096,
+        "lastWriteUtc": "2026-10-22T18:31:49.1952790Z",
+        "sha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+        "bytes": 10774,
+        "lastWriteUtc": "2026-10-22T18:28:25.3989194Z",
+        "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+        "bytes": 10774,
+        "lastWriteUtc": "2026-10-22T18:28:25.3989194Z",
+        "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+        "bytes": 1034,
+        "lastWriteUtc": "2026-10-22T18:28:25.3999182Z",
+        "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+        "bytes": 1034,
+        "lastWriteUtc": "2026-10-22T18:28:25.3999182Z",
+        "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\application.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\application.log",
+        "bytes": 231352,
+        "lastWriteUtc": "2026-10-21T15:33:01.051899Z",
+        "sha256": "07ACDA8BBF1B2952FF51FA48CB1AC2640C3EBCD63328144EEBAE5C75A7DD5FB9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\application.log",
+        "bytes": 231352,
+        "lastWriteUtc": "2026-10-21T15:33:01.0518990Z",
+        "sha256": "07ACDA8BBF1B2952FF51FA48CB1AC2640C3EBCD63328144EEBAE5C75A7DD5FB9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log",
+        "bytes": 2479350,
+        "lastWriteUtc": "2026-10-22T14:51:34.783291Z",
+        "sha256": "B8B336BC19B88E41F75CFD347C79C0A97BA02ADDA34EF7A03B8B00AB0DAB4F7A"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log",
+        "bytes": 2479350,
+        "lastWriteUtc": "2026-10-22T14:51:34.7832910Z",
+        "sha256": "B8B336BC19B88E41F75CFD347C79C0A97BA02ADDA34EF7A03B8B00AB0DAB4F7A"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log.previous",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log.previous",
+        "bytes": 8374794,
+        "lastWriteUtc": "2026-10-22T14:51:33.2292518Z",
+        "sha256": "17801D218354A0708447BFA1E58CE52F769975D5A42203E5AB0B321763DD290F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261022-1649\\overlay-diagnostics.log.previous",
+        "bytes": 8374794,
+        "lastWriteUtc": "2026-10-22T14:51:33.2292518Z",
+        "sha256": "17801D218354A0708447BFA1E58CE52F769975D5A42203E5AB0B321763DD290F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\application.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\application.log",
+        "bytes": 234745,
+        "lastWriteUtc": "2026-10-23T13:13:56.2173605Z",
+        "sha256": "6CB6FD2CDB3F0499BD2B735A5A20481C5E2B3E45B2DC89F2A95846CC54DBF102"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\application.log",
+        "bytes": 234745,
+        "lastWriteUtc": "2026-10-23T13:13:56.2173605Z",
+        "sha256": "6CB6FD2CDB3F0499BD2B735A5A20481C5E2B3E45B2DC89F2A95846CC54DBF102"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log",
+        "bytes": 7939384,
+        "lastWriteUtc": "2026-10-23T19:49:29.2446741Z",
+        "sha256": "705101C57097B181539EF02C1813FD816DCD50B869039E3C781660014F66B020"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log",
+        "bytes": 7939384,
+        "lastWriteUtc": "2026-10-23T19:49:29.2446741Z",
+        "sha256": "705101C57097B181539EF02C1813FD816DCD50B869039E3C781660014F66B020"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log.previous",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log.previous",
+        "bytes": 8381424,
+        "lastWriteUtc": "2026-10-23T18:42:05.4347486Z",
+        "sha256": "CE8887E05F7EC7192BB130BB7EDF517300CD81A4899022005067E78AA876F160"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs\\overlay-diagnostics.log.previous",
+        "bytes": 8381424,
+        "lastWriteUtc": "2026-10-23T18:42:05.4347486Z",
+        "sha256": "CE8887E05F7EC7192BB130BB7EDF517300CD81A4899022005067E78AA876F160"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.bin",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.bin",
+        "bytes": 3958,
+        "lastWriteUtc": "2026-10-21T15:31:37.3710712Z",
+        "sha256": "6EEA7CD009EA906B1BA7D050144A985C6470109D83207F1C4C788F0C2C4E7443"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.bin",
+        "bytes": 3958,
+        "lastWriteUtc": "2026-10-21T15:31:37.3710712Z",
+        "sha256": "6EEA7CD009EA906B1BA7D050144A985C6470109D83207F1C4C788F0C2C4E7443"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.lock",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.lock",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-19T13:17:36.5302566Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.lock",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-19T13:17:36.5302566Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\001-open.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\001-open.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:39:11.5499861Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\001-open.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:39:11.5499861Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\002-session.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\002-session.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:39:12.024081Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\002-session.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:39:12.0240810Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\003-screenshoter-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\003-screenshoter-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.6060048Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\003-screenshoter-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.6060048Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\004-capturer-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\004-capturer-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.6489797Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\004-capturer-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.6489797Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\005-editingmenu-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\005-editingmenu-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7417833Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\005-editingmenu-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7417833Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\006-communication-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\006-communication-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7840041Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\006-communication-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7840041Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\007-undostack-push-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\007-undostack-push-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7941073Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\007-undostack-push-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.7941073Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\008-undostack-undo-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\008-undostack-undo-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8029933Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\008-undostack-undo-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8029933Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\009-undostack-redo-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\009-undostack-redo-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8105105Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\009-undostack-redo-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8105105Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\010-grabwindow-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\010-grabwindow-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8180494Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\010-grabwindow-xrefs.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:33.8180494Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\011-session-ready.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\011-session-ready.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:34.4027573Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\011-session-ready.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:43:34.4027573Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\012-createitem.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\012-createitem.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:05.1736659Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\012-createitem.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:05.1736659Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\013-finishitem.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\013-finishitem.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:05.3185941Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\013-finishitem.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:05.3185941Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\014-snip.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\014-snip.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.2503204Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\014-snip.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.2503204Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\015-extracttext.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\015-extracttext.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.4258798Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\015-extracttext.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.4258798Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\016-screenshot.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\016-screenshot.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.6419092Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\016-screenshot.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.6419092Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\017-oncapture.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\017-oncapture.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.7324961Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\017-oncapture.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:06.7324961Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\018-onsave.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\018-onsave.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.4669077Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\018-onsave.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.4669077Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\019-copy.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\019-copy.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.494727Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\019-copy.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.4947270Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\020-pin.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\020-pin.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5227711Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\020-pin.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5227711Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\021-undo-handler.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\021-undo-handler.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5327747Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\021-undo-handler.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5327747Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\022-redo-handler.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\022-redo-handler.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5406006Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\022-redo-handler.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5406006Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\023-undo-connect.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\023-undo-connect.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5471164Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\023-undo-connect.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5471164Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\024-redo-connect.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\024-redo-connect.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5546349Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\024-redo-connect.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:07.5546349Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\025-text-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\025-text-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5301865Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\025-text-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5301865Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\026-shape-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\026-shape-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5688357Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\026-shape-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5688357Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\027-add-command-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\027-add-command-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5875467Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\027-add-command-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.5875467Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\028-scene-add-wrapper.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\028-scene-add-wrapper.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6071364Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\028-scene-add-wrapper.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6071364Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\029-ocr-timer-callback.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\029-ocr-timer-callback.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6246461Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\029-ocr-timer-callback.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6246461Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\030-communication-ocr.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\030-communication-ocr.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6754594Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\030-communication-ocr.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.6754594Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\031-start.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\031-start.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.7547227Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\031-start.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:40.7547227Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\032-screenshoter-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\032-screenshoter-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:42.3996598Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\032-screenshoter-constructor.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:44:42.3996598Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\033-ocr-dispatch.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\033-ocr-dispatch.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.5665197Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\033-ocr-dispatch.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.5665197Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\034-created-command-references.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\034-created-command-references.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.5815387Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\034-created-command-references.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.5815387Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\035-ocrui-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\035-ocrui-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.6037376Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\035-ocrui-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:06.6037376Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\036-ocrui-load-pixmap.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\036-ocrui-load-pixmap.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.1622702Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\036-ocrui-load-pixmap.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.1622702Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\037-created-command-vtable.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\037-created-command-vtable.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.1741777Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\037-created-command-vtable.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.1741777Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\038-imageview-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\038-imageview-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.2026622Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\038-imageview-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:29.2026622Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\039-created-command-slot1.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\039-created-command-slot1.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.2046541Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\039-created-command-slot1.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.2046541Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\040-created-command-slot2.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\040-created-command-slot2.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.2279973Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\040-created-command-slot2.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.2279973Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\041-imageview-ocr-input.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\041-imageview-ocr-input.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.8086661Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\041-imageview-ocr-input.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:44.8086661Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\042-ocr-engine-dispatch.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\042-ocr-engine-dispatch.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:59.3615724Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\042-ocr-engine-dispatch.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:45:59.3615724Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\043-ocr-backend-job.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\043-ocr-backend-job.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:24.3654136Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\043-ocr-backend-job.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:24.3654136Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\044-offline-availability.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\044-offline-availability.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.199181Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\044-offline-availability.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.1991810Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\045-paddleocr-initialize.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\045-paddleocr-initialize.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.2248973Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\045-paddleocr-initialize.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.2248973Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\046-paddleocr-call.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\046-paddleocr-call.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.7868494Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\046-paddleocr-call.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:46:43.7868494Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\047-paddleocr-library-bindings.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\047-paddleocr-library-bindings.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:06.0501185Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\047-paddleocr-library-bindings.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:06.0501185Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\048-export.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\048-export.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:31.5816792Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\048-export.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:31.5816792Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\049-close.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\049-close.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:54.3715533Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\done\\049-close.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T12:47:54.3715533Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\001-open.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\001-open.json",
+        "bytes": 184,
+        "lastWriteUtc": "2026-10-18T12:27:45.3439514Z",
+        "sha256": "E9A7076D030F3CAB384DAE8A14B1D6204A2F8600095105C7D7680B441E5D3E98"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\001-open.json",
+        "bytes": 184,
+        "lastWriteUtc": "2026-10-18T12:27:45.3439514Z",
+        "sha256": "E9A7076D030F3CAB384DAE8A14B1D6204A2F8600095105C7D7680B441E5D3E98"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\002-session.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\002-session.json",
+        "bytes": 54,
+        "lastWriteUtc": "2026-10-18T12:27:45.3469526Z",
+        "sha256": "DBCE1B938DD5B0F8DFDAF41192A616BC3322B20FD6B373209C67AF0D00401B77"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\002-session.json",
+        "bytes": 54,
+        "lastWriteUtc": "2026-10-18T12:27:45.3469526Z",
+        "sha256": "DBCE1B938DD5B0F8DFDAF41192A616BC3322B20FD6B373209C67AF0D00401B77"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\003-screenshoter-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\003-screenshoter-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3499528Z",
+        "sha256": "62E4BB81799910E4F7DE9EAB993A5C83E7B27B80C56B41667757CA86EF9AC15D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\003-screenshoter-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3499528Z",
+        "sha256": "62E4BB81799910E4F7DE9EAB993A5C83E7B27B80C56B41667757CA86EF9AC15D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\004-capturer-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\004-capturer-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3539571Z",
+        "sha256": "B8B099D0DC1F921C6CFE0833D72839784713A1FEA71CB293FCBFCDAD78CD82B8"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\004-capturer-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3539571Z",
+        "sha256": "B8B099D0DC1F921C6CFE0833D72839784713A1FEA71CB293FCBFCDAD78CD82B8"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\005-editingmenu-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\005-editingmenu-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3569577Z",
+        "sha256": "C3297ED73C00AEE40707E062C508A4570AA8DDEB8F09189B12809F06B0E0DD25"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\005-editingmenu-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3569577Z",
+        "sha256": "C3297ED73C00AEE40707E062C508A4570AA8DDEB8F09189B12809F06B0E0DD25"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\006-communication-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\006-communication-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3609588Z",
+        "sha256": "94DB14318415D41BE1AF1A8E1613268657F13938D5A643E07078A150DAF2ACD9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\006-communication-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:27:45.3609588Z",
+        "sha256": "94DB14318415D41BE1AF1A8E1613268657F13938D5A643E07078A150DAF2ACD9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\007-undostack-push-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\007-undostack-push-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8543929Z",
+        "sha256": "8AF69185AFBC486FE3C5126D84BBDADBE3D21506A95629D6F28C8BA6D2B02484"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\007-undostack-push-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8543929Z",
+        "sha256": "8AF69185AFBC486FE3C5126D84BBDADBE3D21506A95629D6F28C8BA6D2B02484"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\008-undostack-undo-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\008-undostack-undo-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8587754Z",
+        "sha256": "57D8FD03DEC9C840BDA8A8AD0C3E43291F7B117F149554F7DCFAC27760C08081"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\008-undostack-undo-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8587754Z",
+        "sha256": "57D8FD03DEC9C840BDA8A8AD0C3E43291F7B117F149554F7DCFAC27760C08081"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\009-undostack-redo-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\009-undostack-redo-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8638347Z",
+        "sha256": "3BB978032EFAD6A08665B04BEFF3A85A0B44C01F22FA5292D5694FC0B61C356E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\009-undostack-redo-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8638347Z",
+        "sha256": "3BB978032EFAD6A08665B04BEFF3A85A0B44C01F22FA5292D5694FC0B61C356E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\010-grabwindow-xrefs.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\010-grabwindow-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8678944Z",
+        "sha256": "73FF6A344FD893BD156435C8322FD77481370307FEB6E6BF1749BE74EE100EE9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\010-grabwindow-xrefs.json",
+        "bytes": 79,
+        "lastWriteUtc": "2026-10-18T12:28:29.8678944Z",
+        "sha256": "73FF6A344FD893BD156435C8322FD77481370307FEB6E6BF1749BE74EE100EE9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\011-session-ready.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\011-session-ready.json",
+        "bytes": 54,
+        "lastWriteUtc": "2026-10-18T12:40:41.7551599Z",
+        "sha256": "DBCE1B938DD5B0F8DFDAF41192A616BC3322B20FD6B373209C67AF0D00401B77"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\011-session-ready.json",
+        "bytes": 54,
+        "lastWriteUtc": "2026-10-18T12:40:41.7551599Z",
+        "sha256": "DBCE1B938DD5B0F8DFDAF41192A616BC3322B20FD6B373209C67AF0D00401B77"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\012-createitem.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\012-createitem.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3721845Z",
+        "sha256": "E6DFDECEC67D9EDCA1E3A98AF6A8A70FBBEEAA86CC867B4C6BC67FB424D2F372"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\012-createitem.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3721845Z",
+        "sha256": "E6DFDECEC67D9EDCA1E3A98AF6A8A70FBBEEAA86CC867B4C6BC67FB424D2F372"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\013-finishitem.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\013-finishitem.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3763521Z",
+        "sha256": "2DF4962F19979DE186762A5B5D7708CEE57F92A7C3E2E29F3733EE3F07E600F0"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\013-finishitem.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3763521Z",
+        "sha256": "2DF4962F19979DE186762A5B5D7708CEE57F92A7C3E2E29F3733EE3F07E600F0"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\014-snip.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\014-snip.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3789515Z",
+        "sha256": "34005B47DA30176CF8CA6E2BD589604A30B80732C9055BA16950671CE9146F5D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\014-snip.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3789515Z",
+        "sha256": "34005B47DA30176CF8CA6E2BD589604A30B80732C9055BA16950671CE9146F5D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\015-extracttext.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\015-extracttext.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3825723Z",
+        "sha256": "95E9908CF842B28D2A18B09CF988F9411E91E32ED2859F43D1B48650690C48FC"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\015-extracttext.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3825723Z",
+        "sha256": "95E9908CF842B28D2A18B09CF988F9411E91E32ED2859F43D1B48650690C48FC"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\016-screenshot.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\016-screenshot.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3861378Z",
+        "sha256": "3E829CADD2B116785185E2AE28B5DC24F5584C58B31D4D106433B39EC44E8304"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\016-screenshot.json",
+        "bytes": 92,
+        "lastWriteUtc": "2026-10-18T12:44:03.3861378Z",
+        "sha256": "3E829CADD2B116785185E2AE28B5DC24F5584C58B31D4D106433B39EC44E8304"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\017-oncapture.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\017-oncapture.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3914198Z",
+        "sha256": "F9AD4A72E391C582037A3403C10F0A835ABBB74B647AA3247A7696C51E35A67F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\017-oncapture.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3914198Z",
+        "sha256": "F9AD4A72E391C582037A3403C10F0A835ABBB74B647AA3247A7696C51E35A67F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\018-onsave.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\018-onsave.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3945973Z",
+        "sha256": "CADB26AB94A4A9EA5201043DEAB539756CBA719BC2CEF3E13703C13F4A5BE1CD"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\018-onsave.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3945973Z",
+        "sha256": "CADB26AB94A4A9EA5201043DEAB539756CBA719BC2CEF3E13703C13F4A5BE1CD"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\019-copy.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\019-copy.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3971791Z",
+        "sha256": "FC02D29ACCDE7FADBF6F0CCB4BFDB51E2CB31E98069CDD614218F19DB993448E"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\019-copy.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.3971791Z",
+        "sha256": "FC02D29ACCDE7FADBF6F0CCB4BFDB51E2CB31E98069CDD614218F19DB993448E"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\020-pin.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\020-pin.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.4003868Z",
+        "sha256": "00C3B51871FE09B51700FBD5012463D1767BDCA6FD65F0E5A987A05BCF8A2142"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\020-pin.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:03.4003868Z",
+        "sha256": "00C3B51871FE09B51700FBD5012463D1767BDCA6FD65F0E5A987A05BCF8A2142"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\021-undo-handler.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\021-undo-handler.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4042757Z",
+        "sha256": "452AFA47864F816948C056BD208F8CBCCB4FC0D0543854F5B509FC6EF7C18E81"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\021-undo-handler.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4042757Z",
+        "sha256": "452AFA47864F816948C056BD208F8CBCCB4FC0D0543854F5B509FC6EF7C18E81"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\022-redo-handler.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\022-redo-handler.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4074119Z",
+        "sha256": "481841149A829A7180ECD89FEF9D57C692BD6511FF85581DA0B302562DD38EED"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\022-redo-handler.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4074119Z",
+        "sha256": "481841149A829A7180ECD89FEF9D57C692BD6511FF85581DA0B302562DD38EED"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\023-undo-connect.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\023-undo-connect.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4100121Z",
+        "sha256": "A64491D5994E2036788E25A80441BE7A54FF8CE8F859B3F07784F63D8AAAB9D7"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\023-undo-connect.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4100121Z",
+        "sha256": "A64491D5994E2036788E25A80441BE7A54FF8CE8F859B3F07784F63D8AAAB9D7"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\024-redo-connect.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\024-redo-connect.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4131191Z",
+        "sha256": "FBC3DC38AFD537364CABCA6F979974864D91E434F14682F897129C538365EC77"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\024-redo-connect.json",
+        "bytes": 102,
+        "lastWriteUtc": "2026-10-18T12:44:03.4131191Z",
+        "sha256": "FBC3DC38AFD537364CABCA6F979974864D91E434F14682F897129C538365EC77"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\025-text-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\025-text-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2300785Z",
+        "sha256": "EC2A5DDE25E8712FE783F9FB3ADC041C23B07E3EA026EE67F736AF4438E92C7C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\025-text-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2300785Z",
+        "sha256": "EC2A5DDE25E8712FE783F9FB3ADC041C23B07E3EA026EE67F736AF4438E92C7C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\026-shape-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\026-shape-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2346092Z",
+        "sha256": "0744BBD9BFBC7E039DB946830BA8F8871612681425B01629A9EE24D5F6C264A4"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\026-shape-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2346092Z",
+        "sha256": "0744BBD9BFBC7E039DB946830BA8F8871612681425B01629A9EE24D5F6C264A4"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\027-add-command-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\027-add-command-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2386092Z",
+        "sha256": "1C24A71216E9BDCAF4348735463EECB8AEC55596D6C0D47225EFC371C577C374"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\027-add-command-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2386092Z",
+        "sha256": "1C24A71216E9BDCAF4348735463EECB8AEC55596D6C0D47225EFC371C577C374"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\028-scene-add-wrapper.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\028-scene-add-wrapper.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2426232Z",
+        "sha256": "1406B78C5881AF0E621A97370F80601678FE9C38FD4ABEE9EAA99A51CA87BEC0"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\028-scene-add-wrapper.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2426232Z",
+        "sha256": "1406B78C5881AF0E621A97370F80601678FE9C38FD4ABEE9EAA99A51CA87BEC0"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\029-ocr-timer-callback.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\029-ocr-timer-callback.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2456912Z",
+        "sha256": "6D2EAC2375711E09B9F6C447DCDDE840EC9E152E9739C5E2779E9E5B5E9D0E3D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\029-ocr-timer-callback.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2456912Z",
+        "sha256": "6D2EAC2375711E09B9F6C447DCDDE840EC9E152E9739C5E2779E9E5B5E9D0E3D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\030-communication-ocr.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\030-communication-ocr.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2489117Z",
+        "sha256": "742F3F9F99076B9130CEF47B3A547754200D01F65DC2D5FE835F26C6EF99D091"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\030-communication-ocr.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2489117Z",
+        "sha256": "742F3F9F99076B9130CEF47B3A547754200D01F65DC2D5FE835F26C6EF99D091"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\031-start.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\031-start.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2522603Z",
+        "sha256": "B534AEA814684E5D7FEE0C01EAAA579375B3C8E6B077B90518DCC032391868A4"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\031-start.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2522603Z",
+        "sha256": "B534AEA814684E5D7FEE0C01EAAA579375B3C8E6B077B90518DCC032391868A4"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\032-screenshoter-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\032-screenshoter-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2554589Z",
+        "sha256": "24367741403DA41FE389F5165E5472654D012F2AC30815B8BBA41D37DE212EEB"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\032-screenshoter-constructor.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:44:40.2554589Z",
+        "sha256": "24367741403DA41FE389F5165E5472654D012F2AC30815B8BBA41D37DE212EEB"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\033-ocr-dispatch.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\033-ocr-dispatch.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:06.2828064Z",
+        "sha256": "C837A29280D2C059D0A2EC6A7590E85216909F8A980AA9225E53477470A932BB"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\033-ocr-dispatch.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:06.2828064Z",
+        "sha256": "C837A29280D2C059D0A2EC6A7590E85216909F8A980AA9225E53477470A932BB"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\034-created-command-references.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\034-created-command-references.json",
+        "bytes": 126,
+        "lastWriteUtc": "2026-10-18T12:45:06.2848067Z",
+        "sha256": "C296F166F515C69A0FFDA592419B696A6FEAD90C81281FD5F249924A6668CACF"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\034-created-command-references.json",
+        "bytes": 126,
+        "lastWriteUtc": "2026-10-18T12:45:06.2848067Z",
+        "sha256": "C296F166F515C69A0FFDA592419B696A6FEAD90C81281FD5F249924A6668CACF"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\035-ocrui-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\035-ocrui-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:06.2878072Z",
+        "sha256": "911973BDDF1A105053F5E86A6B5E8362FB58465439AAFBFA230F82FD371750F2"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\035-ocrui-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:06.2878072Z",
+        "sha256": "911973BDDF1A105053F5E86A6B5E8362FB58465439AAFBFA230F82FD371750F2"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\036-ocrui-load-pixmap.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\036-ocrui-load-pixmap.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:28.7379846Z",
+        "sha256": "9A2B1AA600857C1A93D81C6ECFA36CDB9543AB0520E4D77CBB81CC200BF8E6CA"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\036-ocrui-load-pixmap.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:28.7379846Z",
+        "sha256": "9A2B1AA600857C1A93D81C6ECFA36CDB9543AB0520E4D77CBB81CC200BF8E6CA"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\037-created-command-vtable.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\037-created-command-vtable.json",
+        "bytes": 103,
+        "lastWriteUtc": "2026-10-18T12:45:28.744494Z",
+        "sha256": "E77234A58327B1385437FFE613E3B6882E380B5D1865F43C744D4C1F28E0FEFB"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\037-created-command-vtable.json",
+        "bytes": 103,
+        "lastWriteUtc": "2026-10-18T12:45:28.7444940Z",
+        "sha256": "E77234A58327B1385437FFE613E3B6882E380B5D1865F43C744D4C1F28E0FEFB"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\038-imageview-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\038-imageview-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:28.748495Z",
+        "sha256": "A2EC6281ABDE1F033E308EC6272B6D497672409AE2EBC7CB48A1CFAF7CA71A86"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\038-imageview-metacall.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:28.7484950Z",
+        "sha256": "A2EC6281ABDE1F033E308EC6272B6D497672409AE2EBC7CB48A1CFAF7CA71A86"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\039-created-command-slot1.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\039-created-command-slot1.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1728174Z",
+        "sha256": "E8237DF55C8816C46FA4E368249A10833C6EFD988B837FEFAAE3134C5BDAFED3"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\039-created-command-slot1.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1728174Z",
+        "sha256": "E8237DF55C8816C46FA4E368249A10833C6EFD988B837FEFAAE3134C5BDAFED3"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\040-created-command-slot2.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\040-created-command-slot2.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1758192Z",
+        "sha256": "7A9C1F7364B800788E3081AEEA98106B22E62111003FC2DE7C63331F153F9FD6"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\040-created-command-slot2.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1758192Z",
+        "sha256": "7A9C1F7364B800788E3081AEEA98106B22E62111003FC2DE7C63331F153F9FD6"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\041-imageview-ocr-input.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\041-imageview-ocr-input.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1798193Z",
+        "sha256": "7545E618124C289110A8AC62713A3382EC35AD592170CA760CBE452C180E69EB"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\041-imageview-ocr-input.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:44.1798193Z",
+        "sha256": "7545E618124C289110A8AC62713A3382EC35AD592170CA760CBE452C180E69EB"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\042-ocr-engine-dispatch.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\042-ocr-engine-dispatch.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:58.7908111Z",
+        "sha256": "59249B7A0852CC9A21569E700D0A67B59276D7AB87147D625D75A9E64A808000"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\042-ocr-engine-dispatch.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:45:58.7908111Z",
+        "sha256": "59249B7A0852CC9A21569E700D0A67B59276D7AB87147D625D75A9E64A808000"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\043-ocr-backend-job.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\043-ocr-backend-job.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:21.165047Z",
+        "sha256": "D34F4E4D5E561CB36A894DBAA66A7075F1D53391628C578F7F3A8D042F21E30F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\043-ocr-backend-job.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:21.1650470Z",
+        "sha256": "D34F4E4D5E561CB36A894DBAA66A7075F1D53391628C578F7F3A8D042F21E30F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\044-offline-availability.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\044-offline-availability.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1553454Z",
+        "sha256": "F02A53C59ED9CF735E0C385650F140CC912FB8846CFE855BAC164FC9DD397AC5"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\044-offline-availability.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1553454Z",
+        "sha256": "F02A53C59ED9CF735E0C385650F140CC912FB8846CFE855BAC164FC9DD397AC5"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\045-paddleocr-initialize.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\045-paddleocr-initialize.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1603469Z",
+        "sha256": "EB70BDAD747D0BE84E81E8C566B48E2D2499E550EE5867B3F48206B93424EDCC"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\045-paddleocr-initialize.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1603469Z",
+        "sha256": "EB70BDAD747D0BE84E81E8C566B48E2D2499E550EE5867B3F48206B93424EDCC"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\046-paddleocr-call.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\046-paddleocr-call.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1640593Z",
+        "sha256": "301B51C0D162993CB54247CF2B1F4AFFDE0695AB7D0C6C20CEBB62C822A20FC1"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\046-paddleocr-call.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:46:43.1640593Z",
+        "sha256": "301B51C0D162993CB54247CF2B1F4AFFDE0695AB7D0C6C20CEBB62C822A20FC1"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\047-paddleocr-library-bindings.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\047-paddleocr-library-bindings.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:47:05.766096Z",
+        "sha256": "6FF2F00259A03F22434898EA141D5ED2C8329E5E07073885FF3F9CAB3806D73D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\047-paddleocr-library-bindings.json",
+        "bytes": 97,
+        "lastWriteUtc": "2026-10-18T12:47:05.7660960Z",
+        "sha256": "6FF2F00259A03F22434898EA141D5ED2C8329E5E07073885FF3F9CAB3806D73D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\048-export.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\048-export.json",
+        "bytes": 200,
+        "lastWriteUtc": "2026-10-18T12:47:31.0673226Z",
+        "sha256": "769F252AC98DB3F392CAAE014F766204CA19B23626CEA315127F3361DF567DB9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\048-export.json",
+        "bytes": 200,
+        "lastWriteUtc": "2026-10-18T12:47:31.0673226Z",
+        "sha256": "769F252AC98DB3F392CAAE014F766204CA19B23626CEA315127F3361DF567DB9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\049-close.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\049-close.json",
+        "bytes": 52,
+        "lastWriteUtc": "2026-10-18T12:47:53.9078396Z",
+        "sha256": "A427723C69B8AF7BE5835C030966676D24609D76C3FF41D4BDAC3BAB03D91DA0"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\inbox\\049-close.json",
+        "bytes": 52,
+        "lastWriteUtc": "2026-10-18T12:47:53.9078396Z",
+        "sha256": "A427723C69B8AF7BE5835C030966676D24609D76C3FF41D4BDAC3BAB03D91DA0"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\rea-stderr.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\rea-stderr.log",
+        "bytes": 8417,
+        "lastWriteUtc": "2026-10-18T12:47:54.3695516Z",
+        "sha256": "58EA9F876A0AE21C0CBCB45F93E4847180B278FD6607F7F67AA7F902B1C63E2C"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\rea-stderr.log",
+        "bytes": 8417,
+        "lastWriteUtc": "2026-10-18T12:47:54.3695516Z",
+        "sha256": "58EA9F876A0AE21C0CBCB45F93E4847180B278FD6607F7F67AA7F902B1C63E2C"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\tool-catalog.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\tool-catalog.json",
+        "bytes": 5121504,
+        "lastWriteUtc": "2026-10-18T12:39:11.2769231Z",
+        "sha256": "82A4497FE7A570B8796912544353AA777EDD29E6D81CE2D9BD8128FD31925EC8"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\97cc3309-5721-48c0-984b-21dc6de14109\\tool-catalog.json",
+        "bytes": 5121504,
+        "lastWriteUtc": "2026-10-18T12:39:11.2769231Z",
+        "sha256": "82A4497FE7A570B8796912544353AA777EDD29E6D81CE2D9BD8128FD31925EC8"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\001-open.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\001-open.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:19:56.453516Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\001-open.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:19:56.4535160Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\002-session.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\002-session.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:20:16.1064316Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\002-session.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:20:16.1064316Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\003-selector-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\003-selector-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:25:46.8162781Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\003-selector-metacall.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:25:46.8162781Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\004-names.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\004-names.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:31:17.4646964Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\done\\004-names.json",
+        "bytes": 0,
+        "lastWriteUtc": "2026-10-18T14:31:17.4646964Z",
+        "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\005-selector-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\005-selector-constructor.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "BD783F33D40625244BE15126DADD0E2AE23D41BDB16B186DCC0140BE691F907F"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\005-selector-constructor.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "BD783F33D40625244BE15126DADD0E2AE23D41BDB16B186DCC0140BE691F907F"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\006-move-menu.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\006-move-menu.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "584F435D3664AF161CF56CED15C4F756F9856D987CAE01558359A5EC702AE7F9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\006-move-menu.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "584F435D3664AF161CF56CED15C4F756F9856D987CAE01558359A5EC702AE7F9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\007-view-mouse-press.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\007-view-mouse-press.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.461887Z",
+        "sha256": "C92005EB3DB2585AE01CA8FA6D8C9FFF10C9CC717A4E64CD79102244B26E8F33"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\007-view-mouse-press.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.4618870Z",
+        "sha256": "C92005EB3DB2585AE01CA8FA6D8C9FFF10C9CC717A4E64CD79102244B26E8F33"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\008-view-mouse-release.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\008-view-mouse-release.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.461887Z",
+        "sha256": "3B06CE2AB4A04F3C777E37F487D55A1E4539793FC9B5D3D8022203556093F80D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\008-view-mouse-release.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.4618870Z",
+        "sha256": "3B06CE2AB4A04F3C777E37F487D55A1E4539793FC9B5D3D8022203556093F80D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\009-item-callback-tables.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\009-item-callback-tables.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.4649085Z",
+        "sha256": "08282140D43BF05445B051708010A27C8C918BF35CEBAE60B04FB29CA0F1A1D8"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\009-item-callback-tables.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:21:14.4649085Z",
+        "sha256": "08282140D43BF05445B051708010A27C8C918BF35CEBAE60B04FB29CA0F1A1D8"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\010-focus-item.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\010-focus-item.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2566132Z",
+        "sha256": "4EA877FBAE3B5D15E8D5CAC9667D2478039479071194C84F28960F0BF33E034D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\010-focus-item.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2566132Z",
+        "sha256": "4EA877FBAE3B5D15E8D5CAC9667D2478039479071194C84F28960F0BF33E034D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\011-pen-change.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\011-pen-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2571164Z",
+        "sha256": "BBB3F8713B7624AF8CC83CA948F9E7F2E1F137F112861B8393CC3520638C00AE"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\011-pen-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2571164Z",
+        "sha256": "BBB3F8713B7624AF8CC83CA948F9E7F2E1F137F112861B8393CC3520638C00AE"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\012-font-change.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\012-font-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2571164Z",
+        "sha256": "186AC228A4607FA4F875A11AE78512671F022C4AD7D478C9D557DFAEA8B12D92"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\012-font-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2571164Z",
+        "sha256": "186AC228A4607FA4F875A11AE78512671F022C4AD7D478C9D557DFAEA8B12D92"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\013-fill-change.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\013-fill-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2586856Z",
+        "sha256": "0164C5EAA8FA5E9E9011297C51274613EB31B5F12266CB65950789CED929547D"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\013-fill-change.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2586856Z",
+        "sha256": "0164C5EAA8FA5E9E9011297C51274613EB31B5F12266CB65950789CED929547D"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\014-toolbar-constructor.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\014-toolbar-constructor.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2586856Z",
+        "sha256": "660678152FE2C94349E59770517E9BED394E9D4D596E758E611AFA43A3A7FAE9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\held\\014-toolbar-constructor.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:23:45.2586856Z",
+        "sha256": "660678152FE2C94349E59770517E9BED394E9D4D596E758E611AFA43A3A7FAE9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\001-open.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\001-open.json",
+        "bytes": 145,
+        "lastWriteUtc": "2026-10-18T14:19:55.5367606Z",
+        "sha256": "4D71AA0678AEEEE8CDB7051706DFAF9A8021BD2ECFB0DB00F6CFC715D6AF0626"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\001-open.json",
+        "bytes": 145,
+        "lastWriteUtc": "2026-10-18T14:19:55.5367606Z",
+        "sha256": "4D71AA0678AEEEE8CDB7051706DFAF9A8021BD2ECFB0DB00F6CFC715D6AF0626"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\002-session.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\002-session.json",
+        "bytes": 40,
+        "lastWriteUtc": "2026-10-18T14:20:14.7644526Z",
+        "sha256": "A3DEA9B91236EE1265F670CA31EDB6CE58A57CBC8033741F0E6157318036CA65"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\002-session.json",
+        "bytes": 40,
+        "lastWriteUtc": "2026-10-18T14:20:14.7644526Z",
+        "sha256": "A3DEA9B91236EE1265F670CA31EDB6CE58A57CBC8033741F0E6157318036CA65"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\003-selector-metacall.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\003-selector-metacall.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7644526Z",
+        "sha256": "D61083F4A015B5B60BFCB5CEB341FB4D7378905521A586C790B7B69856BEFAA9"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\003-selector-metacall.json",
+        "bytes": 72,
+        "lastWriteUtc": "2026-10-18T14:20:14.7644526Z",
+        "sha256": "D61083F4A015B5B60BFCB5CEB341FB4D7378905521A586C790B7B69856BEFAA9"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\004-names.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\004-names.json",
+        "bytes": 36,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "45BA42520DBF608BB5093032D8DA16197A44F138F1A4BC02C55DD3CBA0622C50"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\inbox\\004-names.json",
+        "bytes": 36,
+        "lastWriteUtc": "2026-10-18T14:20:14.7659933Z",
+        "sha256": "45BA42520DBF608BB5093032D8DA16197A44F138F1A4BC02C55DD3CBA0622C50"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\rea-stderr.log",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\rea-stderr.log",
+        "bytes": 723,
+        "lastWriteUtc": "2026-10-18T14:31:17.4739033Z",
+        "sha256": "C30FECB7B8C507FE73EC24FB24A41AD004C5C4518799918521E01BEE55E8D7AA"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\rea-stderr.log",
+        "bytes": 723,
+        "lastWriteUtc": "2026-10-18T14:31:17.4739033Z",
+        "sha256": "C30FECB7B8C507FE73EC24FB24A41AD004C5C4518799918521E01BEE55E8D7AA"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\tool-catalog.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\tool-catalog.json",
+        "bytes": 5121504,
+        "lastWriteUtc": "2026-10-18T14:19:42.2569413Z",
+        "sha256": "82A4497FE7A570B8796912544353AA777EDD29E6D81CE2D9BD8128FD31925EC8"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\ReverseTools\\overlay-contract-20261018\\tool-catalog.json",
+        "bytes": 5121504,
+        "lastWriteUtc": "2026-10-18T14:19:42.2569413Z",
+        "sha256": "82A4497FE7A570B8796912544353AA777EDD29E6D81CE2D9BD8128FD31925EC8"
+      }
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\settings.json",
+      "before": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\settings.json",
+        "bytes": 784,
+        "lastWriteUtc": "2026-10-21T15:32:58.6294093Z",
+        "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671"
+      },
+      "after": {
+        "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\settings.json",
+        "bytes": 784,
+        "lastWriteUtc": "2026-10-21T15:32:58.6294093Z",
+        "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671"
+      }
+    }
+  ],
+  "pathDelta": [],
+  "sourceEqual": true,
+  "indexEqual": true,
+  "stashEqual": true,
+  "process": {
+    "Id": 64188,
+    "ProcessName": "KairosCapture",
+    "StartTime": "2026-10-21T17:31:22.6098923+02:00",
+    "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "MainWindowHandle": {
+      "value": 0
+    }
+  }
+}

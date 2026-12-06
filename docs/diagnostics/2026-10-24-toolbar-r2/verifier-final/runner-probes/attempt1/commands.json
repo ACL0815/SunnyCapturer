@@ -1,0 +1,21 @@
+{
+  "name": "argv-positive",
+  "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "arguments": [
+    "-NoProfile",
+    "-File",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-positive.ps1",
+    "-Phase",
+    "green"
+  ],
+  "process": {
+    "Id": 54540,
+    "StartTimeUtc": "2026-10-24T01:35:10.5454291Z",
+    "ExitCode": 1,
+    "HasExited": true,
+    "TimedOut": false
+  },
+  "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-positive.stdout.log",
+  "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-positive.stderr.log",
+  "generatedSha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+}

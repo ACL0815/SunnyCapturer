@@ -1,0 +1,16 @@
+{
+  "directory": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready",
+  "directorySha256": "a209c006ca43ce9f876b1b2a4910fddad012912c60e01da626929a91d49e179c",
+  "files": [
+    {
+      "path": "artifacts/check-return-ready/KairosCapture.exe",
+      "bytes": 175056310,
+      "sha256": "a387e23cdc03b00d7ff6cdc5785e084dae80dc345f23b8a71a5398b6c4e9bd1f"
+    },
+    {
+      "path": "artifacts/check-return-ready/KairosCapture.pdb",
+      "bytes": 215664,
+      "sha256": "67beedcafcb5be86a5bacaf7dae9bbe0c37471b6089e8f87370ce4e179abdfa2"
+    }
+  ]
+}

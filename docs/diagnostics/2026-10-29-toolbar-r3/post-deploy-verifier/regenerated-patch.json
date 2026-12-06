@@ -1,0 +1,115 @@
+{
+  "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B",
+  "expected": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B",
+  "matches": true,
+  "bytes": 134402,
+  "untracked": [
+    "src/KairosCapture/AppRestart.cs",
+    "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+    "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+    "src/KairosCapture/RestartSelfChecks.cs",
+    "tests/RestartProcessFixture/Program.cs",
+    "tests/RestartProcessFixture/RestartProcessFixture.csproj"
+  ],
+  "commands": [
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--binary",
+        "--no-ext-diff",
+        "HEAD",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exitCode": 0,
+      "expected": 0,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/AppRestart.cs"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/AppRestart.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/RestartSelfChecks.cs"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/RestartSelfChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/Program.cs"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/Program.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "executable": "git",
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/RestartProcessFixture.csproj"
+      ],
+      "exitCode": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/RestartProcessFixture.csproj', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ]
+}

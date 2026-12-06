@@ -1,0 +1,477 @@
+[
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/changed-files.json",
+    "bytes": 4528,
+    "sha256": "d163f5bc573e1cefbd384168d31fa8b7fa01ee1d49af57b83041d695764647a3"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/check-return-source.patch",
+    "bytes": 81480,
+    "sha256": "7f00d9abd3d4ea8f8e57af5f2ca28292c14fb744bf50ed0393e72ad1416edc55"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/deliver.cjs",
+    "bytes": 6436,
+    "sha256": "f1e70a7c667df7f262a3c6b04a8910284cf0eb65c2d84ab7f5f714657a06f7b6"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/diff-check.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/earlier-commands.command.json",
+    "bytes": 2422,
+    "sha256": "e61d4aeed98eb6ee28382840ad632cb9b64390827d5ee51bdd96c9bfbc680b7d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.command.json",
+    "bytes": 542,
+    "sha256": "6303cbb84847b30bf6a318241053cf2d22823876f613a1d129b1848a59feb9e2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.log",
+    "bytes": 676,
+    "sha256": "4539cf33737cd20c4ca7b202e78fa086f01e489a6f1cb816f2c42009394bb9a5"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287419771.log",
+    "bytes": 15472,
+    "sha256": "1acbf56eafcc5d0abcc78eecd2836e12405089521962e13bd5c2b6e51678f4f8"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287419773.command.json",
+    "bytes": 542,
+    "sha256": "8495a243d82f8f0c18b477f788b06a7025c9a60de5102f87b44de60cbfe295b6"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287653933.log",
+    "bytes": 540,
+    "sha256": "2e3a7174229b37be32357774407e5d006fdf4fe186c6121708d83c88fae25726"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287653936.command.json",
+    "bytes": 542,
+    "sha256": "6303cbb84847b30bf6a318241053cf2d22823876f613a1d129b1848a59feb9e2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287774148.log",
+    "bytes": 676,
+    "sha256": "d32436868dd6dd6f66f3a381fc8820fa663dcb932f45263e404cf01d556f1a8e"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build-final.previous-1793287774150.command.json",
+    "bytes": 542,
+    "sha256": "6303cbb84847b30bf6a318241053cf2d22823876f613a1d129b1848a59feb9e2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-build.log",
+    "bytes": 688,
+    "sha256": "7df02eb0e84ba7f164bf9f48a2c0e33f4fe9445295d4c46f48e362696ab37dcd"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-safe/checks.json",
+    "bytes": 172,
+    "sha256": "0dd884d69d3b46a3cc18e8c8579dad52252fc5ce2efa50e2bfd777bcfa2fa7b0"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-safe.command.json",
+    "bytes": 660,
+    "sha256": "07b17a49b01ff83864e7b25f65578f69df79481ae07df3814c431722cb450f8d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-safe.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-safe.previous-1793287858477.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/fixture-safe.previous-1793287858484.command.json",
+    "bytes": 660,
+    "sha256": "07b17a49b01ff83864e7b25f65578f69df79481ae07df3814c431722cb450f8d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/patch.json",
+    "bytes": 1174,
+    "sha256": "703f0d82f9351401c7a2ec83a985061f443e0b8e4a2a432ca0d61ff73c81c434"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/product-build-final.command.json",
+    "bytes": 530,
+    "sha256": "795fbbfc7e334bd8c283411e0a16f9dd06080cd2814a4304dbc8fc1b4836e44c"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/product-build-final.log",
+    "bytes": 444,
+    "sha256": "f9d8cf791464bcb4cf202113984bbc885cc21d958632c84ce7dcef9fae2a57a9"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/product-build.log",
+    "bytes": 1796,
+    "sha256": "56bf130aeb2d176fd8002123c3f4cfcbbead753206703db7a85aae9c99081253"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.command.json",
+    "bytes": 788,
+    "sha256": "53baa9288c9abd35030999ae901aaf142d27209fc5de836932a70b82315bd03a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.log",
+    "bytes": 439,
+    "sha256": "0e007c10a4282650233f330b836273fcdb4132c584cecf8f7759be0233979dfe"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.previous-1793287664434.log",
+    "bytes": 442,
+    "sha256": "cbdd80594704c9deb07ef8550faa604b7721986292c34bbca4047180a4120d82"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.previous-1793287664437.command.json",
+    "bytes": 788,
+    "sha256": "53baa9288c9abd35030999ae901aaf142d27209fc5de836932a70b82315bd03a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.previous-1793287788966.log",
+    "bytes": 439,
+    "sha256": "4465bd4622c23456f4146e68d563c680e3a68b19fa068e6eb9223d1c7d56ba0c"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/publish.previous-1793287788970.command.json",
+    "bytes": 788,
+    "sha256": "53baa9288c9abd35030999ae901aaf142d27209fc5de836932a70b82315bd03a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/application.log",
+    "bytes": 11375,
+    "sha256": "6e50f47d6e1871ddce0df818051a890d266f6b7d7c35623c2017c25c8cfcaa46"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/capture-retention-bd9894bfd05e43d1a4eb9d86fef36b5b/overlay-diagnostics.log",
+    "bytes": 766374,
+    "sha256": "1638ceab6d2253a2e949eecc9d3383c60d5ad1993a16433abadfa76ffe2d50ce"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/capture-retention-bd9894bfd05e43d1a4eb9d86fef36b5b/overlay-diagnostics.log.previous",
+    "bytes": 8388597,
+    "sha256": "a5f379346c5f5d2a356647d23dbef51e038946c1196ddb0fd20529a44703f215"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/capture-retention-bd9894bfd05e43d1a4eb9d86fef36b5b/retention.json",
+    "bytes": 345,
+    "sha256": "0cd4899ed1a79349160103791612974b2cd5b8bfcf1a8b6f7b6d0927ddbc9e13"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/hard-rotation-3369510984e542cd8112125d599ff505/application.log",
+    "bytes": 19,
+    "sha256": "b0e801f2bc33a15fbd4bfcca81c728f409c5deb6e6939b755f6c8340bd31ec7a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/hard-rotation-3369510984e542cd8112125d599ff505/overlay-diagnostics.log",
+    "bytes": 1196352,
+    "sha256": "164d5789fedd4f454e314440d2fa384925aec75397f5b10cfdc3c3f6228c3474"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/hard-rotation-3369510984e542cd8112125d599ff505/overlay-diagnostics.log.previous",
+    "bytes": 8374464,
+    "sha256": "9db423a2946446f116903f621cd12e5df75de4c6645065525117b3f6690fcd8d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/hard-rotation-3369510984e542cd8112125d599ff505/rotation.json",
+    "bytes": 81,
+    "sha256": "24226d5eb9f88643f2e2ab2ea69c3e84847601c39ed109dcdc506bad8092c5e5"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/live-stream-60f62e457b0642c8a38eb36403fa34c7/overlay-diagnostics.log",
+    "bytes": 130366,
+    "sha256": "20087b6913058153ab30a992fb27fe0fe6f48bdaaba444cf325999eff87abbe2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/maximum-retention-e44473ef2d324ea48b78eec3977ecbac/maximum-toolbar-summary.json",
+    "bytes": 155999,
+    "sha256": "eb0badd2559f8ee8bb756629f9740aaa96cf773ed7718eec5671c1c2ecdddc40"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/maximum-retention-e44473ef2d324ea48b78eec3977ecbac/overlay-sessions.log",
+    "bytes": 781030,
+    "sha256": "0ca25d7a7d83ad9ab8f5506277ee61ca76dadc9a2cc1a5baf9a93c2010629457"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/maximum-retention-e44473ef2d324ea48b78eec3977ecbac/overlay-sessions.log.previous",
+    "bytes": 4061335,
+    "sha256": "ae6f4fa26ef31fb328e1cabc611aeced21513fa2cc3efdeb2c9b63cde15327e6"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/maximum-retention-e44473ef2d324ea48b78eec3977ecbac/rotation-observations.json",
+    "bytes": 20824,
+    "sha256": "d858bf0d5a8f78b15d126fc01a3f80095f99c2bc63c1db2d1bc0884fc7070424"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/maximum-toolbar-summary.json",
+    "bytes": 40147,
+    "sha256": "2b8ee38c4852a42e72933d0cbe99ed953fa5c2e45d9be8bb47cb05e3eed7b3fd"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/repeat-unavailable-build.json",
+    "bytes": 13279,
+    "sha256": "661ef5222ee301adbc0c2d4786cb54d01917afd874cf12521640da194e07a6b7"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/logs/repeat-unavailable-recheck.json",
+    "bytes": 14791,
+    "sha256": "0920f9067b0a1fbdfa0aec5e23e79d971a079dc8860eb66ccb302ff323c13330"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe/self-test.json",
+    "bytes": 2170,
+    "sha256": "24ab6a46eba1e1cc3f5038108961e8edd439c74bcc8842bbee35d0b7effd76c9"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe.command.json",
+    "bytes": 703,
+    "sha256": "1f2e34cdfb05b91a13d7e03bdd6c8b00d0e70245b72d38f258a79808ae9fcbf3"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/ready-safe.log",
+    "bytes": 543,
+    "sha256": "bed5ec6f362291f2082ccbdc2ba6fd2699196f1503627990ca783e69431053ee"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/reference/design-decision.md",
+    "bytes": 6677,
+    "sha256": "6697367a6ac42ae75c28a1aa42577545a84e0df501f62e37b195b630190f33c6"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/reference/grounding.md",
+    "bytes": 3718,
+    "sha256": "89e514587b082816269a1d4e8c2c2f0995551b3a3bf3c04ca19b5a3df1fea6df"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/reference/main-foreground.focus.jsonl",
+    "bytes": 2866,
+    "sha256": "38738c54b59a83b0253544e3be7ccd1cfcdd2cb61efa4f6b77805d8b90e9213f"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/reference/safe-test-audit.md",
+    "bytes": 14028,
+    "sha256": "537e78dd13766337467a1ae4e02ae0778b4f73dac08af7c826a3760a86d83b67"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/reference/USER-SAFETY.md",
+    "bytes": 1992,
+    "sha256": "22ef3af6dc88e58d226325b62d00825166ea522f38c44d269b5ca60a0c809c07"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/release.json",
+    "bytes": 588,
+    "sha256": "e93d9354bee40827cc1625caa0e829f673e100e3ffdcc821acc0c273da27e123"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/run.cjs",
+    "bytes": 4542,
+    "sha256": "00e0d47358a4f1b170b2d5d459f2da2a46f5989a4384589f0893c925a2a30877"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/application.log",
+    "bytes": 11375,
+    "sha256": "5bfdbe588562e9e51bc531b38ebadd9b24bedd04d2bed0909d779f73ba349992"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/capture-retention-53ffeebbd4d44be2a6bcdfad5b0fb440/overlay-diagnostics.log",
+    "bytes": 791555,
+    "sha256": "9e3ccdde47cb618a880090b322bcc4f22f5796616c5d60646cd4c1854335ca90"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/capture-retention-53ffeebbd4d44be2a6bcdfad5b0fb440/overlay-diagnostics.log.previous",
+    "bytes": 8363648,
+    "sha256": "e0585e0af8d49db4775c11ffe384a3b68878a3a05ea02cf17c9ef7f4d9d0805e"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/capture-retention-53ffeebbd4d44be2a6bcdfad5b0fb440/retention.json",
+    "bytes": 345,
+    "sha256": "b148713e21eebfbed44e0a413683f9819df62f1872c814618f52f061f542e60c"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/hard-rotation-c92a859663e140c1be96818113ee309b/application.log",
+    "bytes": 19,
+    "sha256": "b0e801f2bc33a15fbd4bfcca81c728f409c5deb6e6939b755f6c8340bd31ec7a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/hard-rotation-c92a859663e140c1be96818113ee309b/overlay-diagnostics.log",
+    "bytes": 1196352,
+    "sha256": "164d5789fedd4f454e314440d2fa384925aec75397f5b10cfdc3c3f6228c3474"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/hard-rotation-c92a859663e140c1be96818113ee309b/overlay-diagnostics.log.previous",
+    "bytes": 8374464,
+    "sha256": "9db423a2946446f116903f621cd12e5df75de4c6645065525117b3f6690fcd8d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/hard-rotation-c92a859663e140c1be96818113ee309b/rotation.json",
+    "bytes": 81,
+    "sha256": "24226d5eb9f88643f2e2ab2ea69c3e84847601c39ed109dcdc506bad8092c5e5"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/live-stream-ce6d5b0cc41c47fca93737c52157c635/overlay-diagnostics.log",
+    "bytes": 130306,
+    "sha256": "acf19d8e4abf865670ff8ac04d31b5f22909286b22b86d18658681982762f1ce"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/maximum-retention-a74ce31b97794be0b9d5b9ec89175d6e/maximum-toolbar-summary.json",
+    "bytes": 155990,
+    "sha256": "96ac7d475267857a64ec9e2b39306752729ba6220caef74645f90e2014ef159c"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/maximum-retention-a74ce31b97794be0b9d5b9ec89175d6e/overlay-sessions.log",
+    "bytes": 780985,
+    "sha256": "69b25540175c09fa78f555d486fbcd57e5983cd7a6ed7b9b877381acb211303f"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/maximum-retention-a74ce31b97794be0b9d5b9ec89175d6e/overlay-sessions.log.previous",
+    "bytes": 4061101,
+    "sha256": "75c1745c7d2cd72812c14f46d8c780d425a73b15908317e98163cc7be8137b22"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/maximum-retention-a74ce31b97794be0b9d5b9ec89175d6e/rotation-observations.json",
+    "bytes": 20824,
+    "sha256": "a77a5c45dd39688da2da4a50368a7f0ca5df0ba6fbdeeb441eff84fdfd7379d2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/maximum-toolbar-summary.json",
+    "bytes": 40156,
+    "sha256": "4ab5c5961bcf2d4b6676cb8adc6df252e6f6a481bd250491da1c2268064b93ae"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/repeat-unavailable-build.json",
+    "bytes": 13276,
+    "sha256": "63a1875ef82182c246e1012718f7e2e96921691271ff394414f588d608063780"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/logs/repeat-unavailable-recheck.json",
+    "bytes": 14798,
+    "sha256": "e155ae667170d209670296e781bdec56fd2483c70b7628db747ec5875a371be3"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1/self-test.json",
+    "bytes": 2230,
+    "sha256": "53f3fad614b091d00fe1dd9dc72583487fd97eefb1df76f0bc59f8634262db9a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-1.log",
+    "bytes": 543,
+    "sha256": "e70cfc8b1650b6dbbeabc8c38dc82778f9cba87ce83592e5750f9d481157cc55"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/application.log",
+    "bytes": 11375,
+    "sha256": "5e8487937d13d97ffd3c4f4c32b1d5412a6b05143c5cade9dd627e7b3cf58804"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/capture-retention-39471a41e22d4526a7e63db1dacb6cb7/overlay-diagnostics.log",
+    "bytes": 766405,
+    "sha256": "ac8a6a5824e981a31eb546a4944dcba098e837b36668b0cc086f730dfa661433"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/capture-retention-39471a41e22d4526a7e63db1dacb6cb7/overlay-diagnostics.log.previous",
+    "bytes": 8388421,
+    "sha256": "6a8607e299738ca568fa6938e1d4ef86d3ef28a20f36a5808200182689f3efa6"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/capture-retention-39471a41e22d4526a7e63db1dacb6cb7/retention.json",
+    "bytes": 345,
+    "sha256": "5106fa7cfb40d5ad17c9fb89f79fb59b48a5df46f572e3383fc68a301b342ead"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/hard-rotation-0fc489785f5141ab8914c1aa4f3e3af9/application.log",
+    "bytes": 19,
+    "sha256": "b0e801f2bc33a15fbd4bfcca81c728f409c5deb6e6939b755f6c8340bd31ec7a"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/hard-rotation-0fc489785f5141ab8914c1aa4f3e3af9/overlay-diagnostics.log",
+    "bytes": 1196352,
+    "sha256": "164d5789fedd4f454e314440d2fa384925aec75397f5b10cfdc3c3f6228c3474"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/hard-rotation-0fc489785f5141ab8914c1aa4f3e3af9/overlay-diagnostics.log.previous",
+    "bytes": 8374464,
+    "sha256": "9db423a2946446f116903f621cd12e5df75de4c6645065525117b3f6690fcd8d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/hard-rotation-0fc489785f5141ab8914c1aa4f3e3af9/rotation.json",
+    "bytes": 81,
+    "sha256": "24226d5eb9f88643f2e2ab2ea69c3e84847601c39ed109dcdc506bad8092c5e5"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/live-stream-da5130ed567d40388c0d0f9bb45af594/overlay-diagnostics.log",
+    "bytes": 130335,
+    "sha256": "9f81f7866eff0a38f32c19ee8fb8213523c7455a91068ead9ea8ab6b28fea568"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/maximum-retention-ee91f5b9e0214bc4a0d551bf766e78b4/maximum-toolbar-summary.json",
+    "bytes": 155990,
+    "sha256": "0ad47c2357d3e80ad5dcb6eb682ae1da98154f3a1fcd865b94c33ab61baaf4ef"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/maximum-retention-ee91f5b9e0214bc4a0d551bf766e78b4/overlay-sessions.log",
+    "bytes": 780985,
+    "sha256": "86bc2871a6aca088513d8a47486ca923ec6f3116aec4a44bb86f3029eb8ce89c"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/maximum-retention-ee91f5b9e0214bc4a0d551bf766e78b4/overlay-sessions.log.previous",
+    "bytes": 4061101,
+    "sha256": "4880cf6c3e6975af2aa7891e1d4a3793a2bba3cdbfa3b5d2ddc59a1670467dbf"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/maximum-retention-ee91f5b9e0214bc4a0d551bf766e78b4/rotation-observations.json",
+    "bytes": 20824,
+    "sha256": "a77a5c45dd39688da2da4a50368a7f0ca5df0ba6fbdeeb441eff84fdfd7379d2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/maximum-toolbar-summary.json",
+    "bytes": 40170,
+    "sha256": "762cc20705453826b3626b68d5f9c557fb7a89859a0e346e4ca45a744efcb0cd"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/repeat-unavailable-build.json",
+    "bytes": 13291,
+    "sha256": "03d9c257f960fc1751c986f52dc791832136aeabbe2def5a5e0709025e58014d"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/logs/repeat-unavailable-recheck.json",
+    "bytes": 14790,
+    "sha256": "0d5a847796d48c22c9677b9f44be41229c53ef05329139a883be92ef4198c2e2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2/self-test.json",
+    "bytes": 2169,
+    "sha256": "9424aeb2d47cbcbf0b5e56d8e65c536b6a132fcc2b8d974a9e6ee9b5f4f9f1f2"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2.command.json",
+    "bytes": 800,
+    "sha256": "44c84c248055d1a666c301ad493381b1e360588c793c5df7497fa9c0de3270ce"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/safe-run-2.log",
+    "bytes": 543,
+    "sha256": "46b7e7010cb1f9ebc3a877038d4cf295b5a2333281f9c0dbaaff93fd0bf8fc41"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/source-files.json",
+    "bytes": 2193,
+    "sha256": "1831fe010a101277af6cb288200e888ddadffd0d0595e56d22ad797631a90094"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/source-stat.txt",
+    "bytes": 1028,
+    "sha256": "539efd593802b533cfe3fb6d6a36dd7d37ba9a38d051e7299cb14a1984149774"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/implementation/verification.json",
+    "bytes": 16301,
+    "sha256": "69473791e74eec6653f175897efc332258c79a9da64b8111a9b99f49c8e704ff"
+  }
+]

@@ -1,0 +1,2362 @@
+{
+  "source": "FixtureFile",
+  "status": "NOT ACCEPTED",
+  "evidenceChecksPassed": false,
+  "problems": [
+    "Last line does not belong to the current exact process identity."
+  ],
+  "identity": {
+    "build": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+    "process": 72784,
+    "processStartUtc": "2026-10-29T13:35:46.2472107Z",
+    "run": "7661f72b-b907-4418-b3e2-f70f85220811",
+    "capture": 3,
+    "startUtc": "2026-10-29T13:35:47.5655197+00:00",
+    "endUtc": "2026-10-29T13:35:48.6233316+00:00",
+    "observedUtc": "2026-10-29T13:38:43.2413789Z",
+    "ageSeconds": 174.6180473
+  },
+  "utf8": {
+    "jsonBytes": 16071,
+    "storedLineBytes": 16073,
+    "actualLineEnding": "CRLF",
+    "actualLineEndingBytes": 2,
+    "jsonSha256": "8F5CBCE53A0B63BE94361622F8B89E88B0800B1C598DA14077701A5CB98C69B2",
+    "storedLineSha256": "07D7C27E3C336798C05D6E501F6F85E8DE7D49E63D9A3ED3419CA00C053E8370",
+    "fileReadCount": 1,
+    "fileBytesAtRead": 16073,
+    "lineOffset": 0
+  },
+  "marks": [
+    {
+      "seq": 6,
+      "utc": "2026-10-29T13:35:47.5906896+00:00",
+      "result": {
+        "seq": 6,
+        "verdict": "Missing",
+        "reason": "None",
+        "drawn": false,
+        "discriminative": 800,
+        "present": 0,
+        "absent": 800,
+        "controlsMatched": 2,
+        "code": 0,
+        "captureMs": 1,
+        "revision": 2,
+        "captureStartedTicks": 596180941648,
+        "captureEndedTicks": 596180941649,
+        "evidenceId": 6,
+        "captureUtc": "2026-10-29T13:35:47.5958164+00:00",
+        "sampleStatus": "Known",
+        "sampleCode": 0,
+        "sampleX": -1500,
+        "sampleY": -800,
+        "sampleWidth": 40,
+        "sampleHeight": 20,
+        "before": {
+          "visibleStatus": "Known",
+          "visibleCode": 0,
+          "visible": 1,
+          "cloakedStatus": "Known",
+          "cloakedCode": 0,
+          "cloaked": 0,
+          "topmostStatus": "Known",
+          "topmostCode": 0,
+          "topmost": 1,
+          "foregroundStatus": "Known",
+          "foregroundCode": 0,
+          "foreground": 0,
+          "foregroundOwnProcessStatus": "Known",
+          "foregroundOwnProcessCode": 0,
+          "foregroundOwnProcess": 0,
+          "occludedStatus": "Known",
+          "occludedCode": 0,
+          "occluded": 0,
+          "clientScreenStatus": "Known",
+          "clientScreenCode": 0,
+          "clientScreenX": -1600,
+          "clientScreenY": -900,
+          "clientScreenWidth": 1024,
+          "clientScreenHeight": 768,
+          "windowDpiStatus": "Known",
+          "windowDpiCode": 0,
+          "windowDpi": 96
+        },
+        "after": {
+          "visibleStatus": "Known",
+          "visibleCode": 0,
+          "visible": 1,
+          "cloakedStatus": "Known",
+          "cloakedCode": 0,
+          "cloaked": 0,
+          "topmostStatus": "Known",
+          "topmostCode": 0,
+          "topmost": 1,
+          "foregroundStatus": "Known",
+          "foregroundCode": 0,
+          "foreground": 0,
+          "foregroundOwnProcessStatus": "Known",
+          "foregroundOwnProcessCode": 0,
+          "foregroundOwnProcess": 0,
+          "occludedStatus": "Known",
+          "occludedCode": 0,
+          "occluded": 0,
+          "clientScreenStatus": "Known",
+          "clientScreenCode": 0,
+          "clientScreenX": -1600,
+          "clientScreenY": -900,
+          "clientScreenWidth": 1024,
+          "clientScreenHeight": 768,
+          "windowDpiStatus": "Known",
+          "windowDpiCode": 0,
+          "windowDpi": 96
+        }
+      }
+    }
+  ],
+  "firstMarkedNonDrawn": {
+    "seq": 6,
+    "verdict": "Missing",
+    "reason": "None",
+    "drawn": false,
+    "discriminative": 800,
+    "present": 0,
+    "absent": 800,
+    "controlsMatched": 2,
+    "code": 0,
+    "captureMs": 1,
+    "revision": 2,
+    "captureStartedTicks": 596180941648,
+    "captureEndedTicks": 596180941649,
+    "evidenceId": 6,
+    "captureUtc": "2026-10-29T13:35:47.5958164+00:00",
+    "sampleStatus": "Known",
+    "sampleCode": 0,
+    "sampleX": -1500,
+    "sampleY": -800,
+    "sampleWidth": 40,
+    "sampleHeight": 20,
+    "before": {
+      "visibleStatus": "Known",
+      "visibleCode": 0,
+      "visible": 1,
+      "cloakedStatus": "Known",
+      "cloakedCode": 0,
+      "cloaked": 0,
+      "topmostStatus": "Known",
+      "topmostCode": 0,
+      "topmost": 1,
+      "foregroundStatus": "Known",
+      "foregroundCode": 0,
+      "foreground": 0,
+      "foregroundOwnProcessStatus": "Known",
+      "foregroundOwnProcessCode": 0,
+      "foregroundOwnProcess": 0,
+      "occludedStatus": "Known",
+      "occludedCode": 0,
+      "occluded": 0,
+      "clientScreenStatus": "Known",
+      "clientScreenCode": 0,
+      "clientScreenX": -1600,
+      "clientScreenY": -900,
+      "clientScreenWidth": 1024,
+      "clientScreenHeight": 768,
+      "windowDpiStatus": "Known",
+      "windowDpiCode": 0,
+      "windowDpi": 96
+    },
+    "after": {
+      "visibleStatus": "Known",
+      "visibleCode": 0,
+      "visible": 1,
+      "cloakedStatus": "Known",
+      "cloakedCode": 0,
+      "cloaked": 0,
+      "topmostStatus": "Known",
+      "topmostCode": 0,
+      "topmost": 1,
+      "foregroundStatus": "Known",
+      "foregroundCode": 0,
+      "foreground": 0,
+      "foregroundOwnProcessStatus": "Known",
+      "foregroundOwnProcessCode": 0,
+      "foregroundOwnProcess": 0,
+      "occludedStatus": "Known",
+      "occludedCode": 0,
+      "occluded": 0,
+      "clientScreenStatus": "Known",
+      "clientScreenCode": 0,
+      "clientScreenX": -1600,
+      "clientScreenY": -900,
+      "clientScreenWidth": 1024,
+      "clientScreenHeight": 768,
+      "windowDpiStatus": "Known",
+      "windowDpiCode": 0,
+      "windowDpi": 96
+    }
+  },
+  "firstMarkedMissing": {
+    "seq": 6,
+    "verdict": "Missing",
+    "reason": "None",
+    "drawn": false,
+    "discriminative": 800,
+    "present": 0,
+    "absent": 800,
+    "controlsMatched": 2,
+    "code": 0,
+    "captureMs": 1,
+    "revision": 2,
+    "captureStartedTicks": 596180941648,
+    "captureEndedTicks": 596180941649,
+    "evidenceId": 6,
+    "captureUtc": "2026-10-29T13:35:47.5958164+00:00",
+    "sampleStatus": "Known",
+    "sampleCode": 0,
+    "sampleX": -1500,
+    "sampleY": -800,
+    "sampleWidth": 40,
+    "sampleHeight": 20,
+    "before": {
+      "visibleStatus": "Known",
+      "visibleCode": 0,
+      "visible": 1,
+      "cloakedStatus": "Known",
+      "cloakedCode": 0,
+      "cloaked": 0,
+      "topmostStatus": "Known",
+      "topmostCode": 0,
+      "topmost": 1,
+      "foregroundStatus": "Known",
+      "foregroundCode": 0,
+      "foreground": 0,
+      "foregroundOwnProcessStatus": "Known",
+      "foregroundOwnProcessCode": 0,
+      "foregroundOwnProcess": 0,
+      "occludedStatus": "Known",
+      "occludedCode": 0,
+      "occluded": 0,
+      "clientScreenStatus": "Known",
+      "clientScreenCode": 0,
+      "clientScreenX": -1600,
+      "clientScreenY": -900,
+      "clientScreenWidth": 1024,
+      "clientScreenHeight": 768,
+      "windowDpiStatus": "Known",
+      "windowDpiCode": 0,
+      "windowDpi": 96
+    },
+    "after": {
+      "visibleStatus": "Known",
+      "visibleCode": 0,
+      "visible": 1,
+      "cloakedStatus": "Known",
+      "cloakedCode": 0,
+      "cloaked": 0,
+      "topmostStatus": "Known",
+      "topmostCode": 0,
+      "topmost": 1,
+      "foregroundStatus": "Known",
+      "foregroundCode": 0,
+      "foreground": 0,
+      "foregroundOwnProcessStatus": "Known",
+      "foregroundOwnProcessCode": 0,
+      "foregroundOwnProcess": 0,
+      "occludedStatus": "Known",
+      "occludedCode": 0,
+      "occluded": 0,
+      "clientScreenStatus": "Known",
+      "clientScreenCode": 0,
+      "clientScreenX": -1600,
+      "clientScreenY": -900,
+      "clientScreenWidth": 1024,
+      "clientScreenHeight": 768,
+      "windowDpiStatus": "Known",
+      "windowDpiCode": 0,
+      "windowDpi": 96
+    }
+  },
+  "probes": [
+    {
+      "slot": "lastProbe",
+      "phase": "BeforeReference",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180935316,
+      "contextUtc": "2026-10-29T13:35:47.5951832+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "lastProbe",
+      "phase": "BeforeRecheck",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180952519,
+      "contextUtc": "2026-10-29T13:35:47.5969028+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstNonDrawn",
+      "phase": "BeforeReference",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180935316,
+      "contextUtc": "2026-10-29T13:35:47.5951832+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstNonDrawn",
+      "phase": "BeforeRecheck",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180952519,
+      "contextUtc": "2026-10-29T13:35:47.5969028+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstMarkedNonDrawn",
+      "phase": "BeforeReference",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180935316,
+      "contextUtc": "2026-10-29T13:35:47.5951832+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstMarkedNonDrawn",
+      "phase": "BeforeRecheck",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180952519,
+      "contextUtc": "2026-10-29T13:35:47.5969028+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstMarkedMissing",
+      "phase": "BeforeReference",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180935316,
+      "contextUtc": "2026-10-29T13:35:47.5951832+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "firstMarkedMissing",
+      "phase": "BeforeRecheck",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180952519,
+      "contextUtc": "2026-10-29T13:35:47.5969028+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "marks[0].result",
+      "phase": "BeforeReference",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180935316,
+      "contextUtc": "2026-10-29T13:35:47.5951832+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    },
+    {
+      "slot": "marks[0].result",
+      "phase": "BeforeRecheck",
+      "resultSeq": 6,
+      "resultRevision": 2,
+      "evidenceId": 6,
+      "contextId": 0,
+      "contextTicks": 596180952519,
+      "contextUtc": "2026-10-29T13:35:47.5969028+00:00",
+      "captureStartedTicks": 596180941648,
+      "captureEndedTicks": 596180941649,
+      "verdict": "Missing",
+      "reason": "None",
+      "code": 0,
+      "chrome": "Ready",
+      "coordinateSpace": "Overlay scene pixels, Selection and Toolbar.Calculated from this same context",
+      "selection": {
+        "x": 100.0,
+        "y": 100.0,
+        "width": 300.0,
+        "height": 200.0,
+        "right": 400.0,
+        "bottom": 300.0
+      },
+      "toolbar": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "desktop": {
+        "x": -1600.0,
+        "y": -900.0,
+        "width": 1024.0,
+        "height": 768.0,
+        "right": -576.0,
+        "bottom": -132.0
+      },
+      "rightAlignment": {
+        "unclampedX": -600.0,
+        "maxX": 24,
+        "expectedX": 0,
+        "actualX": 0.0,
+        "clamp": "Left",
+        "rightEdgeDelta": 600.0,
+        "passed": true
+      },
+      "vertical": {
+        "flipped": false,
+        "expectedY": 312,
+        "actualY": 312.0,
+        "passed": true
+      },
+      "crop": {
+        "x": 0.0,
+        "y": 312.0,
+        "width": 1000.0,
+        "height": 54.0,
+        "right": 1000.0,
+        "bottom": 366.0
+      },
+      "cropMatches": true,
+      "dpi": {
+        "WindowX": 1,
+        "WindowY": 1,
+        "SceneX": 1,
+        "SceneY": 1,
+        "ToDevice": [
+          "NoPresentationSource"
+        ],
+        "SceneToClient": [
+          "TransformFailure"
+        ],
+        "Previous": [
+          "NotObserved"
+        ],
+        "Current": [
+          "NotObserved"
+        ]
+      },
+      "toolbarMeasuredScreen": [
+        "NoPresentationSource"
+      ],
+      "renderFrame": {
+        "Number": 1,
+        "Ticks": 596180739225,
+        "Revision": 2,
+        "Chrome": "Ready",
+        "Selection": [
+          "Known",
+          100,
+          100,
+          300,
+          200
+        ],
+        "SubmittedHandles": 8
+      },
+      "rendering": {
+        "Tier": [
+          "Known",
+          2
+        ],
+        "ProcessRenderMode": [
+          "Known",
+          0
+        ],
+        "HwndRenderMode": [
+          "NoPresentationSource"
+        ],
+        "Style": [
+          "NoPresentationSource"
+        ],
+        "ExStyle": [
+          "NoPresentationSource"
+        ],
+        "Layered": [
+          "NoPresentationSource"
+        ],
+        "UsesPerPixelOpacity": [
+          "NoPresentationSource"
+        ],
+        "MaxHardwareTextureWidth": [
+          "Known",
+          16384
+        ],
+        "MaxHardwareTextureHeight": [
+          "Known",
+          16384
+        ]
+      },
+      "surface": {
+        "EffectType": "DropShadowEffect",
+        "ShadowRadius": [
+          "Known",
+          16
+        ],
+        "ShadowDepth": [
+          "Known",
+          4
+        ],
+        "ShadowOpacity": [
+          "Known",
+          0.28
+        ],
+        "CacheType": null,
+        "CacheScale": [
+          "NotObserved"
+        ]
+      },
+      "glass": {
+        "SourceType": "CroppedBitmap",
+        "PixelWidth": [
+          "Known",
+          1000
+        ],
+        "PixelHeight": [
+          "Known",
+          54
+        ],
+        "Crop": [
+          "Known",
+          0,
+          312,
+          1000,
+          54
+        ],
+        "CropSourceType": "CachedBitmap",
+        "CropSourceWidth": [
+          "Known",
+          1024
+        ],
+        "CropSourceHeight": [
+          "Known",
+          768
+        ],
+        "Frozen": true,
+        "CacheType": "BitmapCache",
+        "CacheScale": [
+          "Known",
+          1
+        ],
+        "EffectType": "BlurEffect",
+        "BlurRadius": [
+          "Known",
+          18
+        ],
+        "Width": [
+          "Known",
+          1000
+        ],
+        "Height": [
+          "Known",
+          54
+        ],
+        "RenderSize": [
+          "Known",
+          0,
+          0,
+          1000,
+          54
+        ]
+      }
+    }
+  ],
+  "unavailableProbes": [
+    {
+      "slot": "missingRepeat.result",
+      "status": "Unavailable",
+      "result": {
+        "seq": -6,
+        "verdict": "Unknown",
+        "reason": "Closed",
+        "drawn": null,
+        "discriminative": 0,
+        "present": 0,
+        "absent": 0,
+        "controlsMatched": 0,
+        "code": 0,
+        "captureMs": 0,
+        "revision": 2,
+        "captureStartedTicks": 0,
+        "captureEndedTicks": 0,
+        "evidenceId": 7
+      },
+      "evidenceId": 7,
+      "missingPhases": [
+        "BeforeReference",
+        "BeforeRecheck"
+      ],
+      "beforeReference": null,
+      "beforeRecheck": null,
+      "reason": "Unmarked probe ended before capture and both historical phases completed"
+    }
+  ],
+  "terminalGeometry": "nativeAtEnd, dpiAtEnd and lastReady are not used as historical probe bounds"
+}

@@ -20,7 +20,7 @@ internal sealed class TrayMenu : IDisposable
     private readonly MainWindow _window;
     private readonly Action<int> _delay;
     private readonly List<Forms.ToolStripMenuItem> _captureItems = new();
-    private readonly Forms.ToolStripMenuItem _region, _resume, _recent, _ocrStatus, _closePins;
+    private readonly Forms.ToolStripMenuItem _region, _resume, _recent, _ocrStatus, _closePins, _restart;
     private readonly List<Image> _images = new();
     private bool _imagesQueued;
 
@@ -49,6 +49,8 @@ internal sealed class TrayMenu : IDisposable
         _ocrStatus.Click += (_, _) => _window.ShowFromTray();
         Menu.Items.Add(new Forms.ToolStripSeparator());
         Item("Einstellungen…", "Settings").Click += (_, _) => _window.ShowFromTray();
+        _restart = Item("Neu starten", "History");
+        _restart.Click += async (_, _) => await _window.RequestRestartAsync();
         Item("Beenden", "Exit").Click += async (_, _) => await _window.RequestExitAsync();
         Menu.Opening += (_, _) => Refresh(CaptureService.IsCapturing, CaptureService.LastSession != null);
         Menu.HandleCreated += (_, _) => QueueImages();
@@ -75,6 +77,7 @@ internal sealed class TrayMenu : IDisposable
         _region.Text = "Bereich aufnehmen · " + _window.Settings.Hotkey;
         foreach (var item in _captureItems) item.Enabled = !capturing;
         _resume.Enabled = !capturing && hasSession;
+        _restart.Enabled = !capturing && !_window.IsExiting;
         int count = pinCount ?? ((App)Application.Current).PinCount;
         _closePins.Visible = count > 0;
         _closePins.Text = $"Angepinnte Bilder schließen ({count})";

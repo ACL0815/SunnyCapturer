@@ -1,0 +1,19 @@
+{
+  "artifact": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+  "artifactSha256": "D81711C828A3D71ACC153D9B51618B5E3095CF7B953D88B9DDC014154B046C35",
+  "scenario": "pending-bounded",
+  "pid": 18856,
+  "apartment": "STA",
+  "startupStateAbsentBefore": true,
+  "initialTaskIsCompletedTask": true,
+  "acceptedWritePendingBeforeExit": true,
+  "pendingOnExitReturn": true,
+  "observedExitWaitBeforeCompletingWrite": false,
+  "sinkWatchdogExpired": false,
+  "acceptedWriteCompleted": true,
+  "pendingWritesAfterCompletion": 0,
+  "lastWriteStatus": "Written",
+  "startupStateAbsentAfter": true,
+  "isExiting": true,
+  "passed": true
+}

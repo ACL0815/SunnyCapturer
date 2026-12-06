@@ -1,0 +1,55 @@
+[
+  {
+    "name": "identity",
+    "ms": 159.5188,
+    "utc": "2026-10-29T14:26:27.4812184Z",
+    "value": {
+      "pid": 8452,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "alt-kairos-hide"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 404.8787,
+    "utc": "2026-10-29T14:26:27.7264512Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327944,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "before": {
+        "hwnd": 4916938,
+        "pid": 13928,
+        "thread": 16964,
+        "owned": false
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 4916938,
+        "pid": 13928,
+        "thread": 16964,
+        "owned": false
+      }
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 493.8259,
+    "utc": "2026-10-29T14:26:27.8153977Z",
+    "value": {
+      "error": "System.Exception: Owned point guard failed.\r\n   at Harness.ClickOwned(IntPtr h, Int32 x, Int32 y) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 194\r\n   at Harness.Activate(IntPtr h) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 182\r\n   at Harness.RunAlt() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 137\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 65"
+    }
+  }
+]

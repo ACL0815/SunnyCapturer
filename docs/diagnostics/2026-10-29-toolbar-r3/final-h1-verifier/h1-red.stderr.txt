@@ -1,0 +1,6 @@
+.: C:\Users\Axel_desktop\.t3\projects\kapture\docs\diagnostics\2026-10-29-toolbar-r3\final-h1-verifier\Reproduce-Red.ps1:3
+Line |
+   3 |  . (Join-Path $PSScriptRoot '..\h1-fix\Show-OverlaySession.before.ps1' .
+     |    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Der Begriff
+     | "C:\Users\Axel_desktop\.t3\projects\kapture\docs\diagnostics\2026-10-29-toolbar-r3\final-h1-verifier\..\h1-fix\Show-OverlaySession.before.ps1" wird nicht als Name eines Cmdlets, einer Funktion, einer Skriptdatei oder eines ausf�hrbaren Programms erkannt. Pr�fen Sie die Schreibweise des Namens bzw. stellen Sie sicher, dass der Pfad korrekt angegeben wurde, und versuchen Sie es erneut.

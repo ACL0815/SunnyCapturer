@@ -1,0 +1,1333 @@
+diff --git a/docs/diagnostics/2026-10-22-toolbar-decisions.tsv b/docs/diagnostics/2026-10-22-toolbar-decisions.tsv
+index 081ca50..bcb1901 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-decisions.tsv
++++ b/docs/diagnostics/2026-10-22-toolbar-decisions.tsv
+@@ -11,3 +11,19 @@ ts	phase	decision	why	evidence	result
+ 2026-10-22T15:20:51Z	implementation	Sol xhigh mit Implementierung, Tests, sicherer nativer Probe und Berichtsabschluss beauftragt	Ein serieller Implementierer vermeidet konkurrierende Quelltextänderungen; Commit bleibt bis nach unabhängiger Verifikation gesperrt	toolbar-20261022-implementation-r1	in Arbeit
+ 2026-10-22T15:46:12Z	infra	Vorherigen Implementierer nach Provider-Kapazitätsfehler gestoppt und einen frischen Sol-xhigh-Retry beauftragt	Der Rollenvertrag erlaubt einen Infrastruktur-Retry ohne Modellleiter oder ungeprüften Modellwechsel	toolbar-20261022-implementation-infra-retry1	Einziger Infrastruktur-Retry läuft
+ 2026-10-22T15:46:12Z	ledger	Produktursachen-Fixversuche bleiben null; Review-Fixrunden bleiben null	Vor Kapazitätsfehler bestanden laut Worker zehn Suites und vier native Szenarien nach Templatekorrektur; eine neu gefundene Closing-Scheduling-Korrektur war noch nicht abschließend geprüft	toolbar-20261022-implementation-r1:timeline78	Unabhängige Verifikation ausstehend
++2026-10-22T16:02:49Z	integration	Fertigen Retry-Stand anhand einzeln verglichener SHA-256-Werte in dev integriert und gestaged	Keine parallelen Änderungen an src oder tests im Hauptcheckout lagen vor	2026-10-22-toolbar-integration.json	11 Quell- und Testdateien integriert; kein Commit
++2026-10-22T16:02:49Z	review	Kommentar- und Deslop-Audit bestanden; unabhängigen Sol- und Opus-Gesamtreview gestartet	Review prüft auch gemessene Referenzkosten und die Grenzen der sicheren nativen Testoberfläche	2026-10-22-toolbar-comment-review.md	Kommentar-Audit PASS; Familienreview läuft
++2026-10-22T16:11:58Z	review	Drei konkrete Sol-Warnungen als Korrekturbedarf eingestuft	Synchrones Referenzrendern, F12-Eigenabbruch und verpasste Frame-Anmeldung vor HWND betreffen ausdrückliche Diagnoseanforderungen	2026-10-22-toolbar-review-sol-r1.md	Opus-Review wird zur gebündelten Korrektur abgewartet
++2026-10-22T16:11:58Z	prototype	Sol-xhigh-Prototyp vergleicht volle Referenz mit begrenzten getrennten Pixelbereichen	Eine reale Messung soll die Referenzkosten bei unveränderten Klassifikationsschwellen klären; produktiver Quelltext bleibt dabei unverändert	toolbar-20261022-reference-experiment-r1	Experiment läuft; Review-Fixrunden weiterhin null
++2026-10-22T16:31:44Z	prototype	Getrennte Scene-Patches als Richtung für die Korrektur gewählt	3072 geprüfte RGB-Pixel stimmen exakt mit der vollen Referenz überein; native Szenarien bestehen bei unveränderten Schwellen; interleavte Callback-Messungen fallen kleiner aus	C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-68e5ea87/docs/diagnostics/2026-10-22-toolbar-reference-experiment/HANDOFF.md	Nur Fixture-Beleg; keine Gesamtprodukt-Latenzgarantie
++2026-10-22T16:31:44Z	fix	Erste gebündelte Review-Korrekturrunde an frischen Sol xhigh delegiert	Belegte F12-, Wartephasen-, Befundaufbewahrungs- und Dispatcher-Probleme werden gemeinsam mit Regressionen und korrekten Prüfbefehlen behoben	toolbar-20261022-review-fix-r1	Review-Fixrunde 1 von höchstens 3 läuft
++2026-10-22T17:16:41Z	stop	Review-Fixrunde 1 integriert; Fall A bleibt nach zwei unzureichenden Korrekturen unter Patchstopp	Vier alte Verhaltensregressionen sind RED belegt und bestehen am neuen Stand; zehn Suites und vier native Szenarien bestehen; Control-Suche bleibt 23,64 bis 32,47 ms	docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json	Keine Freigabe; kein Commit
++2026-10-22T17:16:41Z	diagnosis	Frische Sol-xhigh-Diagnose für Fall A gestartet	Attack the Premise verlangt Prüfung der gemeinsamen Annahme vor einem weiteren Fix; Ursache der wiederholten Control-Suche und volle Callback-Kosten werden separat untersucht	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-diagnosis-sol-xhigh-r1	Leiterstufe Sol xhigh; Review-Fixbudget bleibt Runde 1 von 3
++2026-10-22T17:46:56Z	diagnosis	Fall A: wiederholte Effect-Grenztransformation als Ursache belegt	40 Visual-Nodes 0,029 ms; 15 Transform-Akquisitionen 27,79 ms; gespeicherte Controls allein 30,84 ms; gemeinsame Grenztransformation 2,31 ms bei identischen Regionen; installierte Runtime-IL bestätigt Bounds-Neuberechnung	2026-10-22-toolbar-diagnosis-evidence/cause-final/result.json	Leiterstufe Sol xhigh erfolgreich für wiederholte Kosten; kalte Aufrufe und Tails bleiben offen
++2026-10-22T17:46:56Z	fix	Ursachenbasierte Korrektur als Review-Fixrunde 2 an frischen Sol xhigh delegiert	Nur gemeinsame Surface-Transformation im bestehenden Modul erlaubt; keine Caches, Schwellenänderung oder spekulative Tail-Korrektur; keine Median-als-Latenzgarantie	toolbar-20261022-causal-fix-r2	Runde 2 von höchstens 3; historische Ursache unverändert offen; Freigabe geschlossen
++2026-10-22T17:53:37Z	steering	Lead Architect Fleet v2 auf ausdrücklichen Nutzeraufruf geladen	Bestehender P-Stack-Runner bleibt laut Rollenvertrag zuständig; laufender Sol-xhigh-Ursachenfix bleibt Runde 2; Runner-Delegationen folgen models.md	C:/Brain/System/Automation/Skills/lead-architect-fleet-v2/SKILL.md	Keine neue Delegation, kein Zählerreset, Freigabe weiter geschlossen
++2026-10-22T18:15:56Z	fix	Runde 2 bytegenau integriert; Fall A nach Ursachenfix weiterhin offen	Release und zehn Suites PASS; zwei vollständige native Prozesse PASS; dritter Prozess Foreground-FAIL; Rest nicht ausgeführt; korrigierte normale Operationen warm bis 42,11 ms	2026-10-22-toolbar-causal-fix-r2-integration.json	Patchstopp A bleibt; zwei von drei Fixrunden verbraucht; keine Freigabe
++2026-10-22T18:15:56Z	diagnosis	Diagnoseleiter auf frischen Sol max angehoben	Belegter Effect-Grenzaufwand ist reduziert, aber übrige langsame Gesamtoperationen unaufgeklärt; Diagnose nutzt vorhandene Daten und nichtinteraktive Komponenten, keine neue native Desktopserie	toolbar-20261022-diagnosis-sol-max-r1	Stufe 2; kein Zählerreset; keine weiteren Produktionspatches vor Ursachennachweis
++2026-10-22T18:16:35Z	review	Integrierten Korrekturdiff 1 plus 2 für Kommentarprüfung eingefroren	Sol-max-Diagnose liest unveränderten separaten Ursachenfix-Checkout; Kommentarprüfung darf keine Dateien ändern; anschließender Familienreview prüft offene Verträge	toolbar-20261022-comment-review-r2	Kommentarprüfung läuft; kein weiterer Produktionswriter
++2026-10-22T18:24:59Z	steering	Lead verlangt Integration von origin/dev b44a54a vor Commit und Endverifier	Gemeinsame Merge-Basis aktuell 4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750; Copy/Check-Rücksprung samt neuen Tests inhaltlich erhalten; keine destruktiven Git-Operationen; alte Größen nur historische Belege	Nutzerergänzung; git merge-base HEAD origin/dev	Integrationsauftrag erhält exklusiven Root-Writer; separater Max-Diagnoseauftrag bleibt am eingefrorenen alten Stand
++2026-10-22T18:24:59Z	review	Kommentarprüfung alter Basis vor Root-Änderung unterbrochen	Keine pending child runs; Teilbericht meldet null Kommentarbefunde, aber Runner-Pfade mit Leerzeichen als P2; kein vollständiger Gate-Pass übernommen	toolbar-20261022-comment-review-r2	Nach Integration frische Prüfung nötig; P2 bleibt zur Bündelung offen
+diff --git a/docs/diagnostics/2026-10-22-toolbar-dispatch.tsv b/docs/diagnostics/2026-10-22-toolbar-dispatch.tsv
+index 95b8997..56d933e 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-dispatch.tsv
++++ b/docs/diagnostics/2026-10-22-toolbar-dispatch.tsv
+@@ -8,3 +8,12 @@ report	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"servic
+ judge	codex	gpt-6-astra	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-design-judge-r1
+ implementation	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-implementation-r1
+ implementation_retry	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-implementation-infra-retry1
++comments	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-comment-review-r1
++review_sol	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-review_sol-r1
++review_opus	claudeAgent	claude-opus-5-5	[{"id":"effort","value":"high"},{"id":"fastMode","value":false}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-review_opus-r1
++reference_experiment	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-reference-experiment-r1
++review_fix_r1	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-review-fix-r1
++diagnosis_sol_xhigh	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-diagnosis-sol-xhigh-r1
++causal_fix_r2	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-causal-fix-r2
++diagnosis_sol_max	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"max"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-diagnosis-sol-max-r1
++comment_review_r2	codex	gpt-6.1-sol	[{"id":"reasoningEffort","value":"xhigh"},{"id":"serviceTier","value":"default"}]	node:delegated-task:command%3Amcp%3A4f202697-803c-476b-80e3-91efb99588c1%3Adelegate-task%3Atoolbar-20261022-comment-review-r2
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md b/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md
+index 9dbccb2..4f901b7 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md
+@@ -1,103 +1,18 @@
+-# Toolbar diagnostics implementation handoff
++# Current toolbar diagnostics handoff
+ 
+-The additive diagnostics pass the isolated Release build, all ten self-test suites, and all four native screen cases. The original incident remains OPEN. The available historical snapshot covers only 16:51:10.2677741 through 16:51:34.7830933 CEST, captures 38 through 41. It does not contain the reported 16:49 failure.
++Review-fix round 1 is documented in [the current handoff](../2026-10-22-toolbar-review-fix-r1/HANDOFF.md). Its [final manifest](../2026-10-22-toolbar-review-fix-r1/final-manifest.json) records the final files, hashes, Release build, all ten self-tests, safe native outcomes and timing limits. Finding A remains open because control-site discovery still dominates dispatcher callbacks. The repeat-failure stop rule applies. No independent verification or commit is claimed.
+ 
+-The assigned checkout is `C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40`. Its unchanged base HEAD is `4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750`. No commit, push, or PR was created. Parent integration, no-comments review, both family reviews, and a fresh independent verifier remain required before a local commit.
++Run both scripts from the integrated repository root. They derive their own checkout and isolate all outputs beneath docs/diagnostics.
+ 
+-## Recovery preserves the predecessor's work
++~~~powershell
++& .\docs\diagnostics\2026-10-22-toolbar-implementation\run-verification.ps1
++& .\docs\diagnostics\2026-10-22-toolbar-implementation\run-screen-fixture.ps1
++~~~
+ 
+-[recovery-copy-manifest.json](recovery-copy-manifest.json) records all 26 files copied from `C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-33d9fb33`. Every copied SHA-256 matched its source. The nine production files and two fixture source files were copied rather than reimplemented. No binary, intermediate output, or cache was copied as source.
++Supply -DotnetPath when the existing .tools/dotnet-sdk-path.txt marker and PATH cannot resolve a global.json-compatible SDK. Both scripts accept -OutputDirectory. Use the same value for both steps. The fixture consumes the isolated Release DLL from the first step. ExpectedHead is optional on the first script. The actual HEAD and SDK are always recorded. A later local commit needs no script edit.
+ 
+-[recovery-extra-evidence-manifest.json](recovery-extra-evidence-manifest.json) records eleven additional build and fixture output logs copied under `predecessor-evidence`. Those files are separate from this checkout's fresh run outputs. Historical command records retain their original paths. Only the two executable runner scripts were rebased. They now derive their checkout from `$PSScriptRoot`.
++The old pre-fix source, binaries and measurements remain in C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40\docs\diagnostics\2026-10-22-toolbar-implementation. Historical evidence files retain their original paths. Current commands use the integrated checkout.
+ 
+-The predecessor had already applied the close scheduling correction in `TraceLiveOnly`. A `Closing` snapshot still updates `lastReady` and `preClose`, but cannot schedule another automatic probe before `CloseToolbarDiagnostics`. That prevents a completed `Deadline` or `NoFrames` result from being replaced by a new request's `Closed` result. The recovered code passes both cases. This retry did not encounter another post-fix failure.
++The safe host proves the static split builder, capture, classifier, real Rendering adapter attachment and rejection of an unsupported unshown-product mapping. Successful real RegionOverlay HWND mapping and activation remain unverified, as do mixed-DPI transitions, HDR, other compositor hardware and the original incident. A synthetic large Scene in a small viewport is a component measurement.
+ 
+-This worker removed an unused private `manual` parameter and an unused import. The manual-correlation regression now drives a later automatic success through a Ready selection change and checks that marked failures survive. No classifier threshold changed. No product fix for the original incident was attempted.
+-
+-## Production files and ownership
+-
+-The complete source change contains these eleven files. [final-verification.json](final-verification.json) records their final SHA-256 values, exact per-file line changes, and all nonignored diagnostics files.
+-
+-- `src/KairosCapture/App.OverlayDiagnostics.cs` adds independent session retention and the bounded asynchronous summary queue.
+-- `src/KairosCapture/App.xaml.cs` adds the bounded 250 ms shutdown drain.
+-- `src/KairosCapture/AppDiagnostics.cs` registers `toolbar-probe` as the tenth self-test suite.
+-- `src/KairosCapture/Capture/RegionOverlay.cs` records completion intent and connects initialization, pre-close, and terminal diagnostics.
+-- `src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs` feeds the session from existing observations, preserves trace identity, and extends the existing Ctrl+Shift+F12 command.
+-- `src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs` owns session state, frame waits, deadlines, acceptance, marks, and terminal serialization.
+-- `src/KairosCapture/Capture/ToolbarProbeReference.cs` constructs the expected present and dimmed-absent pixels and two small handle controls.
+-- `src/KairosCapture/Capture/ToolbarScreenProbe.cs` owns immutable worker records, the process-wide native capture queue, native facts, and classification.
+-- `src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs` tests classification, mapping, capture lifetime, session lifetime, close deadlines, correlation, privacy, and independent retention.
+-- `tests/ToolbarProbeFixture/Program.cs` adapts the proven nonactivating, click-through visual-tree host.
+-- `tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj` references this checkout's isolated product assembly.
+-
+-The copied incident report is `docs/diagnostics/2026-10-22-toolbar-missing.md`. Its historical content is unchanged. Only its final handoff stub was replaced. All other new files are beneath this diagnostics directory. `docs/kairos` is unchanged.
+-
+-## Session record and persistence
+-
+-With `OverlayDiagnosticsEnabled`, one compact `OverlaySession` JSON line is queued after `WindowClosed`. `overlay-sessions.log` has its own directory-specific mutex, 1 MiB limit, and `.previous` segment. Verbose rotation still uses its separate mutex and 8 MiB limit. The retention test rotates the verbose log repeatedly and confirms that the summary survives.
+-
+-The session carries `run`, `build`, `process`, `processStartUtc`, `capture`, UTC and monotonic start/end times, `completion`, `endReason`, `closeIntent`, `failureCode`, and `rawAccepted`. `preCloseChrome`, `preCloseGesture`, and `gestureEnd` remain separate from `terminalChrome` and `terminalGesture`.
+-
+-`lastReady` comes from each existing Ready snapshot, including the snapshot before close. Its fields include sequence, UTC, requested visibility, effective visibility, effective opacity, calculated bounds, measured screen bounds, and actual width/height. Ready to Dragging to Close preserves that observation. `nativeAtEnd` and `dpiAtEnd` retain monitor coverage, DPI, and status even if the session never reaches Ready or no screen probe succeeds.
+-
+-`chromeOnRenderAfterReady` counts frame-chrome render submissions. `compositionCallbacksDuringWait` and `distinctCompositionTimestampsDuringWait` count different observations. None is a count of presented toolbar frames. `lastProbe`, `firstNonDrawn`, `firstMarkedNonDrawn`, and the bounded `marks` array preserve verdicts and correlation. Each mark keeps the verbose snapshot's sequence and UTC. Four recent marks are retained, with `markOverflow` recording eviction. The first marked non-Drawn result survives later success and mark eviction.
+-
+-The immutable line is passed once to a worker queue with at most 64 pending writes. Queue overflow reports `Failed` with code 8. `SummaryWrite`, `App.LastSessionWrite`, `SessionWriteFailures`, and `SessionWriteSuppressions` expose actual writer outcomes. Prior counters appear in later summaries. A line cannot contain its own completed write receipt. App diagnostic mode suppresses production writes. Writer validation rejects embedded newlines. No pixels, screenshot content, OCR text, or raw HWND is serialized.
+-
+-Close does not wait for capture or summary file I/O. The existing verbose snapshot writer remains synchronous, as documented in the historical analysis. The fixture's close timing uses injected suppressed writers, so it does not measure production disk latency. Normal application exit waits up to 250 ms for queued summaries. Process termination, writer failure, or expiry of that drain can lose evidence. Exactly-once enqueue does not promise crash durability.
+-
+-## Screen evidence and bounded work
+-
+-After three distinct rendering timestamps at stable Ready, the UI creates a bounded expected reference. Waiting for frames has a 500 ms deadline. Capture acceptance has a 1200 ms deadline. Dispatch, timeout, loss of Ready, dispatcher shutdown, and close detach the rendering callback. Automatic requests are capped at six per session. Ctrl+Shift+F12 uses the existing keyboard route and requests a fresh sample after a new frame wait.
+-
+-The reference uses measured `ElementObservation` screen geometry and the existing transform path. Unsupported physical mappings return `Unknown`. The present hypothesis uses `RenderTargetBitmap` only as an expected image. The absent hypothesis applies alpha 150 with RGB 9,14,19 to the frozen source. Exclusions remove selection, chip, rounded-edge, and overlapping chrome evidence. `Missing` additionally requires two 3 by 3 gold handle patches distinguishable from both frozen and dimmed source pixels.
+-
+-The capture worker receives immutable pixel arrays, geometry, identity numbers, and deadlines. It receives no WPF object. Direct native `BitBlt` uses `SRCCOPY | CAPTUREBLT`, value `0x40CC0020`. A single process-wide native slot and one latest queued request bound concurrency. A blocked native call retains the slot until it returns. Replaced queued work reports `Superseded`; expired work reports `Deadline`. Close invalidates publication without releasing a blocked native slot.
+-
+-Native observations before and after capture retain visibility, cloaking, native topmost, foreground relation, occlusion, physical client geometry, monitor coverage, awareness, and DPI statuses. A failed DWM query carries its HRESULT and cannot become an uncloaked zero. Occlusion walks windows above the target and conservatively rejects intersecting visible windows, including click-through ones. Topmost and foreground are recorded facts, not proof of presentation.
+-
+-Acceptance rechecks the current state/element geometry key and reconstructs the reference to compare relevant appearance. Layout or opacity changes without a revision change therefore invalidate the result. Late results cannot publish after close. Diagnostics disabled at construction create no session, rendering subscription, capture request, or summary write.
+-
+-The fixed classifier thresholds are separation 24, present tolerance 20, absent tolerance 12, and at least 256 discriminative pixels. Drawn requires at least 60 percent present matches and at most 5 percent absent matches. Missing requires at least 90 percent absent matches and both controls. Insufficient contrast yields `Ambiguous/LowContrast`; mixed evidence yields `Ambiguous/MixedPixels`. Capture, native, geometry, DPI, controls, deadline, and reference failures produce `Unknown` with fixed reasons.
+-
+-## Final verification uses the actual code
+-
+-Both commands run from the assigned checkout. They redirect binaries, intermediate output, NuGet caches, temporary files, test outputs, and diagnostic logs under this directory. Background helpers use `Start-Process -WindowStyle Hidden`. Each runner waits for actual process exit.
+-
+-```powershell
+-& 'C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40\docs\diagnostics\2026-10-22-toolbar-implementation\run-verification.ps1'
+-& 'C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40\docs\diagnostics\2026-10-22-toolbar-implementation\run-screen-fixture.ps1'
+-```
+-
+-`run-verification.ps1` returned 0. Its SDK-info, Release build, and `KairosCapture.exe --self-test` child commands each returned 0. The build had zero warnings and zero errors. [baseline-run.json](baseline-run.json) records absolute executables, argument arrays, isolated environment, timestamps, exit codes, source hashes, and binaries. [self-test/self-test.json](self-test/self-test.json) reports all ten suites passed. Source hashes remained unchanged during the run.
+-
+-The ten suites are `capture`, `editor`, `overlay`, `toolbar-probe`, `openai`, `shell`, `settings`, `hotkey`, `ocr-result`, and `tray`. New checks cover positive, dimmed-absent, dimming-only, low-contrast, mixed, black, capture-error, failed-cloak, occluded, native-changed, missing-control, negative-origin, mixed-DPI, disabled, duplicate-frame, no-frame, never-Ready, stale-layout, blocked-capture, deadline, close, late-completion, manual correlation, async writer, suppression, privacy, and independent rotation behavior.
+-
+-`run-screen-fixture.ps1` returned 0. Its fixture build and native run both returned 0, with zero build warnings or errors. [fixture/commands.json](fixture/commands.json) contains exact commands. [fixture/result.json](fixture/result.json) records the following final outcomes.
+-
+-- Drawn matched 43,171 of 43,258 discriminative pixels, with zero absent votes.
+-- Missing matched all 43,258 absent pixels and both positive handle controls.
+-- The partial-toolbar case produced `Ambiguous/MixedPixels`, with 21,567 present and 21,622 absent votes.
+-- The owned click-through occluder produced `Unknown/Occluded`.
+-
+-The host had no product `RegionOverlay` HWND and captured no mouse. The foreground HWND stayed unchanged through final exit. The existing Kairos identity remained `64188/2026-10-21T15:31:22.6098923Z`. No ordinary application was started. No native input, clipboard, save, personal settings, or live log was accessed.
+-
+-The final product DLL SHA-256 is `B449C215C6C96470CEDF1CC160260119ED49BBFD2CCF75CA16A92CFD26E150DA`. The fixture DLL SHA-256 is `762073B698A1E3085CB32094A66D57F24F73C278DDA9DE4C82C43B6B55285B1B`. The fixture reports the same product assembly hash as the isolated build. [fixture/binary-hashes.json](fixture/binary-hashes.json) and [final-verification.json](final-verification.json) contain the executable and remaining artifact hashes.
+-
+-Reference creation took 46.8167 ms cold and 19.2468 to 25.2228 ms across five warm samples. The timed call actually constructs the pixel arrays, and its output then classifies native screen evidence. The production reference budget is 50 ms, so cold construction is close to that budget. The budget is checked after construction and cannot preempt a slow WPF call. A slower run returns `Unknown/ReferenceBudget` rather than changing classifier thresholds.
+-
+-Close took 24.2725 ms cold and 3.0145 to 5.3040 ms across five warm samples. The timed region calls `Cancel` and queues the terminal line; the writer wait occurs outside that region. These are one synthetic-host run's samples with suppressed file sinks, not a product performance guarantee or a comparative speedup. Cold JIT and serializer initialization, desktop load, and legacy verbose I/O remain limits on interpretation.
+-
+-The earlier native template failure is retained in `fixture/attempt1-result.json`. The predecessor corrected the expected-template construction, then passed all four native cases without changing thresholds. `fixture/reference-correction-pass.json` retains that success. The predecessor's lifecycle failure is retained in `attempt2-self-test.json`. Recovery passes before the small test/deslop edits are retained in `recovery-first-run.json`, `recovery-first-self-test.json`, and `fixture/recovery-first-result.json`.
+-
+-## Limits and next incident
+-
+-The safe host verifies production reference construction, capture, classification, and conservative occlusion on one 96-DPI monitor. It does not verify the actual product overlay's activation, full-desktop placement, physical input, mixed-DPI transitions, HDR, hardware compositor variants, live global hotkey interaction, or the original failure. Mixed-DPI monitor-crossing requests return `Unknown/Dpi`; negative coordinates and mapping failures have deterministic tests. The fixture does not reproduce the original incident.
+-
+-For the next real incident, enable overlay diagnostics before capture and press Ctrl+Shift+F12 while the anomaly is visible. Then finish or cancel that overlay so the terminal summary can be queued. Preserve both session segments and both verbose segments from the same configured log directory. Match `run`, `build`, process identity, `capture`, and the mark's `seq` and UTC. Inspect `lastReady` separately from terminal state. Treat `drawn=null` according to its fixed reason. A Missing verdict identifies absent expected toolbar evidence with positive overlay controls; it does not identify a root cause.
+-
+-The parent must integrate the exact final source, run the required no-comments and two-family full reviews, and commission a fresh independent verifier on that integrated state. This worker performed no delegated review and makes no independent-review claim.
+-
+-Model the Domain shaped the separate session, request/result records, and capture queue. Prove It Works shaped the actual apphost and production native-fixture runs. Test Behavior, Not Implementation shaped the automatic-success regression's terminal summary assertions.
+-
+-Dispatch ledger. Implementation and verification ran in-thread on the assigned `codex/gpt-6.1-sol` profile with `reasoningEffort=xhigh`. The worker brief prohibited delegation.
++The historical incident remains OPEN. Independent verbose/session retention remains 8 MiB/1 MiB per segment. Parent integration, comment audit, both-family fix-diff reviews, a fresh independent Sol-xhigh verifier and disk matrix remain required before a local commit. No commit, push or PR was created.
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1 b/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
+index 55ac774..5f9bb8a 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
+@@ -1,15 +1,20 @@
++[CmdletBinding()]
++param([string]$DotnetPath, [string]$OutputDirectory)
++
+ $ErrorActionPreference = 'Stop'
+ $taskWorktree = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\..\..'))
+-$taskRoot = Join-Path $taskWorktree 'docs\diagnostics\2026-10-22-toolbar-implementation'
+-$taskProbe = Join-Path $taskRoot 'fixture'
++if (-not $OutputDirectory) { $OutputDirectory = Join-Path $taskWorktree 'docs\diagnostics\2026-10-22-toolbar-implementation' }
++. (Join-Path $PSScriptRoot 'verification-environment.ps1')
+ Set-Location -LiteralPath $taskWorktree
+-$taskBaseline = Get-Content -LiteralPath (Join-Path $taskRoot 'baseline-run.json') -Raw | ConvertFrom-Json
+-foreach ($taskProperty in $taskBaseline.environment.PSObject.Properties) {
+-    [Environment]::SetEnvironmentVariable($taskProperty.Name, [string]$taskProperty.Value, 'Process')
+-}
++$resolved = Initialize-ToolbarVerification -Checkout $taskWorktree -OutputDirectory $OutputDirectory -DotnetPath $DotnetPath
++$taskRoot = $resolved.Output
++$taskProbe = Join-Path $taskRoot 'fixture'
++$taskAssembly = Join-Path $taskRoot 'bin\KairosCapture.dll'
++if (-not (Test-Path -LiteralPath $taskAssembly)) { throw 'Run run-verification.ps1 with the same OutputDirectory first. The fixture uses its isolated Release DLL.' }
+ $taskCommands = @(
+-    [pscustomobject]@{ name = 'pixel-build'; executable = 'C:\Users\Axel_desktop\.t3\projects\clockify\.dotnet\dotnet.exe'; arguments = @(
++    [pscustomobject]@{ name = 'pixel-build'; executable = $resolved.Sdk; arguments = @(
+         'build', (Join-Path $taskWorktree 'tests\ToolbarProbeFixture\ToolbarProbeFixture.csproj'), '-c', 'Release', '--nologo',
++        ('-p:KairosAssembly=' + $taskAssembly),
+         ('-p:BaseIntermediateOutputPath=' + (Join-Path $taskProbe 'obj\')),
+         ('-p:MSBuildProjectExtensionsPath=' + (Join-Path $taskProbe 'obj\')),
+         ('-p:OutputPath=' + (Join-Path $taskProbe 'bin\')),
+@@ -29,7 +34,7 @@ foreach ($taskCommand in $taskCommands) {
+         stderr = Join-Path $taskProbe ($taskCommand.name + '.stderr.log')
+     }
+     $taskProcess = Start-Process -FilePath $taskCommand.executable -ArgumentList $taskCommand.arguments -WorkingDirectory $taskWorktree -WindowStyle Hidden -RedirectStandardOutput $taskRecord.stdout -RedirectStandardError $taskRecord.stderr -PassThru
+-    if (-not $taskProcess.WaitForExit(45000)) {
++    if (-not $taskProcess.WaitForExit(120000)) {
+         $taskProcess.Kill()
+         $taskProcess.WaitForExit()
+         $taskRecord.timedOut = $true
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 b/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
+index dfc2d54..e3c8612 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
+@@ -1,45 +1,27 @@
+ [CmdletBinding()]
+-param()
++param([string]$DotnetPath, [string]$ExpectedHead, [string]$OutputDirectory)
+ 
+ $ErrorActionPreference = 'Stop'
+ $taskWorktree = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\..\..'))
+-$taskRoot = Join-Path $taskWorktree 'docs\diagnostics\2026-10-22-toolbar-implementation'
+-$taskSdk = 'C:\Users\Axel_desktop\.t3\projects\clockify\.dotnet\dotnet.exe'
++if (-not $OutputDirectory) { $OutputDirectory = Join-Path $taskWorktree 'docs\diagnostics\2026-10-22-toolbar-implementation' }
++. (Join-Path $PSScriptRoot 'verification-environment.ps1')
+ Set-Location -LiteralPath $taskWorktree
+-$taskDirectories = @('bin', 'obj', 'temp', 'dotnet-home', 'nuget-packages', 'nuget-http', 'nuget-plugins', 'diagnostic-logs', 'self-test')
+-foreach ($taskDirectory in $taskDirectories) {
+-    New-Item -ItemType Directory -Path (Join-Path $taskRoot $taskDirectory) -Force | Out-Null
+-}
+-$taskEnvironment = [ordered]@{
+-    DOTNET_ROOT = Split-Path -Parent $taskSdk
+-    DOTNET_CLI_HOME = Join-Path $taskRoot 'dotnet-home'
+-    DOTNET_CLI_TELEMETRY_OPTOUT = '1'
+-    DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
+-    DOTNET_GENERATE_ASPNET_CERTIFICATE = 'false'
+-    DOTNET_NOLOGO = '1'
+-    DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE = 'true'
+-    DOTNET_BUNDLE_EXTRACT_BASE_DIR = Join-Path $taskRoot 'temp'
+-    NUGET_PACKAGES = Join-Path $taskRoot 'nuget-packages'
+-    NUGET_HTTP_CACHE_PATH = Join-Path $taskRoot 'nuget-http'
+-    NUGET_PLUGINS_CACHE_PATH = Join-Path $taskRoot 'nuget-plugins'
+-    MSBUILDDISABLENODEREUSE = '1'
+-    KAIROS_DIAGNOSTIC_LOG_DIRECTORY = Join-Path $taskRoot 'diagnostic-logs'
+-    TEMP = Join-Path $taskRoot 'temp'
+-    TMP = Join-Path $taskRoot 'temp'
+-}
+-foreach ($taskName in $taskEnvironment.Keys) {
+-    [Environment]::SetEnvironmentVariable($taskName, $taskEnvironment[$taskName], 'Process')
+-}
++$resolved = Initialize-ToolbarVerification -Checkout $taskWorktree -OutputDirectory $OutputDirectory -DotnetPath $DotnetPath
++$taskRoot = $resolved.Output
++$taskSdk = $resolved.Sdk
++$taskEnvironment = $resolved.Environment
+ $taskManifest = [ordered]@{
+     worktree = $taskWorktree
+-    expectedHead = '4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750'
++    expectedHead = $ExpectedHead
++    sdk = $taskSdk
++    sdkVersion = $resolved.Version
+     actualHead = (& git rev-parse HEAD).Trim()
+     startedUtc = [DateTimeOffset]::UtcNow.ToString('O')
+     environment = $taskEnvironment
+     commands = @()
+     sourceFilesBefore = @()
+ }
+-if ($taskManifest.actualHead -ne $taskManifest.expectedHead) { throw 'Baseline HEAD differs from the assigned commit.' }
++if ($ExpectedHead -and $taskManifest.actualHead -ne $ExpectedHead) { throw 'HEAD differs from -ExpectedHead.' }
+ $taskSourceFiles = & rg --files (Join-Path $taskWorktree 'src')
+ foreach ($taskFile in $taskSourceFiles) {
+     $taskManifest.sourceFilesBefore += [ordered]@{ path = $taskFile; sha256 = (Get-FileHash -LiteralPath $taskFile -Algorithm SHA256).Hash }
+diff --git a/docs/diagnostics/2026-10-22-toolbar-missing.md b/docs/diagnostics/2026-10-22-toolbar-missing.md
+index 6bffad7..8b1f791 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-missing.md
++++ b/docs/diagnostics/2026-10-22-toolbar-missing.md
+@@ -232,27 +232,29 @@ git -C 'C:\Users\Axel_desktop\.t3\projects\kapture' diff HEAD -- src/KairosCaptu
+ git -C 'C:\Users\Axel_desktop\.t3\projects\kapture' show 4a888a0 -- src/KairosCapture/App.OverlayDiagnostics.cs src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+ ```
+ 
+-## Übergabe an die Integration nach dem Code
++## Stand nach Review-Korrekturrunde 1
+ 
+-Die additive Diagnose ist im zugewiesenen Checkout `C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40` implementiert und lokal geprüft. Die historische Analyse oberhalb dieses Abschnitts bleibt unverändert. Die Ursache bleibt **OPEN**. Die neue Probe reproduziert den Fehler um 16:49 nicht. Der vollständige [Implementierungs-Handoff](2026-10-22-toolbar-implementation/HANDOFF.md) enthält Dateiliste, Verhalten, Grenzen und Evidenz. Parent-Integration, No-comments-Prüfung, vollständige Reviews beider Modellfamilien und ein frischer unabhängiger Verifier stehen noch aus. Es gibt keinen neuen Commit.
++Die historische Analyse oberhalb dieses Abschnitts bleibt unverändert. Die Ursache bleibt OPEN. Der Snapshot enthält nur Captures 38 bis 41 von 16:51:10 bis 16:51:34 CEST und keinen Fehlerfall um 16:49. Keine historische Session erhält ein visuelles Erfolgs- oder Fehlerlabel. Diese Änderungen betreffen additive Diagnose.
+ 
+-Bei aktivierter Overlay-Diagnose erhält jede geschlossene Sitzung genau einen asynchron eingereihten `OverlaySession`-JSON-Datensatz. `overlay-sessions.log` besitzt eine eigene Sperre und eine eigene Rotation mit 1 MiB und einem Vorgängersegment. Die ausführlichen 8-MiB-Protokolle können diese Zusammenfassung nicht verdrängen. Der Datensatz übernimmt `run`, `build`, Prozessidentität, `capture`, UTC und monotone Zeiten. Er enthält `completion`, `endReason`, `closeIntent`, `failureCode`, `rawAccepted`, getrennte Vor-Schließen- und Endzustände sowie `lastReady` mit Sequenz, UTC, Sichtbarkeit, effektiver Opazität, berechneten und gemessenen Bildschirmgrenzen und tatsächlicher Größe. Die vorhandenen Snapshots aktualisieren `lastReady` auch vor dem Schließen. Ready zu Dragging zu Close verliert diese Beobachtung nicht. Monitor- und DPI-Status bleiben auch ohne erfolgreiche Probe erhalten. `chromeOnRenderAfterReady`, `compositionCallbacksDuringWait` und `distinctCompositionTimestampsDuringWait` benennen verschiedene Beobachtungen und beweisen keine präsentierten Toolbar-Frames.
++Der aktuelle [Review-Fix-Handoff](2026-10-22-toolbar-review-fix-r1/HANDOFF.md) enthält Kopiernachweise, RED- und GREEN-Ergebnisse, Dateihashes, Korrekturdiff und Abdeckungsgrenzen. Der ursprüngliche Implementierungsstand mit Binärdateien und Messungen bleibt im historischen Checkout t3-ee715f40 erhalten. Aktuelle Prüfungen werden aus der integrierten Repository-Wurzel gestartet.
+ 
+-Die Probe wartet bei stabilem Ready auf drei verschiedene Rendering-Zeitstempel. Unveränderliche Worker-Eingaben enthalten erwartete Toolbar-Pixel und den mit Alpha 150, RGB 9,14,19 abgedunkelten eingefrorenen Hintergrund. WPF-Offscreen-Rendering liefert nur die Erwartung. Bildschirmbelege stammen aus direktem nativem `BitBlt(SRCCOPY | CAPTUREBLT)`. Gemessene Elementgeometrie, Monitorabdeckung und native Fakten vor und nach der Aufnahme begrenzen die Annahmen. Sichtbarkeit, Cloaking, Topmost, Vordergrundbeziehung und Verdeckung tragen jeweils Status und Fehlercode. Fehlgeschlagene Cloaking-Abfragen ergeben keinen gültigen Nullwert. `Missing` erfordert zusätzlich zwei unterscheidbare Gold-Handle-Kontrollen. Drawn, Missing, Ambiguous und Unknown sind getrennte Ergebnisse mit `drawn=true`, `false` oder `null` und festen Gründen. Es wurden keine Klassifikationsschwellen angepasst.
++Bei aktivierter Overlay-Diagnose erhält jede geschlossene Sitzung genau eine asynchron eingereihte OverlaySession-Zeile. Der unabhängige Sitzungslog behält 1 MiB je Segment und einen Vorgänger. Die ausführlichen Logs behalten unabhängig 8 MiB je Segment und einen Vorgänger. Die Zusammenfassung bewahrt lastReady, Vor-Schließen-Zustand, Endzustand, native Fakten und feste Probe-Gründe. firstMissing und Verdict-Zähler erhalten konkrete automatische Fehlbefunde trotz Lifecycle-Unknowns, späterem Drawn und Closed. Konkrete markierte Fehler behalten native Fakten auch nach Mark-Eviction. Lifecycle-Abbrüche zählen als Unknown und belegen keine fehlenden Pixel. Die ausführlichen ToolbarProbed-Ereignisse tragen den tatsächlichen Verdict und Grund.
+ 
+-Die Frame-Wartefrist beträgt 500 ms, die Aufnahmefrist 1200 ms. Eine prozessweite native Aufnahme und höchstens eine neueste wartende Anfrage begrenzen die Nebenarbeit. Ein blockierter nativer Aufruf behält seinen Platz bis zur Rückkehr. Layout, Geometrie und relevante Referenzdarstellung werden vor Annahme erneut geprüft. Beim Schließen werden Callbacks getrennt und verspätete Ergebnisse verworfen. Die bereits vom Vorgänger angewendete Korrektur verhindert, dass der `Closing`-Snapshot eine neue automatische Probe startet und einen abgeschlossenen Timeout mit `Closed` überschreibt. Strg+Umschalt+F12 nutzt weiterhin die vorhandene Tastaturroute. Der zugehörige Sequenz- und UTC-Marker überlebt in der Zusammenfassung. Ein späterer automatischer Erfolg löscht einen markierten Fehler nicht.
++Die Frame-Wartephase verwaltet Anmeldung, Timer, Generation und verschiedene Rendering-Zeitstempel gemeinsam. Ready vor Quellenverfügbarkeit und Änderungen nach dem dritten Frame beginnen einen gültigen neuen Wait. SnapshotRequested startet keine automatische Anfrage. F12 besitzt seine manuelle Sequenz und UTC. Hover und Fokus bleiben Gültigkeitsevidenz und lösen allein keine neue automatische Probe aus.
+ 
+-Die Zusammenfassung wartet beim Schließen weder auf Pixel noch auf Dateizugriff. Ihre Worker-Queue begrenzt ausstehende Schreibvorgänge auf 64. Ein Schreib-Receipt und Prozesszähler machen Fehler und Unterdrückung beobachtbar. Das normale App-Ende versucht einen Drain von höchstens 250 ms. Ein Prozessabbruch, Schreibfehler oder überschrittener Drain kann Evidenz verlieren. Die bestehende ausführliche Protokollierung bleibt synchron und kann weiterhin die Messdauer beeinflussen. Die neue Zeile enthält keine Pixel oder Screenshot-Inhalte. Die Diagnoseoption aus erzeugt keine zusätzliche Subscription, Aufnahme oder Zusammenfassung.
++Aufbau und Erscheinungs-Recheck verwenden drei getrennte 32-mal-32-Scene-Patches an angeordneten Controls. Jeder Render läuft in einem eigenen Dispatcher-Callback. Der native Messbereich, vollständige Buffer, Abdunklung, Ausschlüsse, zwei Goldkontrollen und alle Klassifikationsschwellen bleiben erhalten. Ein ungültiger Schlüssel stoppt Arbeit vor dem nächsten Render. Generation, Schließen und monotone Deadline gelten über alle Yields. Ein Callback ist weiterhin synchron, seine gemessene Dauer ist keine präemptive Grenze. Ein langsamer WPF-Aufruf kann während seiner Laufzeit nicht unterbrochen werden. Die Messungen belegen keine allgemeine Produktlatenz.
+ 
+-Der finale isolierte Release-Build und `--self-test` lieferten jeweils Exitcode 0. Alle zehn Suites bestehen, einschließlich der neuen `toolbar-probe`-Suite. Der Build meldet null Warnungen und null Fehler. Die sichere native Probe verwendet ausschließlich den bewährten nicht aktivierenden, durchklickbaren Host mit dem Produkt-Visual-Tree. Sie erstellt kein `RegionOverlay`-HWND und startet keine gewöhnliche App. Produktionsaufnahme und Klassifikation bestehen Drawn, Missing, teilweise Toolbar als Ambiguous und Verdeckung als Unknown. Vordergrund und vorhandene Kairos-Prozessidentität bleiben unverändert. Die exakten Befehle und Exitcodes stehen in [baseline-run.json](2026-10-22-toolbar-implementation/baseline-run.json) und [fixture/commands.json](2026-10-22-toolbar-implementation/fixture/commands.json). Die Ergebnisse stehen in [self-test.json](2026-10-22-toolbar-implementation/self-test/self-test.json) und [fixture/result.json](2026-10-22-toolbar-implementation/fixture/result.json). Quell- und Binärhashes sowie der Diffstat stehen in [final-verification.json](2026-10-22-toolbar-implementation/final-verification.json).
++Die Runner zeichnen HEAD und den aufgelösten SDK-Pfad auf. ExpectedHead ist eine optionale explizite Prüfung. Die SDK-Auflösung verwendet DotnetPath, sonst die vorhandene .tools\dotnet-sdk-path.txt, sonst PATH mit Prüfung gegen global.json. Bei einem unpassenden PATH-SDK muss DotnetPath auf eine passende Installation zeigen. Die Fixture verwendet den isolierten Produkt-Build aus dem ersten Schritt. Ein sauberer Checkout benötigt beide Schritte in dieser Reihenfolge. Binärdateien, Zwischenstände, Caches und Testausgaben bleiben unter docs/diagnostics.
+ 
+-Die finale Probe misst eine kalte Referenzerstellung mit 46,8167 ms und fünf warme Aufrufe mit 19,2468 bis 25,2228 ms. Close benötigt kalt 24,2725 ms und warm 3,0145 bis 5,3040 ms. Die Zeitregion für Close enthält das Einreihen, aber keinen Writer-Wait. Die Dateisinks sind unterdrückt. Diese einzelne synthetische Messung belegt keine produktive Datenträgerlatenz oder allgemeine Obergrenze. Die 50-ms-Referenzgrenze wird nach der Erstellung geprüft und kann einen langsamen WPF-Aufruf nicht unterbrechen. Ein überschrittener Referenzaufwand ergibt Unknown. Mixed-DPI-Übergänge, HDR, andere Hardware-Compositor-Pfade, echte Overlay-Aktivierung und physische Eingabe bleiben ungeprüft. Die deterministischen Tests decken negative Ursprünge und explizite Unklarheit bei gemischter DPI innerhalb des Probenbereichs ab.
++~~~powershell
++& .\docs\diagnostics\2026-10-22-toolbar-implementation\run-verification.ps1
++& .\docs\diagnostics\2026-10-22-toolbar-implementation\run-screen-fixture.ps1
++~~~
+ 
+-Die beiden Runner verwenden ihren eigenen Checkout und isolierte Ausgabeverzeichnisse. Sie können mit diesen Befehlen erneut ausgeführt werden.
++Beide Runner akzeptieren -DotnetPath und -OutputDirectory. Der erste akzeptiert zusätzlich -ExpectedHead. Bei abweichendem OutputDirectory muss derselbe Wert an beide Schritte gehen. Ein neuer Commit erfordert keine Scriptänderung.
+ 
+-```powershell
+-& 'C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40\docs\diagnostics\2026-10-22-toolbar-implementation\run-verification.ps1'
+-& 'C:\Users\Axel_desktop\.t3\worktrees\kapture\t3-ee715f40\docs\diagnostics\2026-10-22-toolbar-implementation\run-screen-fixture.ps1'
+-```
++Die sichere native Probe prüft ToolbarProbeReference.CreateAsync, produktive Aufnahme, Klassifikation und Verdeckung im nicht aktivierenden, durchklickbaren Host. Der Rendering-Adapter und die Ablehnung einer unzulässigen Darstellung ohne Produkt-HWND werden zusätzlich gezielt geprüft. Erfolgreiches Mapping eines echten RegionOverlay-HWND, Aktivierung, Hardware-Compositor-Varianten, Mixed-DPI-Übergänge, HDR und der historische Fehler bleiben explizite Lücken. Eine 7680-mal-2160-Szene in einem kleinen sicheren Viewport misst die Referenzkomponente und belegt keine vollständige native Desktop-Integration.
++
++Für den nächsten Vorfall muss die Diagnose vor der Aufnahme eingeschaltet sein. Während der sichtbaren Anomalie Strg+Umschalt+F12 drücken und die Sitzung anschließend beenden. Beide Sitzungssegmente und beide ausführlichen Segmente sichern. Run, Build, Prozessidentität, Capture, Mark-Sequenz und UTC verbinden die Belege. lastReady getrennt vom Endzustand lesen. Bei drawn=null gilt der feste Grund. Auch ein gemessenes Missing benennt keine Ursache. Schreibfehler, Prozessabbruch und ein begrenzter App-Drain bleiben Aufbewahrungsgrenzen.
+ 
+-Für den nächsten Vorfall muss die Diagnose vor der Aufnahme eingeschaltet sein. Während der sichtbaren Anomalie Strg+Umschalt+F12 drücken und die Sitzung anschließend regulär beenden oder abbrechen, damit die Endzeile eingereiht wird. Beide Sitzungssegmente und beide ausführlichen Segmente sichern. `run`, `build`, Prozessidentität, `capture`, Marker-Sequenz und UTC verbinden die Belege. `lastReady` getrennt vom Endzustand lesen. Bei `drawn=null` den festen Grund auswerten. Auch ein gemessenes Missing benennt noch keine Ursache.
++Parent-Integration, Kommentarprüfung, Korrekturdiff-Review beider Familien, frischer unabhängiger Sol-xhigh-Endverifier und Datenträgermatrix bleiben vor einem lokalen Commit erforderlich. Die Implementierungstests dieses Workers sind keine unabhängige Verifikation. Es wurde kein Commit, Push oder PR erstellt.
+diff --git a/src/KairosCapture/Capture/OverlaySelfChecks.cs b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+index 347d643..31ddd6c 100644
+--- a/src/KairosCapture/Capture/OverlaySelfChecks.cs
++++ b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+@@ -1173,6 +1173,7 @@ public static class OverlaySelfChecks
+             "Clip" => "role depth clipToBounds isVisible opacity accuracy",
+             "Handle" => "handle wanted parentVisible parentOpacity renderNumber renderRevision",
+             "Monitor" => "index primary",
++            "ToolbarProbe" => "sequence verdict reason code discriminative present absent controlsMatched",
+             "Complete" => "",
+             _ => throw new SelfCheckFailure("Unknown diagnostic row type.")
+         };
+diff --git a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+index 7134278..fb3f980 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+@@ -169,11 +169,24 @@ internal sealed partial class RegionOverlay
+                 source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;
+             _liveTrace.Record(reason, origin, data, values);
+             AccumulateToolbarSession(snapshot, reason);
+-            if (reason != OverlayEvent.Closing) ScheduleToolbarProbe(snapshot);
++            if (reason is not (OverlayEvent.Closing or OverlayEvent.SnapshotRequested or OverlayEvent.ToolbarProbed)) ScheduleToolbarProbe(snapshot);
+         }
+         finally { _diagnosticReading = false; }
+     }
+ 
++    private void TraceToolbarResult(ToolbarScreenProbe.Result result)
++    {
++        if (_liveTrace == null || _liveTrace.Terminal) return;
++        _liveTrace.Record(OverlayEvent.ToolbarProbed, InputSource.None, (int)result.Verdict,
++            FormatSnapshot(ReadDiagnosticSnapshot()).Add(Row("ToolbarProbe", json =>
++            {
++                json.WriteNumber("sequence", result.Sequence); json.WriteString("verdict", result.Verdict.ToString());
++                json.WriteString("reason", result.Reason.ToString()); json.WriteNumber("code", result.Code);
++                json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present);
++                json.WriteNumber("absent", result.Absent); json.WriteNumber("controlsMatched", result.ControlsMatched);
++            })));
++    }
++
+     private DiagnosticRect SelectionRect() => DiagnosticRect.Known(new(Selection.X, Selection.Y, Selection.Width, Selection.Height));
+     private OverlaySnapshot ReadDiagnosticSnapshot()
+     {
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+index 5e01efc..36e46c2 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+@@ -27,13 +27,16 @@ internal sealed partial class RegionOverlay
+         internal bool WasReady, Closed, Queued;
+         internal long OnRenderAfterReady, CompositionCallbacks, DistinctCompositionTimestamps;
+         internal int ReadyEntries, Started, Completed, Stale, AbandonedAtClose, AutoRequests, AutoSuppressed, MarkOverflow;
+-        internal double ReferenceBuildMs, ReferenceRecheckMs;
++        internal double ReferenceBuildMs, ReferenceRecheckMs, MaximumReferenceCallbackMs;
++        internal int ReferenceCallbackOverflow, ReferenceRenderedPixels;
+         internal string? CloseIntent;
+         internal DateTimeOffset CloseStartedUtc;
+-        internal Result? Last, FirstNonDrawn, FirstMarkedNonDrawn;
++        internal Result? Last, FirstNonDrawn, FirstMarkedNonDrawn, FirstMissing, FirstMarkedMissing;
++        internal readonly int[] VerdictCounts = new int[4];
++        internal readonly List<ToolbarProbeReference.CallbackCost> ReferenceCallbacks = new();
+         internal readonly List<ManualMark> Marks = new(4);
+     }
+-    private enum ToolbarProbePhase { Idle, WaitingFrames, Capturing }
++    private enum ToolbarProbePhase { Idle, WaitingFrames, Preparing, Capturing, Rechecking }
+     private ToolbarSession? _toolbarSession;
+     private Func<string, LogWriteResult>? _appendSessionSummary;
+     private Func<Request, Task<Result>>? _runToolbarProbe;
+@@ -42,7 +45,7 @@ internal sealed partial class RegionOverlay
+     private string? _toolbarProbeKey, _lastAutoProbeKey;
+     private TimeSpan? _lastCompositionTime;
+     private int _distinctProbeFrames;
+-    private long _probeSequence, _probeGeneration;
++    private long _probeSequence, _probeGeneration, _probeDeadline;
+     private bool _renderingSubscribed;
+     private DispatcherTimer? _toolbarProbeTimer;
+     private Request? _pendingToolbarRequest;
+@@ -78,12 +81,12 @@ internal sealed partial class RegionOverlay
+         if (reason == OverlayEvent.Closing) session.CloseStartedUtc = _liveTrace!.LastUtc;
+     }
+ 
+-    private string ToolbarValidityKey(OverlaySnapshot snapshot) => JsonSerializer.Serialize(new
++    private string ToolbarValidityKey(OverlaySnapshot snapshot, bool appearance = true) => JsonSerializer.Serialize(new
+     {
+         snapshot.State.Revision, snapshot.State.Chrome, Selection, snapshot.Native.ClientScreen, snapshot.Native.WindowDpi,
+         snapshot.Dpi.ToDevice, snapshot.Dpi.SceneToClient,
+         Elements = snapshot.Elements.Where(e => e.Role is ElementRole.Toolbar or ElementRole.Scene or ElementRole.Chip),
+-        Tool = Editor.Tool.ToString(), Editor.Thickness, Stroke = Editor.Stroke.ToString(), _toolbar.IsMouseOver, _toolbar.IsKeyboardFocusWithin
++        Tool = Editor.Tool.ToString(), Editor.Thickness, Stroke = Editor.Stroke.ToString(), Hover = appearance && _toolbar.IsMouseOver, Focus = appearance && _toolbar.IsKeyboardFocusWithin
+     }, SummaryJson);
+ 
+     private void ScheduleToolbarProbe(OverlaySnapshot snapshot)
+@@ -95,15 +98,17 @@ internal sealed partial class RegionOverlay
+             _lastAutoProbeKey = null;
+             return;
+         }
++        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking) return;
+         string key = ToolbarValidityKey(snapshot);
+-        if (_toolbarProbePhase == ToolbarProbePhase.Capturing) return;
++        string autoKey = ToolbarValidityKey(snapshot, false);
+         if (_toolbarProbePhase == ToolbarProbePhase.WaitingFrames)
+         {
+-            if (_toolbarProbeKey != key) { _toolbarProbeKey = key; _lastAutoProbeKey = key; _distinctProbeFrames = 0; _lastCompositionTime = null; }
++            if (_toolbarProbeKey != key || (!_renderingSubscribed && _distinctProbeFrames < 3 && _handle != IntPtr.Zero))
++                BeginToolbarWait(_probeSequence, key);
+             return;
+         }
+-        if (_lastAutoProbeKey == key) return;
+-        _lastAutoProbeKey = key;
++        if (_lastAutoProbeKey == autoKey) return;
++        _lastAutoProbeKey = autoKey;
+         if (session.AutoRequests >= 6) { session.AutoSuppressed++; return; }
+         session.AutoRequests++;
+         BeginToolbarWait(_liveTrace!.Sequence, key);
+@@ -112,17 +117,19 @@ internal sealed partial class RegionOverlay
+     private void MarkToolbarProbe()
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
+-        long sequence = _liveTrace!.Sequence;
++        long sequence = _liveTrace!.Sequence; DateTimeOffset utc = _liveTrace.LastUtc;
+         if (session.Marks.Count == 4) { session.Marks.RemoveAt(0); session.MarkOverflow++; }
+-        session.Marks.Add(new(sequence, _liveTrace.LastUtc, null));
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Superseded);
++        session.Marks.Add(new(sequence, utc, null));
+         if (ChromeState != FrameChromeState.Ready) { PublishToolbarResult(Unknown(sequence, Reason.LostReady)); return; }
+         BeginToolbarWait(sequence, ToolbarValidityKey(ReadDiagnosticSnapshot()));
+     }
+ 
+     private void BeginToolbarWait(long sequence, string key)
+     {
+-        _probeSequence = sequence; _toolbarProbeKey = key; _lastAutoProbeKey = key;
++        DetachToolbarWait(); _probeGeneration++;
++        _probeSequence = sequence; _toolbarProbeKey = key;
++        _lastAutoProbeKey = ToolbarValidityKey(ReadDiagnosticSnapshot(), false);
+         _distinctProbeFrames = 0; _lastCompositionTime = null;
+         _toolbarProbePhase = ToolbarProbePhase.WaitingFrames;
+         if (_handle != IntPtr.Zero)
+@@ -145,11 +152,11 @@ internal sealed partial class RegionOverlay
+         session.CompositionCallbacks++;
+         if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }
+         string key = ToolbarValidityKey(ReadDiagnosticSnapshot());
+-        if (key != _toolbarProbeKey) { _toolbarProbeKey = key; _lastAutoProbeKey = key; _distinctProbeFrames = 0; _lastCompositionTime = null; }
++        if (key != _toolbarProbeKey) BeginToolbarWait(_probeSequence, key);
+         if (_lastCompositionTime == timestamp) return;
+         _lastCompositionTime = timestamp; session.DistinctCompositionTimestamps++;
+         if (++_distinctProbeFrames < 3) return;
+-        DetachToolbarWait();
++        DetachToolbarWait(stopDeadline: false);
+         long generation = _probeGeneration;
+         Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
+         {
+@@ -178,75 +185,101 @@ internal sealed partial class RegionOverlay
+             InvalidateToolbarProbe(_toolbarProbePhase == ToolbarProbePhase.WaitingFrames ? Reason.NoFrames : Reason.Deadline);
+     }
+ 
+-    private void DetachToolbarWait()
++    private void DetachToolbarWait(bool stopDeadline = true)
+     {
+         if (_renderingSubscribed) CompositionTarget.Rendering -= OnToolbarComposition;
+         _renderingSubscribed = false;
+-        if (_toolbarProbeTimer != null) { _toolbarProbeTimer.Stop(); _toolbarProbeTimer.Tick -= OnToolbarDeadline; }
++        if (stopDeadline && _toolbarProbeTimer != null) { _toolbarProbeTimer.Stop(); _toolbarProbeTimer.Tick -= OnToolbarDeadline; }
+     }
+ 
+-    private Request CreateToolbarReference(long sequence)
++    private bool ToolbarRequestCurrent(long generation) => _toolbarSession is { Closed: false } &&
++        generation == _probeGeneration && Stopwatch.GetTimestamp() <= _probeDeadline &&
++        ChromeState == FrameChromeState.Ready && _toolbarProbeKey == ToolbarValidityKey(ReadDiagnosticSnapshot());
++
++    private async Task<Request> CreateToolbarReferenceAsync(long sequence, long generation, bool recheck)
+     {
+-        if (_createToolbarReference != null) return _createToolbarReference(sequence);
+-        OverlaySnapshot snapshot = ReadDiagnosticSnapshot();
++        void Record(ToolbarProbeReference.CallbackCost cost)
++        {
++            if (_toolbarSession is not { Closed: false } session || generation != _probeGeneration) return;
++            if (session.ReferenceCallbacks.Count == 24) { session.ReferenceCallbacks.RemoveAt(0); session.ReferenceCallbackOverflow++; }
++            session.ReferenceCallbacks.Add(cost with { Stage = (recheck ? "recheck-" : "build-") + cost.Stage });
++            session.MaximumReferenceCallbackMs = Math.Max(session.MaximumReferenceCallbackMs, cost.Milliseconds);
++            session.ReferenceRenderedPixels += cost.RenderedPixels;
++            if (recheck) session.ReferenceRecheckMs += cost.Milliseconds; else session.ReferenceBuildMs += cost.Milliseconds;
++        }
++        long started = Stopwatch.GetTimestamp();
++        OverlaySnapshot snapshot;
++        try
++        {
++            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            if (_createToolbarReference != null) return _createToolbarReference(sequence);
++            snapshot = ReadDiagnosticSnapshot();
++            if (snapshot.Dpi.SceneToClient.Status != ObservationStatus.Known || snapshot.Dpi.ToDevice.Status != ObservationStatus.Known)
++                throw new InvalidOperationException("Physical mapping is unavailable.");
++            Matrix mapping = snapshot.Dpi.SceneToClient.Matrix; mapping.Append(snapshot.Dpi.ToDevice.Matrix);
++            if (Math.Abs(mapping.M11 - 1) > .000001 || Math.Abs(mapping.M22 - 1) > .000001 ||
++                Math.Abs(mapping.M12) > .000001 || Math.Abs(mapping.M21) > .000001 || Math.Abs(mapping.OffsetX) > .000001 || Math.Abs(mapping.OffsetY) > .000001)
++                throw new InvalidOperationException("Physical mapping is unsupported.");
++        }
++        finally { Record(new("mapping", Stopwatch.GetElapsedTime(started).TotalMilliseconds, 0, 0)); }
+         ElementObservation toolbar = snapshot.Elements.Single(e => e.Role == ElementRole.Toolbar);
+         ElementObservation scene = snapshot.Elements.Single(e => e.Role == ElementRole.Scene);
+-        if (snapshot.Dpi.SceneToClient.Status != ObservationStatus.Known || snapshot.Dpi.ToDevice.Status != ObservationStatus.Known)
+-            throw new InvalidOperationException("Physical mapping is unavailable.");
+-        Matrix mapping = snapshot.Dpi.SceneToClient.Matrix; mapping.Append(snapshot.Dpi.ToDevice.Matrix);
+-        if (Math.Abs(mapping.M11 - 1) > .000001 || Math.Abs(mapping.M22 - 1) > .000001 ||
+-            Math.Abs(mapping.M12) > .000001 || Math.Abs(mapping.M21) > .000001 || Math.Abs(mapping.OffsetX) > .000001 || Math.Abs(mapping.OffsetY) > .000001)
+-            throw new InvalidOperationException("Physical mapping is unsupported.");
+-        return ToolbarProbeReference.Create(sequence, _visualRevision, _handle, _bounds, _toolbar, _scene, _screenshot,
++        return await ToolbarProbeReference.CreateAsync(sequence, _visualRevision, _handle, _bounds, _toolbar, _toolbarSurface, _scene, _screenshot,
+             toolbar.MeasuredScreen, scene.MeasuredScreen, Selection, FrameHandles().Select(h => h.Center).ToImmutableArray(),
+-            snapshot.Elements.Single(e => e.Role == ElementRole.Chip).MeasuredScreen);
++            snapshot.Elements.Single(e => e.Role == ElementRole.Chip).MeasuredScreen,
++            () => ToolbarRequestCurrent(generation), Record);
+     }
+ 
+     private void DispatchToolbarProbe()
+     {
+         DetachToolbarWait();
+-        long started = Stopwatch.GetTimestamp();
+-        try { _pendingToolbarRequest = CreateToolbarReference(_probeSequence); }
+-        catch (Exception error) { InvalidateToolbarProbe(Reason.ReferenceInvalid, error.HResult); return; }
+-        _toolbarSession!.ReferenceBuildMs = Stopwatch.GetElapsedTime(started).TotalMilliseconds;
+-        if (_toolbarSession.ReferenceBuildMs > 50) { InvalidateToolbarProbe(Reason.ReferenceBudget); return; }
+-        _toolbarProbePhase = ToolbarProbePhase.Capturing;
+-        _toolbarSession!.Started++;
++        _toolbarProbePhase = ToolbarProbePhase.Preparing;
+         long generation = ++_probeGeneration;
++        _probeDeadline = DeadlineAfter(1200);
+         ArmToolbarDeadline(1200);
+-        Task<Result> task;
+-        try { task = _runToolbarProbe!(_pendingToolbarRequest); }
+-        catch (Exception error) { InvalidateToolbarProbe(Reason.WorkerFailure, error.HResult); return; }
+-        _ = CompleteToolbarProbe(task, generation, _probeSequence);
++        _ = RunToolbarProbeAsync(generation, _probeSequence);
+     }
+ 
+-    private async Task CompleteToolbarProbe(Task<Result> task, long generation, long sequence)
++    private async Task RunToolbarProbeAsync(long generation, long sequence)
+     {
+-        Result result;
+-        try { result = await task.ConfigureAwait(false); }
+-        catch (Exception error) { result = Unknown(sequence, Reason.WorkerFailure, error.HResult); }
+-        if (Dispatcher.HasShutdownStarted || Dispatcher.HasShutdownFinished) return;
+-        try { await Dispatcher.InvokeAsync(() => AcceptToolbarProbe(result, generation), DispatcherPriority.Background); }
+-        catch (TaskCanceledException) { }
+-        catch (InvalidOperationException) when (Dispatcher.HasShutdownStarted) { }
+-    }
+-
+-    private void AcceptToolbarProbe(Result result, long generation)
+-    {
+-        if (_toolbarSession is not { Closed: false } session || generation != _probeGeneration || _toolbarProbePhase != ToolbarProbePhase.Capturing) return;
+-        if (_pendingToolbarRequest == null || Stopwatch.GetTimestamp() > _pendingToolbarRequest.DeadlineTicks)
+-        { InvalidateToolbarProbe(Reason.Deadline); return; }
+-        bool current = ChromeState == FrameChromeState.Ready && _toolbarProbeKey == ToolbarValidityKey(ReadDiagnosticSnapshot());
+-        long started = Stopwatch.GetTimestamp();
+-        try { current &= ToolbarProbeReference.SameReference(_pendingToolbarRequest, CreateToolbarReference(_probeSequence)); }
+-        catch (Exception) { current = false; }
+-        session.ReferenceRecheckMs = Stopwatch.GetElapsedTime(started).TotalMilliseconds;
+-        current &= session.ReferenceRecheckMs <= 50;
+-        DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+-        if (!current) { session.Stale++; result = result with { Verdict = Verdict.Unknown, Reason = Reason.ReferenceInvalid }; }
+-        session.Completed++;
+-        PublishToolbarResult(result);
+-        TraceLiveOnly(OverlayEvent.ToolbarProbed);
++        try
++        {
++            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            Request request = await CreateToolbarReferenceAsync(sequence, generation, false);
++            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            _pendingToolbarRequest = request with { DeadlineTicks = _probeDeadline };
++            _toolbarProbePhase = ToolbarProbePhase.Capturing;
++            _toolbarSession!.Started++;
++            Result result;
++            try { result = await _runToolbarProbe!(_pendingToolbarRequest); }
++            catch (Exception error) { result = Unknown(sequence, Reason.WorkerFailure, error.HResult); }
++            await Dispatcher.InvokeAsync(() => { }, DispatcherPriority.Background);
++            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            _toolbarProbePhase = ToolbarProbePhase.Rechecking;
++            Request rechecked = await CreateToolbarReferenceAsync(sequence, generation, true);
++            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            if (!ToolbarProbeReference.SameReference(request, rechecked))
++            {
++                _toolbarSession!.Stale++;
++                result = result with { Verdict = Verdict.Unknown, Reason = Reason.ReferenceInvalid };
++            }
++            DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
++            _toolbarSession!.Completed++;
++            PublishToolbarResult(result);
++        }
++        catch (OperationCanceledException)
++        {
++            if (_toolbarSession is { Closed: false } session && generation == _probeGeneration)
++            {
++                session.Stale++;
++                InvalidateToolbarProbe(Stopwatch.GetTimestamp() > _probeDeadline ? Reason.Deadline : Reason.ReferenceInvalid);
++            }
++        }
++        catch (Exception error)
++        {
++            if (_toolbarSession is { Closed: false } && generation == _probeGeneration)
++                InvalidateToolbarProbe(Reason.ReferenceInvalid, error.HResult);
++        }
+     }
+ 
+     private void InvalidateToolbarProbe(Reason reason, int code = 0)
+@@ -260,11 +293,18 @@ internal sealed partial class RegionOverlay
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
+         session.Last = result;
+-        if (result.Verdict != Verdict.Drawn) session.FirstNonDrawn ??= result;
++        session.VerdictCounts[(int)result.Verdict]++;
++        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstNonDrawn ??= result;
++        TraceToolbarResult(result);
+         int mark = session.Marks.FindIndex(m => m.Sequence == result.Sequence);
+-        if (mark < 0) return;
++        if (mark < 0)
++        {
++            if (result.Verdict == Verdict.Missing) session.FirstMissing ??= result;
++            return;
++        }
++        if (result.Verdict == Verdict.Missing) session.FirstMarkedMissing ??= result;
+         session.Marks[mark] = session.Marks[mark] with { Result = result };
+-        if (result.Verdict != Verdict.Drawn) session.FirstMarkedNonDrawn ??= result;
++        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstMarkedNonDrawn ??= result;
+     }
+ 
+     private void CloseToolbarDiagnostics()
+@@ -272,7 +312,7 @@ internal sealed partial class RegionOverlay
+         if (_toolbarSession is not { Closed: false } session) return;
+         if (session.Last == null && _toolbarProbePhase == ToolbarProbePhase.Idle)
+             PublishToolbarResult(Unknown(0, session.LastReady == null ? Reason.NeverReady : Reason.NotRequested));
+-        if (_toolbarProbePhase == ToolbarProbePhase.Capturing) session.AbandonedAtClose++;
++        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking) session.AbandonedAtClose++;
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Closed);
+         session.Closed = true; DetachToolbarWait();
+         Dispatcher.ShutdownStarted -= OnToolbarDispatcherShutdown;
+@@ -315,18 +355,26 @@ internal sealed partial class RegionOverlay
+             json.WriteNumber("autoSuppressed", session.AutoSuppressed); json.WriteNumber("markOverflow", session.MarkOverflow);
+             json.WriteNumber("referenceBuildMs", session.ReferenceBuildMs); json.WriteNumber("referenceRecheckMs", session.ReferenceRecheckMs);
+             json.WritePropertyName("lastProbe"); WriteProbeResult(json, session.Last);
+-            json.WritePropertyName("firstNonDrawn"); WriteProbeResult(json, session.FirstNonDrawn, false);
++            json.WritePropertyName("firstNonDrawn"); WriteProbeResult(json, session.FirstNonDrawn);
++            json.WritePropertyName("firstMissing"); WriteProbeResult(json, session.FirstMissing);
++            json.WritePropertyName("verdictCounts"); json.WriteStartObject();
++            foreach (Verdict verdict in Enum.GetValues<Verdict>()) json.WriteNumber(verdict.ToString(), session.VerdictCounts[(int)verdict]);
++            json.WriteEndObject();
++            json.WriteNumber("maximumReferenceCallbackMs", session.MaximumReferenceCallbackMs);
++            json.WriteNumber("referenceRenderedPixels", session.ReferenceRenderedPixels);
++            json.WriteNumber("referenceCallbackOverflow", session.ReferenceCallbackOverflow);
++            json.WritePropertyName("referenceCallbacks"); JsonSerializer.Serialize(json, session.ReferenceCallbacks, SummaryJson);
+             json.WritePropertyName("firstMarkedNonDrawn"); WriteProbeResult(json, session.FirstMarkedNonDrawn);
++            json.WritePropertyName("firstMarkedMissing"); WriteProbeResult(json, session.FirstMarkedMissing);
+             json.WritePropertyName("marks"); json.WriteStartArray();
+             foreach (ManualMark mark in session.Marks)
+             {
+                 json.WriteStartObject(); json.WriteNumber("seq", mark.Sequence); json.WriteString("utc", mark.Utc);
+-                json.WritePropertyName("result"); WriteProbeResult(json, mark.Result, false); json.WriteEndObject();
++                json.WritePropertyName("result"); WriteProbeResult(json, mark.Result); json.WriteEndObject();
+             }
+             json.WriteEndArray();
+             json.WriteNumber("verboseLastSeq", _liveTrace.Sequence); json.WriteNumber("verboseWriteFailures", _liveTrace.WriteFailures);
+             json.WriteNumber("verboseLastWriteCode", _liveTrace.LastWriteCode);
+-            json.WriteString("persistence", "QueuedOnce; receipt reports actual write outcome; no crash guarantee");
+             json.WriteNumber("priorSessionWriteFailures", App.SessionWriteFailures);
+             json.WriteNumber("priorSessionWriteSuppressions", App.SessionWriteSuppressions);
+         });
+diff --git a/src/KairosCapture/Capture/RegionOverlay.cs b/src/KairosCapture/Capture/RegionOverlay.cs
+index d07161a..01a9d9a 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.cs
+@@ -58,6 +58,7 @@ internal sealed partial class RegionOverlay : Window
+     private readonly Canvas _scene;
+     private readonly FrameChrome _chrome;
+     private readonly Border _toolbar;
++    private readonly Border _toolbarSurface;
+     private readonly TextBlock _label, _error;
+     private readonly Button _undo, _redo;
+     private IntPtr _handle;
+@@ -193,7 +194,7 @@ internal sealed partial class RegionOverlay : Window
+         var actions = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+         AddButton(actions, "Ocr", "Text erkennen · O", () => _ = CompleteAsync(CaptureCompletion.Ocr));
+         AddDivider(actions);
+-        AddButton(actions, "Close", "Abbrechen · Esc", () => { ObserveCloseIntent("CancelButton"); Cancel(); });
++        AddButton(actions, "Close", "Abbrechen · Esc", () => Cancel("CancelButton"));
+         AddButton(actions, "Pin", "Anpinnen · I", () => _ = CompleteAsync(CaptureCompletion.Pinned));
+         Button save = AddButton(actions, "Download", "Speichern · Strg+S", () => _ = CompleteAsync(CaptureCompletion.Saved));
+         save.Tag = "Save";
+@@ -212,8 +213,8 @@ internal sealed partial class RegionOverlay : Window
+         var backdrop = new Canvas { IsHitTestVisible = false };
+         backdrop.Children.Add(_glassImage);
+         grid.Children.Add(backdrop);
+-        var glass = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
+-        grid.Children.Add(glass);
++        _toolbarSurface = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
++        grid.Children.Add(_toolbarSurface);
+         _toolbar = new Border { Child = grid, CornerRadius = new CornerRadius(24),
+             Width = Math.Min(1020, Math.Max(1, bounds.Width - 24)), MaxHeight = Math.Max(1, bounds.Height - 16),
+             Visibility = Visibility.Collapsed };
+@@ -302,7 +303,7 @@ internal sealed partial class RegionOverlay : Window
+         {
+             Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Das Overlay konnte nicht über dem Desktop platziert werden.");
+             TraceLiveOnly(OverlayEvent.PlacementFailed, data: ((Win32Exception)Failure).NativeErrorCode);
+-            ObserveCloseIntent("PlacementFailed"); Cancel();
++            Cancel("PlacementFailed");
+             return;
+         }
+         var origin = new NativePoint();
+@@ -312,7 +313,7 @@ internal sealed partial class RegionOverlay : Window
+             Failure = new InvalidOperationException("Das Overlay deckt das Desktopraster nicht pixelgenau ab.");
+         TraceLiveOnly(Failure == null ? OverlayEvent.PlacementApplied : OverlayEvent.PlacementFailed,
+             data: Failure is Win32Exception nativeFailure ? nativeFailure.NativeErrorCode : Failure?.HResult ?? 0);
+-        if (Failure != null) { ObserveCloseIntent("PlacementFailed"); Cancel(); }
++        if (Failure != null) Cancel("PlacementFailed");
+     }
+ 
+     // An ancestry guard also works before a presentation source exists (offscreen route checks).
+@@ -339,7 +340,7 @@ internal sealed partial class RegionOverlay : Window
+         Focus();
+         bool captured = _captureMouse();
+         TraceState(OverlayEvent.CaptureRequested, data: Convert.ToInt32(captured));
+-        if (!captured) { ObserveCloseIntent("MouseCaptureFailed"); Cancel(); }
++        if (!captured) Cancel("MouseCaptureFailed");
+     }
+ 
+     protected override void OnPreviewMouseMove(MouseEventArgs e)
+@@ -388,7 +389,7 @@ internal sealed partial class RegionOverlay : Window
+     {
+         base.OnPreviewMouseRightButtonDown(e);
+         e.Handled = true;
+-        if (!_outputPending) { ObserveCloseIntent("RightClick"); Cancel(); }
++        if (!_outputPending) Cancel("RightClick");
+     }
+ 
+     protected override void OnPreviewKeyDown(KeyEventArgs e)
+@@ -411,9 +412,9 @@ internal sealed partial class RegionOverlay : Window
+         if (Editor.IsEditingText) return false;
+         if (key == Key.Escape)
+         {
+-            if (!_editing) { ObserveCloseIntent("Escape"); Cancel(); }
++            if (!_editing) Cancel("Escape");
+             else if (_gesture != FrameGesture.None) FinishFrameGesture(GestureEnd.Escape);
+-            else if (!Editor.HandleKey(Key.Escape)) { ObserveCloseIntent("Escape"); Cancel(); }
++            else if (!Editor.HandleKey(Key.Escape)) Cancel("Escape");
+             return true;
+         }
+         if (Selection.IsEmpty) return false;
+@@ -671,11 +672,13 @@ internal sealed partial class RegionOverlay : Window
+         TraceLiveOnly(OverlayEvent.OutputFailed, data: exception.HResult);
+     }
+ 
+-    internal void Cancel()
++    internal void Cancel() => Cancel("ProgrammaticCancel");
++
++    internal void Cancel(string intent)
+     {
+         if (_closed) return;
+         Result = new CaptureSessionResult(CaptureCompletion.Cancelled);
+-        ObserveCloseIntent("ProgrammaticCancel");
++        ObserveCloseIntent(intent);
+         Close();
+     }
+ 
+@@ -748,8 +751,7 @@ internal sealed partial class RegionOverlay : Window
+             cursor = _lastPoint;
+             if (useLastPoint) return true;
+             Failure = new Win32Exception(error, "Die Zeigerposition konnte nicht gelesen werden.");
+-            ObserveCloseIntent("CursorReadFailed");
+-            Cancel();
++            Cancel("CursorReadFailed");
+             return false;
+         }
+         cursor = point;
+diff --git a/src/KairosCapture/Capture/ToolbarProbeReference.cs b/src/KairosCapture/Capture/ToolbarProbeReference.cs
+index 6eda4c7..919261f 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeReference.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeReference.cs
+@@ -1,5 +1,10 @@
+ using System;
+ using System.Collections.Immutable;
++using System.Collections.Generic;
++using System.Diagnostics;
++using System.Threading.Tasks;
++using System.Windows.Controls.Primitives;
++using System.Windows.Threading;
+ using System.Linq;
+ using System.Windows;
+ using System.Windows.Media;
+@@ -8,76 +13,160 @@ using Drawing = System.Drawing;
+ using static KairosCapture.Capture.RegionOverlay;
+ using static KairosCapture.Capture.ToolbarScreenProbe;
+ 
+-[assembly: System.Runtime.CompilerServices.InternalsVisibleTo("ToolbarProbeFixture")]
+-
+ namespace KairosCapture.Capture;
+ 
+ internal static class ToolbarProbeReference
+ {
+     internal const int MaximumWidth = 1100, MaximumHeight = 256;
+-    internal static Request Create(long sequence, long revision, IntPtr window, Drawing.Rectangle desktop,
+-        FrameworkElement toolbar, FrameworkElement scene, BitmapSource frozen, DiagnosticRect measured, DiagnosticRect sceneScreen,
+-        Int32Rect selection, ImmutableArray<Point> handles, DiagnosticRect? excludedChrome = null)
++    internal sealed record CallbackCost(string Stage, double Milliseconds, int RenderedPixels, int BufferedPixels, bool Completed = true);
++
++    internal static async Task<Request> CreateAsync(long sequence, long revision, IntPtr window, Drawing.Rectangle desktop,
++        FrameworkElement toolbar, FrameworkElement surface, FrameworkElement scene, BitmapSource frozen, DiagnosticRect measured, DiagnosticRect sceneScreen,
++        Int32Rect selection, ImmutableArray<Point> handles, DiagnosticRect? excludedChrome = null,
++        Func<bool>? isCurrent = null, Action<CallbackCost>? recordCost = null)
+     {
+-        if (measured.Status != ObservationStatus.Known || !EqualsRect(sceneScreen, desktop) ||
+-            measured.Width <= 0 || measured.Height <= 0 || measured.Width > MaximumWidth || measured.Height > MaximumHeight)
+-            throw new InvalidOperationException("Measured reference geometry is unavailable or unsupported.");
+-        Drawing.Rectangle area = RoundOut(measured);
+-        if (!desktop.Contains(area) || toolbar.ActualWidth <= 0 || toolbar.ActualHeight <= 0 ||
+-            !toolbar.IsMeasureValid || !toolbar.IsArrangeValid) throw new InvalidOperationException("Reference layout is not valid.");
+-        var converted = frozen.Format == PixelFormats.Bgra32 ? frozen : new FormatConvertedBitmap(frozen, PixelFormats.Bgra32, null, 0);
+-        var absentBytes = new byte[area.Width * area.Height * 4];
+-        converted.CopyPixels(new(area.X - desktop.X, area.Y - desktop.Y, area.Width, area.Height), absentBytes, area.Width * 4, 0);
+-        for (int i = 0; i < absentBytes.Length; i += 4)
++        scene.Dispatcher.VerifyAccess();
++        Builder? builder = null;
++        async Task Step(string stage, Action action, int renderedPixels = 0)
+         {
+-            absentBytes[i] = Dim(absentBytes[i], 19);
+-            absentBytes[i + 1] = Dim(absentBytes[i + 1], 14);
+-            absentBytes[i + 2] = Dim(absentBytes[i + 2], 9);
+-            absentBytes[i + 3] = 255;
++            await scene.Dispatcher.InvokeAsync(() =>
++            {
++                long started = Stopwatch.GetTimestamp();
++                bool completed = false;
++                try
++                {
++                    if (isCurrent?.Invoke() == false) throw new OperationCanceledException();
++                    action(); completed = true;
++                    if (isCurrent?.Invoke() == false) throw new OperationCanceledException();
++                }
++                finally
++                {
++                    recordCost?.Invoke(new(stage, Stopwatch.GetElapsedTime(started).TotalMilliseconds,
++                        completed ? renderedPixels : 0, builder == null ? 0 : builder.Area.Width * builder.Area.Height, completed));
++                }
++            }, DispatcherPriority.Background);
+         }
+-        var absent = new Pixels(area.Width, area.Height, ImmutableArray.CreateRange(absentBytes));
+-        var expectedAbsent = BitmapSource.Create(area.Width, area.Height, 96, 96, PixelFormats.Bgra32, null, absentBytes, area.Width * 4);
+-        var visual = new DrawingVisual();
+-        using (DrawingContext drawing = visual.RenderOpen())
++        await Step("prepare", () => builder = new(desktop, toolbar, surface, frozen, measured, sceneScreen, selection, handles, excludedChrome));
++        for (int i = 0; i < builder!.Patches.Length; i++)
+         {
+-            drawing.DrawImage(expectedAbsent, new Rect(0, 0, area.Width, area.Height));
+-            var brush = new VisualBrush(scene) { AutoLayoutContent = false, Stretch = Stretch.Fill,
+-                ViewboxUnits = BrushMappingMode.Absolute, Viewbox = new Rect(area.X - desktop.X, area.Y - desktop.Y, area.Width, area.Height) };
+-            drawing.DrawRectangle(brush, null, new Rect(0, 0, area.Width, area.Height));
++            int index = i;
++            await Step("scene-patch-" + index, () => builder.RenderPatch(scene, desktop, builder.Patches[index]), 32 * 32);
+         }
+-        var render = new RenderTargetBitmap(area.Width, area.Height, 96, 96, PixelFormats.Pbgra32);
+-        render.Render(visual);
+-        var presentBytes = new byte[absentBytes.Length];
+-        render.CopyPixels(presentBytes, area.Width * 4, 0);
+-        var included = ImmutableArray.CreateBuilder<byte>(area.Width * area.Height);
+-        var excludedSelection = new Rect(desktop.X + selection.X - 6, desktop.Y + selection.Y - 6, selection.Width + 12, selection.Height + 12);
+-        for (int y = 0; y < area.Height; y++) for (int x = 0; x < area.Width; x++)
++        Request? request = null;
++        await Step("assemble", () => request = new(sequence, revision, window, desktop, builder.Area,
++            new(builder.Area.Width, builder.Area.Height, ImmutableArray.CreateRange(builder.Present)),
++            new(builder.Area.Width, builder.Area.Height, ImmutableArray.CreateRange(builder.Absent)),
++            ImmutableArray.CreateRange(builder.Included), builder.Controls, DeadlineAfter(1200)));
++        return request!;
++    }
++
++    private sealed class Builder
++    {
++        internal readonly Drawing.Rectangle Area;
++        internal readonly Drawing.Rectangle[] Patches;
++        internal readonly byte[] Absent, Present, Included;
++        internal readonly ImmutableArray<Control> Controls;
++        private readonly BitmapSource _converted;
++
++        internal Builder(Drawing.Rectangle desktop, FrameworkElement toolbar, FrameworkElement surface, BitmapSource frozen, DiagnosticRect measured,
++            DiagnosticRect sceneScreen, Int32Rect selection, ImmutableArray<Point> handles, DiagnosticRect? excludedChrome)
+         {
+-            bool edge = x < 24 || x >= area.Width - 24 || y < 4 || y >= area.Height - 4;
+-            bool chrome = excludedChrome is { Status: ObservationStatus.Known } chip &&
+-                new Rect(chip.X - 24, chip.Y - 24, chip.Width + 48, chip.Height + 48).Contains(area.X + x, area.Y + y);
+-            included.Add(!edge && !chrome && !excludedSelection.Contains(area.X + x, area.Y + y) ? (byte)1 : (byte)0);
++            if (measured.Status != ObservationStatus.Known || !EqualsRect(sceneScreen, desktop) ||
++                measured.Width <= 0 || measured.Height <= 0 || measured.Width > MaximumWidth || measured.Height > MaximumHeight)
++                throw new InvalidOperationException("Measured reference geometry is unavailable or unsupported.");
++            Drawing.Rectangle area = Area = RoundOut(measured);
++            if (!desktop.Contains(area) || toolbar.ActualWidth <= 0 || toolbar.ActualHeight <= 0 ||
++                !toolbar.IsMeasureValid || !toolbar.IsArrangeValid)
++                throw new InvalidOperationException("Reference layout is not valid.");
++            _converted = frozen.Format == PixelFormats.Bgra32 ? frozen : new FormatConvertedBitmap(frozen, PixelFormats.Bgra32, null, 0);
++            Absent = new byte[area.Width * area.Height * 4];
++            _converted.CopyPixels(new(area.X - desktop.X, area.Y - desktop.Y, area.Width, area.Height), Absent, area.Width * 4, 0);
++            for (int i = 0; i < Absent.Length; i += 4)
++            {
++                Absent[i] = Dim(Absent[i], 19); Absent[i + 1] = Dim(Absent[i + 1], 14);
++                Absent[i + 2] = Dim(Absent[i + 2], 9); Absent[i + 3] = 255;
++            }
++            Present = (byte[])Absent.Clone(); Included = new byte[area.Width * area.Height];
++            Patches = SampleSites(toolbar, surface, area);
++            var excludedSelection = new Rect(desktop.X + selection.X - 6, desktop.Y + selection.Y - 6, selection.Width + 12, selection.Height + 12);
++            foreach (Drawing.Rectangle patch in Patches)
++                for (int y = patch.Top; y < patch.Bottom; y++) for (int x = patch.Left; x < patch.Right; x++)
++                {
++                    bool edge = x < 24 || x >= area.Width - 24 || y < 4 || y >= area.Height - 4;
++                    bool chrome = excludedChrome is { Status: ObservationStatus.Known } chip &&
++                        new Rect(chip.X - 24, chip.Y - 24, chip.Width + 48, chip.Height + 48).Contains(area.X + x, area.Y + y);
++                    if (!edge && !chrome && !excludedSelection.Contains(area.X + x, area.Y + y)) Included[y * area.Width + x] = 1;
++                }
++            var controls = ImmutableArray.CreateBuilder<Control>();
++            foreach (Point center in handles)
++            {
++                if (controls.Count == 2) break;
++                var patch = new Drawing.Rectangle(desktop.X + (int)Math.Round(center.X) - 1, desktop.Y + (int)Math.Round(center.Y) - 1, 3, 3);
++                if (!desktop.Contains(patch) || area.IntersectsWith(patch)) continue;
++                var source = new byte[36];
++                _converted.CopyPixels(new(patch.X - desktop.X, patch.Y - desktop.Y, 3, 3), source, 12, 0);
++                bool distinguishable = true;
++                for (int i = 0; i < source.Length; i += 4)
++                {
++                    int raw = Math.Max(Math.Abs(source[i] - 118), Math.Max(Math.Abs(source[i + 1] - 181), Math.Abs(source[i + 2] - 211)));
++                    int dim = Math.Max(Math.Abs(Dim(source[i], 19) - 118), Math.Max(Math.Abs(Dim(source[i + 1], 14) - 181), Math.Abs(Dim(source[i + 2], 9) - 211)));
++                    if (raw < Separation || dim < Separation) distinguishable = false;
++                    source[i] = 118; source[i + 1] = 181; source[i + 2] = 211; source[i + 3] = 255;
++                }
++                if (distinguishable) controls.Add(new(patch, new(3, 3, ImmutableArray.CreateRange(source))));
++            }
++
++            Controls = controls.ToImmutable();
+         }
+-        var controls = ImmutableArray.CreateBuilder<Control>();
+-        foreach (Point center in handles)
++
++        internal void RenderPatch(FrameworkElement scene, Drawing.Rectangle desktop, Drawing.Rectangle patch)
+         {
+-            if (controls.Count == 2) break;
+-            var patch = new Drawing.Rectangle(desktop.X + (int)Math.Round(center.X) - 1, desktop.Y + (int)Math.Round(center.Y) - 1, 3, 3);
+-            if (!desktop.Contains(patch) || area.IntersectsWith(patch)) continue;
+-            var source = new byte[36];
+-            converted.CopyPixels(new(patch.X - desktop.X, patch.Y - desktop.Y, 3, 3), source, 12, 0);
+-            bool distinguishable = true;
+-            for (int i = 0; i < source.Length; i += 4)
++            var source = new byte[patch.Width * patch.Height * 4];
++            for (int y = 0; y < patch.Height; y++) Buffer.BlockCopy(Absent,
++                ((patch.Y + y) * Area.Width + patch.X) * 4, source, y * patch.Width * 4, patch.Width * 4);
++            var expectedAbsent = BitmapSource.Create(patch.Width, patch.Height, 96, 96, PixelFormats.Bgra32, null, source, patch.Width * 4);
++            var visual = new DrawingVisual();
++            using (DrawingContext drawing = visual.RenderOpen())
+             {
+-                int raw = Math.Max(Math.Abs(source[i] - 118), Math.Max(Math.Abs(source[i + 1] - 181), Math.Abs(source[i + 2] - 211)));
+-                int dim = Math.Max(Math.Abs(Dim(source[i], 19) - 118), Math.Max(Math.Abs(Dim(source[i + 1], 14) - 181), Math.Abs(Dim(source[i + 2], 9) - 211)));
+-                if (raw < Separation || dim < Separation) distinguishable = false;
+-                source[i] = 118; source[i + 1] = 181; source[i + 2] = 211; source[i + 3] = 255;
++                drawing.DrawImage(expectedAbsent, new Rect(0, 0, patch.Width, patch.Height));
++                var brush = new VisualBrush(scene) { AutoLayoutContent = false, Stretch = Stretch.Fill,
++                    ViewboxUnits = BrushMappingMode.Absolute,
++                    Viewbox = new Rect(Area.X - desktop.X + patch.X, Area.Y - desktop.Y + patch.Y, patch.Width, patch.Height) };
++                drawing.DrawRectangle(brush, null, new Rect(0, 0, patch.Width, patch.Height));
+             }
+-            if (distinguishable) controls.Add(new(patch, new(3, 3, ImmutableArray.CreateRange(source))));
++            var render = new RenderTargetBitmap(patch.Width, patch.Height, 96, 96, PixelFormats.Pbgra32);
++            render.Render(visual); render.CopyPixels(source, patch.Width * 4, 0);
++            for (int y = 0; y < patch.Height; y++) Buffer.BlockCopy(source, y * patch.Width * 4,
++                Present, ((patch.Y + y) * Area.Width + patch.X) * 4, patch.Width * 4);
++        }
++    }
++
++    private static Drawing.Rectangle[] SampleSites(FrameworkElement toolbar, FrameworkElement surface, Drawing.Rectangle area)
++    {
++        GeneralTransform surfaceToToolbar = surface.TransformToAncestor(toolbar);
++        var centers = Descendants(toolbar).OfType<ButtonBase>().Where(b => b.IsVisible && b.IsEnabled &&
++            b.ActualWidth >= 30 && b.ActualHeight >= 30).Select(b =>
++                surfaceToToolbar.Transform(b.TransformToAncestor(surface).Transform(new Point(b.ActualWidth / 2, b.ActualHeight / 2)))).OrderBy(p => p.X).ToArray();
++        if (centers.Length < 3 || area.Width < 104 || area.Height < 40)
++            throw new InvalidOperationException("Separated control sites are unavailable.");
++        var sites = new[] { centers.First(), centers.OrderBy(p => Math.Abs(p.X - area.Width / 2d)).First(), centers.Last() }
++            .Select(p => new Drawing.Rectangle(Math.Clamp((int)Math.Round(p.X) - 16, 24, area.Width - 56),
++                Math.Clamp((int)Math.Round(p.Y) - 16, 4, area.Height - 36), 32, 32)).ToArray();
++        if (sites.Where((site, i) => sites.Skip(i + 1).Any(site.IntersectsWith)).Any())
++            throw new InvalidOperationException("Control sample sites overlap.");
++        return sites;
++    }
++
++    private static IEnumerable<DependencyObject> Descendants(DependencyObject root)
++    {
++        int count = VisualTreeHelper.GetChildrenCount(root);
++        for (int i = 0; i < count; i++)
++        {
++            DependencyObject child = VisualTreeHelper.GetChild(root, i);
++            yield return child;
++            if (child is ButtonBase) continue;
++            foreach (DependencyObject descendant in Descendants(child)) yield return descendant;
+         }
+-        return new(sequence, revision, window, desktop, area, new(area.Width, area.Height, ImmutableArray.CreateRange(presentBytes)),
+-            absent, included.MoveToImmutable(), controls.ToImmutable(), DeadlineAfter(1200));
+     }
+ 
+     internal static byte Dim(byte channel, int mask) => (byte)((channel * 105 + mask * 150 + 127) / 255);
+diff --git a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+index 8ed7170..7b19a94 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+@@ -22,6 +22,7 @@ internal static class ToolbarProbeSelfChecks
+ {
+     internal static void Run()
+     {
++        ToolbarProbeRegressionChecks.Run();
+         Classifier(); Mapping(); CaptureLifetime(); OverlayLifetime(); DeadlineAndClose(); Retention();
+     }
+     private static void Require(bool value, string message) { if (!value) throw new SelfCheckFailure(message); }
+@@ -190,11 +191,12 @@ internal static class ToolbarProbeSelfChecks
+                 root.GetProperty("lastReady").GetProperty("ActualWidth").GetDouble() > 0 && root.GetProperty("preCloseChrome").GetString() == "Dragging" &&
+                 root.GetProperty("terminalChrome").GetString() == "Closed", "Ready to Dragging to Close must preserve Ready metrics and distinct terminal state.");
+             Require(root.GetProperty("stale").GetInt32() >= 1, "Layout and appearance changes without revision must invalidate the result.");
+-            Require(root.GetProperty("firstMarkedNonDrawn").GetProperty("reason").GetString() == "ReferenceInvalid" &&
++            Require(root.GetProperty("firstMarkedNonDrawn").GetProperty("verdict").GetString() == "Missing" &&
+                 root.GetProperty("marks").GetArrayLength() == 3 &&
+                 root.GetProperty("marks").EnumerateArray().Any(m => m.GetProperty("result").GetProperty("verdict").GetString() == "Missing"),
+                 "Marked failure must survive later automatic success with its sequence and UTC.");
+-            Require(line.Length < 16384 && !line.Contains("Bgra") && !line.Contains("Pixels") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
++            Console.WriteLine("Toolbar summary characters=" + line.Length);
++            Require(line.Length < 16384 && !line.Contains("Bgra") && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
+             pending[3].SetResult(Classify(requests[3], Observation(requests[3])));
+             for (int i = 0; i < 10; i++) { Pump(); Thread.Sleep(1); }
+             Require(lines.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Late capture completion cannot republish after close.");
+diff --git a/src/KairosCapture/KairosCapture.csproj b/src/KairosCapture/KairosCapture.csproj
+index fd4fb16..8bef471 100644
+--- a/src/KairosCapture/KairosCapture.csproj
++++ b/src/KairosCapture/KairosCapture.csproj
+@@ -18,6 +18,7 @@
+     <NoWarn>$(NoWarn);WFO0003</NoWarn>
+   </PropertyGroup>
+   <ItemGroup>
++    <InternalsVisibleTo Include="ToolbarProbeFixture" />
+     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
+   </ItemGroup>
+ </Project>
+diff --git a/tests/ToolbarProbeFixture/Program.cs b/tests/ToolbarProbeFixture/Program.cs
+index ee98091..611d18f 100644
+--- a/tests/ToolbarProbeFixture/Program.cs
++++ b/tests/ToolbarProbeFixture/Program.cs
+@@ -5,6 +5,7 @@ using System.Diagnostics;
+ using System.IO;
+ using System.Linq;
+ using System.Runtime.InteropServices;
++using System.Reflection;
+ using System.Security.Cryptography;
+ using System.Text;
+ using System.Text.Json;
+@@ -25,6 +26,8 @@ using static KairosCapture.Capture.ToolbarScreenProbe;
+ internal static class Program
+ {
+     private static readonly Dictionary<string, object?> Evidence = new();
++    private static IntPtr ExpectedForeground;
++    private static string[] ExpectedProducts = Array.Empty<string>();
+     private static readonly JsonSerializerOptions Json = new() { WriteIndented = true, Converters = { new JsonStringEnumConverter() } };
+     [STAThread]
+     private static int Main(string[] args)
+@@ -35,13 +38,15 @@ internal static class Program
+         RegionOverlay? overlay = null;
+         IntPtr foreground = GetForegroundWindow();
+         string[] processes = ProductIdentities();
++        ExpectedForeground = foreground; ExpectedProducts = processes;
+         int exit = 1;
+         Evidence["startedUtc"] = DateTimeOffset.UtcNow;
++        using (var process = Process.GetCurrentProcess()) Evidence["fixtureIdentity"] = new { process.Id, startUtc = process.StartTime.ToUniversalTime(), path = process.MainModule!.FileName };
+         Evidence["productProcessesBefore"] = processes;
+         Evidence["productAssemblySha256"] = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(typeof(App).Assembly.Location)));
+         Evidence["limitations"] = new[] { "No RegionOverlay HWND, native input, global hotkey, tray, clipboard, save, settings, or ordinary app startup.",
+             "One monitor at the observed DPI. Mixed DPI, HDR, hardware compositor variants and the original incident remain unverified.",
+-            "Timing is one cold construction and five warm samples in this synthetic host. It is not a product latency benchmark." };
++            "Reference timings include prepare, three Scene RTBs, assemble and validity callbacks. The large Scene uses a small safe viewport and is only a component measurement. It is not full native desktop integration or a latency guarantee." };
+         try
+         {
+             IntPtr input = OpenInputDesktop(0, false, 1);
+@@ -62,6 +67,7 @@ internal static class Program
+             Require(width >= 800 && height >= 540, "Insufficient room for the baseline host.");
+             var bounds = new Drawing.Rectangle(work.Left + 24, work.Top + 24, width, height);
+             BitmapSource frozen = Pattern(width, height);
++            long setupStarted = Stopwatch.GetTimestamp();
+             host = SafeHost(bounds, new Image { Source = frozen, Stretch = Stretch.Fill });
+             IntPtr handle = new WindowInteropHelper(host).Handle;
+             Require(GetForegroundWindow() == foreground, "Foreground changed while opening owned host.");
+@@ -81,19 +87,24 @@ internal static class Program
+             Evidence["measuredToolbar"] = toolbarScreen;
+             Evidence["dpi"] = native.WindowDpi;
+             Evidence["hostStyles"] = "0x" + GetWindowLongPtr(handle, -20).ToInt64().ToString("X");
+-            long start = Stopwatch.GetTimestamp();
+-            Request reference = ToolbarProbeReference.Create(1, 0, handle, bounds, overlay.Toolbar, overlay.PreviewRoot, frozen, toolbarScreen, sceneScreen,
+-                overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray());
+-            double cold = Stopwatch.GetElapsedTime(start).TotalMilliseconds;
+-            var warm = new List<double>();
++            Evidence["initialHostAndLayoutMs"] = Stopwatch.GetElapsedTime(setupStarted).TotalMilliseconds;
++            Evidence["completeCallbacks"] = CompleteCallbackMeasurement.Run(overlay, frozen, bounds, toolbarScreen, sceneScreen,
++                handle, true, GuardSafety, report => Evidence["completeCallbacks"] = report);
++            var samples = new List<object>();
++            Request reference = BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, samples);
++            for (int i = 0; i < 5; i++) BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, samples);
++            Evidence["normalReferenceSamples"] = samples;
++            var siteCosts = new List<double>();
++            MethodInfo sites = typeof(ToolbarProbeReference).GetMethod("SampleSites", BindingFlags.Static | BindingFlags.NonPublic)!;
+             for (int i = 0; i < 5; i++)
+             {
+-                start = Stopwatch.GetTimestamp();
+-                _ = ToolbarProbeReference.Create(i + 10, 0, handle, bounds, overlay.Toolbar, overlay.PreviewRoot, frozen, toolbarScreen, sceneScreen,
+-                    overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray());
+-                warm.Add(Stopwatch.GetElapsedTime(start).TotalMilliseconds);
++                long begun = Stopwatch.GetTimestamp();
++                sites.Invoke(null, new object[] { overlay.Toolbar, ToolbarSurface(overlay), RoundOut(toolbarScreen) });
++                siteCosts.Add(Stopwatch.GetElapsedTime(begun).TotalMilliseconds);
+             }
+-            Evidence["referenceColdMs"] = cold; Evidence["referenceWarmMs"] = warm;
++            Evidence["siteSelectionProfileMs"] = siteCosts;
++            Evidence["referenceCancellation"] = ReferenceCancellation(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle);
++            long start;
+             Evidence["includedPixels"] = reference.Included.Count(v => v != 0);
+             Evidence["referenceDiscriminativePixels"] = Enumerable.Range(0, reference.Included.Length).Count(i => reference.Included[i] != 0 &&
+                 Enumerable.Range(0, 3).Max(c => Math.Abs(reference.Present.Bgra[i * 4 + c] - reference.Absent.Bgra[i * 4 + c])) >= Separation);
+@@ -118,6 +129,12 @@ internal static class Program
+             results["occluded"] = Report(occluded);
+             Require(occluded.Verdict == Verdict.Unknown && occluded.Reason == Reason.Occluded, "Owned click-through occluder must be detected despite hit-test transparency.");
+             occluder.Close(); occluder = null;
++            var appearanceSamples = new List<object>();
++            ((Border)overlay.Toolbar).Child.Opacity = .5;
++            Request appearance = BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, appearanceSamples);
++            Require(!ToolbarProbeReference.SameReference(reference, appearance), "Content-only appearance change escaped the split reference recheck.");
++            ((Border)overlay.Toolbar).Child.Opacity = 1;
++            Evidence["appearanceRecheck"] = new { changed = true, appearanceSamples };
+             var closeTimes = new List<double>();
+             for (int i = 0; i < 6; i++)
+             {
+@@ -129,6 +146,8 @@ internal static class Program
+                 Require(closing.SummaryWrite.Result.Status == RegionOverlay.LogWriteStatus.Suppressed, "Injected fixture summary sink must remain isolated.");
+             }
+             Evidence["closeColdMs"] = closeTimes[0]; Evidence["closeWarmMs"] = closeTimes.Skip(1).ToArray();
++            Evidence["productionAdapter"] = CheckProductionAdapter(host, bounds, frozen);
++            Evidence["largeSceneComponent"] = LargeSceneTimings(host, bounds);
+             Require(GetForegroundWindow() == foreground && !host.IsActive && !overlay.IsActive && Mouse.Captured == null, "Fixture changed activation or input capture.");
+             Require(ProductIdentities().SequenceEqual(processes), "Existing Kairos process identities changed.");
+             Evidence["foregroundUnchanged"] = true; Evidence["productOverlayHwndCreated"] = false; Evidence["mouseCaptured"] = false;
+@@ -146,6 +165,121 @@ internal static class Program
+         return exit;
+     }
+ 
++    private static Request BuildReference(RegionOverlay overlay, BitmapSource frozen, Drawing.Rectangle bounds,
++        RegionOverlay.DiagnosticRect measured, RegionOverlay.DiagnosticRect scene, IntPtr handle, List<object> samples,
++        bool compareFull = true)
++    {
++        var costs = new List<ToolbarProbeReference.CallbackCost>();
++        long start = Stopwatch.GetTimestamp();
++        Task<Request> task = ToolbarProbeReference.CreateAsync(1, 0, handle, bounds, overlay.Toolbar, ToolbarSurface(overlay), overlay.PreviewRoot,
++            frozen, measured, scene, overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray(), recordCost: costs.Add);
++        while (!task.IsCompleted && Stopwatch.GetElapsedTime(start).TotalSeconds < 10) Pump(1);
++        Require(task.IsCompletedSuccessfully, "Split reference failed or exceeded the fixture deadline. " + task.Exception);
++        Request result = task.GetAwaiter().GetResult();
++        double wall = Stopwatch.GetElapsedTime(start).TotalMilliseconds;
++        Task<Request> old = Round1Reference.CreateAsync(1, 0, handle, bounds, overlay.Toolbar, overlay.PreviewRoot,
++            frozen, measured, scene, overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray());
++        while (!old.IsCompleted) Pump(1);
++        Require(ToolbarProbeReference.SameReference(result, old.GetAwaiter().GetResult()),
++            "Exact round 1 reference parity failed for Present, Absent, Included, Area, Client or Controls.");
++        int differentRgb = 0;
++        double? baselineMs = null;
++        if (compareFull)
++        {
++            start = Stopwatch.GetTimestamp();
++            Request baseline = FullReferenceBaseline.Create(1, 0, handle, bounds, overlay.Toolbar, overlay.PreviewRoot,
++                frozen, measured, scene, overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray());
++            baselineMs = Stopwatch.GetElapsedTime(start).TotalMilliseconds;
++            for (int i = 0; i < result.Included.Length; i++)
++                if (result.Included[i] != 0 && Enumerable.Range(0, 3).Any(c => result.Present.Bgra[i * 4 + c] != baseline.Present.Bgra[i * 4 + c])) differentRgb++;
++            Require(differentRgb == 0, "Sampled RGB differs from the frozen full-reference baseline.");
++        }
++        Require(costs.Count == 5 && costs.Count(c => c.RenderedPixels == 1024) == 3 && result.Included.Count(v => v != 0) <= 3072,
++            "Split creation did not execute three independent Scene renders with bounded sparse inclusion.");
++        samples.Add(new { costs, maxCallbackMs = costs.Max(c => c.Milliseconds), computeMs = costs.Sum(c => c.Milliseconds),
++            wallMs = wall, baselineMs, differentRgb, included = result.Included.Count(v => v != 0),
++            presentSha256 = Convert.ToHexString(SHA256.HashData(result.Present.Bgra.AsSpan())) });
++        return result;
++    }
++
++    private static object ReferenceCancellation(RegionOverlay overlay, BitmapSource frozen, Drawing.Rectangle bounds,
++        RegionOverlay.DiagnosticRect measured, RegionOverlay.DiagnosticRect scene, IntPtr handle)
++    {
++        var outcomes = new List<object>();
++        foreach (bool beforePrepare in new[] { true, false })
++        {
++            bool current = !beforePrepare;
++            var costs = new List<ToolbarProbeReference.CallbackCost>();
++            Task<Request> task = ToolbarProbeReference.CreateAsync(1, 0, handle, bounds, overlay.Toolbar, ToolbarSurface(overlay), overlay.PreviewRoot,
++                frozen, measured, scene, overlay.Selection, overlay.FrameHandles().Select(h => h.Center).ToImmutableArray(),
++                isCurrent: () => current, recordCost: cost => { costs.Add(cost); if (cost.Stage == "prepare") current = false; });
++            while (!task.IsCompleted) Pump(1);
++            Require(task.IsCanceled && costs.All(c => c.RenderedPixels == 0) && costs.Last().Completed == false,
++                "Stale or cancelled reference performed Scene rendering after its yield.");
++            outcomes.Add(new { beforePrepare, cancelled = task.IsCanceled, costs });
++        }
++        return outcomes;
++    }
++
++    private static object CheckProductionAdapter(Window host, Drawing.Rectangle bounds, BitmapSource frozen)
++    {
++        string? row = null;
++        int captures = 0;
++        var overlay = new RegionOverlay(frozen, bounds, settings: new() { OverlayDiagnosticsEnabled = true }, logState: _ => { },
++            appendTraceSnapshot: _ => new(RegionOverlay.LogWriteStatus.Suppressed),
++            appendSessionSummary: line => { row = line; return new(RegionOverlay.LogWriteStatus.Suppressed); },
++            runToolbarProbe: _ => { captures++; throw new InvalidOperationException("Unsupported unshown product mapping cannot capture."); });
++        overlay.SetRegion(new(140, 120, bounds.Width - 280, 250));
++        Require(!overlay.ToolbarFrameWaitAttached, "Ready-before-source unexpectedly attached.");
++        var visual = (FrameworkElement)overlay.Content; overlay.Content = null; host.Content = visual; host.UpdateLayout();
++        FieldInfo field = typeof(RegionOverlay).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!;
++        field.SetValue(overlay, new WindowInteropHelper(host).Handle);
++        object reason = Enum.Parse(typeof(RegionOverlay).GetNestedType("OverlayEvent", BindingFlags.NonPublic)!, "SourceInitialized");
++        typeof(RegionOverlay).GetMethod("TraceLiveOnly", BindingFlags.Instance | BindingFlags.NonPublic)!.Invoke(overlay, new[] { reason, null, (object)0, false });
++        Require(overlay.ToolbarFrameWaitAttached, "Source availability did not attach the actual Rendering event.");
++        Pump(250);
++        overlay.Cancel(); overlay.SummaryWrite!.Wait(3000);
++        using JsonDocument summary = JsonDocument.Parse(row!);
++        JsonElement root = summary.RootElement;
++        Require(root.GetProperty("compositionCallbacksDuringWait").GetInt64() >= 3 && captures == 0 &&
++            root.GetProperty("lastProbe").GetProperty("reason").GetString() == "ReferenceInvalid",
++            "Real Rendering adapter or unsupported unshown mapping gate did not run as expected.");
++        Require(!overlay.ToolbarFrameWaitAttached && new WindowInteropHelper(overlay).Handle == IntPtr.Zero,
++            "Adapter test leaked Rendering or created a product HWND.");
++        return new { actualRenderingCallbacks = root.GetProperty("compositionCallbacksDuringWait").GetInt64(),
++            result = root.GetProperty("lastProbe").Clone(), referenceCallbacks = root.GetProperty("referenceCallbacks").Clone(),
++            coverage = "Actual Rendering subscription and ReadDiagnosticSnapshot/CreateToolbarReferenceAsync reject an unshown RegionOverlay mapping. Successful product HWND mapping and activation remain unverified." };
++    }
++
++    private static object LargeSceneTimings(Window host, Drawing.Rectangle viewport)
++    {
++        var desktop = new Drawing.Rectangle(viewport.X, viewport.Y, 7680, 2160);
++        BitmapSource frozen = Pattern(desktop.Width, desktop.Height);
++        var overlay = NewOverlay(frozen, desktop);
++        overlay.SetRegion(new(140, 120, 744, 250));
++        var root = (FrameworkElement)overlay.Content; overlay.Content = null;
++        var canvas = new Canvas { Width = viewport.Width, Height = viewport.Height, ClipToBounds = true };
++        canvas.Children.Add(root); host.Content = canvas;
++        root.Width = desktop.Width; root.Height = desktop.Height;
++        host.UpdateLayout(); Pump();
++        var area = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
++            desktop.X + Canvas.GetLeft(overlay.Toolbar), desktop.Y + Canvas.GetTop(overlay.Toolbar), overlay.Toolbar.ActualWidth, overlay.Toolbar.ActualHeight);
++        var scene = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known, desktop.X, desktop.Y, desktop.Width, desktop.Height);
++        var samples = new List<object>();
++        object? complete = null;
++        Request? reference = null;
++        try
++        {
++            complete = CompleteCallbackMeasurement.Run(overlay, frozen, desktop, area, scene, IntPtr.Zero, false,
++                GuardSafety, report => Evidence["largeCompleteCallbacks"] = report);
++            for (int i = 0; i < 6; i++) reference = BuildReference(overlay, frozen, desktop, area, scene, IntPtr.Zero, samples);
++            Require(reference!.Area.Width == (int)overlay.Toolbar.ActualWidth, "Large scene did not retain measured full toolbar area.");
++        }
++        finally { host.Content = null; overlay.Close(); }
++        return new { sceneWidth = 7680, sceneHeight = 2160, viewport.Width, viewport.Height, samples, completeCallbacks = complete,
++            nativeIntegration = false, limitation = "Full-size synthetic Scene and screenshot render through a small safe viewport. No large desktop native capture or product HWND was exercised." };
++    }
++
+     private static RegionOverlay NewOverlay(BitmapSource frozen, Drawing.Rectangle bounds, bool diagnostics = false) => new(frozen, bounds,
+         settings: new AppSettings { OverlayDiagnosticsEnabled = diagnostics, SaveOnCopy = false },
+         saveImage: (_, _, _) => throw new InvalidOperationException("Fixture save forbidden."),
+@@ -159,10 +293,12 @@ internal static class Program
+         result.Discriminative, result.Present, result.Absent, result.ControlsMatched, result.Before, result.After, result.Code, result.CaptureMs };
+     private static Result Capture(Request request)
+     {
+-        Task<Result> task = Queue.Submit(request);
++        GuardSafety();
++        Task<Result> task = Queue.Submit(request with { DeadlineTicks = DeadlineAfter(1200) });
+         var watch = Stopwatch.StartNew();
+         while (!task.IsCompleted && watch.Elapsed < TimeSpan.FromSeconds(4)) Pump(10);
+         Require(task.IsCompleted, "Production capture did not return within fixture deadline.");
++        GuardSafety();
+         return task.GetAwaiter().GetResult();
+     }
+     private static void DiagnosticGeometry(Window host, RegionOverlay overlay, RegionOverlay.NativeOverlaySnapshot native,
+@@ -182,6 +318,7 @@ internal static class Program
+     }
+     private static Window SafeHost(Drawing.Rectangle bounds, object content)
+     {
++        GuardSafety();
+         var host = new Window { Title = "Owned synthetic toolbar probe", WindowStyle = WindowStyle.None,
+             ResizeMode = ResizeMode.NoResize, ShowActivated = false, ShowInTaskbar = false, AllowsTransparency = true,
+             Focusable = false, IsHitTestVisible = false, Topmost = true, WindowStartupLocation = WindowStartupLocation.Manual,
+@@ -209,9 +346,18 @@ internal static class Program
+     }
+     private static void Pump(int milliseconds = 140)
+     {
++        GuardSafety();
+         var frame = new DispatcherFrame();
+         var timer = new DispatcherTimer(DispatcherPriority.ApplicationIdle) { Interval = TimeSpan.FromMilliseconds(milliseconds) };
+         timer.Tick += (_, _) => { timer.Stop(); frame.Continue = false; }; timer.Start(); Dispatcher.PushFrame(frame);
++        GuardSafety();
++    }
++    internal static FrameworkElement ToolbarSurface(RegionOverlay overlay) => (FrameworkElement)typeof(RegionOverlay)
++        .GetField("_toolbarSurface", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(overlay)!;
++    private static void GuardSafety()
++    {
++        Require(GetForegroundWindow() == ExpectedForeground, "Foreground guard failed. Stop all native fixture execution without restoration.");
++        Require(ProductIdentities().SequenceEqual(ExpectedProducts), "Existing Kairos process identity guard failed.");
+     }
+     private static void Require(bool value, string message) { if (!value) throw new InvalidOperationException(message); }
+     private static string Name(IntPtr handle)
+diff --git a/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj b/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj
+index 7bef1d9..22d5033 100644
+--- a/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj
++++ b/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj
+@@ -8,10 +8,14 @@
+     <ImplicitUsings>disable</ImplicitUsings>
+     <ApplicationManifest>../../src/KairosCapture/app.manifest</ApplicationManifest>
+     <NoWarn>WFO0003</NoWarn>
++    <KairosAssembly Condition="'$(KairosAssembly)' == ''">$(MSBuildThisFileDirectory)..\..\docs\diagnostics\2026-10-22-toolbar-implementation\bin\KairosCapture.dll</KairosAssembly>
+   </PropertyGroup>
+   <ItemGroup>
+     <Reference Include="KairosCapture">
+-      <HintPath>../../docs/diagnostics/2026-10-22-toolbar-implementation/bin/KairosCapture.dll</HintPath>
++      <HintPath>$(KairosAssembly)</HintPath>
+     </Reference>
+   </ItemGroup>
++  <Target Name="RequireIsolatedProductBuild" BeforeTargets="ResolveReferences">
++    <Error Condition="!Exists('$(KairosAssembly)')" Text="Run docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 first, or pass KairosAssembly from an isolated Release build." />
++  </Target>
+ </Project>

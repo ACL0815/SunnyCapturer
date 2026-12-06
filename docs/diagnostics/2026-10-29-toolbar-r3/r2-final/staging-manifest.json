@@ -1,0 +1,70 @@
+{
+  "timeUtc": "2026-10-29T11:27:19.8677810+00:00",
+  "release": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-toolbar-r3-release-20261029-final",
+  "staging": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-toolbar-r3-fix1-staging",
+  "run": "de7fbdbce60747ef8f906bc4911d382a",
+  "mvid": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+  "files": [
+    {
+      "path": "KairosCapture.deps.json",
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "KairosCapture.dll",
+      "bytes": 1148928,
+      "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+    },
+    {
+      "path": "KairosCapture.exe",
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "KairosCapture.pdb",
+      "bytes": 205012,
+      "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93"
+    },
+    {
+      "path": "KairosCapture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "verificationSubdirectoryExcluded": true
+}

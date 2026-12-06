@@ -1,0 +1,33 @@
+step	provider	model	effort	speed	state
+Runner, integration and small in-thread fixes	codex	gpt-6.1-sol	xhigh	default	completed with authorized pending acceptance
+How explainer	codex	gpt-6.1-terra	high	default	completed
+Historical native baseline before safety revision	codex	gpt-6.1-sol	xhigh	default	interrupted after revised user constraint
+Architect candidate A	codex	gpt-6.1-sol	xhigh	default	completed
+Architect candidate B	codex	gpt-6-astra	high	default	completed
+Safe test audit	codex	gpt-6.1-terra	xhigh	default	completed
+Arena cross-judge	codex	gpt-6.1-sol	max	default	completed
+Initial product implementation	codex	gpt-6.1-sol	xhigh	default	completed
+Initial PowerShell deployment preparation	codex	gpt-6.1-sol	xhigh	default	completed; runtime checks blocked
+Comment review	codex	gpt-6.1-terra	xhigh	default	completed; one comment removed
+R1 Sol review	codex	gpt-6.1-sol	xhigh	default	completed; findings fixed
+R1 Astra review	codex	gpt-6-astra	high	default	completed; findings fixed
+R1 Opus counter-review	claudeAgent	claude-opus-5-5	high	fastMode=false	completed; findings fixed
+Node deployment preparation repair	codex	gpt-6.1-sol	xhigh	default	completed
+Live deployment adapter completion	codex	gpt-6.1-sol	xhigh	default	completed
+Product fixround1	codex	gpt-6.1-sol	xhigh	default	completed; safe artifact verified
+R2 Sol review	codex	gpt-6.1-sol	xhigh	default	completed; findings fixed
+R2 Astra review	codex	gpt-6-astra	high	default	completed; findings fixed
+R2 Opus counter-review	claudeAgent	claude-opus-5-5	high	fastMode=false	completed; accepted findings fixed, nits triaged
+Fresh parser diagnosis, ladder stage1	codex	gpt-6.1-sol	xhigh	default	completed; cause proven
+Product fixround2 in-thread	codex	gpt-6.1-sol	xhigh	default	completed; main safe artifact passed
+Deployment fixround2	codex	gpt-6.1-sol	xhigh	default	completed
+R3 Sol review and inventory cause diagnosis	codex	gpt-6.1-sol	xhigh	default	completed; warning reproduced and fixed
+R3 Astra review	codex	gpt-6-astra	high	default	completed; no findings
+R3 Opus counter-review	claudeAgent	claude-opus-5-5	high	fastMode=false	completed; no blockers, nits triaged
+First independent final verifier	codex	gpt-6.1-sol	xhigh	default	FAIL overall; product passed; operational blockers fixed
+Final operational fixround3 in-thread	codex	gpt-6.1-sol	xhigh	default	completed; main product unchanged; safe operational checks passed
+Closing Sol review	codex	gpt-6.1-sol	xhigh	default	completed; descriptive warning retained as Consider
+Closing Astra review	codex	gpt-6-astra	high	default	completed; no findings
+Closing Opus review	claudeAgent	claude-opus-5-5	high	fastMode=false	completed; descriptive warning retained as Consider
+Fresh closing verifier	codex	gpt-6.1-sol	xhigh	default	PASS safe product and operational readiness
+Local commit and final gated deployment attempt	codex	gpt-6.1-sol	xhigh	default	completed; source committed, deployment Pending input gate

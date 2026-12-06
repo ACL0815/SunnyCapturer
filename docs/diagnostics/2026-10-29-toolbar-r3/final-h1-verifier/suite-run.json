@@ -1,0 +1,107 @@
+{
+  "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+  "arguments": [
+    "--self-test",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test"
+  ],
+  "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64",
+  "exeSha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B",
+  "dllSha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA",
+  "pid": 73260,
+  "startUtc": "2026-10-29T12:42:24.8143577Z",
+  "endUtc": "2026-10-29T12:43:42.8299197Z",
+  "exit": 0,
+  "environment": {
+    "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp",
+    "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp",
+    "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs"
+  },
+  "artifact": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94",
+  "result": {
+    "schemaVersion": 1,
+    "timestampUtc": "2026-10-29T12:43:42.645044+00:00",
+    "passed": true,
+    "exitCode": 0,
+    "checks": [
+      {
+        "name": "capture",
+        "status": "passed",
+        "durationMs": 91,
+        "errors": []
+      },
+      {
+        "name": "editor",
+        "status": "passed",
+        "durationMs": 1145,
+        "errors": []
+      },
+      {
+        "name": "overlay",
+        "status": "passed",
+        "durationMs": 21777,
+        "errors": []
+      },
+      {
+        "name": "toolbar-probe",
+        "status": "passed",
+        "durationMs": 27238,
+        "errors": []
+      },
+      {
+        "name": "openai",
+        "status": "passed",
+        "durationMs": 24220,
+        "errors": []
+      },
+      {
+        "name": "shell",
+        "status": "passed",
+        "durationMs": 1918,
+        "errors": []
+      },
+      {
+        "name": "settings",
+        "status": "passed",
+        "durationMs": 126,
+        "errors": []
+      },
+      {
+        "name": "hotkey",
+        "status": "passed",
+        "durationMs": 3,
+        "errors": []
+      },
+      {
+        "name": "ocr-result",
+        "status": "passed",
+        "durationMs": 29,
+        "errors": []
+      },
+      {
+        "name": "tray",
+        "status": "passed",
+        "durationMs": 319,
+        "errors": []
+      },
+      {
+        "name": "restart",
+        "status": "passed",
+        "durationMs": 261,
+        "errors": []
+      }
+    ],
+    "limitations": [
+      "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+      "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+    ]
+  },
+  "normalProcessesAfter": [
+    {
+      "ProcessId": 26460,
+      "ExecutablePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "CreationDate": "2026-10-29T13:14:37.617004+01:00",
+      "CommandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" "
+    }
+  ],
+  "scope": "Temporary diagnostics only. No Tray/P2/real-overlay evidence."
+}

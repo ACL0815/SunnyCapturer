@@ -1,0 +1,257 @@
+[
+  {
+    "name": "identity",
+    "ms": 202.3882,
+    "utc": "2026-10-29T14:29:39.2605439Z",
+    "value": {
+      "pid": 43896,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "alt-kairos-direct"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 424.7506,
+    "utc": "2026-10-29T14:29:39.482746Z",
+    "value": {
+      "target": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "tid": 66164,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 42145012
+      },
+      "before": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "thread": 66164,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "thread": 66164,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 603.9012,
+    "utc": "2026-10-29T14:29:39.6618973Z",
+    "value": {
+      "target": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "tid": 35320,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 56235698
+      },
+      "before": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "thread": 66164,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "thread": 66164,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 675.1937,
+    "utc": "2026-10-29T14:29:39.73319Z",
+    "value": {
+      "hwnd": 56235698,
+      "x": 200,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 850.7204,
+    "utc": "2026-10-29T14:29:39.9087156Z",
+    "value": {
+      "target": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "tid": 35320,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 56235698
+      },
+      "after": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "thread": 35320,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1516.827,
+    "utc": "2026-10-29T14:29:40.5748222Z",
+    "value": {
+      "target": {
+        "hwnd": 3611994,
+        "pid": 43896,
+        "tid": 52008,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 256,
+        "ownerHwnd": 3218326,
+        "rootOwner": 3611994
+      },
+      "before": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "thread": 35320,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 3611994,
+        "pid": 43896,
+        "thread": 52008,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "kairos-foreground",
+    "ms": 1517.929,
+    "utc": "2026-10-29T14:29:40.5759238Z",
+    "value": {
+      "foreground": {
+        "hwnd": 3611994,
+        "pid": 43896,
+        "thread": 52008,
+        "owned": true
+      },
+      "owner": {
+        "hwnd": 3611994,
+        "pid": 43896,
+        "tid": 52008,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 256,
+        "ownerHwnd": 3218326,
+        "rootOwner": 3611994
+      }
+    }
+  },
+  {
+    "name": "pre-input-key-state",
+    "ms": 1524.4878,
+    "utc": "2026-10-29T14:29:40.5824832Z",
+    "value": {
+      "held": []
+    }
+  },
+  {
+    "name": "send-input",
+    "ms": 1560.1436,
+    "utc": "2026-10-29T14:29:40.6181389Z",
+    "value": {
+      "sent": 4,
+      "expected": 4,
+      "sequence": "Alt down, Tab down, Tab up, Alt up"
+    }
+  },
+  {
+    "name": "keys-released",
+    "ms": 1980.7058,
+    "utc": "2026-10-29T14:29:41.0387008Z",
+    "value": {
+      "altDown": false,
+      "tabDown": false
+    }
+  },
+  {
+    "name": "kairos-after-alt",
+    "ms": 1983.2632,
+    "utc": "2026-10-29T14:29:41.0412582Z",
+    "value": {
+      "foreground": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "thread": 35320,
+        "owned": true
+      },
+      "A": {
+        "hwnd": 56235698,
+        "pid": 10860,
+        "tid": 35320,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 56235698
+      },
+      "B": {
+        "hwnd": 42145012,
+        "pid": 56856,
+        "tid": 66164,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 42145012
+      }
+    }
+  },
+  {
+    "name": "passed",
+    "ms": 2025.365,
+    "utc": "2026-10-29T14:29:41.08336Z",
+    "value": {
+      "Copies": 0
+    }
+  }
+]

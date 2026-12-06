@@ -1,0 +1,34 @@
+{
+  "firstAction": {
+    "command": "git apply C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-r1.patch",
+    "exit": 0,
+    "head": "627f9e6165c589c5c49996d816806c66a35fddee",
+    "reviewedTree": "5a6f5fea3b9637971319ea3a3a56e3eca21a97fe"
+  },
+  "consolidatedInputs": [
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-r1.patch",
+      "sha256": "32a99015a4569767c265bff3466ecab9510ff2017be09e6654a3bdb73142801f"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/USER-SAFETY.md",
+      "sha256": "22ef3af6dc88e58d226325b62d00825166ea522f38c44d269b5ca60a0c809c07"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/design-decision.md",
+      "sha256": "6697367a6ac42ae75c28a1aa42577545a84e0df501f62e37b195b630190f33c6"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-astra-r1.md",
+      "sha256": "daafe9446103a192ab1c82dcbfd43dda83ce872a480a7600f456adf2f1670f58"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-sol-r1.md",
+      "sha256": "146ed289c9a26327fd891a37c5044819c5a0846feda00a6157829cde5caf0053"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-opus-r1.md",
+      "sha256": "8ddd8a2b562cfa71aeb8455a6737d468015dc085d9edab7155be882c492fa2c0"
+    }
+  ]
+}

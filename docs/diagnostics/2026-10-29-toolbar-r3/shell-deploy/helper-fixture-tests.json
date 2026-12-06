@@ -1,0 +1,709 @@
+[
+  {
+    "name": "process-new-single-standard",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-none",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-duplicate",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-same-pid",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-wrong-path",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-native-path-disagreement",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-old-start",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "process-native-cim-mismatch",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-same-phase-with-unusable-terminal",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-same-phase-with-unusable-terminal-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-same-phase-with-unusable-terminal-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-same-phase-with-unusable-terminal-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-left-clamp",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-left-clamp-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-left-clamp-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-left-clamp-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-flip",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-flip-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-flip-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-flip-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-clamp",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-clamp-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-clamp-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-good-vertical-clamp-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-build",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-build-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-build-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-build-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-pid",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-pid-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-pid-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-pid-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-process-creation",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-process-creation-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-process-creation-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-process-creation-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-r3-line-same-process",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-r3-line-same-process-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-r3-line-same-process-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-old-r3-line-same-process-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-future-line",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-future-line-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-future-line-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-future-line-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-no-f12-mark",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-no-f12-mark-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-no-f12-mark-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-no-f12-mark-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-two-f12-marks",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-two-f12-marks-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-two-f12-marks-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-two-f12-marks-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-mark-result-mismatch",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-mark-result-mismatch-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-mark-result-mismatch-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-mark-result-mismatch-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-missing-evidence",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-missing-evidence-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-missing-evidence-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-missing-evidence-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-context",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-context-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-context-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-context-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-phase-timing",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-phase-timing-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-phase-timing-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-phase-timing-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-closed-context",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-closed-context-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-closed-context-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-closed-context-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-right-alignment",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-right-alignment-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-right-alignment-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-right-alignment-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-crop",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-crop-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-crop-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-wrong-crop-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-render-status-preserved",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-render-status-preserved-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-render-status-preserved-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-render-status-preserved-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-render-native-failure-code-preserved",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-incomplete-line",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-incomplete-line-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-incomplete-line-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-incomplete-line-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-lf-is-not-crlf",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-lf-is-not-crlf-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-lf-is-not-crlf-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-lf-is-not-crlf-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-oversized",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-oversized-fixture-label",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-oversized-json-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-oversized-stored-byte-count",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-missing",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-empty",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-json",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  },
+  {
+    "name": "summary-invalid-utf8",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "source": "SyntheticFixture"
+  }
+]

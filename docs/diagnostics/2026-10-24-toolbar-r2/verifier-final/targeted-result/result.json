@@ -1,0 +1,1664 @@
+{
+  "exitCode": 0,
+  "error": null,
+  "checks": [
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Toolbar above low selection",
+      "passed": true
+    },
+    {
+      "name": "Session retains constructor diagnostic setting",
+      "passed": true
+    },
+    {
+      "name": "Injected copy exception preserves overlay",
+      "passed": true
+    },
+    {
+      "name": "OFF creates no file, summary task, or trace",
+      "passed": true
+    },
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Toolbar above low selection",
+      "passed": true
+    },
+    {
+      "name": "Session retains constructor diagnostic setting",
+      "passed": true
+    },
+    {
+      "name": "Injected copy exception preserves overlay",
+      "passed": true
+    },
+    {
+      "name": "Actual terminal file sink succeeds",
+      "passed": true
+    },
+    {
+      "name": "Exactly one physical terminal row after duplicate close",
+      "passed": true
+    },
+    {
+      "name": "Terminal schema and NoFrames preserved",
+      "passed": true
+    },
+    {
+      "name": "Actual geometry and process/build identity persisted",
+      "passed": true
+    },
+    {
+      "name": "Title, annotation and exception sentinel absent from persisted summary and trace",
+      "passed": true
+    },
+    {
+      "name": "Private property absent type",
+      "passed": true
+    },
+    {
+      "name": "Private property absent schema",
+      "passed": true
+    },
+    {
+      "name": "Private property absent run",
+      "passed": true
+    },
+    {
+      "name": "Private property absent build",
+      "passed": true
+    },
+    {
+      "name": "Private property absent process",
+      "passed": true
+    },
+    {
+      "name": "Private property absent processStartUtc",
+      "passed": true
+    },
+    {
+      "name": "Private property absent capture",
+      "passed": true
+    },
+    {
+      "name": "Private property absent startUtc",
+      "passed": true
+    },
+    {
+      "name": "Private property absent endUtc",
+      "passed": true
+    },
+    {
+      "name": "Private property absent closeStartedUtc",
+      "passed": true
+    },
+    {
+      "name": "Private property absent startTicks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent endTicks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent frequency",
+      "passed": true
+    },
+    {
+      "name": "Private property absent durationMs",
+      "passed": true
+    },
+    {
+      "name": "Private property absent completion",
+      "passed": true
+    },
+    {
+      "name": "Private property absent endReason",
+      "passed": true
+    },
+    {
+      "name": "Private property absent closeIntent",
+      "passed": true
+    },
+    {
+      "name": "Private property absent failureCode",
+      "passed": true
+    },
+    {
+      "name": "Private property absent rawAccepted",
+      "passed": true
+    },
+    {
+      "name": "Private property absent preCloseChrome",
+      "passed": true
+    },
+    {
+      "name": "Private property absent preCloseGesture",
+      "passed": true
+    },
+    {
+      "name": "Private property absent gestureEnd",
+      "passed": true
+    },
+    {
+      "name": "Private property absent terminalChrome",
+      "passed": true
+    },
+    {
+      "name": "Private property absent terminalGesture",
+      "passed": true
+    },
+    {
+      "name": "Private property absent editing",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ocr",
+      "passed": true
+    },
+    {
+      "name": "Private property absent readyEntries",
+      "passed": true
+    },
+    {
+      "name": "Private property absent lastReady",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Sequence",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Utc",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Visibility",
+      "passed": true
+    },
+    {
+      "name": "Private property absent IsVisible",
+      "passed": true
+    },
+    {
+      "name": "Private property absent EffectiveOpacity",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Calculated",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent MeasuredScreen",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ActualWidth",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ActualHeight",
+      "passed": true
+    },
+    {
+      "name": "Private property absent chromeOnRenderAfterReady",
+      "passed": true
+    },
+    {
+      "name": "Private property absent compositionCallbacksDuringWait",
+      "passed": true
+    },
+    {
+      "name": "Private property absent distinctCompositionTimestampsDuringWait",
+      "passed": true
+    },
+    {
+      "name": "Private property absent nativeAtEnd",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Window",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Client",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ClientScreen",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Visible",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Iconic",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent WindowDpi",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent MonitorStatus",
+      "passed": true
+    },
+    {
+      "name": "Private property absent MonitorCode",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Monitors",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Index",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Primary",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Bounds",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Workarea",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent DpiX",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent DpiY",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ProcessAwareness",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ThreadAwareness",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent PerMonitorV2",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Value",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent dpiAtEnd",
+      "passed": true
+    },
+    {
+      "name": "Private property absent WindowX",
+      "passed": true
+    },
+    {
+      "name": "Private property absent WindowY",
+      "passed": true
+    },
+    {
+      "name": "Private property absent SceneX",
+      "passed": true
+    },
+    {
+      "name": "Private property absent SceneY",
+      "passed": true
+    },
+    {
+      "name": "Private property absent ToDevice",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M11",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M12",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M21",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M22",
+      "passed": true
+    },
+    {
+      "name": "Private property absent OffsetX",
+      "passed": true
+    },
+    {
+      "name": "Private property absent OffsetY",
+      "passed": true
+    },
+    {
+      "name": "Private property absent SceneToClient",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M11",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M12",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M21",
+      "passed": true
+    },
+    {
+      "name": "Private property absent M22",
+      "passed": true
+    },
+    {
+      "name": "Private property absent OffsetX",
+      "passed": true
+    },
+    {
+      "name": "Private property absent OffsetY",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Previous",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Current",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Status",
+      "passed": true
+    },
+    {
+      "name": "Private property absent X",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Y",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Width",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Height",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent started",
+      "passed": true
+    },
+    {
+      "name": "Private property absent completed",
+      "passed": true
+    },
+    {
+      "name": "Private property absent stale",
+      "passed": true
+    },
+    {
+      "name": "Private property absent abandonedAtClose",
+      "passed": true
+    },
+    {
+      "name": "Private property absent autoSuppressed",
+      "passed": true
+    },
+    {
+      "name": "Private property absent markOverflow",
+      "passed": true
+    },
+    {
+      "name": "Private property absent referenceBuildMs",
+      "passed": true
+    },
+    {
+      "name": "Private property absent referenceRecheckMs",
+      "passed": true
+    },
+    {
+      "name": "Private property absent lastProbe",
+      "passed": true
+    },
+    {
+      "name": "Private property absent seq",
+      "passed": true
+    },
+    {
+      "name": "Private property absent verdict",
+      "passed": true
+    },
+    {
+      "name": "Private property absent reason",
+      "passed": true
+    },
+    {
+      "name": "Private property absent drawn",
+      "passed": true
+    },
+    {
+      "name": "Private property absent discriminative",
+      "passed": true
+    },
+    {
+      "name": "Private property absent present",
+      "passed": true
+    },
+    {
+      "name": "Private property absent absent",
+      "passed": true
+    },
+    {
+      "name": "Private property absent controlsMatched",
+      "passed": true
+    },
+    {
+      "name": "Private property absent code",
+      "passed": true
+    },
+    {
+      "name": "Private property absent captureMs",
+      "passed": true
+    },
+    {
+      "name": "Private property absent revision",
+      "passed": true
+    },
+    {
+      "name": "Private property absent captureStartedTicks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent captureEndedTicks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent firstNonDrawn",
+      "passed": true
+    },
+    {
+      "name": "Private property absent firstMissing",
+      "passed": true
+    },
+    {
+      "name": "Private property absent verdictCounts",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Drawn",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Missing",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Ambiguous",
+      "passed": true
+    },
+    {
+      "name": "Private property absent Unknown",
+      "passed": true
+    },
+    {
+      "name": "Private property absent maximumReferenceCallbackMs",
+      "passed": true
+    },
+    {
+      "name": "Private property absent referenceRenderedPixels",
+      "passed": true
+    },
+    {
+      "name": "Private property absent referenceCallbackOverflow",
+      "passed": true
+    },
+    {
+      "name": "Private property absent referenceCallbacks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent firstMarkedNonDrawn",
+      "passed": true
+    },
+    {
+      "name": "Private property absent firstMarkedMissing",
+      "passed": true
+    },
+    {
+      "name": "Private property absent marks",
+      "passed": true
+    },
+    {
+      "name": "Private property absent verboseLastSeq",
+      "passed": true
+    },
+    {
+      "name": "Private property absent verboseWriteFailures",
+      "passed": true
+    },
+    {
+      "name": "Private property absent verboseLastWriteCode",
+      "passed": true
+    },
+    {
+      "name": "Private property absent priorSessionWriteFailures",
+      "passed": true
+    },
+    {
+      "name": "Private property absent priorSessionWriteSuppressions",
+      "passed": true
+    },
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Failed Copy retains crop without return intent, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "Successful Copy publishes its own intent, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "Copy exports independently known physical crop pixels",
+      "passed": true
+    },
+    {
+      "name": "Closed button produces no duplicate copy or summary",
+      "passed": true
+    },
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Failed Check retains crop without return intent, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "Successful Check publishes its own intent, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "Copy exports independently known physical crop pixels",
+      "passed": true
+    },
+    {
+      "name": "Closed button produces no duplicate copy or summary",
+      "passed": true
+    },
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Failed Copy retains crop without return intent, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "Successful Copy publishes its own intent, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "Copy exports independently known physical crop pixels",
+      "passed": true
+    },
+    {
+      "name": "Closed button produces no duplicate copy or summary",
+      "passed": true
+    },
+    {
+      "name": "Component remains unshown with no HWND",
+      "passed": true
+    },
+    {
+      "name": "Failed Check retains crop without return intent, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "Successful Check publishes its own intent, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "Copy exports independently known physical crop pixels",
+      "passed": true
+    },
+    {
+      "name": "Closed button produces no duplicate copy or summary",
+      "passed": true
+    },
+    {
+      "name": "Queue sink entered",
+      "passed": true
+    },
+    {
+      "name": "65th queued write rejects before sink",
+      "passed": true
+    },
+    {
+      "name": "Zero bounded drain returns while sink blocked",
+      "passed": true
+    },
+    {
+      "name": "All 64 accepted writes complete in order",
+      "passed": true
+    },
+    {
+      "name": "Sink exception is observable",
+      "passed": true
+    },
+    {
+      "name": "Suppression is observable",
+      "passed": true
+    },
+    {
+      "name": "Queue recovers after failure and suppression",
+      "passed": true
+    },
+    {
+      "name": "Retention seed writes",
+      "passed": true
+    },
+    {
+      "name": "Multiline and oversized rows leave existing segment intact",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 0",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 1",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 2",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 3",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 4",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 5",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 6",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 7",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 8",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 9",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 10",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 11",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 12",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 13",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 14",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 15",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 16",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 17",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation preserves session seed",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 0",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 1",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 2",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 3",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 4",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 5",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 6",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 7",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 8",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 9",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 10",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 11",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 12",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 13",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 14",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 15",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 16",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 17",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 18",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 19",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 20",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 21",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 22",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 23",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 24",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 25",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 26",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 27",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 28",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 29",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 30",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 31",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 32",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 33",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 34",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 35",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 36",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 37",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 38",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 39",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 40",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 41",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 42",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 43",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 44",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 45",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 46",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 47",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 48",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 49",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 50",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 51",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 52",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 53",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 54",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 55",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 56",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 57",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 58",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 59",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 60",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 61",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 62",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 63",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 64",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 65",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 66",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 67",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 68",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 69",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 70",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 71",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 72",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 73",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 74",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 75",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 76",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 77",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 78",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 79",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 80",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 81",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 82",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 83",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 84",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 85",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 86",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 87",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 88",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 89",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 90",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 91",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 92",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 93",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 94",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 95",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 96",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 97",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 98",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 99",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 100",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 101",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 102",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 103",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 104",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 105",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 106",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 107",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 108",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 109",
+      "passed": true
+    },
+    {
+      "name": "Independent two-segment rotations exist",
+      "passed": true
+    },
+    {
+      "name": "Segment within byte bound overlay-diagnostics.log",
+      "passed": true
+    },
+    {
+      "name": "Every retained segment has parseable rows",
+      "passed": true
+    },
+    {
+      "name": "Segment within byte bound overlay-diagnostics.log.previous",
+      "passed": true
+    },
+    {
+      "name": "Every retained segment has parseable rows",
+      "passed": true
+    },
+    {
+      "name": "Segment within byte bound overlay-sessions.log",
+      "passed": true
+    },
+    {
+      "name": "Every retained segment has parseable rows",
+      "passed": true
+    },
+    {
+      "name": "Segment within byte bound overlay-sessions.log.previous",
+      "passed": true
+    },
+    {
+      "name": "Every retained segment has parseable rows",
+      "passed": true
+    }
+  ],
+  "observations": [
+    {
+      "sessionLines": 1,
+      "summaries": 1,
+      "width": 876,
+      "height": 90
+    },
+    {
+      "enabled": false,
+      "action": "Copy",
+      "attempts": 2,
+      "summaries": 0,
+      "ReturnToPreviousForeground": false
+    },
+    {
+      "enabled": false,
+      "action": "Check",
+      "attempts": 2,
+      "summaries": 0,
+      "ReturnToPreviousForeground": true
+    },
+    {
+      "enabled": true,
+      "action": "Copy",
+      "attempts": 2,
+      "summaries": 1,
+      "ReturnToPreviousForeground": false
+    },
+    {
+      "enabled": true,
+      "action": "Check",
+      "attempts": 2,
+      "summaries": 1,
+      "ReturnToPreviousForeground": true
+    },
+    {
+      "accepted": 64,
+      "rejected": 1,
+      "overflowCalls": 0,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-diagnostics.log",
+      "rows": 2,
+      "bytes": 2096032
+    },
+    {
+      "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-diagnostics.log.previous",
+      "rows": 8,
+      "bytes": 8384128
+    },
+    {
+      "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-sessions.log",
+      "rows": 6,
+      "bytes": 60096
+    },
+    {
+      "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-sessions.log.previous",
+      "rows": 105,
+      "bytes": 1041676
+    }
+  ],
+  "productSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+  "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce",
+  "limits": "Unshown components, injected native facts and output sinks. No real clipboard, activation, global input, or product HWND."
+}

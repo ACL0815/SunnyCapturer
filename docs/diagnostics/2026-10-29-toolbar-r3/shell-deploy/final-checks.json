@@ -1,0 +1,13 @@
+{
+  "syntax": true,
+  "guideSixStepsAndP1": true,
+  "fixtureAssertions": 101,
+  "helperCommandExits": true,
+  "protectedIdentity": true,
+  "livePostDeployment": true,
+  "actualStoredWindowGuards": true,
+  "diffCheckExit": 0,
+  "standardDiskMvid": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+  "utc": "2026-10-29T12:29:42.5963866Z",
+  "exit": 0
+}

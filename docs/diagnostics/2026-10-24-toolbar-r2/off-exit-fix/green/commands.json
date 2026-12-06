@@ -1,0 +1,150 @@
+[
+  {
+    "scenario": "completed-never-used",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\bin\\ExitLockChecks.dll",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+      "completed-never-used"
+    ],
+    "environment": {
+      "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+      "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\dotnet-home",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_NOLOGO": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-packages",
+      "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-http",
+      "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-plugins",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\diagnostic-logs",
+      "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp"
+    },
+    "process": {
+      "Id": 92752,
+      "StartTimeUtc": "2026-10-24T01:26:45.2812105Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "expectedPass": true,
+    "matchedExpectation": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\completed-never-used.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\completed-never-used.stderr.log"
+  },
+  {
+    "scenario": "completed-used",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\bin\\ExitLockChecks.dll",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+      "completed-used"
+    ],
+    "environment": {
+      "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+      "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\dotnet-home",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_NOLOGO": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-packages",
+      "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-http",
+      "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-plugins",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\diagnostic-logs",
+      "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp"
+    },
+    "process": {
+      "Id": 35548,
+      "StartTimeUtc": "2026-10-24T01:26:45.6493185Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "expectedPass": true,
+    "matchedExpectation": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\completed-used.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\completed-used.stderr.log"
+  },
+  {
+    "scenario": "pending-completes",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\bin\\ExitLockChecks.dll",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+      "pending-completes"
+    ],
+    "environment": {
+      "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+      "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\dotnet-home",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_NOLOGO": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-packages",
+      "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-http",
+      "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-plugins",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\diagnostic-logs",
+      "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp"
+    },
+    "process": {
+      "Id": 85312,
+      "StartTimeUtc": "2026-10-24T01:26:45.9928067Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "expectedPass": true,
+    "matchedExpectation": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\pending-completes.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\pending-completes.stderr.log"
+  },
+  {
+    "scenario": "pending-bounded",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\bin\\ExitLockChecks.dll",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+      "pending-bounded"
+    ],
+    "environment": {
+      "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+      "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\dotnet-home",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_NOLOGO": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-packages",
+      "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-http",
+      "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\nuget-plugins",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\diagnostic-logs",
+      "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp",
+      "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\temp"
+    },
+    "process": {
+      "Id": 18856,
+      "StartTimeUtc": "2026-10-24T01:26:46.3704864Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "expectedPass": true,
+    "matchedExpectation": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\pending-bounded.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\green\\pending-bounded.stderr.log"
+  }
+]

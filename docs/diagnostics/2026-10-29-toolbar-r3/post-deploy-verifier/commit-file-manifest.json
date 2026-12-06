@@ -1,0 +1,178 @@
+[
+  {
+    "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+    "added": 1,
+    "removed": 1,
+    "bytes": 6116,
+    "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "added": 27,
+    "removed": 13,
+    "bytes": 11751,
+    "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/AppDiagnostics.cs",
+    "added": 5,
+    "removed": 3,
+    "bytes": 50102,
+    "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/AppRestart.cs",
+    "added": 98,
+    "removed": 0,
+    "bytes": 4476,
+    "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "added": 31,
+    "removed": 1,
+    "bytes": 153802,
+    "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "added": 3,
+    "removed": 1,
+    "bytes": 37334,
+    "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+    "added": 183,
+    "removed": 0,
+    "bytes": 13194,
+    "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "added": 223,
+    "removed": 19,
+    "bytes": 38926,
+    "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "added": 3,
+    "removed": 1,
+    "bytes": 44515,
+    "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+    "added": 211,
+    "removed": 0,
+    "bytes": 17051,
+    "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "added": 303,
+    "removed": 3,
+    "bytes": 41384,
+    "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "added": 18,
+    "removed": 8,
+    "bytes": 22880,
+    "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/MainWindow.xaml.cs",
+    "added": 43,
+    "removed": 6,
+    "bytes": 21151,
+    "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/RestartSelfChecks.cs",
+    "added": 117,
+    "removed": 0,
+    "bytes": 7263,
+    "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176",
+    "scope": "Product"
+  },
+  {
+    "path": "src/KairosCapture/TrayMenu.cs",
+    "added": 4,
+    "removed": 1,
+    "bytes": 10001,
+    "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F",
+    "scope": "Product"
+  },
+  {
+    "path": "tests/RestartProcessFixture/Program.cs",
+    "added": 99,
+    "removed": 0,
+    "bytes": 6040,
+    "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042",
+    "scope": "Product"
+  },
+  {
+    "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+    "added": 12,
+    "removed": 0,
+    "bytes": 408,
+    "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7",
+    "scope": "Product"
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/Program.cs",
+    "added": 2,
+    "removed": 0,
+    "bytes": 29737,
+    "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7",
+    "scope": "Product"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-missing-r3.md",
+    "added": 92,
+    "removed": 0,
+    "bytes": 15610,
+    "sha256": "1B0BC4CAC1A4F884EB8FEE41547511F28714BA746616CE0B22FAEDBE74C42355",
+    "scope": "Documentation or acceptance helper"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/ANLEITUNG.md",
+    "added": 23,
+    "removed": 0,
+    "bytes": 2543,
+    "sha256": "D05894E8B5A503BAA574678E3E11EDA70D00C97DEA9A5B4BADE70A1F86CFE2A1",
+    "scope": "Documentation or acceptance helper"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Test-TrayRestart.ps1",
+    "added": 38,
+    "removed": 0,
+    "bytes": 3223,
+    "sha256": "C1CD2762326575878CEA4FA8C06B3B7E367C94310F71383CFC9CA57C42A0341A",
+    "scope": "Documentation or acceptance helper"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1",
+    "added": 158,
+    "removed": 0,
+    "bytes": 11426,
+    "sha256": "9952E19469ABC45B86178732DA97E04389096FC063C86DF26F5C30A2737655DC",
+    "scope": "Documentation or acceptance helper"
+  }
+]

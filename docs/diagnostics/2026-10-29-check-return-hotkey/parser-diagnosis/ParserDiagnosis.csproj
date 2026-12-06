@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseAppHost>false</UseAppHost>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../../../artifacts/check-return-parser-diagnosis/obj/</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)../../../../artifacts/check-return-parser-diagnosis/bin/</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Stubs.cs" />
+    <Compile Include="../../../../src/KairosCapture/Capture/ReturnChord.cs" Link="Source/ReturnChord.cs" />
+    <Compile Include="../../../../src/KairosCapture/Capture/HotkeyGesture.cs" Link="Source/HotkeyGesture.cs" />
+    <Compile Include="../../../../src/KairosCapture/Capture/CheckReturnSession.cs" Link="Source/CheckReturnSession.cs" />
+    <Compile Include="../../../../src/KairosCapture/AppSettings.cs" Link="Source/AppSettings.cs" />
+  </ItemGroup>
+</Project>

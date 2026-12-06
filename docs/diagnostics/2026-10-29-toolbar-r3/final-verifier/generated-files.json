@@ -1,0 +1,2253 @@
+{
+  "utc": "2026-10-29T11:55:24.7365266Z",
+  "count": 449,
+  "bytes": 64005609.0,
+  "files": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\KairosCapture.deps.json",
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\KairosCapture.dll",
+      "bytes": 1148928,
+      "sha256": "BC3585CAB166F3A05372D7258BA0C7BC57AC322E1058CB6373A18610D4B1F043"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\KairosCapture.exe",
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\KairosCapture.pdb",
+      "bytes": 204980,
+      "sha256": "F19A977C8B0254E7DD4A088C818FEE92F75692B2ACFFB15E9285B84E4A315466"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\KairosCapture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\dotnet-home\\.dotnet\\10.0.401.dotnetFirstUseSentinel",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\dotnet-home\\.dotnet\\10.0.401.toolpath.sentinel",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.deps.json",
+      "bytes": 487,
+      "sha256": "9AE7743B1CDB4F8314B6F6CB45AAFE63AE865232842CB9348FE06AB1C45771BB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.dll",
+      "bytes": 19968,
+      "sha256": "2C9A14F8390EFCA783D372934BD4AAED4E7F003405A08E2E9FED41E4A0195D3E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe",
+      "bytes": 162304,
+      "sha256": "D972E7098F4EA8CC7A5B30BC01220CD8AD9B6CAB8FFCC679CD2352E7155DF9D2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.pdb",
+      "bytes": 13744,
+      "sha256": "DCCEDE068A7F8BDDA00C7777953CCEA8A5CA85DB080B82A3F3EE3BD016ACCAE6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.runtimeconfig.json",
+      "bytes": 399,
+      "sha256": "3E965CD7CFD553C2FF4E842D8D8019AAAE2DA0A21D92FF85A87573DD8D1B95C6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\KairosCapture.dll",
+      "bytes": 1148928,
+      "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\KairosCapture.pdb",
+      "bytes": 205012,
+      "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\ToolbarProbeFixture.deps.json",
+      "bytes": 3328,
+      "sha256": "B173D912758F513D8BD4B2F93612D876EEFB24C1E5EB1DE9AED42A4DCACD9750"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\ToolbarProbeFixture.dll",
+      "bytes": 87552,
+      "sha256": "56A2A676E7C4EEF97ED493B22BF8EF771C272149E233EAB33E1D8A93D02F69F8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\ToolbarProbeFixture.exe",
+      "bytes": 163328,
+      "sha256": "3323F1EF27638DD4EF3BD905D1128A2B4496A6B915AF6E102B1B767BD86E5D67"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\ToolbarProbeFixture.pdb",
+      "bytes": 25856,
+      "sha256": "1E416D621D9B3D563CF273DBF9CC045912719337C238196ABBF0AEC4B15EC4BE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-bin\\ToolbarProbeFixture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\project.assets.json",
+      "bytes": 22486,
+      "sha256": "C36EB295949B8C6F5152F8EAC07523D1C173BB8FC5BCFCBDAB2125960311775F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\project.nuget.cache",
+      "bytes": 248,
+      "sha256": "507FC14E573860056FD10BD07152D2AD53FCBC14D7B6976B79F399D343BB8EAD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+      "bytes": 200,
+      "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\apphost.exe",
+      "bytes": 163328,
+      "sha256": "3323F1EF27638DD4EF3BD905D1128A2B4496A6B915AF6E102B1B767BD86E5D67"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ref\\ToolbarProbeFixture.dll",
+      "bytes": 14336,
+      "sha256": "91E0354AAA9F1901C204CBB3F1BFD4DFAB1AFB70B9E0C06C8420492E0D837585"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\refint\\ToolbarProbeFixture.dll",
+      "bytes": 14336,
+      "sha256": "91E0354AAA9F1901C204CBB3F1BFD4DFAB1AFB70B9E0C06C8420492E0D837585"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarP.5B57F88F.Up2Date",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.AssemblyInfo.cs",
+      "bytes": 1192,
+      "sha256": "D613DAA2CC17CAFA82F7747857FFF2E53B9560D374FBF8C16C1F60FE64447683"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.AssemblyInfoInputs.cache",
+      "bytes": 66,
+      "sha256": "D2D73ECC4F5D3AFCC8517AA0BC3F574FA96CAC5F5396E905EFF65C03B1640DBB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.assets.cache",
+      "bytes": 257,
+      "sha256": "20B5F1487D5F19A0453C1E1D443913FC6890B864AAE0F90569CB4D0C4E6435EE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.csproj.AssemblyReference.cache",
+      "bytes": 11628,
+      "sha256": "AAE67411690822A005E719807434F368AD15DB89517E5BE3D474AB92D3D0FE90"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.csproj.CoreCompileInputs.cache",
+      "bytes": 66,
+      "sha256": "B18E9B41D38BE77A89FD4D23266A88D576DD57FE3B558036F61295ECD8AFC0CE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.csproj.FileListAbsolute.txt",
+      "bytes": 3243,
+      "sha256": "2921A6121D9AFE103CD56E2D52176D8F53FEFFFC1490857460DF532193A55FCF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.dll",
+      "bytes": 87552,
+      "sha256": "56A2A676E7C4EEF97ED493B22BF8EF771C272149E233EAB33E1D8A93D02F69F8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig",
+      "bytes": 1224,
+      "sha256": "8B8448D4FE59A73CF95FCC7E14815B46202EE31EAB3EEE982D129B471F05C10B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.genruntimeconfig.cache",
+      "bytes": 66,
+      "sha256": "09024340B5E073F73B16BD225C9DDE5A111E2C0D810F283B3487E3F592EB61EB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.pdb",
+      "bytes": 25856,
+      "sha256": "1E416D621D9B3D563CF273DBF9CC045912719337C238196ABBF0AEC4B15EC4BE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\Release\\net10.0-windows\\win-x64\\ToolbarProbeFixture.sourcelink.json",
+      "bytes": 169,
+      "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\ToolbarProbeFixture.csproj.nuget.dgspec.json",
+      "bytes": 23100,
+      "sha256": "8915334BB8B784EDAAB2172206A856D2B721385CFDA20CD2FE941E6F3AA78613"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\ToolbarProbeFixture.csproj.nuget.g.props",
+      "bytes": 1441,
+      "sha256": "6471D32832E25B6318A02E11A262166C987BD1027B400CF2290D0AE5905F28FA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\native-obj\\ToolbarProbeFixture.csproj.nuget.g.targets",
+      "bytes": 150,
+      "sha256": "971CC9B535384849B5C661D776CD7A80833A416265E32E8968E06C367368B8B5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.bcl.cryptography.dat",
+      "bytes": 1763,
+      "sha256": "816EDA98358A1F461261C794C8CE5DE951C69B895526C88126B5A1B7A74335D7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.extensions.dependencyinjection.abstractions.dat",
+      "bytes": 4173,
+      "sha256": "C633D04F5CCE2FA2D91C5C19D229B03E4FD360923914C08EFACE4587FAC03D20"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.extensions.logging.abstractions.dat",
+      "bytes": 4299,
+      "sha256": "D023425B54E53664CA6AA379EEE2BD38A930EA8FBA4818427A3F38B575904AFE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.identitymodel.abstractions.dat",
+      "bytes": 1444,
+      "sha256": "2B6B1D600AA7E318E3244DCEF7EAA793EAE6F7F94C9B3082B5AC2F21EAABEA1A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.identitymodel.jsonwebtokens.dat",
+      "bytes": 1928,
+      "sha256": "F5CF77624A55014DAFCB0B763BA2A69C2A27E05877ABF7155ECB0A94E5504B66"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.identitymodel.logging.dat",
+      "bytes": 2418,
+      "sha256": "9B907504F263072D5BD3B4C87667E22D33C446065E0AF8D829C89AC94A0C4D86"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\list_microsoft.identitymodel.tokens.dat",
+      "bytes": 2240,
+      "sha256": "845FF8369ECBE0E273FFBB080A5CD2B57D3E6E6134AF7A25219BC5300773104E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.bcl.cryptography.10.0.2.dat",
+      "bytes": 771019,
+      "sha256": "F8E62D716B1DD6A65C11769D61E038B7AFA9C800E0D403D00B1A4A52D3F4D363"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.extensions.dependencyinjection.abstractions.8.0.0.dat",
+      "bytes": 276886,
+      "sha256": "EF92B31065A36D110B7332690A226E6FE96D35430C6F3E40FF529053EE5D80FF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.extensions.logging.abstractions.8.0.0.dat",
+      "bytes": 795935,
+      "sha256": "26675D8DE83C5394BE8814F046554054B7881F1738CABACD82A54C381EC48CCE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.identitymodel.abstractions.8.23.0.dat",
+      "bytes": 128804,
+      "sha256": "CE27E9A50DC831C519BF2A69D01ECB2C04A18C649FDA3511780DE34674CF0BBB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.identitymodel.jsonwebtokens.8.23.0.dat",
+      "bytes": 562939,
+      "sha256": "47E2203DE8EA687EB56A05411CE10FD9E8A27956F2ACCEF04EF2AA2C0DB85D9A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.identitymodel.logging.8.23.0.dat",
+      "bytes": 197509,
+      "sha256": "F47A39E5555502C5E65AE5105CAB8687CDC6CFA98EE2E411F3A1A78DBF92552A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\nupkg_microsoft.identitymodel.tokens.8.23.0.dat",
+      "bytes": 1407878,
+      "sha256": "4E491CE07152FC5C3A67A8EA50AB88F1348B198BAD4ECFABD6602F5EE250E9F7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\repository_signatures_5.0.0.dat",
+      "bytes": 2007,
+      "sha256": "5F45CBF2D7F8A4B57FEA6E43BB603D29A0682058A71EB61D900DB74860D210B0"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\service_index.dat",
+      "bytes": 9272,
+      "sha256": "CEA4D74624BE767E0569C891597C0E6F5329F19F6C9B7FCF8B8C9E9F4933A4BB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\vuln_data_base.dat",
+      "bytes": 750809,
+      "sha256": "DFDF7AC6DD1A557298B0B2A8D93DCE95F63BE9EC62C8F0B8F7A923E56D5869AF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\vuln_data_update.dat",
+      "bytes": 116,
+      "sha256": "17BEAF56FF579E68C00C5CAF909ADEB78147A8ADCAEB7AC1BF67BB66EDDE1FA7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http\\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json\\vuln_index.dat",
+      "bytes": 505,
+      "sha256": "CCFAC500727E074F8B28AFDC1D6EF0103C4212AC7AB4FE8015F79F0C3B84DA7E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "D2B706B50D86E963606D683A7DA840C4BE0B52F18446F59B4AC6D71421A8A327"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\.signature.p7s",
+      "bytes": 25739,
+      "sha256": "3F6D8C49612BFD2925FD73A7B35B4BF6316FAC64F4A5BF0993BFEA3BDC94861F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\buildTransitive\\net461\\Microsoft.Bcl.Cryptography.targets",
+      "bytes": 653,
+      "sha256": "849A3DD68D14EF75FD299544AFA74234AA6840DA968AEB9ABE273276FA349B1A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\buildTransitive\\net462\\_._",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\buildTransitive\\net8.0\\_._",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\buildTransitive\\netcoreapp2.0\\Microsoft.Bcl.Cryptography.targets",
+      "bytes": 653,
+      "sha256": "C4A5B1F14E23CE7F6CDE33154160DA2D51CC198F3ECD5C05907C197E00DCD020"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\Icon.png",
+      "bytes": 2140,
+      "sha256": "8FCF6F6CD575C0F8C643691765A7DB2A4B3B104BFBFF34646555F5CCFFDB2895"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net10.0\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net10.0\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 17250,
+      "sha256": "31533F12F2FBB927D8B9B7A9D252555B8406F508E0DD96CE12933E08B5330A14"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net462\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 314672,
+      "sha256": "663F40DD824081D114B4E7EBB74C1944AC7C0C298F5F70E1082567E9BA5A7931"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net462\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 491125,
+      "sha256": "00FF67F3E4209B183F78E5D474B91684C92590C17CBED33F4EB46E8C8B58FEE1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net8.0\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 296712,
+      "sha256": "C5475E50E5EEA869658737B85E0A0734DC4F9D38B78245EF373D0B90687293B9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net8.0\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 410457,
+      "sha256": "ED6D5DB6152007DDB51556214F6D9A246C24874C8537F9A025ACD522F8B850A9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net9.0\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 266504,
+      "sha256": "F10E4EECE1E7C5BB752CCD6723B460F6C4BC10B7357ABFD6C0CFA3F46EF7807D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\net9.0\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 371080,
+      "sha256": "01E2BA44A61CBC29E92F328D5BA4294CBF537CD67B687F82D38C4255978154AB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\netstandard2.0\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 271120,
+      "sha256": "C957ED5297976690D1EEA21DE928AABA1F60B1FC5CE208F04F851DF65840A0B4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\netstandard2.0\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 446835,
+      "sha256": "07FE5670938FF42BD418152DB8BCE5E04E5D73BB038AFD82F9944D7EF3731DAE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\netstandard2.1\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 267528,
+      "sha256": "EE4EC77963E7B97EB838F11DFC20A7D2D0057DCB41E0730265080B7C85C1EA3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\lib\\netstandard2.1\\Microsoft.Bcl.Cryptography.xml",
+      "bytes": 430636,
+      "sha256": "1F3550AA661FE2C629DCC8383BD646B2BC8B9409EEB447D89542B41389D2E549"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg",
+      "bytes": 771019,
+      "sha256": "F8E62D716B1DD6A65C11769D61E038B7AFA9C800E0D403D00B1A4A52D3F4D363"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "73C74894515D256D7375438DE24E73FF36D92F49D4E21BC91875099A72A4A194"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.nuspec",
+      "bytes": 2161,
+      "sha256": "800F66EB2F30B229597AB0D86E497EFA8471C6217823E4B74186C4B863361750"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\PACKAGE.md",
+      "bytes": 1577,
+      "sha256": "EF6F2672C0CEAB8241ED712AE20E768D12C111A1AC7893A6B1452E97EF6B2D22"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\THIRD-PARTY-NOTICES.TXT",
+      "bytes": 78041,
+      "sha256": "6D15E10A101C6BFFF2AB4429ED061BF76C456FC4B23AD6B03E0D0F8377148A21"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.bcl.cryptography\\10.0.2\\useSharedDesignerContext.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "4503C3CED4368B1AF6D8B6E80E5AA3377A2EE8CC862033DE6C8E16B30228BEE2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\.signature.p7s",
+      "bytes": 24222,
+      "sha256": "EEBC6C3E8D92ECBF0E52DBAB47B1D08C440741D80B1F2C12FD07F12912B4D305"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\buildTransitive\\net461\\Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+      "bytes": 733,
+      "sha256": "1203C973BA9000D41DF9FCB0C10EE43C02E0B7F66A3DC59904AA752E51E91E15"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\buildTransitive\\net462\\_._",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\buildTransitive\\net6.0\\_._",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+      "bytes": 733,
+      "sha256": "F3BAB18E1B1DCB31A701039028270BC3DA480008D4B92A4E593BDF203EC98B99"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\Icon.png",
+      "bytes": 7006,
+      "sha256": "3356B59B6D9C24DB3A22398C0FB3430724052FE75AE5E8430EE8EDE2FB713356"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net462\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64264,
+      "sha256": "C5A119EC89471194B505140FBA13001FA05F81C4B4725B80BB63CCB4E1408C1E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net462\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 203027,
+      "sha256": "2101D1050C7F6A1A59A2840082FCE4E0340C09C5D8A89126A49F1BDA47921008"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net6.0\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 63264,
+      "sha256": "C8C9FF532F6B40FEC4065C465FFED812B30952760203A7A84BB853152C2BEC40"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net6.0\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 184241,
+      "sha256": "AA4D827C10F7181DCB9E83C3C1565AC14C50E528B2A4227C0539F3F371C9BC46"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net7.0\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 61600,
+      "sha256": "7CB8F2B3D88600F7ABDAE8806CEBB05155452CDA69A42B53E3884AE54CA7A6C9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net7.0\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 178741,
+      "sha256": "DF126997F9A3F870468FFC21896A94EFEEBCEE02560E9603BC7CA1ED0E2EFE6A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net8.0\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\net8.0\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 179022,
+      "sha256": "0B3C9D9248B81B13E6E57593840E4D901F901921C2B202016535D1C6E072183D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\netstandard2.0\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64176,
+      "sha256": "EEB588C0E926BDD8EF5A55BF6B57796B892009EB72B68312A8C9357369C40746"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\netstandard2.0\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 203027,
+      "sha256": "2101D1050C7F6A1A59A2840082FCE4E0340C09C5D8A89126A49F1BDA47921008"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\netstandard2.1\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64264,
+      "sha256": "3A588921E88C7B989F805ADC5721ED25E24D389E8A9BC968EBCFF79F412A5288"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\lib\\netstandard2.1\\Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+      "bytes": 198380,
+      "sha256": "954F959E43125EFDCB05A083C6D4397F4B3237C70B470F2379D0B692DBCA4D9F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\LICENSE.TXT",
+      "bytes": 1139,
+      "sha256": "D7A68596AB69B06F51CA278A6545148E4269A9381C26D597C13DF5D88E08CF5B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg",
+      "bytes": 276886,
+      "sha256": "EF92B31065A36D110B7332690A226E6FE96D35430C6F3E40FF529053EE5D80FF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "3C7D4E2E301D5F9FC37CF688BB032421D6CD598519E3FBCD0337448463CBBCB4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.nuspec",
+      "bytes": 1738,
+      "sha256": "5E666A909AF764AE8AB3FAEECCC2773187D4CA4155D5D756356CAD6766443F51"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\PACKAGE.md",
+      "bytes": 2255,
+      "sha256": "5072329EAC84C6DA3A5D5EAC78196B4487CD176CC146600E427D827C4B43B3D8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\THIRD-PARTY-NOTICES.TXT",
+      "bytes": 68911,
+      "sha256": "19C19DCAC9F3EE6302CFBC6745BB8E79F08EFC4C933EB8DC5509BF14B88347EC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\useSharedDesignerContext.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "B122B43DBDFCBF79151AFF291E9A35F7A731181CB5D4004F151428CC5A65C363"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\.signature.p7s",
+      "bytes": 24223,
+      "sha256": "E99D8C4AC5EDB2C96A342AB37218DFC49E5A407FAC7C6C64594D19C9235AA7C4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\cs\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "6FE70911607215AC93FB2D5519BA1F9DF2F42D947893C6C21DA77C6ACC079E0F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\de\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "CE159E7873875DF2FD128216FA1A505D5584F03942044CE213884434E0079453"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\es\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "E08FFA2A751CFA2F8C77926EF07552D3A1E3A32F6DC28297E5E399216750189D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\fr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "45278EB487744FCE7965C3FFC768BF0EB33AA41B46DE229C4E854FDF769DC214"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\it\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "DB0C63EEED26C904C13392B0CE62ED0117CC032B09A8FA96BB700CD707D10A0E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\ja\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21664,
+      "sha256": "E54D515188FBEE7A8CD09E4A4FDA4B2D927261B7B6D6A75E1FE51D8C4EBA9550"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\ko\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21280,
+      "sha256": "FBFD0E81F0EBE48AC0991DD7CD7C8B4BEFFAB8E1B5720C2551352101A6F3D57D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\Microsoft.Extensions.Logging.Generators.dll",
+      "bytes": 72976,
+      "sha256": "75F1FF4661EE2F9215C391D808771B06C1110479DBD1D8FB7D1C28EE3DA6FC0C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\pl\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "B30C9FAFBC50D96ADBC88EF9A38F51505766271EF64A7A7DD1AA764913E20E6A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\pt-BR\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21264,
+      "sha256": "D357D8AAB3419D75A31380C1F7422BACE4A4362CAD27CB01EA93C0E242975771"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\ru\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 23200,
+      "sha256": "6E67AD92A51CB5E8711B53AFC9306F16BBD5A71E98A247C3A747BF0464992D8E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\tr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21168,
+      "sha256": "8D34EB9EBBEA245091129816F345C5022CDEEA318123DE57C518358AF63DD7C3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\zh-Hans\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20640,
+      "sha256": "6EE6D7A51D16E39FCEB659F4B259514401965E03268FB4400B29203E38E56FE1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn3.11\\cs\\zh-Hant\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20144,
+      "sha256": "4036C18BE0953AE1D52C1C9CFB69DA18637D6C30BCDA90A66536DA46F775473F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\cs\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "6FE70911607215AC93FB2D5519BA1F9DF2F42D947893C6C21DA77C6ACC079E0F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\de\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "CE159E7873875DF2FD128216FA1A505D5584F03942044CE213884434E0079453"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\es\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "E08FFA2A751CFA2F8C77926EF07552D3A1E3A32F6DC28297E5E399216750189D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\fr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "45278EB487744FCE7965C3FFC768BF0EB33AA41B46DE229C4E854FDF769DC214"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\it\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "DB0C63EEED26C904C13392B0CE62ED0117CC032B09A8FA96BB700CD707D10A0E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\ja\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21664,
+      "sha256": "E54D515188FBEE7A8CD09E4A4FDA4B2D927261B7B6D6A75E1FE51D8C4EBA9550"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\ko\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21280,
+      "sha256": "FBFD0E81F0EBE48AC0991DD7CD7C8B4BEFFAB8E1B5720C2551352101A6F3D57D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\Microsoft.Extensions.Logging.Generators.dll",
+      "bytes": 91296,
+      "sha256": "2291BEA2FE5FA30D25E973B88C5B8825601EE5FB66FF42E813263C5B8B083D34"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\pl\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "B30C9FAFBC50D96ADBC88EF9A38F51505766271EF64A7A7DD1AA764913E20E6A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\pt-BR\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21264,
+      "sha256": "D357D8AAB3419D75A31380C1F7422BACE4A4362CAD27CB01EA93C0E242975771"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\ru\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 23200,
+      "sha256": "6E67AD92A51CB5E8711B53AFC9306F16BBD5A71E98A247C3A747BF0464992D8E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\tr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21168,
+      "sha256": "8D34EB9EBBEA245091129816F345C5022CDEEA318123DE57C518358AF63DD7C3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\zh-Hans\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20640,
+      "sha256": "6EE6D7A51D16E39FCEB659F4B259514401965E03268FB4400B29203E38E56FE1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.0\\cs\\zh-Hant\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20144,
+      "sha256": "4036C18BE0953AE1D52C1C9CFB69DA18637D6C30BCDA90A66536DA46F775473F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\cs\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "6FE70911607215AC93FB2D5519BA1F9DF2F42D947893C6C21DA77C6ACC079E0F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\de\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "CE159E7873875DF2FD128216FA1A505D5584F03942044CE213884434E0079453"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\es\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "E08FFA2A751CFA2F8C77926EF07552D3A1E3A32F6DC28297E5E399216750189D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\fr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21784,
+      "sha256": "45278EB487744FCE7965C3FFC768BF0EB33AA41B46DE229C4E854FDF769DC214"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\it\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "DB0C63EEED26C904C13392B0CE62ED0117CC032B09A8FA96BB700CD707D10A0E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\ja\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21664,
+      "sha256": "E54D515188FBEE7A8CD09E4A4FDA4B2D927261B7B6D6A75E1FE51D8C4EBA9550"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\ko\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21280,
+      "sha256": "FBFD0E81F0EBE48AC0991DD7CD7C8B4BEFFAB8E1B5720C2551352101A6F3D57D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\Microsoft.Extensions.Logging.Generators.dll",
+      "bytes": 75936,
+      "sha256": "6A2BC5E73DF4F4698C22D2459ABFFB3306DBA39A7CC2E8F142DE6C033F9F0498"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\pl\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21152,
+      "sha256": "B30C9FAFBC50D96ADBC88EF9A38F51505766271EF64A7A7DD1AA764913E20E6A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\pt-BR\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21264,
+      "sha256": "D357D8AAB3419D75A31380C1F7422BACE4A4362CAD27CB01EA93C0E242975771"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\ru\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 23200,
+      "sha256": "6E67AD92A51CB5E8711B53AFC9306F16BBD5A71E98A247C3A747BF0464992D8E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\tr\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 21168,
+      "sha256": "8D34EB9EBBEA245091129816F345C5022CDEEA318123DE57C518358AF63DD7C3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\zh-Hans\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20640,
+      "sha256": "6EE6D7A51D16E39FCEB659F4B259514401965E03268FB4400B29203E38E56FE1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\analyzers\\dotnet\\roslyn4.4\\cs\\zh-Hant\\Microsoft.Extensions.Logging.Generators.resources.dll",
+      "bytes": 20144,
+      "sha256": "4036C18BE0953AE1D52C1C9CFB69DA18637D6C30BCDA90A66536DA46F775473F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\buildTransitive\\net461\\Microsoft.Extensions.Logging.Abstractions.targets",
+      "bytes": 697,
+      "sha256": "44E8222A86AFDB4D552509557CBF89A056056682BE6690554F14AA476E77B444"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\buildTransitive\\net462\\Microsoft.Extensions.Logging.Abstractions.targets",
+      "bytes": 1507,
+      "sha256": "956112AB4506F26794830FF56D0BA43098FB7DD5FE4753F505963E0E20960EA5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\buildTransitive\\net6.0\\Microsoft.Extensions.Logging.Abstractions.targets",
+      "bytes": 1507,
+      "sha256": "956112AB4506F26794830FF56D0BA43098FB7DD5FE4753F505963E0E20960EA5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Logging.Abstractions.targets",
+      "bytes": 697,
+      "sha256": "B5A49745618BC5474B5F56980EA0AD2A962D2ED7ECE8C6C589C183FE26A0C37F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\buildTransitive\\netstandard2.0\\Microsoft.Extensions.Logging.Abstractions.targets",
+      "bytes": 1507,
+      "sha256": "956112AB4506F26794830FF56D0BA43098FB7DD5FE4753F505963E0E20960EA5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\Icon.png",
+      "bytes": 7006,
+      "sha256": "3356B59B6D9C24DB3A22398C0FB3430724052FE75AE5E8430EE8EDE2FB713356"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net462\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 67856,
+      "sha256": "5907C585797617C998DF0953D2A05D334A9D80F04A5C0BC20377725327E3355D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net462\\Microsoft.Extensions.Logging.Abstractions.xml",
+      "bytes": 91749,
+      "sha256": "8EA6209C93E063A0F0E03FEB43DBE05F0E7E4CD5117B6519C566183D27B7B81C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net6.0\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 66336,
+      "sha256": "EE90C97FDA30A9EFA521DBCBB05296F686661062F272536E32D3D57E171CA274"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net6.0\\Microsoft.Extensions.Logging.Abstractions.xml",
+      "bytes": 84095,
+      "sha256": "1553D3820F78A2D8F513E23B472E1B258B82AF0063F5FED01FD42B4FF050DDB8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net7.0\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65296,
+      "sha256": "DBD9AA7C1783C8D0FF6ADF448E3273163EBFD0A756B6257BCB64091BD0692058"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net7.0\\Microsoft.Extensions.Logging.Abstractions.xml",
+      "bytes": 80151,
+      "sha256": "3E3C5A358B238D72A0C081E7BEEFA36C02023784EFD36D8987B0FCC503854A76"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net8.0\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\net8.0\\Microsoft.Extensions.Logging.Abstractions.xml",
+      "bytes": 80151,
+      "sha256": "3E3C5A358B238D72A0C081E7BEEFA36C02023784EFD36D8987B0FCC503854A76"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\netstandard2.0\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 67864,
+      "sha256": "E899E37DFC2DD433807C205E764C32EA34BB95DA083E189D7615947DD16C51E8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\lib\\netstandard2.0\\Microsoft.Extensions.Logging.Abstractions.xml",
+      "bytes": 91749,
+      "sha256": "8EA6209C93E063A0F0E03FEB43DBE05F0E7E4CD5117B6519C566183D27B7B81C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\LICENSE.TXT",
+      "bytes": 1139,
+      "sha256": "D7A68596AB69B06F51CA278A6545148E4269A9381C26D597C13DF5D88E08CF5B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg",
+      "bytes": 795935,
+      "sha256": "26675D8DE83C5394BE8814F046554054B7881F1738CABACD82A54C381EC48CCE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "79F2080F8A9718D6511DE83694DD2F2BDF3DFDBC7F0334FEBEDB863620819F43"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.nuspec",
+      "bytes": 2552,
+      "sha256": "E49E6E9827EA70FB0F7C8162AA4356A1D2D211157851BA3FAEB2CBACBBA913F5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\PACKAGE.md",
+      "bytes": 5715,
+      "sha256": "D3BC026ADB56A7AD3C914DDA7660104CE68C4FDC27F54D8F9E46A1C713EC8A33"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\THIRD-PARTY-NOTICES.TXT",
+      "bytes": 68911,
+      "sha256": "19C19DCAC9F3EE6302CFBC6745BB8E79F08EFC4C933EB8DC5509BF14B88347EC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.extensions.logging.abstractions\\8.0.0\\useSharedDesignerContext.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "09340C5BBB8EC69731E68BC4524BA5B69940615B55380F34E7E21919D0E184C4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\.signature.p7s",
+      "bytes": 25731,
+      "sha256": "39F610937F34381CB1D4EBE620809D5B3735F0F4ABAADCDCB4869984696AE663"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19760,
+      "sha256": "1E4820A90BE7B934A920640106F57B5AAB3A8B92C78C613E5E1DED2E653A74BB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19760,
+      "sha256": "C364D052637840058D47A3636EC094268D679504179C02FCE40236D2309FF2AD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19744,
+      "sha256": "00F37E787D2D45174D3DBF718FFAF8358EC84238EF9EAB87523937633CF93326"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19248,
+      "sha256": "B83DCD767B27749D33326584767C8DFDBC9C4F647E340E996ADB01F87E794C8E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19240,
+      "sha256": "CB4603C292A5B19CDD65BBFFE310219E8ED1F6C92E23E0A55B99BCF293A9291A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19760,
+      "sha256": "06E5B25E79A97822BA178142B909D27B64254016D6EBFB742C32C1694237AC82"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Abstractions.xml",
+      "bytes": 16405,
+      "sha256": "5E729E604A63929BA0D77D1B484DA1144D719E5A76DC32A8109ACF609CA2FC3B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg",
+      "bytes": 128804,
+      "sha256": "CE27E9A50DC831C519BF2A69D01ECB2C04A18C649FDA3511780DE34674CF0BBB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "8E4D59D3835D5D1AEDCE820E2D4D17225B2884AEBE782128C59410FF69803E1B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.nuspec",
+      "bytes": 1313,
+      "sha256": "DD4E4B0FEE609F0EA6966626ADE118B8FC2F7928F090F75348B4515104430D3C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.abstractions\\8.23.0\\README.md",
+      "bytes": 6350,
+      "sha256": "97815EAD25484FA18C54F31B78BA899E16865C052A21E5A17200B21CE2DAC207"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "DE43BE223C4D591C0F3B6401145BD7A12E183299EF1DC64429401CBE1361759F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\.signature.p7s",
+      "bytes": 25730,
+      "sha256": "9C70C5646181692135ECF7BD5E65543B957D89EBB683A662A2A8F741FB280992"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 148073,
+      "sha256": "A167AD12C5D46F5F836490A9C36A2B0C5B1A409B111632BFCD320A7EA9A35D80"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 168752,
+      "sha256": "E472E27FEF5B347DCABD3CBE46B1C80F79BD80618AF402ED817428481A5268F2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 138342,
+      "sha256": "82944040EA4781A26F394E25B05E58492AC5CF8FD96F3AE15011C8BACE2503B3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 169760,
+      "sha256": "68D56DE8B91BF1FB39FB0B816045B1DA9604096496C4FA930BF5499CC834350E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 138342,
+      "sha256": "82944040EA4781A26F394E25B05E58492AC5CF8FD96F3AE15011C8BACE2503B3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 171312,
+      "sha256": "779B09EA64BA470ADB709DEF96B16E537F6134012528A5D98EF68EA6E9247506"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 139482,
+      "sha256": "C175F583CFB721B7BB68EE201F5B665447ECD36D66BB3D425EB5FD36286702DF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 173872,
+      "sha256": "FC3442CCAAC2D73CEDDFB344D9EB9849D58327DD24406142DE8CB3B17D9B8D53"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 148055,
+      "sha256": "37E51DD91996968357F65ADE55DC4EB8D3E72CAE7A5CD7C71843EB15B78F9EAC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174392,
+      "sha256": "CADE1D112A2117D33B5E0D2AD3AAD9207B2E7012DDFA3088749C7C72547084E8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 148055,
+      "sha256": "37E51DD91996968357F65ADE55DC4EB8D3E72CAE7A5CD7C71843EB15B78F9EAC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 168752,
+      "sha256": "8ED24F8BDA458B7ABDE09898E87DAE36805057F65D341533445E7B4B9266505B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.JsonWebTokens.xml",
+      "bytes": 138342,
+      "sha256": "82944040EA4781A26F394E25B05E58492AC5CF8FD96F3AE15011C8BACE2503B3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg",
+      "bytes": 562939,
+      "sha256": "47E2203DE8EA687EB56A05411CE10FD9E8A27956F2ACCEF04EF2AA2C0DB85D9A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "A37590B201160E1A1AE4EC91718E16D3EC8722439A205F6F80881216FA6A50A6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\microsoft.identitymodel.jsonwebtokens.nuspec",
+      "bytes": 2828,
+      "sha256": "A50B19A82A2861A0CD403AA4E1B490BF0870A4DB8D61727F33354DD11BB3903C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\README.md",
+      "bytes": 6350,
+      "sha256": "97815EAD25484FA18C54F31B78BA899E16865C052A21E5A17200B21CE2DAC207"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "884CA07E66C114E595FA9BC8AB1FB17CF4521DC1496064BBE4E8E7F0804FC639"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\.signature.p7s",
+      "bytes": 25730,
+      "sha256": "7EB8972FCF51D9287DAA7521C6929BE9929F894F9AE24117F6DB105451DFAD23"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 43604,
+      "sha256": "D5DC8A1ADCFBD315CCB62F3643261C872838746402CB1C337B3E28E26F0FDC12"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 39192,
+      "sha256": "79287F5C34F05DA9FDEC5DC1A305428EC7B0322D8B6588F46AB05E4D47FE43C9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 54463,
+      "sha256": "F54F9D598A9011C7E350502FB7DBB7AF7A3BE84713326FC35206F07DCC792C1E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 39240,
+      "sha256": "A0211F63C593B1AF2CC089EB6794C2E37A9FCE0B9A2ED35613A1FCD1623DF1AC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 54463,
+      "sha256": "F54F9D598A9011C7E350502FB7DBB7AF7A3BE84713326FC35206F07DCC792C1E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 37168,
+      "sha256": "2C585EABF864C864B50D165C10B2AB92C2B25517E10F4CD459F335E81F60B5AA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 43241,
+      "sha256": "71CABD52E39CB164D68647C0AD291D3A632B9E5017204402CFE44B5C6BFB5E69"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38208,
+      "sha256": "FB495B1409F1CA92BEB555E5C0B3A09C97FB82EBF4D1AAAA9E1506ACBE598A99"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 43604,
+      "sha256": "D5DC8A1ADCFBD315CCB62F3643261C872838746402CB1C337B3E28E26F0FDC12"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38176,
+      "sha256": "2B77576A53094E03C6281F32698FC801F0B95DA323EF57E6B11A1B15493AD325"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 43604,
+      "sha256": "D5DC8A1ADCFBD315CCB62F3643261C872838746402CB1C337B3E28E26F0FDC12"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 39192,
+      "sha256": "C48B7FEE31F9B2BDC0D8B927C3157D19FB522D9E825B9DF970B095D9B5A11FFC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Logging.xml",
+      "bytes": 54463,
+      "sha256": "F54F9D598A9011C7E350502FB7DBB7AF7A3BE84713326FC35206F07DCC792C1E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg",
+      "bytes": 197509,
+      "sha256": "F47A39E5555502C5E65AE5105CAB8687CDC6CFA98EE2E411F3A1A78DBF92552A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "4BB58B4863C96762CF52599526D653019E6F62A59569D741D53E2F4DC4412F40"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.nuspec",
+      "bytes": 2313,
+      "sha256": "70843BA2F0077976A00760FA2ECB26B8279E461472787543CE7ABF1B255F8E4B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.logging\\8.23.0\\README.md",
+      "bytes": 6350,
+      "sha256": "97815EAD25484FA18C54F31B78BA899E16865C052A21E5A17200B21CE2DAC207"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\.nupkg.metadata",
+      "bytes": 182,
+      "sha256": "B8A096B0F74654C84E82E83C6AD0D2E9219131C10B0C3FF48E9E8E493E05F2D1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\.signature.p7s",
+      "bytes": 25731,
+      "sha256": "042B404C971CE077CD1F11F7C7C56D552C5874C3CFB9389EFFF63BB9F6205C8C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net10.0\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 657637,
+      "sha256": "D57EAED025C8C938D46990033A264A297735DEDBBCD746B7E40EA42B6CED7C0D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 412456,
+      "sha256": "8AC29A814D54F5EEA0F17E4E07BD1B4F3EA8F9A59CB357E851582365928000D1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net462\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 660152,
+      "sha256": "16A033238352F2BC6E363E876586D4F79A45474DC9A8C2B42F7B1C932472BEE9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416048,
+      "sha256": "DFBB16EB79D372A279563DA2B70A69FE8C224AEEF3701FF5788BEBF504DB9D38"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net472\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 664866,
+      "sha256": "5A063D84EB9D768257D47E160E20C371EFCB74850B25C70F4ADE95E9F87484B3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 418096,
+      "sha256": "C61C0C76AA2C986CECED361837990A9C75A925B89730AF5ABA3661C4379D983C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net6.0\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 657336,
+      "sha256": "08E3B5AC3D9EEBBCA27B19DEDE661694F7E1029BE7EDDF755BA030C6E25BA71B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 417584,
+      "sha256": "A34FBF3F159EED4121E18FED8A54AFF420D5A6867AC1597C725C0D66623716A9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net8.0\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 657336,
+      "sha256": "08E3B5AC3D9EEBBCA27B19DEDE661694F7E1029BE7EDDF755BA030C6E25BA71B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416544,
+      "sha256": "971211B21BAC7BC6F1360AC103DD4FAF5D617ADEA272F832AAFEEB7A0B0ED60E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\net9.0\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 657637,
+      "sha256": "D57EAED025C8C938D46990033A264A297735DEDBBCD746B7E40EA42B6CED7C0D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 411416,
+      "sha256": "24B290A3024688FB2A4972AA37F5739D85975EC7FD3939DC07BCA664D72ED236"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\lib\\netstandard2.0\\Microsoft.IdentityModel.Tokens.xml",
+      "bytes": 654627,
+      "sha256": "E21E1CBB198162B1AA8B038F97F22448AC041BE2D7365192A54AC5C8DC4F399D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg",
+      "bytes": 1407878,
+      "sha256": "4E491CE07152FC5C3A67A8EA50AB88F1348B198BAD4ECFABD6602F5EE250E9F7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+      "bytes": 88,
+      "sha256": "FD3A2AD16AA423D31C708775136B121B18977500EE1E298000BF044141FB795E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.nuspec",
+      "bytes": 5474,
+      "sha256": "7AD463E3B534382C36FA560AD089EF8FFE21F75355F691B63B0744B505965BE5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages\\microsoft.identitymodel.tokens\\8.23.0\\README.md",
+      "bytes": 6350,
+      "sha256": "97815EAD25484FA18C54F31B78BA899E16865C052A21E5A17200B21CE2DAC207"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\KairosCapture.csproj.nuget.dgspec.json",
+      "bytes": 23220,
+      "sha256": "0A73B629FF5CEF138C193CE3813CEEE58BE2FB719A58F1444055494A7B470379"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\KairosCapture.csproj.nuget.g.props",
+      "bytes": 1441,
+      "sha256": "6471D32832E25B6318A02E11A262166C987BD1027B400CF2290D0AE5905F28FA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\KairosCapture.csproj.nuget.g.targets",
+      "bytes": 583,
+      "sha256": "23B3DD30696C5CFD7DE411DCDA58A2EAEC2A4DA84246854D8F0E9FA26B135505"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\project.assets.json",
+      "bytes": 44478,
+      "sha256": "9A09525BF277256E3D0F103944A8FC4CC4B786DB09E4B9100866F40EAA1ED402"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\project.nuget.cache",
+      "bytes": 2029,
+      "sha256": "4B44E429DB937C3CE519B7D87CED3401F73593704CDC0A90D61A74C592B727BA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+      "bytes": 200,
+      "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\App.baml",
+      "bytes": 951,
+      "sha256": "5436D980096951B61A4FEF130B6E273A0394FA7EE66DCD9DEED8A84C0F4998C5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\App.g.cs",
+      "bytes": 2680,
+      "sha256": "78F67A438C677DCD207DD6D4DAAA6BC75CC6EF84852CAE36BE471D87E5B14BDB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\apphost.exe",
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\Glass.baml",
+      "bytes": 6427,
+      "sha256": "E52EB626EE3198433F16139CB53DFCF70C1DD2616A484BB1C2E1EA68AC780E81"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\Icons.baml",
+      "bytes": 9889,
+      "sha256": "E8D0E3E9452BFC0006DE84067639EFC31D4718420700377396FED6CF82AC1109"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCa.76476072.Up2Date",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture_MarkupCompile.cache",
+      "bytes": 764,
+      "sha256": "5BB708FB8BD3EF5278E580C9D26600765180DBBC84B1802FC971B2A5CD089A15"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.AssemblyInfo.cs",
+      "bytes": 1368,
+      "sha256": "F58232B4BB858B4D3722CAD99F80317ADA3D52CE66A9B7BDE6B0A1825E334276"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.AssemblyInfoInputs.cache",
+      "bytes": 66,
+      "sha256": "D5290B099B49DEE550F879E584CF943CE79033A26ED0866CBEB054C988A3DA6B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.assets.cache",
+      "bytes": 7810,
+      "sha256": "3AD5D46AE0C2148ADC43BE58B0BB814F8A1AC8CA8FA05434A9D8EBF1A16D5E55"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.csproj.AssemblyReference.cache",
+      "bytes": 4418,
+      "sha256": "E77A5A6434D995252EE30F70F346B9767D05670BFB97F30A1E9DF8F5E92BE2A2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.csproj.CoreCompileInputs.cache",
+      "bytes": 66,
+      "sha256": "04A657F8F765CCC546F9DD2D6D648CCAB75A087F6A1959E11B477A5E60EFFDAF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.csproj.FileListAbsolute.txt",
+      "bytes": 4593,
+      "sha256": "072C889F9B0D350C7F83128956521F9D75794C99E4868FB7DC44209E4C3C3511"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.dll",
+      "bytes": 1148928,
+      "sha256": "BC3585CAB166F3A05372D7258BA0C7BC57AC322E1058CB6373A18610D4B1F043"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.g.resources",
+      "bytes": 27620,
+      "sha256": "CB9EB2B09A0EB180D215C39FC197D150FB46A036D161DDADD808720D234AD3E4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.GeneratedMSBuildEditorConfig.editorconfig",
+      "bytes": 1186,
+      "sha256": "9E4CE7ECEF955857344960ABD1B778AA7B544CD6D01B3CC621461EED2276A228"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.genruntimeconfig.cache",
+      "bytes": 66,
+      "sha256": "990DCF730B8B555141D00CA2684789D85480673502D6042C936ACA978DC482E6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.pdb",
+      "bytes": 204980,
+      "sha256": "F19A977C8B0254E7DD4A088C818FEE92F75692B2ACFFB15E9285B84E4A315466"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.sourcelink.json",
+      "bytes": 169,
+      "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\MainWindow.baml",
+      "bytes": 5440,
+      "sha256": "903AC2F322922169DCEFE249A470D3519864B70E3A490769C901CD26523EE331"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\MainWindow.g.cs",
+      "bytes": 15682,
+      "sha256": "8EE4DEB6F5FDDF02A244A9E538F79EC7E984E9B4EEF7DB957A5D29AD7186E1A3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\PublishOutputs.7b3d0766e4.txt",
+      "bytes": 1960,
+      "sha256": "2839593132B329601830A17670056A1913FEB5DBB55BD4BE33867FEDD4EEEEB8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\ref\\KairosCapture.dll",
+      "bytes": 301056,
+      "sha256": "9B5800173BA40E17D6B08703B75B8B16C9DACCDEE5061DFAF997CA8AABF16953"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\refint\\KairosCapture.dll",
+      "bytes": 301056,
+      "sha256": "9B5800173BA40E17D6B08703B75B8B16C9DACCDEE5061DFAF997CA8AABF16953"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\obj\\Release\\net10.0-windows\\win-x64\\Theme.baml",
+      "bytes": 4537,
+      "sha256": "31F1F6BD762355C0B5ABD9414D83BA7A6A99102C8663EDEA498DBC1310D38DF7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-bin\\KairosCapture.deps.json",
+      "bytes": 487,
+      "sha256": "9AE7743B1CDB4F8314B6F6CB45AAFE63AE865232842CB9348FE06AB1C45771BB"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-bin\\KairosCapture.dll",
+      "bytes": 19968,
+      "sha256": "2C9A14F8390EFCA783D372934BD4AAED4E7F003405A08E2E9FED41E4A0195D3E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-bin\\KairosCapture.exe",
+      "bytes": 162304,
+      "sha256": "D972E7098F4EA8CC7A5B30BC01220CD8AD9B6CAB8FFCC679CD2352E7155DF9D2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-bin\\KairosCapture.pdb",
+      "bytes": 13744,
+      "sha256": "DCCEDE068A7F8BDDA00C7777953CCEA8A5CA85DB080B82A3F3EE3BD016ACCAE6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-bin\\KairosCapture.runtimeconfig.json",
+      "bytes": 399,
+      "sha256": "3E965CD7CFD553C2FF4E842D8D8019AAAE2DA0A21D92FF85A87573DD8D1B95C6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\project.assets.json",
+      "bytes": 21427,
+      "sha256": "4A51B360FDEF8E50E8513123A96D32CE48C09A69A9E7B12A6E96D04494E451D4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\project.nuget.cache",
+      "bytes": 252,
+      "sha256": "AF068618C4D866BFB357199175A1DBCDAA512EFA7FA5C30EFD7571815A28742A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+      "bytes": 200,
+      "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\apphost.exe",
+      "bytes": 162304,
+      "sha256": "D972E7098F4EA8CC7A5B30BC01220CD8AD9B6CAB8FFCC679CD2352E7155DF9D2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.dll",
+      "bytes": 19968,
+      "sha256": "2C9A14F8390EFCA783D372934BD4AAED4E7F003405A08E2E9FED41E4A0195D3E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\KairosCapture.pdb",
+      "bytes": 13744,
+      "sha256": "DCCEDE068A7F8BDDA00C7777953CCEA8A5CA85DB080B82A3F3EE3BD016ACCAE6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\PublishOutputs.6686ad46d5.txt",
+      "bytes": 821,
+      "sha256": "BA4A095A6526D9B1E244FE544459E28E6B230E9D4C9854D84BE71831CA3F5BA7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\ref\\KairosCapture.dll",
+      "bytes": 6144,
+      "sha256": "A3861899ECDB03EA8F66ADB5D7C0258EA7BE0FC2F4C9D193140FF59C9C6AFDC1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\refint\\KairosCapture.dll",
+      "bytes": 6144,
+      "sha256": "A3861899ECDB03EA8F66ADB5D7C0258EA7BE0FC2F4C9D193140FF59C9C6AFDC1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.AssemblyInfo.cs",
+      "bytes": 1174,
+      "sha256": "B339AC4902045DA9C504E0B8A86A18626F8F3D2279519F7D8D907CFACFF452E2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.AssemblyInfoInputs.cache",
+      "bytes": 66,
+      "sha256": "68731F644260015AF73BE90E1DB221D2D4BBEF5235B51058D0C75BBFC0592A5F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.assets.cache",
+      "bytes": 257,
+      "sha256": "E1C01B6378DEC3901C1C03A99C701ECC68058371D8A0FA9C3326C544FDE46A56"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.csproj.CoreCompileInputs.cache",
+      "bytes": 66,
+      "sha256": "1EFAA93260CC960107C51777D2AF5C2C6917D53BE36BBB15EB7BEA2EC334EB6C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.csproj.FileListAbsolute.txt",
+      "bytes": 2809,
+      "sha256": "58EC7FB8C6DF12D79560A9162D926681DA9002A84A62EBE82761FE7208B52180"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.GeneratedMSBuildEditorConfig.editorconfig",
+      "bytes": 936,
+      "sha256": "D0C4438B537F4F4F7443DCA2A4D79E8D8924C6EB651244A868A3F0E50C98BC87"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.genruntimeconfig.cache",
+      "bytes": 66,
+      "sha256": "5789D6BC6A6793FA057A53C26205ACC8A8519F1CBF86994B43E1EF1EF2793887"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\Release\\net10.0-windows\\win-x64\\RestartProcessFixture.sourcelink.json",
+      "bytes": 169,
+      "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\RestartProcessFixture.csproj.nuget.dgspec.json",
+      "bytes": 22011,
+      "sha256": "11D0ECF286FB72A498471ED96C2B3BAB60594FA69F9044F0BE9CFD8108655217"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\RestartProcessFixture.csproj.nuget.g.props",
+      "bytes": 1441,
+      "sha256": "6471D32832E25B6318A02E11A262166C987BD1027B400CF2290D0AE5905F28FA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\process-obj\\RestartProcessFixture.csproj.nuget.g.targets",
+      "bytes": 150,
+      "sha256": "971CC9B535384849B5C661D776CD7A80833A416265E32E8968E06C367368B8B5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\KairosCapture.deps.json",
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\KairosCapture.dll",
+      "bytes": 1148928,
+      "sha256": "BC3585CAB166F3A05372D7258BA0C7BC57AC322E1058CB6373A18610D4B1F043"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\KairosCapture.exe",
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\KairosCapture.pdb",
+      "bytes": 204980,
+      "sha256": "F19A977C8B0254E7DD4A088C818FEE92F75692B2ACFFB15E9285B84E4A315466"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\KairosCapture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\publish\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-09c045d0259f4ac9a39c34be6ced27c7\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-20b32d2049e3406a936e83b0ab4d0495\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-3751b0ea284a4a1ab21e16d4615d4349\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-4c883b22574b4040a33cd03b9896dbb8\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-761cc261aca246f58334402980ebcece\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-9fe05e687e3e4a659c112ce6f5a37bc5\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp\\KairosCapture-diagnostics-df05c0a16ebe4ac7bb2f0bc8a1357f45\\openai-session.lock",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\after-git-status.txt",
+      "bytes": 5795,
+      "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\after-identity-attempt1.json",
+      "bytes": 517992,
+      "sha256": "818515BE9F425116689E61791B00EB24C02AF9A1D845C30B10AFCB94E10E7D8B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\after-identity.json",
+      "bytes": 517992,
+      "sha256": "B6506786854B3255A32AE66754A7456FE7575E4A15C43CD89853DF5F9F2AE0C8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\before-git-status.txt",
+      "bytes": 5795,
+      "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\before-identity.json",
+      "bytes": 517993,
+      "sha256": "6D432CFE4F091FCC6254E6DA4974C7D85E02D9BEFF32CCFB0AFBAB37B8E8BF1F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\complete-source-binding.json",
+      "bytes": 81,
+      "sha256": "6E9806294F76AA1ECBEBC0B3D309D2BA5B953012FE9FAE7267DB7E4F3615C1C6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\diff-check.stderr.txt",
+      "bytes": 151,
+      "sha256": "3A9AB0130CE00AF4BC57FEECA2F0D4B37E4A13140DBE7E2DA787F16DE4D2DDA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\diff-check.stdout.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\diff-read-coverage.json",
+      "bytes": 220,
+      "sha256": "79BA3A3D90B874F7F293BB62A1C51F65EC89C36B433AA7EE8D53F3E114C7AE61"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\identity.ps1",
+      "bytes": 7350,
+      "sha256": "377C9D57B97BA029EBB76778D4007EBB7C6610BBCB160EAB18BBA3921D406265"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\independent-output-checks.json",
+      "bytes": 2253,
+      "sha256": "639457AEC10A2E277AD398C2AC9A0C19BE3EC3665FDC1FA6D5AC5606DE4E1581"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\inspect-results.ps1",
+      "bytes": 5667,
+      "sha256": "0BEB616962DE0C130EF92405ED9279E5901180E4BC18B09D8B9EC8B470707549"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\latest-run-path.txt",
+      "bytes": 136,
+      "sha256": "C3FCFB2681094996F144D4CDB683F9657207D41B5E8C93286BD53C2B6DAE955E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\product-diffstat.stderr.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\product-diffstat.txt",
+      "bytes": 1229,
+      "sha256": "B57D7B0A895421301D119E527F5136E790931C4C55264A7944BB53B01DB492CE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\product-numstat.stderr.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\product-numstat.tsv",
+      "bytes": 901,
+      "sha256": "26DB63EB5B48DCB6D2A9B26F3D651B2865BA24EB09EE5825323E2F168DB4950C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\regenerate-patch.ps1",
+      "bytes": 2217,
+      "sha256": "6DA8B911BD126F8EB5972A545B4ADAAEC6344F10340838E2A1321D3CF0236AFE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\regenerated-patch.json",
+      "bytes": 3604,
+      "sha256": "A910DA33A7781E04CAEB1C6752A2AF1C53300FC6D5C484470B6A3D1B1738360D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\regenerated-product.patch",
+      "bytes": 134402,
+      "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\REPORT.md",
+      "bytes": 22329,
+      "sha256": "8A15C3A5E17F2EC3CEF7826839C0E38D81F8205BB98E90C20000E921D75E6DAD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\reverse-check.stderr.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\reverse-check.stdout.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra.stdout.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs\\application.log",
+      "bytes": 134,
+      "sha256": "B0FF3FB532AF65FA0585498AC054DE8C2A9A383A64A397BA49964EB02FE89887"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private.stdout.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs\\application.log",
+      "bytes": 134,
+      "sha256": "4895F7ED3E9D1CB553B455E76233FDD707E3DCB06D998D95334C1F195649BB18"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout.stdout.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs\\application.log",
+      "bytes": 151,
+      "sha256": "177905E6989D22924E55487DF28624E2A49426B279DC22F5A6434BE5B1C7A5F6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\build.binlog",
+      "bytes": 461898,
+      "sha256": "7AA7B00ADE2994BE8005DA95CCA182C01A3AFB6F92E9F264D5000619E07F9961"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\build.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\build.stdout.log",
+      "bytes": 645,
+      "sha256": "F36971A1584F6064CAE0E668C407550EC06194A48A11E1305FEABA034676B6AD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\commands.json",
+      "bytes": 16231,
+      "sha256": "F01EEE3634A4FE1DE376FD29F459981CF10BD487E2656DFC7D1AB1A449A2B484"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\environment.json",
+      "bytes": 1688,
+      "sha256": "4D5679296DEFBF2F297319AE6F7DD8F855E4BA70A223E6ED85CC659B1E5E1CBD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\gate-line-pid-bindings.json",
+      "bytes": 2090,
+      "sha256": "00AE471C77E9BF2B4CA1C65BF95C92E13AA028BC8F5CAEE4881BA7BC3E00E392"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\native-fixture-build.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\native-fixture-build.stdout.log",
+      "bytes": 485,
+      "sha256": "03BB4B04473668F2815F76C4B5380788D22CC617ECC495BACCEAC27ACD15A8DC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\checks.json",
+      "bytes": 1268,
+      "sha256": "A722F096F04F1BA7489C98C364FD5567CA94B3251F7DBA95EA6E16D44E8A8566"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\result.json",
+      "bytes": 216,
+      "sha256": "0EFCCFCAAB1129B2F14731AC8D940CD972EB1E7EDDF3FBAD9CBA2B9AE618EFE8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\checks.json",
+      "bytes": 1269,
+      "sha256": "0DC16503A38285521820B451C4DF735EF57559A98573AC74BE15154A824A26FA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\result.json",
+      "bytes": 216,
+      "sha256": "0EFCCFCAAB1129B2F14731AC8D940CD972EB1E7EDDF3FBAD9CBA2B9AE618EFE8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\ready",
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\release",
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\result.json",
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-1.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-1.stdout.log",
+      "bytes": 199,
+      "sha256": "1495D546E841C26DD5EF655123D8EE11CD127D6851C7975BFAF5922B22BBCB66"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-2.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-2.stdout.log",
+      "bytes": 199,
+      "sha256": "5733FEF945EA24D827E96D6C4A7CDAA42072BF3E56886B60746169DECB1666FA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-fixture-publish.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process-fixture-publish.stdout.log",
+      "bytes": 539,
+      "sha256": "7DD459509613246A6A24D4EC04ECF77144BADB861DA2EF6578F7F4B146371CE9"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\publish.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\publish.stdout.log",
+      "bytes": 150,
+      "sha256": "85F95B216B57B3DD8F436B112C12307E046C23605A6320606A30136A94332922"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\release-self-test.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\release-self-test.stdout.log",
+      "bytes": 558,
+      "sha256": "45B9FEA0F9C5407C05BA28DAC42EB4AEE608AFA00D59B882C3D5C02F62B7271A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\sdk-version.stderr.log",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\sdk-version.stdout.log",
+      "bytes": 10,
+      "sha256": "3DB6BCA4B50618B2E0D2D55D23B3D0541FE039AB6F731DF0E9C47317B400CE52"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\application.log",
+      "bytes": 11209,
+      "sha256": "71518CD27CC08EA3145377AD5600B532532B2C4AAB27BD60AC107BD8DD13B24D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\overlay-diagnostics.log",
+      "bytes": 791584,
+      "sha256": "C9DF26AA9570F7F744B970255B770D0C32C9F916E7CA362AC48293F3FF913073"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\overlay-diagnostics.log.previous",
+      "bytes": 8363592,
+      "sha256": "0978C990FA4CB10F9FA96F6B09A6556CA49D028E88634510CF16133F7CC3B08A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\retention.json",
+      "bytes": 345,
+      "sha256": "A632419E2CADF1CF45EE4BFA27F83B1DF18527E42E8AC5CE6733C7275687D51F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\application.log",
+      "bytes": 19,
+      "sha256": "B0E801F2BC33A15FBD4BFCCA81C728F409C5DEB6E6939B755F6C8340BD31EC7A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\overlay-diagnostics.log",
+      "bytes": 1196352,
+      "sha256": "164D5789FEDD4F454E314440D2FA384925AEC75397F5B10CFDC3C3F6228C3474"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\overlay-diagnostics.log.previous",
+      "bytes": 8374464,
+      "sha256": "9DB423A2946446F116903F621CD12E5DF75DE4C6645065525117B3F6690FCD8D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\rotation.json",
+      "bytes": 81,
+      "sha256": "24226D5EB9F88643F2E2AB2EA69C3E84847601C39ED109DCDC506BAD8092C5E5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\live-stream-07406fe6b3594410b1fd90d423874c28\\overlay-diagnostics.log",
+      "bytes": 130366,
+      "sha256": "1B734256A83DA36577F44337E3D7CD12C183D7EE5ECD854BB081F980B56D75A2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\maximum-toolbar-summary.json",
+      "bytes": 156014,
+      "sha256": "EA90B8F1EBB8097FE910F92354CA899692C0B6F052421FE6FEFF79593F8DBD4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log",
+      "bytes": 781105,
+      "sha256": "E1EAC8D69CA3FB1C76FE08D324519F715FB9BDFA11462A3DD331FC2E581E9416"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log.previous",
+      "bytes": 4061725,
+      "sha256": "C954763770C92CB65B5636FE767F665CED8172D18675630DC952216AEF3EF1CC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\rotation-observations.json",
+      "bytes": 20824,
+      "sha256": "45809A6283DAF18A99C09645203932B2615806550167CAC783504B36EB62CD6C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-toolbar-summary.json",
+      "bytes": 40144,
+      "sha256": "9BA23547375288A7DC14E4AB9E2F61D399973BE1B4629A4369A0EA0ECB295335"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\repeat-unavailable-build.json",
+      "bytes": 13274,
+      "sha256": "FC6C80FDA6255A06CD2D08CAFCEDFD52C5A199B69A0EA9B9E5B5BB17BD6CFC0E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\repeat-unavailable-recheck.json",
+      "bytes": 14801,
+      "sha256": "55D1DCEB034D7EB6DC6155866EDF81B7FE25B45A2E128A3E020AB8AD2CFD6468"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test\\self-test.json",
+      "bytes": 1643,
+      "sha256": "9B9B8BB890029B52E2B6686C5F4400C4D0F5A67EEC56ECAE8FDFBD9AAED33662"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\verified.json",
+      "bytes": 3327,
+      "sha256": "D0E8AD33782DF9833B1A9EAD68CAF2C312F95C4CA83C6587068B73202900D670"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\source-read-manifest.json",
+      "bytes": 2672,
+      "sha256": "2F917EA8100C33E0CA49317E8188642195353FFEDDC7D4EB74D45BBE9B7B5DDA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\ui-access.json",
+      "bytes": 3302,
+      "sha256": "78273B5A829A923A6F261EC5C7B384710DD5EB59EC296EE35881A2AEA1969CCE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\unchanged-attempt1.json",
+      "bytes": 382,
+      "sha256": "572F2976A2D2936FBD80F9253DB74A835CE9047709BFAA8CABC7149E144D6724"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\unchanged.json",
+      "bytes": 381,
+      "sha256": "22C9B25A761437A6BDFA3B5705F4DC0CDC545E8EADE365CEFC353706958E5BF7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\verification-matrix.md",
+      "bytes": 25651,
+      "sha256": "7C3B9828087482BFA4C8A14AF099D0CEAED2C12D7CF14AAA94B9B9269D9B8A6D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\verifier-invocations.json",
+      "bytes": 1190,
+      "sha256": "4199C6C27C101B6953EE6C9686A1F78985E0207AAD293FE13A13D317A61D277D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\verify.ps1",
+      "bytes": 11194,
+      "sha256": "C5C6142818188BC5B0D94C153408FE186AA5BE7611A8100B1E27D3D35772B129"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\write-report.ps1",
+      "bytes": 23841,
+      "sha256": "2A90AF9DC21233F8FE81E075AB6649902F2E24D40C8AD6349DF41963631D0618"
+    }
+  ],
+  "manifestSelfExcluded": true
+}

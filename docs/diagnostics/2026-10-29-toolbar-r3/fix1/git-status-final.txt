@@ -1,0 +1,18 @@
+ M src/KairosCapture/App.OverlayDiagnostics.cs
+ M src/KairosCapture/App.xaml.cs
+ M src/KairosCapture/AppDiagnostics.cs
+ M src/KairosCapture/Capture/OverlaySelfChecks.cs
+ M src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+ M src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+ M src/KairosCapture/Capture/RegionOverlay.cs
+ M src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+ M src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+ M src/KairosCapture/MainWindow.xaml.cs
+ M src/KairosCapture/TrayMenu.cs
+ M tests/ToolbarProbeFixture/Program.cs
+?? docs/diagnostics/2026-10-29-toolbar-r3-fix1-retry/
+?? src/KairosCapture/AppRestart.cs
+?? src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
+?? src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs
+?? src/KairosCapture/RestartSelfChecks.cs
+?? tests/RestartProcessFixture/

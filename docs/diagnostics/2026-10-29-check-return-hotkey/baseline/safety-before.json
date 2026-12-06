@@ -1,0 +1,236 @@
+{
+  "utc": "2026-10-29T14:22:19.1724154Z",
+  "head": "627f9e6165c589c5c49996d816806c66a35fddee",
+  "processes": [
+    {
+      "ProcessId": 59996,
+      "ParentProcessId": 13928,
+      "CreationDate": "2026-10-29T15:09:58.261481+01:00",
+      "ExecutablePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "CommandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" "
+    }
+  ],
+  "settings": {
+    "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\settings.json",
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "length": 784
+  },
+  "sources": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\app.manifest",
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml",
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml.cs",
+      "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppDiagnostics.cs",
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppRestart.cs",
+      "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\AppSettings.cs",
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Glass.xaml",
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\GlassWindow.cs",
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Icons.xaml",
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.ico",
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml",
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\MainWindow.xaml.cs",
+      "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\OcrResultWindow.cs",
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\RestartSelfChecks.cs",
+      "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Theme.xaml",
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\TrayMenu.cs",
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureService.cs",
+      "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\PinWindow.cs",
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.ProbeEvidence.cs",
+      "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeMaximumChecks.cs",
+      "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiService.cs",
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\RestartProcessFixture\\Program.cs",
+      "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\RestartProcessFixture\\RestartProcessFixture.csproj",
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Program.cs",
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    }
+  ]
+}

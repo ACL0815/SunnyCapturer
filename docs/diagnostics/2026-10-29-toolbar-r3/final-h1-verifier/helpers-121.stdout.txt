@@ -1,0 +1,7 @@
+{
+  "checks": 121,
+  "passed": 121,
+  "failed": [],
+  "realOverlayAcceptance": "pending user acceptance",
+  "scope": "Independent synthetic and actual offscreen producer checks. No real F12 or rendering evidence."
+}

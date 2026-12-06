@@ -1,0 +1,18 @@
+{
+  "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "arguments": [
+    "-NoProfile",
+    "-File",
+    "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "-DotnetPath",
+    "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+    "-ExpectedHead",
+    "b44a54a279f267f6e4c2305e6cae462c992f0665",
+    "-OutputDirectory",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-origin-integration\\verification"
+  ],
+  "workdir": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+  "startedUtc": "2026-10-22T18:34:07.9160278+00:00",
+  "exitCode": 0,
+  "finishedUtc": "2026-10-22T18:35:14.6023345+00:00"
+}

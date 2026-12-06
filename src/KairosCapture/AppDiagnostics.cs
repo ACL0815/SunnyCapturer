@@ -39,6 +39,8 @@ internal static class AppDiagnostics
 
     internal static int Run(string[] args)
     {
+        if (args.Length == 2 && args[0] is "--self-test" or "--self-check" or "--self-test-safe")
+            IsolateLogs(args[1]);
         if (args.Length == 2 && args[0] == "--openai-ocr-probe" && !string.IsNullOrWhiteSpace(args[1]))
         {
             string path = Path.GetFullPath(args[1]);
@@ -81,25 +83,31 @@ internal static class AppDiagnostics
             File.WriteAllBytes(previewPath, ImageOutput.EncodePng(EditorSelfChecks.RenderPreview(CreateDemoBitmap())));
             return 0;
         }
-        if (args[0] is not ("--self-test" or "--self-check")) return 2;
+        if (args[0] is not ("--self-test" or "--self-check" or "--self-test-safe")) return 2;
         string directory = Path.GetFullPath(args[1]);
         Directory.CreateDirectory(directory);
         var results = new List<CheckResult>();
         RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
-        RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
+        RunCheck(results, "overlay", () => { OverlaySelfChecks.RunSafe(); return Array.Empty<string>(); });
+        RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "openai", OpenAiSelfChecks.Run);
         RunCheck(results, "shell", CheckShell);
         RunCheck(results, "settings", CheckSettings);
         RunCheck(results, "hotkey", CheckHotkey);
+        RunCheck(results, "check-return", () => { CheckReturnSelfChecks.Run(); return Array.Empty<string>(); });
         RunCheck(results, "ocr-result", CheckOcrResult);
         RunCheck(results, "tray", CheckTray);
+        RunCheck(results, "restart", () => { RestartSelfChecks.Run(); return Array.Empty<string>(); });
         bool passed = results.All(result => result.Status == "passed");
         WriteJson(Path.Combine(directory, "self-test.json"), new
         {
             schemaVersion = 1,
             timestampUtc = DateTimeOffset.UtcNow,
             passed,
+            mode = "safe-offscreen",
+            nativeChecks = new[] { new { name = "native-pin-z-order", status = "pending (idle window)", reason = "Requires a separate idle-gated native run and user acceptance." },
+                new { name = "check-return-foreground", status = "pending (idle window)", reason = "Injected checks do not prove native foreground behavior." } },
             exitCode = passed ? 0 : 1,
             checks = results,
             limitations = new[] { "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
@@ -107,6 +115,9 @@ internal static class AppDiagnostics
         });
         return passed ? 0 : 1;
     }
+
+    internal static void IsolateLogs(string outputDirectory) => Environment.SetEnvironmentVariable(
+        "KAIROS_DIAGNOSTIC_LOG_DIRECTORY", Path.Combine(Path.GetFullPath(outputDirectory), "logs"));
 
     internal static void RunCheck(List<CheckResult> results, string name, Func<IReadOnlyList<string>> check)
     {
@@ -127,21 +138,27 @@ internal static class AppDiagnostics
     private static IReadOnlyList<string> CheckShell()
     {
         Require(Thread.CurrentThread.GetApartmentState() == ApartmentState.STA, "Shell checks require STA.");
-        Require(App.IsStableInstall(@"C:\x\artifacts\KairosCapture-win-x64\KairosCapture.exe") &&
+        string localPrograms = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "KairosCapture", "KairosCapture.exe");
+        Require(App.IsStableInstall(localPrograms) &&
+            App.IsStableInstall(@"C:\x\Programs\KairosCapture\KairosCapture.exe") &&
+            App.IsStableInstall(@"C:\x\artifacts\KairosCapture-win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\x\artifacts\KairosCapture-0.4.0-win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\x\bin\Release\net10.0-windows\win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\Program Files\dotnet\dotnet.exe") && !App.IsStableInstall(null),
-            "Only the stable publish folder may take over autostart.");
+            "Only Programs\\KairosCapture or a non-repo KairosCapture-win-x64 install may take over autostart.");
         string worktree = Path.Combine(Path.GetTempPath(), "kairos-worktree-check-" + Guid.NewGuid().ToString("N"));
         try
         {
             Directory.CreateDirectory(worktree);
             string exe = Path.Combine(worktree, "artifacts", "KairosCapture-win-x64", "KairosCapture.exe");
+            string programsInRepo = Path.Combine(worktree, "Programs", "KairosCapture", "KairosCapture.exe");
             Directory.CreateDirectory(Path.Combine(worktree, ".git"));
-            Require(App.IsStableInstall(exe), "The main checkout, whose .git is a folder, must keep autostart in sync.");
+            Require(!App.IsStableInstall(exe) && !App.IsStableInstall(programsInRepo),
+                "A git main checkout (.git directory) must never take over production autostart.");
             Directory.Delete(Path.Combine(worktree, ".git"));
             File.WriteAllText(Path.Combine(worktree, ".git"), "gitdir: elsewhere");
-            Require(!App.IsStableInstall(exe), "A publish folder inside a linked git worktree must not take over autostart.");
+            Require(!App.IsStableInstall(exe) && !App.IsStableInstall(programsInRepo),
+                "A linked git worktree (.git file) must never take over production autostart.");
         }
         finally { Directory.Delete(worktree, true); }
         var window = new MainWindow(diagnosticsMode: true);
@@ -538,7 +555,7 @@ internal static class AppDiagnostics
         return Array.Empty<string>();
     }
 
-    private static void AwaitOnDispatcher(Task operation)
+    internal static void AwaitOnDispatcher(Task operation)
     {
         var frame = new DispatcherFrame();
         var watch = Stopwatch.StartNew();
@@ -558,14 +575,15 @@ internal static class AppDiagnostics
         try
         {
             var entries = tray.Menu.Items.OfType<System.Windows.Forms.ToolStripMenuItem>().ToArray();
-            Require(entries.Length == 10 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
+            Require(entries.Length == 11 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
                 entries[2].DropDownItems.Count == 3 && entries[3].Text == "Text erkennen…" && entries[4].Text == "Letzte Aufnahme fortsetzen" &&
-                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Beenden", "Tray menu must expose all requested actions in order.");
+                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Neu starten" && entries[10].Text == "Beenden", "Tray menu must expose all requested actions in order.");
             Require(!entries[5].Available, "Close pins entry must be hidden with no pins.");
             tray.Refresh(false, true, 2);
             Require(entries[5].Available && entries[5].Text == "Angepinnte Bilder schließen (2)", "Close pins entry must appear with the live count.");
             tray.Refresh(false, false); Require(!entries[4].Enabled && entries.Take(4).All(i => i.Enabled), "Resume must be disabled without a session.");
-            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && entries.Skip(5).All(i => i.Enabled), "Capture entries must disable during active capture.");
+            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && !entries[9].Enabled &&
+                entries.Skip(5).Where(i => i != entries[9]).All(i => i.Enabled), "Capture and restart entries must disable during active capture.");
             tray.Refresh(false, true); Require(entries.Take(5).All(i => i.Enabled) && entries.All(i => i.Image != null), "Idle tray must expose resumed session and glyph icons.");
             using var icon = TrayMenu.RenderGlyph(settings, "Capture", 40);
             Require(icon.Width == 40 && icon.Height == 40, "Tray glyphs must render at requested DPI resolution.");

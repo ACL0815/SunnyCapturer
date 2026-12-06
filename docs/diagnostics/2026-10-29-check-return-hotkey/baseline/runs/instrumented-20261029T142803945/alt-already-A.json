@@ -1,0 +1,209 @@
+[
+  {
+    "name": "identity",
+    "ms": 434.2747,
+    "utc": "2026-10-29T14:28:16.8799059Z",
+    "value": {
+      "pid": 54072,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "alt-already-A"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 690.9103,
+    "utc": "2026-10-29T14:28:17.1364157Z",
+    "value": {
+      "target": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "tid": 43992,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 2497138
+      },
+      "before": {
+        "hwnd": 789756,
+        "pid": 13928,
+        "thread": 73704,
+        "owned": false
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 789756,
+        "pid": 13928,
+        "thread": 73704,
+        "owned": false
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 780.1644,
+    "utc": "2026-10-29T14:28:17.2256701Z",
+    "value": {
+      "hwnd": 2497138,
+      "x": 900,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 949.6589,
+    "utc": "2026-10-29T14:28:17.3951642Z",
+    "value": {
+      "target": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "tid": 43992,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 2497138
+      },
+      "after": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1103.6958,
+    "utc": "2026-10-29T14:28:17.5492118Z",
+    "value": {
+      "target": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "tid": 60176,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 8919664
+      },
+      "before": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "thread": 60176,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "already-A-before-alt-tab",
+    "ms": 1105.7939,
+    "utc": "2026-10-29T14:28:17.5512997Z",
+    "value": {
+      "foreground": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "thread": 60176,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "pre-input-key-state",
+    "ms": 1113.0255,
+    "utc": "2026-10-29T14:28:17.5585314Z",
+    "value": {
+      "held": []
+    }
+  },
+  {
+    "name": "send-input",
+    "ms": 1137.7793,
+    "utc": "2026-10-29T14:28:17.5832847Z",
+    "value": {
+      "sent": 4,
+      "expected": 4,
+      "sequence": "Alt down, Tab down, Tab up, Alt up"
+    }
+  },
+  {
+    "name": "keys-released",
+    "ms": 1552.7442,
+    "utc": "2026-10-29T14:28:17.9982499Z",
+    "value": {
+      "altDown": false,
+      "tabDown": false
+    }
+  },
+  {
+    "name": "already-A-after-alt-tab",
+    "ms": 1556.2256,
+    "utc": "2026-10-29T14:28:18.0017307Z",
+    "value": {
+      "foreground": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      },
+      "A": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "tid": 60176,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 8919664
+      },
+      "B": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "tid": 43992,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 2497138
+      }
+    }
+  },
+  {
+    "name": "passed",
+    "ms": 1558.4469,
+    "utc": "2026-10-29T14:28:18.0039517Z",
+    "value": {
+      "Copies": 0
+    }
+  }
+]

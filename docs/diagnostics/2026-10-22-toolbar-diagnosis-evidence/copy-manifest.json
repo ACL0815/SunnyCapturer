@@ -1,0 +1,42 @@
+{
+  "recordedUtc": "2026-10-22T17:46:56.9576872+00:00",
+  "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh",
+  "scope": "Selected evidence archive; full runners, sources, accepted/excluded processes remain in original worktree",
+  "copies": [
+    {
+      "relative": "summary.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\summary.json",
+      "sha256": "550F1D86D47DDC9F463B85CB4C37E9274A40EBCE751BA9DB4BA9BFC8CD6E8173"
+    },
+    {
+      "relative": "premise.md",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\premise.md",
+      "sha256": "F007E05D31AC1821438D7812A18F527D69A141B279913267CCE973FCA97CC4C3"
+    },
+    {
+      "relative": "source-identity.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\source-identity.json",
+      "sha256": "4E66A87DE9CA0FC2655A6013AE78E34AFBA6FCEE794A8ECA60E5F096AC71A2D0"
+    },
+    {
+      "relative": "binary-hashes.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\binary-hashes.json",
+      "sha256": "450F345C152972CAFD14B8D263BC9F409716B962858F701A6B4B0E6B1229B26E"
+    },
+    {
+      "relative": "final-safety.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\final-safety.json",
+      "sha256": "F24D47A6E5D86B66B0F775D4F730F6E28968330C355FB89C8131A45F6DE530D6"
+    },
+    {
+      "relative": "cause-final/result.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\result.json",
+      "sha256": "E2D44561AF0817B7FAF6EA13B8389157C5085CC578E404F33DF7052BF1135A3D"
+    },
+    {
+      "relative": "cause-final/commands.json",
+      "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\commands.json",
+      "sha256": "0C270B430A538C676FA491E0C4EF778BF217D63E852FEFCD8A364D42302C99B6"
+    }
+  ]
+}

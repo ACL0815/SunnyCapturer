@@ -1,0 +1,15 @@
+{
+  "artifact": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\build\\bin\\KairosCapture.dll",
+  "artifactSha256": "D81711C828A3D71ACC153D9B51618B5E3095CF7B953D88B9DDC014154B046C35",
+  "scenario": "completed-used",
+  "pid": 35548,
+  "apartment": "STA",
+  "startupStateAbsentBefore": true,
+  "initialTaskIsCompletedTask": true,
+  "exitReturnedWhileGateHeld": true,
+  "gateHolderWatchdogExpired": false,
+  "queueReferenceUnchanged": true,
+  "startupStateAbsentAfter": true,
+  "isExiting": true,
+  "passed": true
+}

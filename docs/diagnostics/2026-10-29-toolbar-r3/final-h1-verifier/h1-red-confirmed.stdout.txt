@@ -1,0 +1,25 @@
+[
+  {
+    "case": "completed-mark-control",
+    "expected": true,
+    "actual": true,
+    "markSequence": 6,
+    "lastSequence": 6,
+    "lastVerdict": "Ambiguous",
+    "lastReason": "MixedPixels",
+    "problems": []
+  },
+  {
+    "case": "marked-plus-closed-last",
+    "expected": true,
+    "actual": false,
+    "markSequence": 6,
+    "lastSequence": 9,
+    "lastVerdict": "Unknown",
+    "lastReason": "Closed",
+    "problems": [
+      "lastProbe.BeforeReference has no historical context.",
+      "lastProbe.BeforeRecheck has no historical context."
+    ]
+  }
+]

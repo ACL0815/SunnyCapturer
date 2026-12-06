@@ -1,0 +1,2218 @@
+{
+  "startedUtc": "2026-10-22T16:56:04.3576135+00:00",
+  "productProcessesBefore": [
+    "64188/2026-10-21T15:31:22.6098923Z"
+  ],
+  "productAssemblySha256": "4F403B6B1C0288B2057EFF23B14EDD2D04DCA5E35A81B86EA032ADAD8C249A7B",
+  "limitations": [
+    "No RegionOverlay HWND, native input, global hotkey, tray, clipboard, save, settings, or ordinary app startup.",
+    "One monitor at the observed DPI. Mixed DPI, HDR, hardware compositor variants and the original incident remain unverified.",
+    "Reference timings include prepare, three Scene RTBs, assemble and validity callbacks. The large Scene uses a small safe viewport and is only a component measurement. It is not full native desktop integration or a latency guarantee."
+  ],
+  "inputDesktop": "Default",
+  "physicalBounds": {
+    "Location": {
+      "IsEmpty": false,
+      "X": 24,
+      "Y": 24
+    },
+    "Size": {
+      "IsEmpty": false,
+      "Width": 1024,
+      "Height": 640
+    },
+    "X": 24,
+    "Y": 24,
+    "Width": 1024,
+    "Height": 640,
+    "Left": 24,
+    "Top": 24,
+    "Right": 1048,
+    "Bottom": 664,
+    "IsEmpty": false
+  },
+  "measuredToolbar": {
+    "Status": "Known",
+    "X": 48,
+    "Y": 406,
+    "Width": 1000,
+    "Height": 54,
+    "Code": 0
+  },
+  "dpi": {
+    "Status": "Known",
+    "Value": 96,
+    "Code": 0
+  },
+  "hostStyles": "0x80800A8",
+  "normalReferenceSamples": [
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 84.9114,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 11.879,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 6.0371,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 6.0074,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.853,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 84.9114,
+      "computeMs": 109.6879,
+      "wallMs": 133.1452,
+      "baselineMs": 81.7304,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 71.0338,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 6.3856,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 6.6012,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 6.5493,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.2105,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 71.0338,
+      "computeMs": 90.7804,
+      "wallMs": 125.7349,
+      "baselineMs": 34.1621,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 45.9181,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 6.5772,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 6.4817,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 7.1271,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.1149,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 45.9181,
+      "computeMs": 66.21900000000001,
+      "wallMs": 78.2704,
+      "baselineMs": 39.1102,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 52.4443,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.5789,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 5.4091,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 6.0774,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.1699,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 52.4443,
+      "computeMs": 69.6796,
+      "wallMs": 99.3638,
+      "baselineMs": 27.1405,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 42.7891,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 6.0925,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 5.6556,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 5.929,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0767,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 42.7891,
+      "computeMs": 60.5429,
+      "wallMs": 69.3914,
+      "baselineMs": 31.305,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 49.7863,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.91,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 5.5592,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 5.5305,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0862,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 49.7863,
+      "computeMs": 66.87219999999999,
+      "wallMs": 76.5244,
+      "baselineMs": 29.3935,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    }
+  ],
+  "siteSelectionProfileMs": [
+    36.6433,
+    43.0456,
+    38.0243,
+    44.3256,
+    64.2651
+  ],
+  "referenceCancellation": [
+    {
+      "beforePrepare": true,
+      "cancelled": true,
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 0.5922,
+          "RenderedPixels": 0,
+          "BufferedPixels": 0,
+          "Completed": false
+        }
+      ]
+    },
+    {
+      "beforePrepare": false,
+      "cancelled": true,
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 37.9585,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 0.1163,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": false
+        }
+      ]
+    }
+  ],
+  "includedPixels": 3072,
+  "referenceDiscriminativePixels": 2906,
+  "scenarios": {
+    "drawn": {
+      "Sequence": 1,
+      "Verdict": "Drawn",
+      "Reason": "None",
+      "Drawn": true,
+      "Discriminative": 2906,
+      "Present": 2896,
+      "Absent": 0,
+      "ControlsMatched": 0,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 57.4356
+    },
+    "missing": {
+      "Sequence": 2,
+      "Verdict": "Missing",
+      "Reason": "None",
+      "Drawn": false,
+      "Discriminative": 2906,
+      "Present": 0,
+      "Absent": 2906,
+      "ControlsMatched": 2,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 25.858
+    },
+    "ambiguous": {
+      "Sequence": 3,
+      "Verdict": "Ambiguous",
+      "Reason": "MixedPixels",
+      "Drawn": null,
+      "Discriminative": 2906,
+      "Present": 1823,
+      "Absent": 1081,
+      "ControlsMatched": 0,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 36.6523
+    },
+    "occluded": {
+      "Sequence": 4,
+      "Verdict": "Unknown",
+      "Reason": "Occluded",
+      "Drawn": null,
+      "Discriminative": 0,
+      "Present": 0,
+      "Absent": 0,
+      "ControlsMatched": 0,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 41.3589
+    }
+  },
+  "appearanceRecheck": {
+    "changed": true,
+    "appearanceSamples": [
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 47.1477,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.3725,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.8561,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.1386,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.1541,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 47.1477,
+        "computeMs": 67.669,
+        "wallMs": 126.0646,
+        "baselineMs": 28.9324,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "AB0B30BBB3483BF64167E0C9A455C182D3A4F0AA5F3F52364D87BACCEA4AD02E"
+      }
+    ]
+  },
+  "closeColdMs": 38.2684,
+  "closeWarmMs": [
+    9.5454,
+    3.8215,
+    4.5579,
+    5.012,
+    4.1487
+  ],
+  "productionAdapter": {
+    "actualRenderingCallbacks": 3,
+    "result": {
+      "seq": 2,
+      "verdict": "Unknown",
+      "reason": "ReferenceInvalid",
+      "drawn": null,
+      "discriminative": 0,
+      "present": 0,
+      "absent": 0,
+      "controlsMatched": 0,
+      "code": -2146233079,
+      "captureMs": 0,
+      "revision": 0,
+      "captureStartedTicks": 0,
+      "captureEndedTicks": 0
+    },
+    "referenceCallbacks": [
+      {
+        "Stage": "build-mapping",
+        "Milliseconds": 1.1761,
+        "RenderedPixels": 0,
+        "BufferedPixels": 0,
+        "Completed": true
+      }
+    ],
+    "coverage": "Actual Rendering subscription and ReadDiagnosticSnapshot/CreateToolbarReferenceAsync reject an unshown RegionOverlay mapping. Successful product HWND mapping and activation remain unverified."
+  },
+  "largeSceneComponent": {
+    "sceneWidth": 7680,
+    "sceneHeight": 2160,
+    "Width": 1024,
+    "Height": 640,
+    "samples": [
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 36.0963,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 29.523,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.4686,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.8025,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.0729,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 36.0963,
+        "computeMs": 76.96329999999999,
+        "wallMs": 78.0744,
+        "baselineMs": 28.3953,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      },
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 35.5306,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 4.5706,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 4.4969,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.3644,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.0681,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 35.5306,
+        "computeMs": 50.03060000000001,
+        "wallMs": 51.3,
+        "baselineMs": 25.4953,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      },
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 32.0273,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.8304,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.2254,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.2389,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.1969,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 32.0273,
+        "computeMs": 48.518899999999995,
+        "wallMs": 50.7811,
+        "baselineMs": 25.2737,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      },
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 32.9135,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.1198,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.3619,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.0676,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.2136,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 32.9135,
+        "computeMs": 49.676399999999994,
+        "wallMs": 51.9139,
+        "baselineMs": 27.1174,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      },
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 25.8512,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.6641,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.2558,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.0611,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.2211,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 25.8512,
+        "computeMs": 42.0533,
+        "wallMs": 43.4237,
+        "baselineMs": 22.3956,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      },
+      {
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 31.43,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.387,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.8793,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.7656,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 55080,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.1757,
+            "RenderedPixels": 0,
+            "BufferedPixels": 55080,
+            "Completed": true
+          }
+        ],
+        "maxCallbackMs": 31.43,
+        "computeMs": 48.6376,
+        "wallMs": 49.6223,
+        "baselineMs": 25.8628,
+        "differentRgb": 0,
+        "included": 3072,
+        "presentSha256": "BEAB41AECC55FED2208E043EB2D72C6807903BF365B1766E4D7EBD74523E563D"
+      }
+    ],
+    "nativeIntegration": false,
+    "limitation": "Full-size synthetic Scene and screenshot render through a small safe viewport. No large desktop native capture or product HWND was exercised."
+  },
+  "foregroundUnchanged": true,
+  "productOverlayHwndCreated": false,
+  "mouseCaptured": false,
+  "productProcessesAfter": [
+    "64188/2026-10-21T15:31:22.6098923Z"
+  ],
+  "foregroundUnchangedAtExit": true,
+  "exitCode": 0,
+  "finishedUtc": "2026-10-22T16:56:10.8361212+00:00"
+}

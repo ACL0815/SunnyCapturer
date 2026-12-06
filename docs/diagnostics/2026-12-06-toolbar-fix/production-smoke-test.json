@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-12-06T12:49:18.4731742Z",
+  "passed": true,
+  "installedArtifact": {
+    "executablePath": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe",
+    "assemblyPath": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.dll",
+    "productVersion": "0.4.0+1461e1c7e9400fa3eb97d7014705961199f1972c",
+    "fileVersion": "0.4.0.0",
+    "exeSha256": "0AC255E8F77BA56CB26D90CBAAD40FABB730923E69B3A23C1E37B1939E2ED951",
+    "dllSha256": "AED27CF9792B781B23F4A9E2F355B042FF46F5C6715B5268C12160E7779E5069"
+  },
+  "step1_nativeApphostAndRenders": {
+    "passed": true,
+    "selfTestCommand": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --self-test C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\self-test",
+    "selfTestExitCode": 0,
+    "selfTestDurationMs": 69432,
+    "selfTestPassed": true,
+    "selfTestSuiteCount": 12,
+    "selfTestChecks": [
+      {
+        "name": "capture",
+        "status": "passed",
+        "durationMs": 51,
+        "errors": []
+      },
+      {
+        "name": "editor",
+        "status": "passed",
+        "durationMs": 546,
+        "errors": []
+      },
+      {
+        "name": "overlay",
+        "status": "passed",
+        "durationMs": 17529,
+        "errors": []
+      },
+      {
+        "name": "toolbar-probe",
+        "status": "passed",
+        "durationMs": 24761,
+        "errors": []
+      },
+      {
+        "name": "openai",
+        "status": "passed",
+        "durationMs": 21955,
+        "errors": []
+      },
+      {
+        "name": "shell",
+        "status": "passed",
+        "durationMs": 1483,
+        "errors": []
+      },
+      {
+        "name": "settings",
+        "status": "passed",
+        "durationMs": 62,
+        "errors": []
+      },
+      {
+        "name": "hotkey",
+        "status": "passed",
+        "durationMs": 1,
+        "errors": []
+      },
+      {
+        "name": "check-return",
+        "status": "passed",
+        "durationMs": 2452,
+        "errors": []
+      },
+      {
+        "name": "ocr-result",
+        "status": "passed",
+        "durationMs": 16,
+        "errors": []
+      },
+      {
+        "name": "tray",
+        "status": "passed",
+        "durationMs": 97,
+        "errors": []
+      },
+      {
+        "name": "restart",
+        "status": "passed",
+        "durationMs": 143,
+        "errors": []
+      }
+    ],
+    "renderPaths": [
+      {
+        "name": "render-settings-preview",
+        "command": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --render-settings-preview C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\renders\\settings-preview.png",
+        "exitCode": 0,
+        "durationMs": 719,
+        "outputFile": "settings-preview.png",
+        "exists": true,
+        "bytes": 79151,
+        "sha256": "BDDC3C2EAE2A962435D2A7CE1E26C31ACE4D02B784B26AC60B0C973495A5D85E"
+      },
+      {
+        "name": "render-overlay-preview",
+        "command": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --render-overlay-preview C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\renders\\overlay-preview.png",
+        "exitCode": 0,
+        "durationMs": 751,
+        "outputFile": "overlay-preview.png",
+        "exists": true,
+        "bytes": 101258,
+        "sha256": "5A39F533BE1C563F4328E6778975FFC1C3600C7888E3E609CB38C069C05EE40B"
+      },
+      {
+        "name": "render-ocr-preview",
+        "command": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --render-ocr-preview C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\renders\\ocr-preview.png",
+        "exitCode": 0,
+        "durationMs": 708,
+        "outputFile": "ocr-preview.png",
+        "exists": true,
+        "bytes": 22823,
+        "sha256": "52560433F3E62F854D32A3914E4CE6D4DB174EAF93A116797B4CFD4FFCC76CCF"
+      },
+      {
+        "name": "render-tray-preview",
+        "command": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --render-tray-preview C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\renders\\tray-preview.png",
+        "exitCode": 0,
+        "durationMs": 829,
+        "outputFile": "tray-preview.png",
+        "exists": true,
+        "bytes": 10412,
+        "sha256": "742577BB6D4F2B4707AAA033B2B38F424DF299F3FE88C9C09DF6AA588063F444"
+      },
+      {
+        "name": "render-pin",
+        "command": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.exe --render-pin C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\renders\\pin-preview.png",
+        "exitCode": 0,
+        "durationMs": 637,
+        "outputFile": "pin-preview.png",
+        "exists": true,
+        "bytes": 26656,
+        "sha256": "247E4D17D4917306E0BE3240FC9C862EB7CC1037564A09432A7B4317CD3B0C15"
+      }
+    ]
+  },
+  "step2_endToEndProductionHarness": {
+    "passed": true,
+    "buildCommand": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe build <tempRoot>\\harness\\ToolbarProbeFixture.csproj -c Release --nologo",
+    "buildExitCode": 0,
+    "harnessExitCode": 0,
+    "environment": {
+      "processId": 34256,
+      "userInteractive": true,
+      "windowStation": "WinSta0",
+      "threadDesktop": "exebox-BGYVM7YY3GIN37T6ZX4KQ3BBQE",
+      "initialForegroundHwnd": 0,
+      "perMonitorV2": true,
+      "liveMonitors": [
+        {
+          "X": 0,
+          "Y": 0,
+          "Width": 3840,
+          "Height": 1600
+        },
+        {
+          "X": -3840,
+          "Y": 0,
+          "Width": 3840,
+          "Height": 2160
+        }
+      ],
+      "loadedAssemblyPath": "C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\harness\\bin\\Release\\net10.0-windows\\KairosCapture.dll",
+      "loadedAssemblySha256": "AED27CF9792B781B23F4A9E2F355B042FF46F5C6715B5268C12160E7779E5069",
+      "installedAssemblyPath": "C:\\Users\\Axel_desktop\\AppData\\Local\\Programs\\KairosCapture\\KairosCapture.dll",
+      "installedAssemblySha256": "AED27CF9792B781B23F4A9E2F355B042FF46F5C6715B5268C12160E7779E5069",
+      "assemblyHashMatchesInstalled": true,
+      "productVersion": "0.4.0+1461e1c7e9400fa3eb97d7014705961199f1972c",
+      "fileVersion": "0.4.0.0",
+      "diagnosticLogDirectory": "C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\harness-logs"
+    },
+    "criterion1_hotkey": {
+      "Passed": true,
+      "Hwnd": 1383522,
+      "Hotkey": "Strg+Alt+A",
+      "Registered": true,
+      "Error": null,
+      "HotkeyId": 1,
+      "TriggeredAfterSend": 1,
+      "TriggeredAfterDispose": 1
+    },
+    "criterion2_3_overlay_toolbar": {
+      "passed": true,
+      "topology": {
+        "virtualBounds": {
+          "X": -3840,
+          "Y": 0,
+          "Width": 7680,
+          "Height": 2160
+        },
+        "display2": {
+          "X": -3840,
+          "Y": 0,
+          "Width": 3840,
+          "Height": 2160
+        },
+        "display1": {
+          "X": 0,
+          "Y": 0,
+          "Width": 3840,
+          "Height": 1600
+        },
+        "deadZone": {
+          "X": 0,
+          "Y": 1600,
+          "Width": 3840,
+          "Height": 560
+        }
+      },
+      "normalSelection": {
+        "Name": "normalSelectionDisplay1",
+        "Passed": true,
+        "Hwnd": 5770206,
+        "RenderMode": "SoftwareOnly",
+        "Failure": null,
+        "SelectionX": 4400,
+        "SelectionY": 300,
+        "SelectionWidth": 1000,
+        "SelectionHeight": 500,
+        "ToolbarVisible": true,
+        "ToolbarIsVisible": true,
+        "ActualWidth": 1020,
+        "ActualHeight": 54,
+        "ToolbarSceneX": 4380,
+        "ToolbarSceneY": 812,
+        "ToolbarSceneWidth": 1020,
+        "ToolbarSceneHeight": 54,
+        "ToolbarScreenX": 540,
+        "ToolbarScreenY": 812,
+        "ToolbarScreenWidth": 1020,
+        "ToolbarScreenHeight": 54,
+        "ToolbarMonitorCovered": true,
+        "Display1Percent": 100,
+        "DeadZonePercent": 0,
+        "TotalToolbarPixels": 55080,
+        "DrawnForegroundPixelsSep24": 53731,
+        "DrawnForegroundPixelsAny": 55080,
+        "TelemetryWriteStatus": "Written"
+      },
+      "bottomEdgeSelection": {
+        "Name": "bottomEdgeDisplay1",
+        "Passed": true,
+        "Hwnd": 1514594,
+        "RenderMode": "SoftwareOnly",
+        "Failure": null,
+        "SelectionX": 4300,
+        "SelectionY": 1000,
+        "SelectionWidth": 1000,
+        "SelectionHeight": 590,
+        "ToolbarVisible": true,
+        "ToolbarIsVisible": true,
+        "ActualWidth": 1020,
+        "ActualHeight": 54,
+        "ToolbarSceneX": 4280,
+        "ToolbarSceneY": 934,
+        "ToolbarSceneWidth": 1020,
+        "ToolbarSceneHeight": 54,
+        "ToolbarScreenX": 440,
+        "ToolbarScreenY": 934,
+        "ToolbarScreenWidth": 1020,
+        "ToolbarScreenHeight": 54,
+        "ToolbarMonitorCovered": true,
+        "Display1Percent": 100,
+        "DeadZonePercent": 0,
+        "TotalToolbarPixels": 55080,
+        "DrawnForegroundPixelsSep24": 53697,
+        "DrawnForegroundPixelsAny": 55080,
+        "TelemetryWriteStatus": "Written"
+      }
+    },
+    "criterion4_5_check_copy_and_return": {
+      "Passed": true,
+      "NativeDesktopForegroundProbe": {
+        "windowAHwnd": 5901278,
+        "windowBHwnd": 985700,
+        "setForegroundWindowAReturned": false,
+        "getForegroundWindowAfterSetA": 0,
+        "nativeObserveKind": "Unknown",
+        "nativeObserveHwnd": 0,
+        "note": "GetForegroundWindow() returned 0 because this shell runs on an isolated non-active exebox desktop; therefore productive CaptureService.CaptureEditedAsync is additionally verified end-to-end with a deterministic 2-HWND adapter backed by real live Win32 HWNDs (windowA & windowB)."
+      },
+      "OwnerHwnd": 1378894,
+      "OverlayHwnd": 1056622,
+      "OverlayRenderMode": "SoftwareOnly",
+      "WindowAHwnd": 5901278,
+      "WindowBHwnd": 985700,
+      "SelectionWidth": 600,
+      "SelectionHeight": 360,
+      "CopiedWidth": 600,
+      "CopiedHeight": 360,
+      "AnnotatedDiffPixels": 32076,
+      "SampleBackgroundRgb": "(240,239,234)",
+      "SampleRedactedRgb": "(0,0,0)",
+      "SampleRectStrokeRgb": "(239,100,97)",
+      "Completion": "Copied",
+      "ReturnToPreviousForeground": true,
+      "CheckReturnStatus": "SubmittedConfirmed",
+      "CheckReturnReason": null,
+      "AcceptedEvents": 4,
+      "ExpectedEvents": 4,
+      "CleanupSucceeded": true,
+      "SentKeyEvents": [
+        "vk=0xA4,up=False,ext=False",
+        "vk=0x09,up=False,ext=False",
+        "vk=0x09,up=True,ext=False",
+        "vk=0xA4,up=True,ext=False"
+      ],
+      "ApplicationLogContainsConfirmed": true,
+      "TelemetryVerified": true,
+      "TelemetryMatchedEntry": {
+        "startUtc": "2026-12-06T13:48:36.3821811+01:00",
+        "endUtc": "2026-12-06T13:48:37.06529+01:00",
+        "durationMs": 683.1,
+        "process": 34256,
+        "uptimeSec": 3.7,
+        "capture": 3,
+        "completion": "Copied",
+        "closeIntent": "OutputCompleted",
+        "chromeState": "Ready",
+        "selection": {
+          "x": 4500,
+          "y": 400,
+          "width": 600,
+          "height": 360
+        },
+        "toolbarVisible": true,
+        "toolbarIsVisible": true,
+        "toolbarOpacity": 1,
+        "toolbarBoundsScreen": {
+          "x": 240,
+          "y": 772,
+          "width": 1020,
+          "height": 54
+        },
+        "toolbarActualSize": {
+          "width": 1020,
+          "height": 54
+        },
+        "toolbarMonitorCovered": true,
+        "hwndRenderMode": "SoftwareOnly",
+        "windowDpi": 96,
+        "desktopBounds": {
+          "x": -3840,
+          "y": 0,
+          "width": 7680,
+          "height": 2160
+        },
+        "monitors": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 3840,
+            "height": 1600,
+            "dpiX": 96,
+            "dpiY": 96
+          },
+          {
+            "x": -3840,
+            "y": 0,
+            "width": 3840,
+            "height": 2160,
+            "dpiX": 144,
+            "dpiY": 144
+          }
+        ],
+        "privateMemoryMb": 387.9,
+        "gdiObjects": 77,
+        "userObjects": 64,
+        "lastError": null
+      }
+    },
+    "criterion6_ocr": {
+      "Passed": true,
+      "OverlayHwnd": 1645666,
+      "Completion": "Ocr",
+      "ImageWidth": 600,
+      "ImageHeight": 300,
+      "OcrWindowHwnd": 6032350,
+      "OcrWindowIsVisible": true,
+      "HasImageWhileShown": true,
+      "HasImageAfterClose": false,
+      "ResultTextVisible": true,
+      "TranslationPickerVisible": true,
+      "VisibleButtonCount": 3,
+      "VisibleButtonLabels": [
+        "Mit ChatGPT verbinden",
+        "Erneut versuchen",
+        "Schließen"
+      ]
+    },
+    "logs": {
+      "drained": true,
+      "telemetryLogPath": "C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\harness-logs\\session-telemetry.log",
+      "telemetryEntryCount": 4,
+      "telemetryEntries": [
+        {
+          "startUtc": "2026-12-06T13:48:34.6861599+01:00",
+          "endUtc": "2026-12-06T13:48:35.1557276+01:00",
+          "durationMs": 469.6,
+          "process": 34256,
+          "uptimeSec": 1.8,
+          "capture": 1,
+          "completion": "Cancelled",
+          "closeIntent": "SmokeCheckDone",
+          "chromeState": "Ready",
+          "selection": {
+            "x": 4400,
+            "y": 300,
+            "width": 1000,
+            "height": 500
+          },
+          "toolbarVisible": true,
+          "toolbarIsVisible": true,
+          "toolbarOpacity": 1,
+          "toolbarBoundsScreen": {
+            "x": 540,
+            "y": 812,
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarActualSize": {
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarMonitorCovered": true,
+          "hwndRenderMode": "SoftwareOnly",
+          "windowDpi": 96,
+          "desktopBounds": {
+            "x": -3840,
+            "y": 0,
+            "width": 7680,
+            "height": 2160
+          },
+          "monitors": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 3840,
+              "height": 1600,
+              "dpiX": 96,
+              "dpiY": 96
+            },
+            {
+              "x": -3840,
+              "y": 0,
+              "width": 3840,
+              "height": 2160,
+              "dpiX": 144,
+              "dpiY": 144
+            }
+          ],
+          "privateMemoryMb": 336,
+          "gdiObjects": 66,
+          "userObjects": 55,
+          "lastError": null
+        },
+        {
+          "startUtc": "2026-12-06T13:48:35.1879458+01:00",
+          "endUtc": "2026-12-06T13:48:35.585176+01:00",
+          "durationMs": 397.2,
+          "process": 34256,
+          "uptimeSec": 2.2,
+          "capture": 2,
+          "completion": "Cancelled",
+          "closeIntent": "SmokeCheckDone",
+          "chromeState": "Ready",
+          "selection": {
+            "x": 4300,
+            "y": 1000,
+            "width": 1000,
+            "height": 590
+          },
+          "toolbarVisible": true,
+          "toolbarIsVisible": true,
+          "toolbarOpacity": 1,
+          "toolbarBoundsScreen": {
+            "x": 440,
+            "y": 934,
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarActualSize": {
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarMonitorCovered": true,
+          "hwndRenderMode": "SoftwareOnly",
+          "windowDpi": 96,
+          "desktopBounds": {
+            "x": -3840,
+            "y": 0,
+            "width": 7680,
+            "height": 2160
+          },
+          "monitors": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 3840,
+              "height": 1600,
+              "dpiX": 96,
+              "dpiY": 96
+            },
+            {
+              "x": -3840,
+              "y": 0,
+              "width": 3840,
+              "height": 2160,
+              "dpiX": 144,
+              "dpiY": 144
+            }
+          ],
+          "privateMemoryMb": 339.1,
+          "gdiObjects": 65,
+          "userObjects": 54,
+          "lastError": null
+        },
+        {
+          "startUtc": "2026-12-06T13:48:36.3821811+01:00",
+          "endUtc": "2026-12-06T13:48:37.06529+01:00",
+          "durationMs": 683.1,
+          "process": 34256,
+          "uptimeSec": 3.7,
+          "capture": 3,
+          "completion": "Copied",
+          "closeIntent": "OutputCompleted",
+          "chromeState": "Ready",
+          "selection": {
+            "x": 4500,
+            "y": 400,
+            "width": 600,
+            "height": 360
+          },
+          "toolbarVisible": true,
+          "toolbarIsVisible": true,
+          "toolbarOpacity": 1,
+          "toolbarBoundsScreen": {
+            "x": 240,
+            "y": 772,
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarActualSize": {
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarMonitorCovered": true,
+          "hwndRenderMode": "SoftwareOnly",
+          "windowDpi": 96,
+          "desktopBounds": {
+            "x": -3840,
+            "y": 0,
+            "width": 7680,
+            "height": 2160
+          },
+          "monitors": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 3840,
+              "height": 1600,
+              "dpiX": 96,
+              "dpiY": 96
+            },
+            {
+              "x": -3840,
+              "y": 0,
+              "width": 3840,
+              "height": 2160,
+              "dpiX": 144,
+              "dpiY": 144
+            }
+          ],
+          "privateMemoryMb": 387.9,
+          "gdiObjects": 77,
+          "userObjects": 64,
+          "lastError": null
+        },
+        {
+          "startUtc": "2026-12-06T13:48:37.2116704+01:00",
+          "endUtc": "2026-12-06T13:48:37.6148437+01:00",
+          "durationMs": 403.2,
+          "process": 34256,
+          "uptimeSec": 4.2,
+          "capture": 4,
+          "completion": "Ocr",
+          "closeIntent": "OutputCompleted",
+          "chromeState": "Ready",
+          "selection": {
+            "x": 4600,
+            "y": 350,
+            "width": 600,
+            "height": 300
+          },
+          "toolbarVisible": true,
+          "toolbarIsVisible": true,
+          "toolbarOpacity": 1,
+          "toolbarBoundsScreen": {
+            "x": 340,
+            "y": 662,
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarActualSize": {
+            "width": 1020,
+            "height": 54
+          },
+          "toolbarMonitorCovered": true,
+          "hwndRenderMode": "SoftwareOnly",
+          "windowDpi": 96,
+          "desktopBounds": {
+            "x": -3840,
+            "y": 0,
+            "width": 7680,
+            "height": 2160
+          },
+          "monitors": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 3840,
+              "height": 1600,
+              "dpiX": 96,
+              "dpiY": 96
+            },
+            {
+              "x": -3840,
+              "y": 0,
+              "width": 3840,
+              "height": 2160,
+              "dpiX": 144,
+              "dpiY": 144
+            }
+          ],
+          "privateMemoryMb": 360.2,
+          "gdiObjects": 64,
+          "userObjects": 56,
+          "lastError": null
+        }
+      ],
+      "applicationLogPath": "C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401\\harness-logs\\application.log",
+      "applicationLogLineCount": 1,
+      "applicationLogLines": [
+        "2026-12-06T12:48:37.1445737+00:00 Check return SubmittedConfirmed; reason=; accepted=4; expected=4; cleanup=True; observedKind=External; observed=5901278"
+      ]
+    }
+  },
+  "step3_userDataIntegrityAndCleanup": {
+    "passed": true,
+    "openaiSessionBin": {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\openai-session.bin",
+      "expectedBytes": 598,
+      "actualBytes": 598,
+      "expectedSha256": "1869456BFC182966FED900B64D868F186ED8172FF028D278647DEE5AA357D43D",
+      "actualSha256": "1869456BFC182966FED900B64D868F186ED8172FF028D278647DEE5AA357D43D",
+      "unchanged": true
+    },
+    "settingsJson": {
+      "path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\settings.json",
+      "expectedBytes": 784,
+      "actualBytes": 784,
+      "expectedSha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+      "actualSha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+      "unchanged": true
+    },
+    "runningKairosCaptureProcessCount": 0,
+    "noRunningProcess": true,
+    "tempDirectoryRemoved": true,
+    "removedTempPath": "C:\\Users\\Axel_desktop\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-CkKXDw\\kapture-prod-smoke-20261206-134401"
+  }
+}

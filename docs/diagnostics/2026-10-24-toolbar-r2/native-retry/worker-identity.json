@@ -1,0 +1,16 @@
+{
+  "providerInstanceId": "codex",
+  "model": "gpt-6.1-sol",
+  "options": [
+    {
+      "id": "reasoningEffort",
+      "value": "xhigh"
+    },
+    {
+      "id": "serviceTier",
+      "value": "default"
+    }
+  ],
+  "parentThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-native-fixture-infra-retry-20261024",
+  "runtimeMode": "full-access"
+}

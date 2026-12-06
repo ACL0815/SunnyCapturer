@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "publicSources": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\compile-fixture.ps1",
+      "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\test-runner-arguments.ps1",
+      "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\argv-echo.ps1",
+      "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24"
+    }
+  ],
+  "argvPositive": {
+    "exitCode": 0,
+    "actualCount": 3,
+    "results": [
+      {
+        "boundary": "verification",
+        "source": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+        "sourceSha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC",
+        "exitCode": 0,
+        "expected": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "actual": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "exactArguments": true,
+        "stdoutBytes": 262144,
+        "stderrBytes": 262144,
+        "process": {
+          "name": "argv-roundtrip",
+          "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+          "arguments": [
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-echo.ps1",
+            "--owned-synthetic-only",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+            "",
+            "literal\"quote",
+            "trailing slash\\",
+            "two slashes before quote\\\\\"",
+            "Grüße 日本語",
+            "line one\nline two",
+            "$(literal);&|"
+          ],
+          "workdir": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+          "startedUtc": "2026-10-24T03:36:21.4155987+02:00",
+          "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\verification\\argv-roundtrip.stdout.log",
+          "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\verification\\argv-roundtrip.stderr.log",
+          "pid": 71040,
+          "startTimeUtc": "2026-10-24T01:36:21.4564673Z",
+          "exited": true,
+          "exitCode": 0,
+          "finishedUtc": "2026-10-24T03:36:23.0191173+02:00"
+        },
+        "passed": true
+      },
+      {
+        "boundary": "fixture",
+        "source": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1",
+        "sourceSha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E",
+        "exitCode": 0,
+        "expected": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "actual": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "exactArguments": true,
+        "stdoutBytes": 262144,
+        "stderrBytes": 262144,
+        "process": {
+          "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+          "arguments": [
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-echo.ps1",
+            "--owned-synthetic-only",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+            "",
+            "literal\"quote",
+            "trailing slash\\",
+            "two slashes before quote\\\\\"",
+            "Grüße 日本語",
+            "line one\nline two",
+            "$(literal);&|"
+          ],
+          "workdir": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+          "startedUtc": "2026-10-24T03:36:23.2337626+02:00",
+          "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture\\argv-roundtrip.stdout.log",
+          "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture\\argv-roundtrip.stderr.log",
+          "pid": 62744,
+          "startTimeUtc": "2026-10-24T01:36:23.237281Z",
+          "exited": true,
+          "exitCode": 0,
+          "finishedUtc": "2026-10-24T03:36:24.5337605+02:00"
+        },
+        "passed": true
+      },
+      {
+        "boundary": "series",
+        "source": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\run-series.ps1",
+        "sourceSha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3",
+        "exitCode": 0,
+        "expected": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "actual": [
+          "--owned-synthetic-only",
+          "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+          "",
+          "literal\"quote",
+          "trailing slash\\",
+          "two slashes before quote\\\\\"",
+          "Grüße 日本語",
+          "line one\nline two",
+          "$(literal);&|"
+        ],
+        "exactArguments": true,
+        "stdoutBytes": 262144,
+        "stderrBytes": 262144,
+        "process": {
+          "name": "argv-roundtrip",
+          "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+          "arguments": [
+            "-NoProfile",
+            "-File",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-echo.ps1",
+            "--owned-synthetic-only",
+            "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+            "",
+            "literal\"quote",
+            "trailing slash\\",
+            "two slashes before quote\\\\\"",
+            "Grüße 日本語",
+            "line one\nline two",
+            "$(literal);&|"
+          ],
+          "workdir": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+          "startedUtc": "2026-10-24T03:36:24.7107174+02:00",
+          "first": null,
+          "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\series\\stdout.log",
+          "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\series\\stderr.log",
+          "pid": 95484,
+          "startTimeUtc": "2026-10-24T01:36:24.7137437Z",
+          "exitCode": 0,
+          "exited": true,
+          "finishedUtc": "2026-10-24T03:36:26.6828773+02:00"
+        },
+        "passed": true
+      }
+    ]
+  },
+  "argvNegative": {
+    "wrapperExitCode": 0,
+    "actualCount": 0,
+    "childExitCodeObservedInRunnerOutput": 7,
+    "resultsJsonMissing": true,
+    "laterBoundaryDirectoryAbsent": true
+  },
+  "compileNegative": {
+    "wrapperExitCode": 0,
+    "actualCount": 1,
+    "childExitCode": 1,
+    "fixtureCompileManifestMissing": true
+  },
+  "limitation": "Evidence copies preserve the original runner control flow. Only output routing and controlled failing inputs differ. Public runners remain unchanged. Known P2 findings are reproduced and intentionally deferred."
+}

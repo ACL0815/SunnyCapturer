@@ -1,0 +1,1156 @@
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/KairosCapture.deps.json
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/KairosCapture.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/KairosCapture.exe
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/KairosCapture.pdb
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/KairosCapture.runtimeconfig.json
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.Bcl.Cryptography.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.Extensions.Logging.Abstractions.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.IdentityModel.Abstractions.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.IdentityModel.JsonWebTokens.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.IdentityModel.Logging.dll
+artifacts/KairosCapture-toolbar-diagnostics-20261024-r2/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-baseline/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt1-build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt1-build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-run.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-run.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-run.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-run.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/pixel-build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/pixel-build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/pixel-run.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/pixel-run.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/sdk-info.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/sdk-info.stdout.log
+docs/diagnostics/2026-10-22-toolbar-baseline/self-test.stderr.log
+docs/diagnostics/2026-10-22-toolbar-baseline/self-test.stdout.log
+docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/fixture-compile.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green product spaces/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green-public.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/manifest-check.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/n1-red-public.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-green-arguments.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red-arguments.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red-public.log
+docs/diagnostics/2026-10-22-toolbar-final-fix-r3/red public runner spaces/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/baseline-run.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/build.binlog
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/sdk-info.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/sdk-info.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/attempt-01/verification-invocation.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/baseline-run.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/KairosCapture.exe
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/build.binlog
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/application.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/capture-retention-97655426e90c4998ab00835854225b0d/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/capture-retention-97655426e90c4998ab00835854225b0d/overlay-diagnostics.log.previous
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/capture-retention-97655426e90c4998ab00835854225b0d/retention.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/hard-rotation-d663810eebeb4674a94726b158b2ddf7/application.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/hard-rotation-d663810eebeb4674a94726b158b2ddf7/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/hard-rotation-d663810eebeb4674a94726b158b2ddf7/overlay-diagnostics.log.previous
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/hard-rotation-d663810eebeb4674a94726b158b2ddf7/rotation.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/diagnostic-logs/live-stream-daf17b5b5d7d44179a1b32add841f560/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/dotnet-home/.dotnet/10.0.401.dotnetFirstUseSentinel
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/dotnet-home/.dotnet/10.0.401.toolpath.sentinel
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/build.binlog
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarP.5B57F88F.Up2Date
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfo.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.assets.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.genruntimeconfig.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.sourcelink.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/ToolbarProbeFixture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.props
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/project.assets.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/fixture/obj/project.nuget.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.bcl.cryptography.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.dependencyinjection.abstractions.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.logging.abstractions.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.abstractions.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.jsonwebtokens.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.logging.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.tokens.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.bcl.cryptography.10.0.2.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.dependencyinjection.abstractions.8.0.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.logging.abstractions.8.0.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.abstractions.8.23.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.jsonwebtokens.8.23.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.logging.8.23.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.tokens.8.23.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/repository_signatures_5.0.0.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/service_index.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_base.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_update.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_index.dat
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/Icon.png
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/PACKAGE.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/THIRD-PARTY-NOTICES.TXT
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net461/Microsoft.Bcl.Cryptography.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net462/_._
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net8.0/_._
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/netcoreapp2.0/Microsoft.Bcl.Cryptography.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.bcl.cryptography/10.0.2/useSharedDesignerContext.txt
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/Icon.png
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/LICENSE.TXT
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/PACKAGE.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net462/_._
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net6.0/_._
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/useSharedDesignerContext.txt
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/Icon.png
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/LICENSE.TXT
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/PACKAGE.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.Logging.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net462/Microsoft.Extensions.Logging.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/useSharedDesignerContext.txt
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/README.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/README.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/README.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.nupkg.metadata
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.signature.p7s
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/README.md
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.xml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg.sha512
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.nuspec
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/project.assets.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/obj/project.nuget.cache
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/sdk-info.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/sdk-info.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/self-test.stderr.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/self-test.stdout.log
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/self-test/self-test.json
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/temp/KairosCapture-diagnostics-2f87fc0799c6434f9dca4c60f59ba17f/openai-session.lock
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/temp/KairosCapture-diagnostics-f6f9fc38bcc245f7bcf1a9cbebf96771/openai-session.lock
+docs/diagnostics/2026-10-22-toolbar-origin-integration/verification/temp/KairosCapture-diagnostics-fffe9160750f42cd985d95c039ebf1a6/openai-session.lock
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/self-test.stderr.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/self-test.stdout.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/self-test.stderr.log
+docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/self-test.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/KairosCapture.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/diagnostic-logs/application.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/diagnostic-logs/capture-retention-022b2c33f9264cdca28489d5ae982d02/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/diagnostic-logs/hard-rotation-7bca7ff141bd4f528e2d5559c5412d95/application.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/diagnostic-logs/hard-rotation-7bca7ff141bd4f528e2d5559c5412d95/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/diagnostic-logs/live-stream-5070211802d14eedaca36fccd6203edc/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarP.5B57F88F.Up2Date
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfo.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.assets.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.genruntimeconfig.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.sourcelink.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.props
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/project.assets.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/obj/project.nuget.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/pixel-build.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/fixture/pixel-build.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/project.assets.json
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/obj/project.nuget.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/sdk-info.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/sdk-info.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/self-test.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/build spaces/self-test.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/current-diff.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/KairosCapture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/compile.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/compile.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/evidence/enabled/overlay-sessions.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/evidence/rotation/overlay-diagnostics.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/evidence/rotation/overlay-sessions.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Extra.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Extra.csproj.nuget.g.props
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Extra.csproj.nuget.g.targets
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.AssemblyInfo.cs
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.assets.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.csproj.Up2Date
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.genruntimeconfig.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/Extra.sourcelink.json
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/project.assets.json
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/obj/project.nuget.cache
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/run.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/extra-checks/run.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/identity-after.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/identity-before.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/native-once/stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/native-once/stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/fixture/argv-roundtrip.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/fixture/argv-roundtrip.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/series/stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/series/stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/verification/argv-roundtrip.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/p2-green argument paths/verification/argv-roundtrip.stdout.log
+docs/diagnostics/2026-10-22-toolbar-verifier/patch-normalized-check.stderr.log
+docs/diagnostics/2026-10-22-toolbar-verifier/patch-reverse-check.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/committed-source.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/harness-diff.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/compile.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/compile.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarP.5B57F88F.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/run.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/native build spaces/run.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/native-retry/scope-git.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/attempt1-harness-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/attempt1-harness-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/KairosCapture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/diagnostic-logs/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/diagnostic-logs/capture-retention-232a5bd25d8442dc86aae049b30676af/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/diagnostic-logs/hard-rotation-daaebc5496ec40a6b51585984d3c06de/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/diagnostic-logs/hard-rotation-daaebc5496ec40a6b51585984d3c06de/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/diagnostic-logs/live-stream-2e6063d992d84196876aec91a36f276b/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/sdk-info.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/sdk-info.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/build/self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/green/completed-never-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/green/completed-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/green/pending-bounded.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/green/pending-completes.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/bin/ExitLockChecks.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/bin/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/bin/ExitLockChecks.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/bin/ExitLockChecks.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/bin/ExitLockChecks.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/ExitLockChecks.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/ExitLockChecks.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/ExitLockChecks.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/ref/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/Release/net10.0-windows/win-x64/refint/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/harness-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/red/completed-never-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/red/completed-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/red/pending-bounded.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-exit-fix/red/pending-completes.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/KairosCapture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/diagnostic-logs/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/diagnostic-logs/capture-retention-47ea24b6cf5740afb8a7f394dbc45a68/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/diagnostic-logs/hard-rotation-18580b14cda14e209f1feaf5f9aef7d6/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/diagnostic-logs/hard-rotation-18580b14cda14e209f1feaf5f9aef7d6/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/diagnostic-logs/live-stream-0e15625ae1ae4556808d19025d8bb310/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/sdk-info.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/sdk-info.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build/self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/compile.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/compile.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/OffProof.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/OffProof.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/OffProof.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/Release/net10.0-windows/win-x64/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/harness-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-close-dragging.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-close-dragging.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-close.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-close.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-never-ready.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-never-ready.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/off-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/on-control.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/on-control.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/on-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/off-proof/on-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/publish.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/publish.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/KairosCapture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/capture-retention-0df6c58d68a747d48834cf4aea0915d2/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/capture-retention-cbc34c5557a442eb9bccda88dc6b7f71/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/hard-rotation-27e8eff359b84b95abb8abb62214d88d/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/hard-rotation-27e8eff359b84b95abb8abb62214d88d/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/hard-rotation-4c1a3bd88c1a46d0a85b00521cf0ad61/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/hard-rotation-4c1a3bd88c1a46d0a85b00521cf0ad61/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/live-stream-3b42d95f7d714835bf823135bf5fa72a/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/diagnostic-logs/live-stream-46e0e09b48a84ff6b33deba3d0b15a18/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/PublishOutputs.b2bfe747d0.txt
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/sdk-info.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/sdk-info.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-build/self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/release-self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/KairosCapture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/diagnostic-logs/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/diagnostic-logs/capture-retention-0f38b92f21b7425082549e5f83f97928/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/diagnostic-logs/hard-rotation-23faffd3985f4ca680461e76ee142637/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/diagnostic-logs/hard-rotation-23faffd3985f4ca680461e76ee142637/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/diagnostic-logs/live-stream-115d042c9aa44c0b9b954d3c2f4545f1/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/sdk-info.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/sdk-info.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/build spaces/self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/bin/ExitLockChecks.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/bin/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/bin/ExitLockChecks.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/bin/ExitLockChecks.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/bin/ExitLockChecks.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/ExitLockChecks.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/ExitLockChecks.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/ExitLockChecks.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ExitLockChecks.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/ref/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/Release/net10.0-windows/win-x64/refint/ExitLockChecks.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/exit-harness-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/green/completed-never-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/green/completed-used.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/green/pending-bounded.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/green/pending-completes.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/compile.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/compile.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/OffProof.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/OffProof.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/OffProof.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.csproj.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/OffProof.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/Release/net10.0-windows/win-x64/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/harness-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/compile.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/compile.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarP.5B57F88F.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ToolbarProbeFixture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/ToolbarProbeFixture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/run.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/native build spaces/run.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/negative compile spaces/fixture/pixel-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/negative compile spaces/fixture/pixel-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/negative-argv-green argument paths/verification/argv-roundtrip.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/negative-argv-green argument paths/verification/argv-roundtrip.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-close-dragging.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-close-dragging.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-close.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-close.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-never-ready.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-never-ready.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/off-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/on-control.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/on-control.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/on-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/on-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/fixture/argv-roundtrip.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/fixture/argv-roundtrip.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/series/stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/series/stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/verification/argv-roundtrip.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/p2-green argument paths/verification/argv-roundtrip.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/argv-negative.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/argv-negative.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/argv-positive.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/argv-positive.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt1/argv-positive.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt1/argv-positive.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt2/argv-negative.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt2/argv-negative.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt2/argv-positive.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/attempt2/argv-positive.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/compile-negative.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/runner-probes/compile-negative.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/scope-git.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/compile.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/compile.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.csproj.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/Targeted.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Release/net10.0-windows/win-x64/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Targeted.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Targeted.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/Targeted.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/run.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-build/run.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-result/rotation/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-result/rotation/overlay-sessions.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier-final/targeted-result/session-on/overlay-sessions.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/KairosCapture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/KairosCapture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/KairosCapture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.Bcl.Cryptography.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/diagnostic-logs/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/diagnostic-logs/capture-retention-f7b83a82e2204cfeb15a9cc430ea3a2f/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/diagnostic-logs/hard-rotation-f8f17b41cd14457d9a5a9d1333c6b30a/application.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/diagnostic-logs/hard-rotation-f8f17b41cd14457d9a5a9d1333c6b30a/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/diagnostic-logs/live-stream-79814aef072b4fefa0fa061b78fe1159/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.Extensions.Logging.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Abstractions.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.IdentityModel.JsonWebTokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Logging.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/Microsoft.IdentityModel.Tokens.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/ToolbarProbeFixture.deps.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/ToolbarProbeFixture.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/bin/ToolbarProbeFixture.runtimeconfig.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarP.5B57F88F.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ToolbarProbeFixture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/ref/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/Release/net10.0-windows/refint/ToolbarProbeFixture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/ToolbarProbeFixture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/pixel-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/pixel-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/pixel-run.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/fixture/pixel-run.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/KairosCapture.csproj.nuget.dgspec.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/KairosCapture.csproj.nuget.g.props
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/KairosCapture.csproj.nuget.g.targets
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/App.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/App.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/Glass.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/Icons.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCa.76476072.Up2Date
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfo.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.AssemblyInfoInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.GeneratedMSBuildEditorConfig.editorconfig
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.assets.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.AssemblyReference.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.CoreCompileInputs.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.csproj.FileListAbsolute.txt
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.g.resources
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.genruntimeconfig.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.pdb
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture.sourcelink.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/KairosCapture_MarkupCompile.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/MainWindow.g.cs
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/Theme.baml
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/apphost.exe
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/ref/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/Release/net10.0-windows/win-x64/refint/KairosCapture.dll
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/project.assets.json
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/obj/project.nuget.cache
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/sdk-info.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/sdk-info.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/self-test.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/build spaces/self-test.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-close-dragging.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-close-dragging.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-close.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-close.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-never-ready.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-never-ready.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/off-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/on-control.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/on-control.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/on-shutdown.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/on-shutdown.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/session-build.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/session-build.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/session-runtime.stderr.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/session-runtime.stdout.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/sessions/enabled/overlay-sessions.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/sessions/rotation/overlay-diagnostics.log
+docs/diagnostics/2026-10-24-toolbar-r2/verifier/components/sessions/rotation/overlay-sessions.log

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "sdk-version",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "--version"
+    ],
+    "startUtc": "2026-10-29T12:48:31.5894341Z",
+    "endUtc": "2026-10-29T12:48:31.9149371Z",
+    "pid": 66692,
+    "exit": 0,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\sdk-version.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\sdk-version.stderr.log"
+  },
+  {
+    "name": "producer-build",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\ProducerFixture\\ProducerFixture.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "startUtc": "2026-10-29T12:48:31.9452812Z",
+    "endUtc": "2026-10-29T12:48:39.2205351Z",
+    "pid": 73620,
+    "exit": 0,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-build.stderr.log"
+  },
+  {
+    "name": "producer-run",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output"
+    ],
+    "startUtc": "2026-10-29T12:48:39.2294383Z",
+    "endUtc": "2026-10-29T12:48:41.1417628Z",
+    "pid": 23240,
+    "exit": 1,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-run.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-run.stderr.log"
+  }
+]

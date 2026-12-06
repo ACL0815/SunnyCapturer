@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "soleSemanticDelta": {
+    "before": "int width = Math.Min(1024, work.Width - 64), height = Math.Min(640, work.Height - 64);",
+    "after": "int width = Math.Min(1280, work.Width - 64), height = Math.Min(640, work.Height - 64);",
+    "originalLine": 67
+  },
+  "originalPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\functional-fixture\\Program.cs",
+  "originalSha256": "FD2E69045028F53777124AC91E8F5E01F06046F40334B4F068A65340FF8E254F",
+  "modifiedSha256": "6577BAD9D58314C897182DD189CFD3D620143B1227EC815EADD0A04D473EEE49",
+  "reverseReplacementByteIdentical": true,
+  "diffExit": 1,
+  "fixtureInputs": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\functional-fixture\\Program.cs",
+      "sha256": "6577BAD9D58314C897182DD189CFD3D620143B1227EC815EADD0A04D473EEE49"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    }
+  ],
+  "productReference": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+  "productSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+  "targetsPurpose": "Only route CoreCompile to the owned Program.cs. Remaining fixture sources, project and manifest are unchanged repository inputs."
+}

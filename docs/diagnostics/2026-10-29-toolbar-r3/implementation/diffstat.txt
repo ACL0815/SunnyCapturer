@@ -1,0 +1,17 @@
+ src/KairosCapture/App.xaml.cs                      |   34 ++++--
+ src/KairosCapture/AppDiagnostics.cs                |    8 +-
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |   32 ++++++
+ .../Capture/RegionOverlay.Diagnostics.cs           |    4 +
+ .../Capture/RegionOverlay.ToolbarDiagnostics.cs    |   60 ++++++++---
+ src/KairosCapture/Capture/RegionOverlay.cs         |    4 +
+ .../Capture/ToolbarProbeRegressionChecks.cs        |   76 ++++++++++++++
+ .../Capture/ToolbarProbeSelfChecks.cs              |   17 ++-
+ src/KairosCapture/MainWindow.xaml.cs               |   47 ++++++++-
+ src/KairosCapture/TrayMenu.cs                      |    5 +
+ tests/ToolbarProbeFixture/Program.cs               |    2 
+ src/KairosCapture/AppRestart.cs                    |   89 +++++++++++++++++
+ .../Capture/RegionOverlay.ProbeEvidence.cs         |   80 +++++++++++++++
+ src/KairosCapture/RestartSelfChecks.cs             |  106 ++++++++++++++++++++
+ tests/RestartProcessFixture/Program.cs             |   97 ++++++++++++++++++
+ .../RestartProcessFixture.csproj                   |   12 ++
+ 16 files changed, 624 insertions(+), 49 deletions(-)

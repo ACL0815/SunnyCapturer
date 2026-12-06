@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "root": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+  "release": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-toolbar-r3-release-20261029-final",
+  "build": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42",
+  "run": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e",
+  "suites": 11,
+  "fixtureRuns": [
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5"
+  ],
+  "gates": [
+    {
+      "name": "apphost-invalid-private",
+      "pid": 72648,
+      "parentPid": 0,
+      "creationUtcTicks": 0,
+      "exitCode": 2,
+      "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs\\application.log",
+      "lineNumber": 1,
+      "line": "2026-10-29T11:47:12.2498672+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+      "elapsedMs": 0,
+      "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+    },
+    {
+      "name": "apphost-invalid-extra",
+      "pid": 64760,
+      "parentPid": 0,
+      "creationUtcTicks": 0,
+      "exitCode": 2,
+      "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs\\application.log",
+      "lineNumber": 1,
+      "line": "2026-10-29T11:47:12.5877368+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+      "elapsedMs": 0,
+      "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+    },
+    {
+      "name": "apphost-parent-timeout",
+      "pid": 27028,
+      "parentPid": 39716,
+      "creationUtcTicks": 639288710488282557,
+      "exitCode": 2,
+      "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs\\application.log",
+      "lineNumber": 1,
+      "line": "2026-10-29T11:47:27.9088342+00:00 Restart startup gate=TimedOut parentPid=39716 creationUtcTicks=639288710488282557 waitLimitMs=15000 elapsedMs=15017",
+      "elapsedMs": 15017,
+      "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+    }
+  ],
+  "runnerSha256": "C5C6142818188BC5B0D94C153408FE186AA5BE7611A8100B1E27D3D35772B129",
+  "normalProductStarted": false,
+  "nativeUiFixtureExecuted": false
+}

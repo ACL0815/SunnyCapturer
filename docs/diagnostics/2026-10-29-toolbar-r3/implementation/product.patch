@@ -1,0 +1,1115 @@
+diff --git a/src/KairosCapture/App.xaml.cs b/src/KairosCapture/App.xaml.cs
+index 45ffcbf..7c940e2 100644
+--- a/src/KairosCapture/App.xaml.cs
++++ b/src/KairosCapture/App.xaml.cs
+@@ -26,8 +26,13 @@ public partial class App : Application
+ 
+     protected override void OnStartup(StartupEventArgs e)
+     {
++        AppRestart.Gate gate = AppRestart.PrepareStartup(e.Args, out string[] startupArgs);
++        if (gate is not (AppRestart.Gate.Normal or AppRestart.Gate.Ready))
++        {
++            IsExiting = true; Shutdown(2); return;
++        }
+         base.OnStartup(e);
+-        _diagnostics = e.Args.Length > 0 && (e.Args[0] is "--self-test" or "--self-check" or "--openai-probe" or "--openai-ocr-probe" || e.Args[0].StartsWith("--render-", StringComparison.Ordinal));
++        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
+         DispatcherUnhandledException += OnDispatcherException;
+         AppDomain.CurrentDomain.UnhandledException += (_, args) =>
+         {
+@@ -42,19 +47,19 @@ public partial class App : Application
+         {
+             if (_diagnostics)
+             {
+-                int exit = AppDiagnostics.Run(e.Args);
++                int exit = AppDiagnostics.Run(startupArgs);
+                 IsExiting = true;
+                 Shutdown(exit);
+                 return;
+             }
+-            if (e.Args.Length > 1 || (e.Args.Length == 1 && e.Args[0] is not ("--demo" or "--settings")))
++            if (startupArgs.Length > 1 || (startupArgs.Length == 1 && startupArgs[0] is not ("--demo" or "--settings")))
+                 throw new ArgumentException("Aufruf: KairosCapture [--demo | --self-test <Ordner> | --render-preview <PNG-Datei> | --render-overlay-preview <PNG-Datei>]");
+             RefreshAutostartPath();
+             var window = new MainWindow();
+             MainWindow = window;
+             InitializeTray(window);
+             window.InitializeHotkey();
+-            if (e.Args.Length == 1) window.ShowFromTray();
++            if (startupArgs.Length == 1) window.ShowFromTray();
+             if (!window.Settings.WelcomeShown)
+             {
+                 _tray?.ShowBalloonTip(4000, "Kairos Capture ist bereit", "Linksklick nimmt einen Bereich auf. Rechtsklick öffnet Aufnahmen und Einstellungen. Tastenkürzel: " + window.Settings.Hotkey, Forms.ToolTipIcon.Info);
+@@ -213,18 +218,21 @@ public partial class App : Application
+ 
+     protected override void OnExit(ExitEventArgs e)
+     {
+-        if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250));
+         IsExiting = true;
+-        ClosePins();
+-        _countdown?.Stop();
+-        if (_tray is not null)
++        try
+         {
+-            _tray.Visible = false;
+-            _trayMenu?.Dispose();
+-            _tray.Dispose();
++            Cleanup(() => { if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250)); });
++            Cleanup(ClosePins); Cleanup(() => _countdown?.Stop());
++            Cleanup(() => { if (_tray != null) _tray.Visible = false; });
++            Cleanup(() => _trayMenu?.Dispose()); Cleanup(() => _tray?.Dispose()); Cleanup(() => _trayIcon?.Dispose());
+         }
+-        _trayIcon?.Dispose();
+-        base.OnExit(e);
++        finally { base.OnExit(e); }
++    }
++
++    internal static void Cleanup(Action action)
++    {
++        try { action(); }
++        catch (Exception ex) { LogException("Shutdown cleanup", ex); }
+     }
+ 
+     internal static void LogException(string action, Exception exception)
+diff --git a/src/KairosCapture/AppDiagnostics.cs b/src/KairosCapture/AppDiagnostics.cs
+index be4cc25..52400f4 100644
+--- a/src/KairosCapture/AppDiagnostics.cs
++++ b/src/KairosCapture/AppDiagnostics.cs
+@@ -95,6 +95,7 @@ internal static class AppDiagnostics
+         RunCheck(results, "hotkey", CheckHotkey);
+         RunCheck(results, "ocr-result", CheckOcrResult);
+         RunCheck(results, "tray", CheckTray);
++        RunCheck(results, "restart", () => { RestartSelfChecks.Run(); return Array.Empty<string>(); });
+         bool passed = results.All(result => result.Status == "passed");
+         WriteJson(Path.Combine(directory, "self-test.json"), new
+         {
+@@ -559,14 +560,15 @@ internal static class AppDiagnostics
+         try
+         {
+             var entries = tray.Menu.Items.OfType<System.Windows.Forms.ToolStripMenuItem>().ToArray();
+-            Require(entries.Length == 10 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
++            Require(entries.Length == 11 && entries[0].Text!.StartsWith("Bereich aufnehmen", StringComparison.Ordinal) && entries[1].Text == "Vollbild aufnehmen" &&
+                 entries[2].DropDownItems.Count == 3 && entries[3].Text == "Text erkennen…" && entries[4].Text == "Letzte Aufnahme fortsetzen" &&
+-                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Beenden", "Tray menu must expose all requested actions in order.");
++                Equals(entries[5].Tag, "Pin") && entries[6].Text == "Zuletzt gespeichert" && entries[7].Text!.StartsWith("OCR:", StringComparison.Ordinal) && entries[8].Text == "Einstellungen…" && entries[9].Text == "Neu starten" && entries[10].Text == "Beenden", "Tray menu must expose all requested actions in order.");
+             Require(!entries[5].Available, "Close pins entry must be hidden with no pins.");
+             tray.Refresh(false, true, 2);
+             Require(entries[5].Available && entries[5].Text == "Angepinnte Bilder schließen (2)", "Close pins entry must appear with the live count.");
+             tray.Refresh(false, false); Require(!entries[4].Enabled && entries.Take(4).All(i => i.Enabled), "Resume must be disabled without a session.");
+-            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && entries.Skip(5).All(i => i.Enabled), "Capture entries must disable during active capture.");
++            tray.Refresh(true, true); Require(entries.Take(5).All(i => !i.Enabled) && !entries[9].Enabled &&
++                entries.Skip(5).Where(i => i != entries[9]).All(i => i.Enabled), "Capture and restart entries must disable during active capture.");
+             tray.Refresh(false, true); Require(entries.Take(5).All(i => i.Enabled) && entries.All(i => i.Image != null), "Idle tray must expose resumed session and glyph icons.");
+             using var icon = TrayMenu.RenderGlyph(settings, "Capture", 40);
+             Require(icon.Width == 40 && icon.Height == 40, "Tray glyphs must render at requested DPI resolution.");
+diff --git a/src/KairosCapture/Capture/OverlaySelfChecks.cs b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+index b7b894c..4094cbb 100644
+--- a/src/KairosCapture/Capture/OverlaySelfChecks.cs
++++ b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+@@ -1044,7 +1044,7 @@ public static class OverlaySelfChecks
+             hasCapture: () => false, appendTraceSnapshot: batch => { rows.AddRange(batch); return new(RegionOverlay.LogWriteStatus.Written); }, readNativeSnapshot: _ => native);
+         try
+         {
+-            overlay.SetRegion(new(1540, 540, 400, 1080));
++            overlay.SetRegion(new(1540, 540, 1200, 1080));
+             RenderScene(overlay, background);
+             RegionOverlay.DiagnosticSnapshotCommand.Execute(null, overlay.Editor);
+             var monitors = DiagnosticRows(rows, "Monitor", "SnapshotRequested").Select(r => r.GetProperty("value")).ToArray();
+@@ -2040,6 +2040,7 @@ public static class OverlaySelfChecks
+ 
+     private static void CheckToolbarReachability()
+     {
++        CheckToolbarRightAlignment();
+         foreach (int width in new[] { 800, 1024, 1440 })
+         {
+             BitmapSource background = Pattern(width, 768);
+@@ -2086,6 +2087,35 @@ public static class OverlaySelfChecks
+         }
+     }
+ 
++    private static void CheckToolbarRightAlignment()
++    {
++        foreach (int width in new[] { 800, 1440, 2400 })
++        {
++            var overlay = Create(Pattern(width, 768));
++            try
++            {
++                foreach (Int32Rect crop in new[] { new Int32Rect(100, 100, 200, 200),
++                    new Int32Rect(width - 500, 650, 400, 100), new Int32Rect(0, 0, width, 768) })
++                {
++                    overlay.SetRegion(crop); RemeasureToolbar(overlay); Layout(overlay.PreviewRoot, width, 768);
++                    Rect bar = overlay.ToolbarBounds;
++                    double expectedX = Math.Clamp((double)crop.X + crop.Width - bar.Width, 0, Math.Max(0, width - bar.Width));
++                    Require(bar.X == expectedX, $"Toolbar right alignment at width {width}, crop {crop}: expected X={expectedX}, actual={bar.X}.");
++                    double expectedY = crop.Y + crop.Height + 12;
++                    if (expectedY + bar.Height > 768) expectedY = crop.Y - bar.Height - 12;
++                    expectedY = Math.Clamp(expectedY, 0, Math.Max(0, 768 - bar.Height));
++                    Require(bar.Y == expectedY, "Right alignment must retain vertical flip and clamps.");
++                    Require(Descendant<Image>(overlay.Toolbar)!.Source is CroppedBitmap bitmap &&
++                        bitmap.SourceRect == new Int32Rect((int)expectedX, (int)expectedY,
++                            Math.Min((int)Math.Ceiling(bar.Width), width - (int)expectedX),
++                            Math.Min((int)Math.Ceiling(bar.Height), 768 - (int)expectedY)),
++                        "Glass crop must use the final clamped toolbar position and wrapped size.");
++                }
++            }
++            finally { overlay.Cancel(); }
++        }
++    }
++
+     public static BitmapSource RenderPreview(BitmapSource background)
+     {
+         ArgumentNullException.ThrowIfNull(background);
+diff --git a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+index fb3f980..879118c 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+@@ -32,7 +32,8 @@ internal sealed partial class RegionOverlay
+     internal readonly record struct DiagnosticMatrix(ObservationStatus Status, double M11 = 0, double M12 = 0, double M21 = 0,
+         double M22 = 0, double OffsetX = 0, double OffsetY = 0)
+     {
+-        internal static DiagnosticMatrix Known(Matrix m) => new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY);
++        internal static DiagnosticMatrix Known(Matrix m) => double.IsFinite(m.M11 + m.M12 + m.M21 + m.M22 + m.OffsetX + m.OffsetY)
++            ? new(ObservationStatus.Known, m.M11, m.M12, m.M21, m.M22, m.OffsetX, m.OffsetY) : new(ObservationStatus.NotObserved);
+         internal Matrix Matrix => new(M11, M12, M21, M22, OffsetX, OffsetY);
+     }
+     internal sealed record MonitorObservation(int Index, bool Primary, DiagnosticRect Bounds, DiagnosticRect Workarea,
+@@ -70,6 +71,7 @@ internal sealed partial class RegionOverlay
+     private Func<IntPtr, NativeOverlaySnapshot>? _readNativeSnapshot;
+     private readonly Func<ModifierKeys> _readDiagnosticModifiers;
+     private long _visualRevision, _calculatedRevision;
++    private long _observedRevision = -1, _revisionObservedTicks, _gestureEndObservedTicks;
+     private Int32Rect _calculatedSelection;
+     private RegionObservation? _lastRegionObservation;
+     private DiagnosticRect _calculatedToolbar = new(ObservationStatus.NotObserved);
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+index 494e373..d4b9f07 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+@@ -17,11 +17,12 @@ internal sealed partial class RegionOverlay
+ {
+     private sealed record ReadySummary(long Sequence, DateTimeOffset Utc, string Visibility, bool IsVisible, double EffectiveOpacity,
+         DiagnosticRect Calculated, DiagnosticRect MeasuredScreen, double ActualWidth, double ActualHeight);
+-    private sealed record ManualMark(long Sequence, DateTimeOffset Utc, Result? Result);
++    private sealed record ManualMark(long Sequence, DateTimeOffset Utc, ProbeEvidence? Result);
+     private sealed class ToolbarSession
+     {
+         internal DateTimeOffset StartUtc;
+         internal long StartTicks;
++        internal long ReadyTicks;
+         internal ReadySummary? LastReady;
+         internal OverlaySnapshot? Latest, PreClose;
+         internal bool WasReady, Closed, Queued;
+@@ -31,7 +32,7 @@ internal sealed partial class RegionOverlay
+         internal int ReferenceCallbackOverflow, ReferenceRenderedPixels;
+         internal string? CloseIntent;
+         internal DateTimeOffset CloseStartedUtc;
+-        internal Result? Last, FirstNonDrawn, FirstMarkedNonDrawn, FirstMissing, FirstMarkedMissing;
++        internal ProbeEvidence? Last, FirstDrawn, FirstNonDrawn, FirstMarkedNonDrawn, FirstMissing, FirstMarkedMissing;
+         internal readonly int[] VerdictCounts = new int[4];
+         internal readonly List<ToolbarProbeReference.CallbackCost> ReferenceCallbacks = new();
+         internal readonly List<ManualMark> Marks = new(4);
+@@ -67,10 +68,14 @@ internal sealed partial class RegionOverlay
+         if (_toolbarSession is not { } session) return;
+         if (session.Latest == null) { session.StartUtc = _liveTrace!.LastUtc; session.StartTicks = _liveTrace.LastTicks; }
+         session.Latest = snapshot;
++        if (_observedRevision != snapshot.State.Revision)
++        {
++            _observedRevision = snapshot.State.Revision; _revisionObservedTicks = _liveTrace!.LastTicks;
++        }
+         bool ready = snapshot.State.Chrome == FrameChromeState.Ready;
+         if (ready)
+         {
+-            if (!session.WasReady) session.ReadyEntries++;
++            if (!session.WasReady) { session.ReadyEntries++; session.ReadyTicks = _liveTrace!.LastTicks; }
+             ElementObservation toolbar = snapshot.Elements.Single(e => e.Role == ElementRole.Toolbar);
+             session.LastReady = new(_liveTrace!.Sequence, _liveTrace.LastUtc, toolbar.Visibility.ToString(), toolbar.IsVisible,
+                 toolbar.EffectiveOpacity, toolbar.Calculated, toolbar.MeasuredScreen, toolbar.ActualWidth, toolbar.ActualHeight);
+@@ -136,7 +141,10 @@ internal sealed partial class RegionOverlay
+         if (session.Marks.Count == 4) { session.Marks.RemoveAt(0); session.MarkOverflow++; }
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Superseded);
+         session.Marks.Add(new(sequence, utc, null));
+-        if (ChromeState != FrameChromeState.Ready) { PublishToolbarResult(Unknown(sequence, Reason.LostReady)); return; }
++        if (ChromeState != FrameChromeState.Ready)
++        {
++            PublishToolbarResult(Unknown(sequence, Reason.LostReady), NewProbeEvidence(sequence, ++_probeGeneration)); return;
++        }
+         BeginToolbarWait(sequence, ToolbarValidityKey(ReadDiagnosticSnapshot()));
+     }
+ 
+@@ -144,6 +152,7 @@ internal sealed partial class RegionOverlay
+     {
+         DetachToolbarWait(); _probeGeneration++;
+         _probeSequence = sequence; _toolbarProbeKey = key;
++        _activeProbeEvidence = NewProbeEvidence(sequence, _probeGeneration);
+         _lastAutoProbeKey = ToolbarValidityKey(ReadDiagnosticSnapshot(), false);
+         _distinctProbeFrames = 0; _lastCompositionTime = null;
+         _toolbarProbePhase = ToolbarProbePhase.WaitingFrames;
+@@ -170,6 +179,10 @@ internal sealed partial class RegionOverlay
+         if (key != _toolbarProbeKey) BeginToolbarWait(_probeSequence, key);
+         if (_lastCompositionTime == timestamp) return;
+         _lastCompositionTime = timestamp; session.DistinctCompositionTimestamps++;
++        _activeProbeEvidence = _activeProbeEvidence! with
++        {
++            Frames = _activeProbeEvidence.Frames.Add(new(timestamp.Ticks, Stopwatch.GetTimestamp()))
++        };
+         if (++_distinctProbeFrames < 3) return;
+         DetachToolbarWait(stopDeadline: false);
+         long generation = _probeGeneration;
+@@ -228,8 +241,11 @@ internal sealed partial class RegionOverlay
+         try
+         {
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+-            if (_createToolbarReference != null) return _createToolbarReference(sequence);
+             snapshot = ReadDiagnosticSnapshot();
++            ProbeContext context = ReadProbeContext(snapshot);
++            _activeProbeEvidence = recheck ? _activeProbeEvidence! with { BeforeRecheck = context }
++                : _activeProbeEvidence! with { BeforeReference = context };
++            if (_createToolbarReference != null) return _createToolbarReference(sequence);
+             if (snapshot.Dpi.SceneToClient.Status != ObservationStatus.Known || snapshot.Dpi.ToDevice.Status != ObservationStatus.Known)
+                 throw new InvalidOperationException("Physical mapping is unavailable.");
+             Matrix mapping = snapshot.Dpi.SceneToClient.Matrix; mapping.Append(snapshot.Dpi.ToDevice.Matrix);
+@@ -251,6 +267,7 @@ internal sealed partial class RegionOverlay
+         DetachToolbarWait();
+         _toolbarProbePhase = ToolbarProbePhase.Preparing;
+         long generation = ++_probeGeneration;
++        _activeProbeEvidence = _activeProbeEvidence! with { Generation = generation };
+         _probeDeadline = DeadlineAfter(1200);
+         ArmToolbarDeadline(1200);
+         _ = RunToolbarProbeAsync(generation, _probeSequence);
+@@ -263,6 +280,7 @@ internal sealed partial class RegionOverlay
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+             Request request = await CreateToolbarReferenceAsync(sequence, generation, false);
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            if (request.Sequence != sequence || request.Revision != _activeProbeEvidence!.Revision) throw new OperationCanceledException();
+             _pendingToolbarRequest = request with { DeadlineTicks = _probeDeadline };
+             _toolbarProbePhase = ToolbarProbePhase.Capturing;
+             _toolbarSession!.Started++;
+@@ -274,6 +292,8 @@ internal sealed partial class RegionOverlay
+             _toolbarProbePhase = ToolbarProbePhase.Rechecking;
+             Request rechecked = await CreateToolbarReferenceAsync(sequence, generation, true);
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
++            if (result.Sequence != sequence || (result.Reason == Reason.None && result.Revision != request.Revision))
++                result = Unknown(sequence, Reason.ReferenceInvalid);
+             if (!ToolbarProbeReference.SameReference(request, rechecked))
+             {
+                 _toolbarSession!.Stale++;
+@@ -281,7 +301,7 @@ internal sealed partial class RegionOverlay
+             }
+             DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+             _toolbarSession!.Completed++;
+-            PublishToolbarResult(result);
++            PublishToolbarResult(result, _activeProbeEvidence);
+             DrainPendingToolbarProbe();
+         }
+         catch (OperationCanceledException)
+@@ -301,28 +321,34 @@ internal sealed partial class RegionOverlay
+ 
+     private void InvalidateToolbarProbe(Reason reason, int code = 0)
+     {
++        ProbeEvidence? evidence = _activeProbeEvidence;
+         DetachToolbarWait(); _probeGeneration++;
+         _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+-        PublishToolbarResult(Unknown(_probeSequence, reason, code));
++        PublishToolbarResult(Unknown(_probeSequence, reason, code), evidence);
++        _activeProbeEvidence = null;
+         DrainPendingToolbarProbe();
+     }
+ 
+-    private void PublishToolbarResult(Result result)
++    private void PublishToolbarResult(Result result, ProbeEvidence? evidence = null)
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
+-        session.Last = result;
++        evidence ??= NewProbeEvidence(result.Sequence, _probeGeneration);
++        if (result.Verdict == Verdict.Unknown) result = result with { Revision = evidence.Revision };
++        evidence = evidence with { Result = result };
++        session.Last = evidence;
+         session.VerdictCounts[(int)result.Verdict]++;
+-        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstNonDrawn ??= result;
++        if (result.Verdict == Verdict.Drawn) session.FirstDrawn ??= evidence;
++        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstNonDrawn ??= evidence;
+         TraceToolbarResult(result);
+         int mark = session.Marks.FindIndex(m => m.Sequence == result.Sequence);
+         if (mark < 0)
+         {
+-            if (result.Verdict == Verdict.Missing) session.FirstMissing ??= result;
++            if (result.Verdict == Verdict.Missing) session.FirstMissing ??= evidence;
+             return;
+         }
+-        if (result.Verdict == Verdict.Missing) session.FirstMarkedMissing ??= result;
+-        session.Marks[mark] = session.Marks[mark] with { Result = result };
+-        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstMarkedNonDrawn ??= result;
++        if (result.Verdict == Verdict.Missing) session.FirstMarkedMissing ??= evidence;
++        session.Marks[mark] = session.Marks[mark] with { Result = evidence };
++        if (result.Verdict is Verdict.Missing or Verdict.Ambiguous) session.FirstMarkedNonDrawn ??= evidence;
+     }
+ 
+     private void CloseToolbarDiagnostics()
+@@ -374,6 +400,7 @@ internal sealed partial class RegionOverlay
+             json.WriteNumber("autoSuppressed", session.AutoSuppressed); json.WriteNumber("markOverflow", session.MarkOverflow);
+             json.WriteNumber("referenceBuildMs", session.ReferenceBuildMs); json.WriteNumber("referenceRecheckMs", session.ReferenceRecheckMs);
+             json.WritePropertyName("lastProbe"); WriteProbeResult(json, session.Last);
++            json.WritePropertyName("firstDrawn"); WriteProbeResult(json, session.FirstDrawn);
+             json.WritePropertyName("firstNonDrawn"); WriteProbeResult(json, session.FirstNonDrawn);
+             json.WritePropertyName("firstMissing"); WriteProbeResult(json, session.FirstMissing);
+             json.WritePropertyName("verdictCounts"); json.WriteStartObject();
+@@ -400,15 +427,16 @@ internal sealed partial class RegionOverlay
+         SummaryWrite = App.QueueOverlaySession(row, _appendSessionSummary);
+     }
+ 
+-    private static void WriteProbeResult(Utf8JsonWriter json, Result? result, bool native = true)
++    private static void WriteProbeResult(Utf8JsonWriter json, ProbeEvidence? evidence, bool native = true)
+     {
+-        if (result == null) { json.WriteNullValue(); return; }
++        if (evidence?.Result is not { } result) { json.WriteNullValue(); return; }
+         json.WriteStartObject();
+         json.WriteNumber("seq", result.Sequence); json.WriteString("verdict", result.Verdict.ToString()); json.WriteString("reason", result.Reason.ToString());
+         json.WritePropertyName("drawn"); JsonSerializer.Serialize(json, result.Drawn);
+         json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present); json.WriteNumber("absent", result.Absent);
+         json.WriteNumber("controlsMatched", result.ControlsMatched); json.WriteNumber("code", result.Code); json.WriteNumber("captureMs", result.CaptureMs);
+         json.WriteNumber("revision", result.Revision); json.WriteNumber("captureStartedTicks", result.StartedTicks); json.WriteNumber("captureEndedTicks", result.EndedTicks);
++        json.WritePropertyName("evidence"); JsonSerializer.Serialize(json, evidence, SummaryJson);
+         if (result.CaptureUtc.HasValue) json.WriteString("captureUtc", result.CaptureUtc.Value);
+         if (result.SampleArea is { } area) WriteRect(json, "sample", new(ObservationStatus.Known, area.X, area.Y, area.Width, area.Height));
+         foreach (var pair in new[] { ("before", result.Before), ("after", result.After) })
+diff --git a/src/KairosCapture/Capture/RegionOverlay.cs b/src/KairosCapture/Capture/RegionOverlay.cs
+index 9d7bd39..2df7e42 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.ComponentModel;
++using System.Diagnostics;
+ using System.Globalization;
+ using System.Runtime.InteropServices;
+ using System.Threading;
+@@ -522,6 +523,7 @@ internal sealed partial class RegionOverlay : Window
+         _traceAnomaly |= reason is GestureEnd.Deactivated or GestureEnd.CaptureLost or GestureEnd.ReleasedMove;
+         if (!cancel && position is Point point) UpdateFrameGesture(point);
+         _lastGestureEnd = reason;
++        if (_liveTrace != null) _gestureEndObservedTicks = Stopwatch.GetTimestamp();
+         if (reason == GestureEnd.ReleasedMove) TraceState(OverlayEvent.ReleasedMove);
+         _gesture = FrameGesture.None;
+         if (cancel) Selection = _before;
+@@ -577,7 +579,7 @@ internal sealed partial class RegionOverlay : Window
+         Size size = _toolbar.DesiredSize;
+         _glassImage.Width = size.Width;
+         _glassImage.Height = size.Height;
+-        double x = Math.Clamp(Selection.X, 0, Math.Max(0, _bounds.Width - size.Width));
++        double x = Math.Clamp((double)Selection.X + Selection.Width - size.Width, 0, Math.Max(0, _bounds.Width - size.Width));
+         double y = Selection.Y + Selection.Height + 12;
+         if (y + size.Height > _bounds.Height) y = Selection.Y - size.Height - 12;
+         y = Math.Clamp(y, 0, Math.Max(0, _bounds.Height - size.Height));
+diff --git a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+index a906862..5e1ea86 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+@@ -23,7 +23,7 @@ internal static class ToolbarProbeRegressionChecks
+     internal static void Run()
+     {
+         var failures = new List<string>();
+-        foreach (Action test in new Action[] { ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
++        foreach (Action test in new Action[] { EvidenceRetention, EvidenceIdentity, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
+             PreparingLatestChange, PreparingClose, PreparingManualPriority, PendingRequestLimit, PendingDeadline, HoverAndFocusDoNotRetry })
+         {
+             try { test(); }
+@@ -51,7 +51,8 @@ internal static class ToolbarProbeRegressionChecks
+                 appendTraceSnapshot: rows => { Trace.AddRange(rows); return new(LogWriteStatus.Written); },
+                 readNativeSnapshot: _ => ToolbarProbeSelfChecks.Facts().Geometry,
+                 appendSessionSummary: row => { Summary = row; return new(LogWriteStatus.Written); },
+-                createToolbarReference: sequence => { BeforeReference?.Invoke(); return ToolbarProbeSelfChecks.Fixture(sequence); },
++                createToolbarReference: sequence => { BeforeReference?.Invoke(); return ToolbarProbeSelfChecks.Fixture(sequence) with
++                    { Revision = (long)Field("_visualRevision").GetValue(Overlay!)! }; },
+                 runToolbarProbe: request =>
+                 {
+                     Requests.Add(request);
+@@ -77,6 +78,77 @@ internal static class ToolbarProbeRegressionChecks
+         public void Dispose() { Overlay.Cancel(); Overlay.SummaryWrite?.Wait(3000); }
+     }
+ 
++    private static void EvidenceRetention()
++    {
++        using var s = new Session(); Frames(s.Overlay); Drain();
++        long drawn = s.Requests.Single().Sequence;
++        s.Ready(110); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
++        long missing = s.Requests.Last().Sequence;
++        Mark(s.Overlay); Frames(s.Overlay); Drain();
++        long marked = s.Requests.Last().Sequence;
++        s.Next = Verdict.Drawn;
++        for (int i = 0; i < 5; i++) { s.Ready(120 + i); Mark(s.Overlay); Frames(s.Overlay); Drain(); }
++        s.Ready(150);
++        using JsonDocument json = s.Close();
++        JsonElement root = json.RootElement;
++        Require(root.TryGetProperty("firstDrawn", out JsonElement firstDrawn) && firstDrawn.ValueKind == JsonValueKind.Object,
++            "First Drawn must survive later revisions and Closed with its original evidence.");
++        Check(firstDrawn, drawn, 100);
++        Check(root.GetProperty("firstMissing"), missing, 110);
++        Check(root.GetProperty("firstMarkedMissing"), marked, 110);
++        foreach (JsonElement mark in root.GetProperty("marks").EnumerateArray())
++            Require(mark.GetProperty("result").GetProperty("evidence").GetProperty("Sequence").GetInt64() == mark.GetProperty("seq").GetInt64(),
++                "Each retained mark must keep its own evidence identity.");
++        Require(root.GetProperty("marks").GetArrayLength() == 4 && root.GetProperty("markOverflow").GetInt32() == 2,
++            "Evidence must retain the existing finite mark budget.");
++
++        static void Check(JsonElement probe, long sequence, int selectionX)
++        {
++            JsonElement evidence = probe.GetProperty("evidence"), before = evidence.GetProperty("BeforeReference"), recheck = evidence.GetProperty("BeforeRecheck");
++            Require(probe.GetProperty("seq").GetInt64() == sequence && evidence.GetProperty("Sequence").GetInt64() == sequence &&
++                evidence.GetProperty("Generation").GetInt64() > 0 && evidence.GetProperty("Revision").GetInt64() == probe.GetProperty("revision").GetInt64(),
++                "Probe identity must bind sequence, generation and revision.");
++            Require(before.GetProperty("Snapshot").GetProperty("Selection").GetProperty("X").GetInt32() == selectionX &&
++                recheck.GetProperty("Snapshot").GetProperty("Selection").GetProperty("X").GetInt32() == selectionX &&
++                before.GetProperty("Ticks").GetInt64() <= recheck.GetProperty("Ticks").GetInt64(),
++                "Retained evidence must keep time-correct reference and recheck geometry.");
++            JsonElement frames = evidence.GetProperty("Frames");
++            Require(frames.GetArrayLength() == 3 && frames[0].GetProperty("RenderingTicks").GetInt64() == TimeSpan.FromMilliseconds(16).Ticks &&
++                frames[0].GetProperty("CallbackTicks").GetInt64() <= before.GetProperty("Ticks").GetInt64(),
++                "Evidence must retain the three observed composition times and monotonic callback times.");
++            Require(before.GetProperty("ChildClip").GetProperty("RadiusX").GetProperty("Value").GetInt32() == 24 &&
++                before.GetProperty("Glass").GetProperty("SourceType").GetString() == "CroppedBitmap",
++                "Evidence must include the child clip and actual glass bitmap.");
++        }
++    }
++
++    private static void EvidenceIdentity()
++    {
++        foreach (bool wrongSequence in new[] { false, true })
++        {
++            using var s = new Session();
++            s.Overlay.BeginFrameGesture(new Point(100, 100));
++            s.Overlay.UpdateFrameGesture(new Point(400, 300)); s.Overlay.EndFrameGesture();
++            s.Capture = request => Task.FromResult(new Result(request.Sequence + (wrongSequence ? 1 : 0), Verdict.Drawn, Reason.None,
++                Revision: request.Revision + (wrongSequence ? 0 : 1)));
++            Frames(s.Overlay); Drain();
++            using JsonDocument json = s.Close();
++            JsonElement root = json.RootElement, last = root.GetProperty("lastProbe"), evidence = last.GetProperty("evidence");
++            Require(last.GetProperty("reason").GetString() == "ReferenceInvalid" && root.GetProperty("firstDrawn").ValueKind == JsonValueKind.Null &&
++                last.GetProperty("seq").GetInt64() == evidence.GetProperty("Sequence").GetInt64(),
++                "A mismatched worker identity must not publish a concrete verdict or steal another probe context.");
++            JsonElement timing = evidence.GetProperty("Timing"), rendering = evidence.GetProperty("BeforeReference").GetProperty("Rendering");
++            Require(timing.GetProperty("ReadyTicks").GetInt64() > 0 && timing.GetProperty("RevisionTicks").GetInt64() > 0 &&
++                timing.GetProperty("GestureEndTicks").GetInt64() > 0 &&
++                timing.GetProperty("GestureEndTicks").GetInt64() <= evidence.GetProperty("BeforeReference").GetProperty("Ticks").GetInt64(),
++                "Evidence must retain observed Ready, revision and gesture-end timing before reference work.");
++            Require(rendering.GetProperty("Style").GetProperty("Status").GetString() == "NoPresentationSource" &&
++                rendering.GetProperty("ExStyle").GetProperty("Code").GetInt32() == 0 &&
++                rendering.GetProperty("HwndRenderMode").GetProperty("Status").GetString() == "NoPresentationSource",
++                "Unavailable render mode, style and exstyle must retain separate statuses and codes.");
++        }
++    }
++
+     private static void ActionLayoutSummary()
+     {
+         using var s = new Session(); Frames(s.Overlay); Drain();
+diff --git a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+index 7b19a94..f01d2e6 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+@@ -3,6 +3,7 @@ using System.Collections.Generic;
+ using System.Collections.Immutable;
+ using System.IO;
+ using System.Linq;
++using System.Reflection;
+ using System.Threading;
+ using System.Threading.Tasks;
+ using System.Text.Json;
+@@ -42,6 +43,10 @@ internal static class ToolbarProbeSelfChecks
+         Enumerable.Repeat((byte)1, 800).ToImmutableArray(), ImmutableArray.Create(
+             new Control(new(-1400, -700, 3, 3), Solid(3, 3, 118, 181, 211)),
+             new Control(new(-1300, -700, 3, 3), Solid(3, 3, 118, 181, 211))), DeadlineAfter(60000));
++    private static Request Fixture(long sequence, RegionOverlay overlay) => Fixture(sequence) with
++    {
++        Revision = (long)typeof(RegionOverlay).GetField("_visualRevision", BindingFlags.NonPublic | BindingFlags.Instance)!.GetValue(overlay)!
++    };
+     private static Observation Observation(Request request, Pixels? screen = null) => new(screen ?? request.Present,
+         request.Controls.Select(c => c.Expected).ToImmutableArray(), Facts(), Facts(), 0, 1);
+     private static void Classifier()
+@@ -147,12 +152,13 @@ internal static class ToolbarProbeSelfChecks
+         {
+             var lines = new List<string>(); var requests = new List<Request>(); var pending = new List<TaskCompletionSource<Result>>();
+             int writerThread = 0, uiThread = Environment.CurrentManagedThreadId;
+-            var overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = enabled },
++            RegionOverlay? overlay = null;
++            overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = enabled },
+                 logState: _ => { }, readDiagnosticModifiers: () => ModifierKeys.Control | ModifierKeys.Shift,
+                 appendTraceSnapshot: _ => new(LogWriteStatus.Written), readNativeSnapshot: _ => Facts().Geometry,
+                 appendSessionSummary: row => { writerThread = Environment.CurrentManagedThreadId; lines.Add(row); return new(LogWriteStatus.Written); },
+                 runToolbarProbe: request => { requests.Add(request); var tcs = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously); pending.Add(tcs); return tcs.Task; },
+-                createToolbarReference: sequence => Fixture(sequence));
++                createToolbarReference: sequence => Fixture(sequence, overlay!));
+             overlay.SetRegion(new(100, 100, 300, 200)); Layout(overlay);
+             Require(Mark(overlay) == enabled, "Manual probe must keep the real keyboard adapter's enabled gate.");
+             overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16)); overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16));
+@@ -196,7 +202,7 @@ internal static class ToolbarProbeSelfChecks
+                 root.GetProperty("marks").EnumerateArray().Any(m => m.GetProperty("result").GetProperty("verdict").GetString() == "Missing"),
+                 "Marked failure must survive later automatic success with its sequence and UTC.");
+             Console.WriteLine("Toolbar summary characters=" + line.Length);
+-            Require(line.Length < 16384 && !line.Contains("Bgra") && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
++            Require(line.Length < App.OverlaySessionLogLimit / 2 && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
+             pending[3].SetResult(Classify(requests[3], Observation(requests[3])));
+             for (int i = 0; i < 10; i++) { Pump(); Thread.Sleep(1); }
+             Require(lines.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Late capture completion cannot republish after close.");
+@@ -217,10 +223,11 @@ internal static class ToolbarProbeSelfChecks
+             string? summary = null;
+             var pending = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously);
+             int starts = 0;
+-            var overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = true },
++            RegionOverlay? overlay = null;
++            overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = true },
+                 appendTraceSnapshot: _ => new(LogWriteStatus.Written), readNativeSnapshot: _ => Facts().Geometry,
+                 appendSessionSummary: row => { summary = row; return new(LogWriteStatus.Written); },
+-                createToolbarReference: sequence => Fixture(sequence), runToolbarProbe: _ => { starts++; return pending.Task; });
++                createToolbarReference: sequence => Fixture(sequence, overlay!), runToolbarProbe: _ => { starts++; return pending.Task; });
+             overlay.SetRegion(new(100, 100, 300, 200)); Layout(overlay); Frames(overlay);
+             Require(starts == 1, "Blocked-capture check must enter capture.");
+             if (timeout) overlay.ExpireToolbarProbe();
+diff --git a/src/KairosCapture/MainWindow.xaml.cs b/src/KairosCapture/MainWindow.xaml.cs
+index a978145..223ee5e 100644
+--- a/src/KairosCapture/MainWindow.xaml.cs
++++ b/src/KairosCapture/MainWindow.xaml.cs
+@@ -28,6 +28,8 @@ public partial class MainWindow : Window
+     private Exception? _loadError;
+     private string? _loadFailure;
+     private readonly Func<string, bool> _confirmReset;
++    private readonly Action _saveForRestart, _launchRestart, _shutdown;
++    internal bool IsExiting => _exiting;
+     internal AppSettings Settings { get; }
+     internal OpenAiService OpenAi { get; }
+     internal Task OpenAiInitialization { get; }
+@@ -39,13 +41,17 @@ public partial class MainWindow : Window
+ 
+     public MainWindow(bool diagnosticsMode = false) : this(diagnosticsMode, null) { }
+ 
+-    internal MainWindow(bool diagnosticsMode, OpenAiService? openAi, Func<string, bool>? confirmReset = null)
++    internal MainWindow(bool diagnosticsMode, OpenAiService? openAi, Func<string, bool>? confirmReset = null,
++        Action? saveForRestart = null, Action? launchRestart = null, Action? shutdown = null)
+     {
+         _diagnosticsMode = diagnosticsMode;
+         _confirmReset = confirmReset ?? (diagnosticsMode ? _ => false : message =>
+             MessageBox.Show(this, message, "Gespeicherte Anmeldung zurücksetzen", MessageBoxButton.YesNo,
+                 MessageBoxImage.Warning, MessageBoxResult.No) == MessageBoxResult.Yes);
+         Settings = diagnosticsMode ? new() : AppSettings.Load();
++        _saveForRestart = saveForRestart ?? (() => { if (!_diagnosticsMode) Settings.Save(); });
++        _launchRestart = launchRestart ?? AppRestart.Launch;
++        _shutdown = shutdown ?? (() => ((App)Application.Current).ExitApplication());
+         InitializeComponent();
+         HotkeyBox.Text = Settings.Hotkey;
+         FolderText.Text = Settings.SaveFolder;
+@@ -333,7 +339,7 @@ public partial class MainWindow : Window
+ 
+     internal async Task CaptureAsync(CaptureMode mode = CaptureMode.Region)
+     {
+-        if (_closed || _diagnosticsMode || CaptureService.IsCapturing) return;
++        if (_closed || _exiting || _diagnosticsMode || CaptureService.IsCapturing) return;
+         try
+         {
+             CaptureSessionResult result = await CaptureService.CaptureEditedAsync(this, Settings, mode, _lifetime.Token);
+@@ -376,10 +382,34 @@ public partial class MainWindow : Window
+     internal void ShowUnexpectedError() => SetStatus("Die Aktion konnte nicht abgeschlossen werden. Details stehen im Protokoll.");
+     public Task RequestExitAsync()
+     {
+-        _exiting = true; _lifetime.Cancel(); _accountCts?.Cancel();
+-        Close(); ((App)Application.Current).ExitApplication();
++        if (_exiting) return Task.CompletedTask;
++        _exiting = true;
++        FinishExit();
+         return Task.CompletedTask;
+     }
++    internal Task RequestRestartAsync()
++    {
++        if (_exiting || _closed || CaptureService.IsCapturing) return Task.CompletedTask;
++        _exiting = true;
++        try { _saveForRestart(); _launchRestart(); }
++        catch (Exception ex)
++        {
++            _exiting = false;
++            ReportError("Neustart fehlgeschlagen", ex);
++            return Task.CompletedTask;
++        }
++        FinishExit();
++        return Task.CompletedTask;
++    }
++    private void FinishExit()
++    {
++        try
++        {
++            App.Cleanup(() => _lifetime.Cancel()); App.Cleanup(() => _accountCts?.Cancel());
++            App.Cleanup(Close);
++        }
++        finally { _shutdown(); }
++    }
+     protected override void OnClosing(CancelEventArgs e)
+     {
+         if (!_diagnosticsMode && !_exiting && !((App)Application.Current).IsExiting) { e.Cancel = true; Hide(); }
+@@ -387,7 +417,12 @@ public partial class MainWindow : Window
+     }
+     protected override void OnClosed(EventArgs e)
+     {
+-        _closed = true; _lifetime.Cancel(); _accountCts?.Cancel(); _hotkey?.Dispose(); OpenAi.Dispose();
+-        base.OnClosed(e);
++        _closed = true;
++        try
++        {
++            App.Cleanup(() => _lifetime.Cancel()); App.Cleanup(() => _accountCts?.Cancel());
++            App.Cleanup(() => _hotkey?.Dispose()); App.Cleanup(OpenAi.Dispose);
++        }
++        finally { base.OnClosed(e); }
+     }
+ }
+diff --git a/src/KairosCapture/TrayMenu.cs b/src/KairosCapture/TrayMenu.cs
+index 4ee327d..da3b98e 100644
+--- a/src/KairosCapture/TrayMenu.cs
++++ b/src/KairosCapture/TrayMenu.cs
+@@ -20,7 +20,7 @@ internal sealed class TrayMenu : IDisposable
+     private readonly MainWindow _window;
+     private readonly Action<int> _delay;
+     private readonly List<Forms.ToolStripMenuItem> _captureItems = new();
+-    private readonly Forms.ToolStripMenuItem _region, _resume, _recent, _ocrStatus, _closePins;
++    private readonly Forms.ToolStripMenuItem _region, _resume, _recent, _ocrStatus, _closePins, _restart;
+     private readonly List<Image> _images = new();
+     private bool _imagesQueued;
+ 
+@@ -49,6 +49,8 @@ internal sealed class TrayMenu : IDisposable
+         _ocrStatus.Click += (_, _) => _window.ShowFromTray();
+         Menu.Items.Add(new Forms.ToolStripSeparator());
+         Item("Einstellungen…", "Settings").Click += (_, _) => _window.ShowFromTray();
++        _restart = Item("Neu starten", "History");
++        _restart.Click += async (_, _) => await _window.RequestRestartAsync();
+         Item("Beenden", "Exit").Click += async (_, _) => await _window.RequestExitAsync();
+         Menu.Opening += (_, _) => Refresh(CaptureService.IsCapturing, CaptureService.LastSession != null);
+         Menu.HandleCreated += (_, _) => QueueImages();
+@@ -75,6 +77,7 @@ internal sealed class TrayMenu : IDisposable
+         _region.Text = "Bereich aufnehmen · " + _window.Settings.Hotkey;
+         foreach (var item in _captureItems) item.Enabled = !capturing;
+         _resume.Enabled = !capturing && hasSession;
++        _restart.Enabled = !capturing && !_window.IsExiting;
+         int count = pinCount ?? ((App)Application.Current).PinCount;
+         _closePins.Visible = count > 0;
+         _closePins.Text = $"Angepinnte Bilder schließen ({count})";
+diff --git a/tests/ToolbarProbeFixture/Program.cs b/tests/ToolbarProbeFixture/Program.cs
+index ecc113c..1bb5400 100644
+--- a/tests/ToolbarProbeFixture/Program.cs
++++ b/tests/ToolbarProbeFixture/Program.cs
+@@ -82,6 +82,8 @@ internal static class Program
+             overlay.HandlePointerMove(new Point(width - 140, 370), MouseButtonState.Released);
+             Pump();
+             Require(overlay.ToolbarVisible && overlay.Selection == new Int32Rect(140, 120, width - 280, 250), "Baseline gesture did not settle.");
++            Require(overlay.ToolbarBounds.X == Math.Clamp((double)width - 140 - overlay.ToolbarBounds.Width, 0,
++                Math.Max(0, width - overlay.ToolbarBounds.Width)), "Native fixture must retain the clamped right-aligned toolbar.");
+             var native = RegionOverlay.ReadNativeSnapshot(handle);
+             DiagnosticGeometry(host, overlay, native, out RegionOverlay.DiagnosticRect toolbarScreen, out RegionOverlay.DiagnosticRect sceneScreen);
+             Evidence["physicalBounds"] = bounds;
+diff --git a/src/KairosCapture/AppRestart.cs b/src/KairosCapture/AppRestart.cs
+new file mode 100644
+index 0000000..ab8f95d
+--- /dev/null
++++ b/src/KairosCapture/AppRestart.cs
+@@ -0,0 +1,89 @@
++using System;
++using System.ComponentModel;
++using System.Diagnostics;
++using System.Globalization;
++using System.IO;
++using System.Linq;
++
++namespace KairosCapture;
++
++internal static class AppRestart
++{
++    internal const string Argument = "--restart-parent";
++    internal const int WaitMilliseconds = 15000;
++    internal readonly record struct ParentIdentity(int Pid, long CreationUtcTicks);
++    internal enum Gate { Normal, Ready, InvalidArguments, Failed, TimedOut }
++    internal interface IParent : IDisposable
++    {
++        long CreationUtcTicks { get; }
++        bool WaitForExit(int milliseconds);
++    }
++
++    internal static Gate PrepareStartup(string[] args, out string[] remaining, int timeout = WaitMilliseconds,
++        Func<int, IParent?>? open = null)
++    {
++        remaining = args;
++        if (!args.Any(a => a.StartsWith("--restart", StringComparison.Ordinal))) return Gate.Normal;
++        remaining = Array.Empty<string>();
++        if (args.Length != 3 || args[0] != Argument ||
++            !int.TryParse(args[1], NumberStyles.None, CultureInfo.InvariantCulture, out int pid) || pid <= 0 || pid == Environment.ProcessId ||
++            !long.TryParse(args[2], NumberStyles.None, CultureInfo.InvariantCulture, out long ticks) || ticks <= 0 || ticks > DateTime.MaxValue.Ticks)
++            return Gate.InvalidArguments;
++        return WaitForParent(new(pid, ticks), timeout, open);
++    }
++
++    internal static Gate WaitForParent(ParentIdentity identity, int timeout, Func<int, IParent?>? open = null)
++    {
++        try
++        {
++            using IParent? parent = (open ?? OpenParent)(identity.Pid);
++            if (parent == null || parent.CreationUtcTicks != identity.CreationUtcTicks) return Gate.Ready;
++            return parent.WaitForExit(timeout) ? Gate.Ready : Gate.TimedOut;
++        }
++        catch (Exception ex)
++        {
++            App.LogException("Restart parent gate", ex);
++            return Gate.Failed;
++        }
++    }
++
++    private static IParent? OpenParent(int pid)
++    {
++        Process process;
++        try { process = Process.GetProcessById(pid); }
++        catch (ArgumentException) { return null; }
++        try
++        {
++            _ = process.SafeHandle;
++            return new Parent(process);
++        }
++        catch (InvalidOperationException) when (process.HasExited) { process.Dispose(); return null; }
++        catch { process.Dispose(); throw; }
++    }
++
++    private sealed class Parent(Process process) : IParent
++    {
++        public long CreationUtcTicks => process.StartTime.ToUniversalTime().Ticks;
++        public bool WaitForExit(int milliseconds) => process.WaitForExit(milliseconds);
++        public void Dispose() => process.Dispose();
++    }
++
++    internal static ProcessStartInfo StartInfo(string? executable, ParentIdentity parent)
++    {
++        if (string.IsNullOrWhiteSpace(executable) || !Path.IsPathFullyQualified(executable) ||
++            !string.Equals(Path.GetFileName(executable), "KairosCapture.exe", StringComparison.OrdinalIgnoreCase) || !File.Exists(executable))
++            throw new InvalidOperationException("Der Anwendungspfad ist kein KairosCapture-Apphost.");
++        var info = new ProcessStartInfo(executable) { UseShellExecute = false, WorkingDirectory = Path.GetDirectoryName(executable)! };
++        info.ArgumentList.Add(Argument);
++        info.ArgumentList.Add(parent.Pid.ToString(CultureInfo.InvariantCulture));
++        info.ArgumentList.Add(parent.CreationUtcTicks.ToString(CultureInfo.InvariantCulture));
++        return info;
++    }
++
++    internal static void Launch()
++    {
++        using Process current = Process.GetCurrentProcess();
++        using Process child = Process.Start(StartInfo(Environment.ProcessPath, new(Environment.ProcessId, current.StartTime.ToUniversalTime().Ticks)))
++            ?? throw new InvalidOperationException("Der Neustartprozess konnte nicht erstellt werden.");
++    }
++}
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs b/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
+new file mode 100644
+index 0000000..9f41fa1
+--- /dev/null
++++ b/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
+@@ -0,0 +1,80 @@
++using System;
++using System.Collections.Immutable;
++using System.Diagnostics;
++using System.Runtime.InteropServices;
++using System.Text.Json.Serialization;
++using System.Windows;
++using System.Windows.Interop;
++using System.Windows.Media;
++using System.Windows.Media.Effects;
++using System.Windows.Media.Imaging;
++using static KairosCapture.Capture.ToolbarScreenProbe;
++
++namespace KairosCapture.Capture;
++
++internal sealed partial class RegionOverlay
++{
++    private sealed record CompositionObservation(long RenderingTicks, long CallbackTicks);
++    private sealed record ProbeTiming(long ReadyTicks, long RevisionTicks, long GestureEndTicks, GestureEnd GestureEnd);
++    private sealed record ChildClipObservation(ObservationStatus Status, string? Type, DiagnosticRect Bounds,
++        DiagnosticNumber RadiusX, DiagnosticNumber RadiusY, DiagnosticMatrix Transform, DiagnosticMatrix ToScene, bool ClipToBounds);
++    private sealed record GlassObservation(string? SourceType, DiagnosticNumber PixelWidth, DiagnosticNumber PixelHeight,
++        DiagnosticRect Crop, string? CropSourceType, DiagnosticNumber CropSourceWidth, DiagnosticNumber CropSourceHeight,
++        bool Frozen, string? CacheType, DiagnosticNumber CacheScale, string? EffectType, DiagnosticNumber BlurRadius,
++        DiagnosticNumber Width, DiagnosticNumber Height, DiagnosticRect RenderSize);
++    private sealed record RenderObservation(DiagnosticNumber Tier, DiagnosticNumber ProcessRenderMode, DiagnosticNumber HwndRenderMode,
++        DiagnosticNumber Style, DiagnosticNumber ExStyle, DiagnosticNumber Layered);
++    private sealed record ProbeContext(long Ticks, DateTimeOffset Utc, OverlaySnapshot Snapshot,
++        ChildClipObservation ChildClip, GlassObservation Glass, RenderObservation Rendering);
++    private sealed record ProbeEvidence(long Sequence, long Generation, long Revision, ProbeTiming Timing,
++        ImmutableArray<CompositionObservation> Frames, ProbeContext? BeforeReference = null, ProbeContext? BeforeRecheck = null,
++        [property: JsonIgnore] Result? Result = null);
++    private ProbeEvidence? _activeProbeEvidence;
++
++    private ProbeEvidence NewProbeEvidence(long sequence, long generation) => new(sequence, generation, _visualRevision,
++        new(_toolbarSession!.ReadyTicks, _revisionObservedTicks, _gestureEndObservedTicks, _lastGestureEnd), ImmutableArray<CompositionObservation>.Empty);
++
++    private ProbeContext ReadProbeContext(OverlaySnapshot snapshot)
++    {
++        long ticks = Stopwatch.GetTimestamp();
++        DateTimeOffset utc = DateTimeOffset.UtcNow;
++        UIElement? child = _toolbar.Child;
++        Geometry? clip = child?.Clip;
++        var childClip = new ChildClipObservation(clip == null ? ObservationStatus.NotObserved : ObservationStatus.Known,
++            clip?.GetType().Name, clip == null ? new(ObservationStatus.NotObserved) : DiagnosticRect.Known(clip.Bounds),
++            clip is RectangleGeometry rectangle ? ReadNumber(rectangle.RadiusX) : new(ObservationStatus.NotObserved),
++            clip is RectangleGeometry rounded ? ReadNumber(rounded.RadiusY) : new(ObservationStatus.NotObserved),
++            clip == null ? new(ObservationStatus.NotObserved) : DiagnosticMatrix.Known(clip.Transform.Value),
++            child == null ? new(ObservationStatus.NotObserved) : ReadTransform(child, _scene), child?.ClipToBounds ?? false);
++        BitmapSource? bitmap = _glassImage.Source as BitmapSource;
++        CroppedBitmap? crop = bitmap as CroppedBitmap;
++        var glass = new GlassObservation(_glassImage.Source?.GetType().Name,
++            bitmap == null ? new(ObservationStatus.NotObserved) : ReadNumber(bitmap.PixelWidth),
++            bitmap == null ? new(ObservationStatus.NotObserved) : ReadNumber(bitmap.PixelHeight),
++            crop == null ? new(ObservationStatus.NotObserved) : DiagnosticRect.Known(new(crop.SourceRect.X, crop.SourceRect.Y, crop.SourceRect.Width, crop.SourceRect.Height)),
++            crop?.Source?.GetType().Name,
++            crop?.Source == null ? new(ObservationStatus.NotObserved) : ReadNumber(crop.Source.PixelWidth),
++            crop?.Source == null ? new(ObservationStatus.NotObserved) : ReadNumber(crop.Source.PixelHeight), bitmap?.IsFrozen ?? false,
++            _glassImage.CacheMode?.GetType().Name,
++            _glassImage.CacheMode is BitmapCache cache ? ReadNumber(cache.RenderAtScale) : new(ObservationStatus.NotObserved),
++            _glassImage.Effect?.GetType().Name,
++            _glassImage.Effect is BlurEffect blur ? ReadNumber(blur.Radius) : new(ObservationStatus.NotObserved),
++            ReadNumber(_glassImage.Width), ReadNumber(_glassImage.Height), DiagnosticRect.Known(new Rect(_glassImage.RenderSize)));
++        DiagnosticNumber hwndMode = PresentationSource.FromVisual(this) is HwndSource { CompositionTarget: { } target }
++            ? ReadNumber((int)target.RenderMode) : new(ObservationStatus.NoPresentationSource);
++        DiagnosticNumber style = ReadWindowStyle(_handle, -16), exStyle = ReadWindowStyle(_handle, -20);
++        return new(ticks, utc, snapshot, childClip, glass,
++            new(ReadNumber(RenderCapability.Tier >> 16), ReadNumber((int)RenderOptions.ProcessRenderMode), hwndMode, style, exStyle,
++                exStyle.Status == ObservationStatus.Known ? ReadNumber(((long)exStyle.Value & 0x80000) != 0 ? 1 : 0) : exStyle));
++    }
++
++    private static DiagnosticNumber ReadWindowStyle(IntPtr hwnd, int index)
++    {
++        if (hwnd == IntPtr.Zero) return new(ObservationStatus.NoPresentationSource);
++        Marshal.SetLastPInvokeError(0);
++        long value = GetWindowLongPtrW(hwnd, index).ToInt64();
++        int error = Marshal.GetLastPInvokeError();
++        return value == 0 && error != 0 ? new(ObservationStatus.NativeFailure, Code: error) : ReadNumber(unchecked((uint)value));
++    }
++    [DllImport("user32.dll", SetLastError = true)] private static extern IntPtr GetWindowLongPtrW(IntPtr hwnd, int index);
++}
+diff --git a/src/KairosCapture/RestartSelfChecks.cs b/src/KairosCapture/RestartSelfChecks.cs
+new file mode 100644
+index 0000000..0e8bd6e
+--- /dev/null
++++ b/src/KairosCapture/RestartSelfChecks.cs
+@@ -0,0 +1,106 @@
++using System;
++using System.Collections.Generic;
++using System.ComponentModel;
++using System.Diagnostics;
++using System.Globalization;
++using System.Linq;
++using System.Reflection;
++using System.Threading;
++using KairosCapture.Capture;
++
++namespace KairosCapture;
++
++internal static class RestartSelfChecks
++{
++    internal static void Run()
++    {
++        GateCases(); RestartActions();
++    }
++    private sealed class Parent(long ticks, bool exited) : AppRestart.IParent
++    {
++        internal bool Disposed, Waited;
++        public long CreationUtcTicks => ticks;
++        public bool WaitForExit(int milliseconds) { Waited = true; return exited; }
++        public void Dispose() => Disposed = true;
++    }
++    private sealed class UnreadableParent(bool waitFailure) : AppRestart.IParent
++    {
++        public long CreationUtcTicks => waitFailure ? 1 : throw new Win32Exception(5);
++        public bool WaitForExit(int milliseconds) => throw new Win32Exception(6);
++        public void Dispose() { }
++    }
++    private static void GateCases()
++    {
++        var identity = new AppRestart.ParentIdentity(123, DateTime.UtcNow.Ticks);
++        foreach (bool exited in new[] { false, true })
++        {
++            var parent = new Parent(identity.CreationUtcTicks, exited);
++            Require(AppRestart.WaitForParent(identity, 1, _ => parent) == (exited ? AppRestart.Gate.Ready : AppRestart.Gate.TimedOut) &&
++                parent.Waited && parent.Disposed, "A matching parent must wait and dispose, with timeout denying startup.");
++        }
++        var reused = new Parent(identity.CreationUtcTicks + 1, false);
++        Require(AppRestart.WaitForParent(identity, 1, _ => reused) == AppRestart.Gate.Ready && !reused.Waited && reused.Disposed,
++            "Changed creation time must identify the original parent as gone without waiting on a reused PID.");
++        Require(AppRestart.WaitForParent(identity, 1, _ => null) == AppRestart.Gate.Ready,
++            "Parent gone before handle acquisition must permit startup.");
++        foreach (Exception error in new Exception[] { new Win32Exception(5), new InvalidOperationException(), new Win32Exception(87) })
++            Require(AppRestart.WaitForParent(identity, 1, _ => throw error) == AppRestart.Gate.Failed,
++                "An unclassified open or creation-time failure must deny startup.");
++        foreach (bool waitFailure in new[] { false, true })
++            Require(AppRestart.WaitForParent(new(123, 1), 1, _ => new UnreadableParent(waitFailure)) == AppRestart.Gate.Failed,
++                "Creation-time and wait failures must never be treated as parent exit.");
++        foreach (string[] args in new[] { new[] { AppRestart.Argument }, new[] { AppRestart.Argument, "1", "bad" },
++            new[] { AppRestart.Argument, "0", "1" }, new[] { "--restart-unknown" },
++            new[] { AppRestart.Argument, "1", "1", "--settings" }, new[] { "--settings", AppRestart.Argument, "1", "1" },
++            new[] { AppRestart.Argument, Environment.ProcessId.ToString(CultureInfo.InvariantCulture), "1" } })
++            Require(AppRestart.PrepareStartup(args, out string[] rest, open: _ => throw new SelfCheckFailure("Malformed arguments opened a parent.")) ==
++                AppRestart.Gate.InvalidArguments && rest.Length == 0, "Invalid private arguments must not fall through to normal startup.");
++        Require(AppRestart.PrepareStartup(new[] { "--self-test", "isolated" }, out string[] normal) == AppRestart.Gate.Normal && normal.Length == 2,
++            "Normal diagnostic arguments must remain available.");
++        using Process current = Process.GetCurrentProcess();
++        Require(AppRestart.WaitForParent(new(Environment.ProcessId, current.StartTime.ToUniversalTime().Ticks), 1) == AppRestart.Gate.TimedOut,
++            "A live real parent handle must time out without allowing startup.");
++    }
++    private static void RestartActions()
++    {
++        foreach (string failure in new[] { "none", "save", "launch", "cleanup" })
++        {
++            var effects = new List<string>();
++            MainWindow? window = null;
++            window = new MainWindow(true, null, saveForRestart: () =>
++            {
++                effects.Add("save");
++                window!.RequestRestartAsync().GetAwaiter().GetResult();
++                if (failure == "save") throw new InvalidOperationException("save");
++            }, launchRestart: () =>
++            {
++                effects.Add("launch");
++                if (failure == "launch") throw new Win32Exception(2);
++            }, shutdown: () => effects.Add("shutdown"));
++            try
++            {
++                if (failure == "cleanup")
++                {
++                    var lifetime = (CancellationTokenSource)typeof(MainWindow).GetField("_lifetime", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(window)!;
++                    lifetime.Token.Register(() => throw new InvalidOperationException("cleanup"));
++                    window.Closed += (_, _) => throw new InvalidOperationException("closed");
++                }
++                window.RequestRestartAsync().GetAwaiter().GetResult();
++                if (failure is "save" or "launch")
++                {
++                    Require(!window.IsExiting && !effects.Contains("shutdown") &&
++                        effects.SequenceEqual(failure == "save" ? new[] { "save" } : new[] { "save", "launch" }),
++                        "Save/start failure must leave the parent active without shutdown or a duplicate launch.");
++                }
++                else
++                {
++                    window.RequestRestartAsync().GetAwaiter().GetResult(); window.RequestExitAsync().GetAwaiter().GetResult();
++                    Require(window.IsExiting && effects.SequenceEqual(new[] { "save", "launch", "shutdown" }),
++                        "Repeated and reentrant clicks must launch once, after save, and still shut down after cleanup errors.");
++                }
++            }
++            finally { App.Cleanup(window.Close); }
++        }
++    }
++    private static void Require(bool condition, string message) { if (!condition) throw new SelfCheckFailure(message); }
++}
+diff --git a/tests/RestartProcessFixture/Program.cs b/tests/RestartProcessFixture/Program.cs
+new file mode 100644
+index 0000000..554aa97
+--- /dev/null
++++ b/tests/RestartProcessFixture/Program.cs
+@@ -0,0 +1,97 @@
++using System;
++using System.Collections.Generic;
++using System.Diagnostics;
++using System.Globalization;
++using System.IO;
++using System.Linq;
++using System.Text.Json;
++using System.Threading;
++using KairosCapture;
++
++internal static class Program
++{
++    private static int Main(string[] args)
++    {
++        if (args.Length == 3 && args[0] == "--hold")
++        {
++            File.WriteAllText(args[1], "ready");
++            var watch = Stopwatch.StartNew();
++            while (!File.Exists(args[2]) && watch.ElapsedMilliseconds < 10000) Thread.Sleep(10);
++            return File.Exists(args[2]) ? 0 : 3;
++        }
++        if (args.Any(a => a.StartsWith("--restart", StringComparison.Ordinal)))
++        {
++            int timeout = int.Parse(Environment.GetEnvironmentVariable("FIXTURE_TIMEOUT")!, CultureInfo.InvariantCulture);
++            AppRestart.Gate gate = AppRestart.PrepareStartup(args, out _, timeout);
++            File.WriteAllText(Environment.GetEnvironmentVariable("FIXTURE_RESULT")!,
++                JsonSerializer.Serialize(new { gate = gate.ToString(), initialized = gate == AppRestart.Gate.Ready, path = Environment.ProcessPath }));
++            return gate == AppRestart.Gate.Ready ? 0 : 2;
++        }
++        string root = Path.GetFullPath(args.Single()); Directory.CreateDirectory(root);
++        var results = new List<object>();
++        try
++        {
++            foreach (string scenario in new[] { "wait-for-exit", "already-exited", "creation-changed", "timeout" })
++            {
++                string directory = Path.Combine(root, scenario); Directory.CreateDirectory(directory);
++                string ready = Path.Combine(directory, "ready"), release = Path.Combine(directory, "release"), result = Path.Combine(directory, "result.json");
++                var holdInfo = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true };
++                foreach (string arg in new[] { "--hold", ready, release }) holdInfo.ArgumentList.Add(arg);
++                using Process parent = Process.Start(holdInfo)!;
++                Process? child = null;
++                try
++                {
++                    Require(SpinWait.SpinUntil(() => File.Exists(ready), 3000), "Synthetic parent did not become ready.");
++                    long creation = parent.StartTime.ToUniversalTime().Ticks;
++                    if (scenario == "already-exited") { File.WriteAllText(release, "exit"); Require(parent.WaitForExit(3000), "Early parent exit failed."); }
++                    var info = AppRestart.StartInfo(Environment.ProcessPath, new(parent.Id, creation + (scenario == "creation-changed" ? 1 : 0)));
++                    info.CreateNoWindow = true;
++                    info.Environment["FIXTURE_RESULT"] = result;
++                    info.Environment["FIXTURE_TIMEOUT"] = scenario == "timeout" ? "120" : "3000";
++                    Require(info.FileName == Environment.ProcessPath && info.ArgumentList.Count == 3 && info.Arguments == "" &&
++                        info.ArgumentList[2] == (creation + (scenario == "creation-changed" ? 1 : 0)).ToString(CultureInfo.InvariantCulture),
++                        "Launch must use the exact same apphost path and exact creation ticks in ArgumentList.");
++                    child = Process.Start(info)!;
++                    if (scenario == "wait-for-exit")
++                    {
++                        Require(!child.WaitForExit(200) && !File.Exists(result), "Child initialized while the parent was still alive.");
++                        File.WriteAllText(release, "exit");
++                    }
++                    Require(child.WaitForExit(5000), "Child gate exceeded its deadline.");
++                    using JsonDocument json = JsonDocument.Parse(File.ReadAllText(result));
++                    bool expected = scenario != "timeout";
++                    Require(child.ExitCode == (expected ? 0 : 2) && json.RootElement.GetProperty("initialized").GetBoolean() == expected &&
++                        json.RootElement.GetProperty("path").GetString() == Environment.ProcessPath,
++                        "Child initialization or same-path launch result was wrong.");
++                    if (scenario is "timeout" or "creation-changed") Require(!parent.HasExited, "Gate test must retain the other process alive.");
++                    File.WriteAllText(release, "exit"); Require(parent.WaitForExit(3000), "Synthetic parent did not exit.");
++                    string frozen = File.ReadAllText(result); Thread.Sleep(100);
++                    Require(File.ReadAllText(result) == frozen, "Timed-out child initialized late after parent exit.");
++                    results.Add(new { scenario, passed = true, childPid = child.Id, exitCode = child.ExitCode, path = info.FileName });
++                }
++                finally
++                {
++                    File.WriteAllText(release, "exit");
++                    if (child != null) { if (!child.HasExited) child.Kill(); child.Dispose(); }
++                    if (!parent.WaitForExit(3000)) parent.Kill();
++                }
++            }
++            File.WriteAllText(Path.Combine(root, "checks.json"), JsonSerializer.Serialize(new { passed = true, results }, new JsonSerializerOptions { WriteIndented = true }));
++            return 0;
++        }
++        catch (Exception ex)
++        {
++            File.WriteAllText(Path.Combine(root, "checks.json"), JsonSerializer.Serialize(new { passed = false, error = ex.ToString(), results }));
++            return 1;
++        }
++    }
++    private static void Require(bool value, string message) { if (!value) throw new InvalidOperationException(message); }
++}
++
++namespace KairosCapture
++{
++    internal static class App
++    {
++        internal static void LogException(string action, Exception error) => Console.Error.WriteLine(action + " " + error.GetType().Name);
++    }
++}
+diff --git a/tests/RestartProcessFixture/RestartProcessFixture.csproj b/tests/RestartProcessFixture/RestartProcessFixture.csproj
+new file mode 100644
+index 0000000..84d48fd
+--- /dev/null
++++ b/tests/RestartProcessFixture/RestartProcessFixture.csproj
+@@ -0,0 +1,12 @@
++<Project Sdk="Microsoft.NET.Sdk">
++  <PropertyGroup>
++    <OutputType>Exe</OutputType>
++    <TargetFramework>net10.0-windows</TargetFramework>
++    <AssemblyName>KairosCapture</AssemblyName>
++    <Nullable>enable</Nullable>
++    <ImplicitUsings>disable</ImplicitUsings>
++  </PropertyGroup>
++  <ItemGroup>
++    <Compile Include="../../src/KairosCapture/AppRestart.cs" Link="AppRestart.cs" />
++  </ItemGroup>
++</Project>

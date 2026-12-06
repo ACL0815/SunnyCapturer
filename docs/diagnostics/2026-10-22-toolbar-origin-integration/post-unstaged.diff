@@ -1,0 +1,462 @@
+diff --git a/src/KairosCapture/App.OverlayDiagnostics.cs b/src/KairosCapture/App.OverlayDiagnostics.cs
+index f1dbdd5..dd317b2 100644
+--- a/src/KairosCapture/App.OverlayDiagnostics.cs
++++ b/src/KairosCapture/App.OverlayDiagnostics.cs
+@@ -4,6 +4,7 @@ using System.IO;
+ using System.Security.Cryptography;
+ using System.Text;
+ using System.Threading;
++using System.Threading.Tasks;
+ using KairosCapture.Capture;
+ 
+ namespace KairosCapture;
+@@ -11,6 +12,56 @@ namespace KairosCapture;
+ public partial class App
+ {
+     internal const int OverlayLogLimit = 8 * 1024 * 1024;
++    internal const int OverlaySessionLogLimit = 1024 * 1024;
++    private static readonly object SessionQueueGate = new();
++    private static Task _sessionWrites = Task.CompletedTask;
++    private static int _pendingSessionWrites;
++    internal static RegionOverlay.LogWriteResult LastSessionWrite { get; private set; } = new(RegionOverlay.LogWriteStatus.Suppressed);
++    internal static long SessionWriteFailures, SessionWriteSuppressions;
++
++    internal static Task<RegionOverlay.LogWriteResult> QueueOverlaySession(string row,
++        Func<string, RegionOverlay.LogWriteResult>? sink = null)
++    {
++        lock (SessionQueueGate)
++        {
++            if (_pendingSessionWrites >= 64)
++            {
++                SessionWriteFailures++;
++                LastSessionWrite = new(RegionOverlay.LogWriteStatus.Failed, 8);
++                return Task.FromResult(LastSessionWrite);
++            }
++            _pendingSessionWrites++;
++            Task<RegionOverlay.LogWriteResult> next = _sessionWrites.ContinueWith(_ =>
++            {
++                RegionOverlay.LogWriteResult result;
++                try { result = (sink ?? TryLogOverlaySession)(row); }
++                catch (Exception error) { result = new(RegionOverlay.LogWriteStatus.Failed, error.HResult); }
++                lock (SessionQueueGate)
++                {
++                    LastSessionWrite = result;
++                    if (result.Status == RegionOverlay.LogWriteStatus.Failed) SessionWriteFailures++;
++                    if (result.Status == RegionOverlay.LogWriteStatus.Suppressed) SessionWriteSuppressions++;
++                    _pendingSessionWrites--;
++                }
++                return result;
++            }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);
++            _sessionWrites = next;
++            return next;
++        }
++    }
++
++    internal static bool DrainOverlaySessions(TimeSpan timeout)
++    {
++        Task pending;
++        lock (SessionQueueGate) pending = _sessionWrites;
++        return pending.Wait(timeout);
++    }
++
++    internal static RegionOverlay.LogWriteResult TryLogOverlaySession(string row) => Current is App { _diagnostics: true }
++        ? new(RegionOverlay.LogWriteStatus.Suppressed) : AppendOverlaySession(DiagnosticLogDirectory, row);
++
++    internal static RegionOverlay.LogWriteResult AppendOverlaySession(string directory, string row) =>
++        AppendOverlayRows(directory, ImmutableArray.Create(row), "overlay-sessions.log", OverlaySessionLogLimit, "Sessions");
+     internal static string DiagnosticLogDirectory => Environment.GetEnvironmentVariable("KAIROS_DIAGNOSTIC_LOG_DIRECTORY") ??
+         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KairosCapture", "logs");
+ 
+@@ -21,6 +72,9 @@ public partial class App
+     }
+ 
+     internal static RegionOverlay.LogWriteResult AppendOverlayTraceSnapshot(string directory, ImmutableArray<string> rows)
++        => AppendOverlayRows(directory, rows, "overlay-diagnostics.log", OverlayLogLimit, "Log");
++
++    private static RegionOverlay.LogWriteResult AppendOverlayRows(string directory, ImmutableArray<string> rows, string file, int limit, string lockName)
+     {
+         try
+         {
+@@ -30,7 +84,7 @@ public partial class App
+             foreach (string row in rows)
+             {
+                 byteCount += Encoding.UTF8.GetByteCount(row) + Environment.NewLine.Length;
+-                if (byteCount > OverlayLogLimit || row.Contains('\r') || row.Contains('\n'))
++                if (byteCount > limit || row.Contains('\r') || row.Contains('\n'))
+                     return new(RegionOverlay.LogWriteStatus.Failed, 87);
+                 batch.AppendLine(row);
+             }
+@@ -38,7 +92,7 @@ public partial class App
+             if (string.IsNullOrWhiteSpace(directory)) return new(RegionOverlay.LogWriteStatus.Failed, 87);
+             string target = Path.TrimEndingDirectorySeparator(Path.GetFullPath(directory));
+             string key = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(target.ToUpperInvariant())));
+-            using var gate = new Mutex(false, @"Global\KairosOverlayLog-" + key);
++            using var gate = new Mutex(false, @"Global\KairosOverlay" + lockName + "-" + key);
+             bool acquired;
+             try { acquired = gate.WaitOne(100); }
+             catch (AbandonedMutexException) { acquired = true; }
+@@ -46,8 +100,8 @@ public partial class App
+             try
+             {
+                 Directory.CreateDirectory(target);
+-                string path = Path.Combine(target, "overlay-diagnostics.log");
+-                if (File.Exists(path) && new FileInfo(path).Length + bytes.Length > OverlayLogLimit)
++                string path = Path.Combine(target, file);
++                if (File.Exists(path) && new FileInfo(path).Length + bytes.Length > limit)
+                     File.Move(path, path + ".previous", true);
+                 using var stream = new FileStream(path, FileMode.OpenOrCreate, FileAccess.Write, FileShare.Read);
+                 stream.Seek(0, SeekOrigin.End);
+diff --git a/src/KairosCapture/App.xaml.cs b/src/KairosCapture/App.xaml.cs
+index 68e463a..07e9942 100644
+--- a/src/KairosCapture/App.xaml.cs
++++ b/src/KairosCapture/App.xaml.cs
+@@ -213,6 +213,7 @@ public partial class App : Application
+ 
+     protected override void OnExit(ExitEventArgs e)
+     {
++        DrainOverlaySessions(TimeSpan.FromMilliseconds(250));
+         IsExiting = true;
+         ClosePins();
+         _countdown?.Stop();
+diff --git a/src/KairosCapture/AppDiagnostics.cs b/src/KairosCapture/AppDiagnostics.cs
+index ddb3038..be4cc25 100644
+--- a/src/KairosCapture/AppDiagnostics.cs
++++ b/src/KairosCapture/AppDiagnostics.cs
+@@ -88,6 +88,7 @@ internal static class AppDiagnostics
+         RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
++        RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "openai", OpenAiSelfChecks.Run);
+         RunCheck(results, "shell", CheckShell);
+         RunCheck(results, "settings", CheckSettings);
+diff --git a/src/KairosCapture/Capture/OverlaySelfChecks.cs b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+index 2c1e5d4..b7b894c 100644
+--- a/src/KairosCapture/Capture/OverlaySelfChecks.cs
++++ b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+@@ -1177,6 +1177,7 @@ public static class OverlaySelfChecks
+             "Clip" => "role depth clipToBounds isVisible opacity accuracy",
+             "Handle" => "handle wanted parentVisible parentOpacity renderNumber renderRevision",
+             "Monitor" => "index primary",
++            "ToolbarProbe" => "sequence verdict reason code discriminative present absent controlsMatched",
+             "Complete" => "",
+             _ => throw new SelfCheckFailure("Unknown diagnostic row type.")
+         };
+diff --git a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+index 9555072..fb3f980 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+@@ -86,7 +86,7 @@ internal sealed partial class RegionOverlay
+         _readNativeSnapshot = nativeReader ?? ReadNativeSnapshot;
+         _liveTrace = new(_traceId, appendSnapshot ?? App.TryLogOverlayTraceSnapshot);
+         CommandBindings.Add(new CommandBinding(DiagnosticSnapshotCommand,
+-            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); e.Handled = true; },
++            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); MarkToolbarProbe(); e.Handled = true; },
+             (_, e) => { e.CanExecute = !_liveTrace.Terminal; e.Handled = true; }));
+         Loaded += OnDiagnosticLoaded;
+         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
+@@ -100,6 +100,7 @@ internal sealed partial class RegionOverlay
+     private void DetachDiagnostics()
+     {
+         if (_liveTrace == null) return;
++        DetachToolbarWait();
+         Loaded -= OnDiagnosticLoaded;
+         foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })
+         {
+@@ -167,10 +168,25 @@ internal sealed partial class RegionOverlay
+             InputSource origin = source == null ? InputSource.None : source == this ? InputSource.Overlay :
+                 source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;
+             _liveTrace.Record(reason, origin, data, values);
++            AccumulateToolbarSession(snapshot, reason);
++            if (reason is not (OverlayEvent.Closing or OverlayEvent.SnapshotRequested or OverlayEvent.ToolbarProbed)) ScheduleToolbarProbe(snapshot);
+         }
+         finally { _diagnosticReading = false; }
+     }
+ 
++    private void TraceToolbarResult(ToolbarScreenProbe.Result result)
++    {
++        if (_liveTrace == null || _liveTrace.Terminal) return;
++        _liveTrace.Record(OverlayEvent.ToolbarProbed, InputSource.None, (int)result.Verdict,
++            FormatSnapshot(ReadDiagnosticSnapshot()).Add(Row("ToolbarProbe", json =>
++            {
++                json.WriteNumber("sequence", result.Sequence); json.WriteString("verdict", result.Verdict.ToString());
++                json.WriteString("reason", result.Reason.ToString()); json.WriteNumber("code", result.Code);
++                json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present);
++                json.WriteNumber("absent", result.Absent); json.WriteNumber("controlsMatched", result.ControlsMatched);
++            })));
++    }
++
+     private DiagnosticRect SelectionRect() => DiagnosticRect.Known(new(Selection.X, Selection.Y, Selection.Width, Selection.Height));
+     private OverlaySnapshot ReadDiagnosticSnapshot()
+     {
+@@ -273,11 +289,23 @@ internal sealed partial class RegionOverlay
+         private long _sequence, _writeFailures;
+         private int _lastWriteCode;
+         internal bool Terminal { get; private set; }
++        internal long Sequence => _sequence;
++        internal DateTimeOffset LastUtc { get; private set; }
++        internal long LastTicks { get; private set; }
++        internal long WriteFailures => _writeFailures;
++        internal int LastWriteCode => _lastWriteCode;
++        internal void WriteIdentity(Utf8JsonWriter json)
++        {
++            json.WriteString("run", Run); json.WriteString("build", Build);
++            json.WriteNumber("process", Environment.ProcessId); json.WriteString("processStartUtc", Start);
++            json.WriteNumber("capture", captureId);
++        }
+ 
+         internal void Record(OverlayEvent reason, InputSource source, int data, ImmutableArray<string> values)
+         {
+             long sequence = ++_sequence, ticks = Stopwatch.GetTimestamp();
+             DateTimeOffset utc = DateTimeOffset.UtcNow;
++            LastUtc = utc; LastTicks = ticks;
+             var rows = ImmutableArray.CreateBuilder<string>(values.Length + 1);
+             for (int part = 0; part <= values.Length; part++)
+             {
+@@ -418,7 +446,7 @@ internal sealed partial class RegionOverlay
+         return rows.ToImmutable();
+     }
+ 
+-    private static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
++    internal static NativeOverlaySnapshot ReadNativeSnapshot(IntPtr hwnd)
+     {
+         DiagnosticRect window = new(ObservationStatus.NoPresentationSource), client = window, screen = window;
+         DiagnosticNumber visible = new(ObservationStatus.NoPresentationSource), iconic = visible, dpi = visible;
+diff --git a/src/KairosCapture/Capture/RegionOverlay.cs b/src/KairosCapture/Capture/RegionOverlay.cs
+index f166e83..9d7bd39 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.cs
+@@ -32,7 +32,7 @@ internal sealed partial class RegionOverlay : Window
+     private enum OverlayEvent { Created, Activated, Deactivated, ContentRendered, GestureBegan, GestureEnded, GestureCancelled,
+         ReleasedMove, CaptureRequested, CaptureGained, CaptureLost, RegionChanged, ToolbarMeasured, PointerUpIdle, SecondPress, CursorReadFailed, Closing, Closed,
+         SourceInitialized, Loaded, DpiChanged, PlacementApplied, PlacementFailed, LayoutChanged, VisibilityChanged, ElementSizeChanged,
+-        Rendered, EditorChanged, ToolChanged, OutputPending, OutputCompleted, OutputFailed, SnapshotRequested, WindowClosed }
++        Rendered, EditorChanged, ToolChanged, OutputPending, OutputCompleted, OutputFailed, SnapshotRequested, WindowClosed, ToolbarProbed }
+     private enum InputSource { None, Overlay, Editor, Control, Other }
+     private static int _nextTraceId;
+     private readonly int _traceId = Interlocked.Increment(ref _nextTraceId);
+@@ -58,6 +58,7 @@ internal sealed partial class RegionOverlay : Window
+     private readonly Canvas _scene;
+     private readonly FrameChrome _chrome;
+     private readonly Border _toolbar;
++    private readonly Border _toolbarSurface;
+     private readonly TextBlock _label, _error;
+     private readonly Button _undo, _redo;
+     private IntPtr _handle;
+@@ -88,7 +89,9 @@ internal sealed partial class RegionOverlay : Window
+         Action<string>? logState = null, Func<Point?>? readCursor = null, Func<MouseButtonState>? readLeftButton = null,
+         Func<bool>? captureMouse = null, Func<bool>? hasCapture = null, Action? releaseCapture = null,
+         Func<ImmutableArray<string>, LogWriteResult>? appendTraceSnapshot = null, Func<IntPtr, NativeOverlaySnapshot>? readNativeSnapshot = null,
+-        Func<ModifierKeys>? readDiagnosticModifiers = null)
++        Func<ModifierKeys>? readDiagnosticModifiers = null, Func<string, LogWriteResult>? appendSessionSummary = null,
++        Func<ToolbarScreenProbe.Request, Task<ToolbarScreenProbe.Result>>? runToolbarProbe = null,
++        Func<long, ToolbarScreenProbe.Request>? createToolbarReference = null)
+     {
+         ArgumentNullException.ThrowIfNull(screenshot);
+         CaptureGeometry.ValidateSize(bounds.Width, bounds.Height);
+@@ -191,7 +194,7 @@ internal sealed partial class RegionOverlay : Window
+         var actions = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+         AddButton(actions, "Ocr", "Text erkennen · O", () => _ = CompleteAsync(CaptureCompletion.Ocr));
+         AddDivider(actions);
+-        AddButton(actions, "Close", "Abbrechen · Esc", Cancel);
++        AddButton(actions, "Close", "Abbrechen · Esc", () => Cancel("CancelButton"));
+         AddButton(actions, "Pin", "Anpinnen · I", () => _ = CompleteAsync(CaptureCompletion.Pinned));
+         Button save = AddButton(actions, "Download", "Speichern · Strg+S", () => _ = CompleteAsync(CaptureCompletion.Saved));
+         save.Tag = "Save";
+@@ -211,8 +214,8 @@ internal sealed partial class RegionOverlay : Window
+         var backdrop = new Canvas { IsHitTestVisible = false };
+         backdrop.Children.Add(_glassImage);
+         grid.Children.Add(backdrop);
+-        var glass = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
+-        grid.Children.Add(glass);
++        _toolbarSurface = new Border { Style = (Style)FindResource("GlassPanel"), Child = stack, Padding = new Thickness(8) };
++        grid.Children.Add(_toolbarSurface);
+         _toolbar = new Border { Child = grid, CornerRadius = new CornerRadius(24),
+             Width = Math.Min(1020, Math.Max(1, bounds.Width - 24)), MaxHeight = Math.Max(1, bounds.Height - 16),
+             Visibility = Visibility.Collapsed };
+@@ -223,6 +226,7 @@ internal sealed partial class RegionOverlay : Window
+         Editor.Changed += OnEditorChanged;
+         UpdateTools();
+         InitializeDiagnostics(appendTraceSnapshot, readNativeSnapshot);
++        InitializeToolbarDiagnostics(appendSessionSummary, runToolbarProbe, createToolbarReference);
+         TraceState(OverlayEvent.Created);
+     }
+ 
+@@ -300,7 +304,7 @@ internal sealed partial class RegionOverlay : Window
+         {
+             Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Das Overlay konnte nicht über dem Desktop platziert werden.");
+             TraceLiveOnly(OverlayEvent.PlacementFailed, data: ((Win32Exception)Failure).NativeErrorCode);
+-            Cancel();
++            Cancel("PlacementFailed");
+             return;
+         }
+         var origin = new NativePoint();
+@@ -310,7 +314,7 @@ internal sealed partial class RegionOverlay : Window
+             Failure = new InvalidOperationException("Das Overlay deckt das Desktopraster nicht pixelgenau ab.");
+         TraceLiveOnly(Failure == null ? OverlayEvent.PlacementApplied : OverlayEvent.PlacementFailed,
+             data: Failure is Win32Exception nativeFailure ? nativeFailure.NativeErrorCode : Failure?.HResult ?? 0);
+-        if (Failure != null) Cancel();
++        if (Failure != null) Cancel("PlacementFailed");
+     }
+ 
+     // An ancestry guard also works before a presentation source exists (offscreen route checks).
+@@ -337,7 +341,7 @@ internal sealed partial class RegionOverlay : Window
+         Focus();
+         bool captured = _captureMouse();
+         TraceState(OverlayEvent.CaptureRequested, data: Convert.ToInt32(captured));
+-        if (!captured) Cancel();
++        if (!captured) Cancel("MouseCaptureFailed");
+     }
+ 
+     protected override void OnPreviewMouseMove(MouseEventArgs e)
+@@ -386,7 +390,7 @@ internal sealed partial class RegionOverlay : Window
+     {
+         base.OnPreviewMouseRightButtonDown(e);
+         e.Handled = true;
+-        if (!_outputPending) Cancel();
++        if (!_outputPending) Cancel("RightClick");
+     }
+ 
+     protected override void OnPreviewKeyDown(KeyEventArgs e)
+@@ -409,9 +413,9 @@ internal sealed partial class RegionOverlay : Window
+         if (Editor.IsEditingText) return false;
+         if (key == Key.Escape)
+         {
+-            if (!_editing) Cancel();
++            if (!_editing) Cancel("Escape");
+             else if (_gesture != FrameGesture.None) FinishFrameGesture(GestureEnd.Escape);
+-            else if (!Editor.HandleKey(Key.Escape)) Cancel();
++            else if (!Editor.HandleKey(Key.Escape)) Cancel("Escape");
+             return true;
+         }
+         if (Selection.IsEmpty) return false;
+@@ -528,6 +532,7 @@ internal sealed partial class RegionOverlay : Window
+         if (!_editing && !cancel && !Selection.IsEmpty)
+         {
+             _rawAccepted = true;
++            ObserveCloseIntent("RawAccepted");
+             Close();
+             return;
+         }
+@@ -651,6 +656,7 @@ internal sealed partial class RegionOverlay : Window
+                 { Screenshot = _screenshot, Bounds = _bounds, Image = completion is CaptureCompletion.Ocr or CaptureCompletion.Pinned ? image : null,
+                     SavedPath = _savedPath, ReturnToPreviousForeground = returnToPreviousForeground };
+             TraceLiveOnly(OverlayEvent.OutputCompleted, data: (int)completion);
++            ObserveCloseIntent("OutputCompleted");
+             Close();
+             return true;
+         }
+@@ -667,17 +673,20 @@ internal sealed partial class RegionOverlay : Window
+         TraceLiveOnly(OverlayEvent.OutputFailed, data: exception.HResult);
+     }
+ 
+-    internal void Cancel()
++    internal void Cancel() => Cancel("ProgrammaticCancel");
++
++    internal void Cancel(string intent)
+     {
+         if (_closed) return;
+         Result = new CaptureSessionResult(CaptureCompletion.Cancelled);
++        ObserveCloseIntent(intent);
+         Close();
+     }
+ 
+     protected override void OnClosing(CancelEventArgs e)
+     {
+         base.OnClosing(e);
+-        if (!e.Cancel) PrepareClose();
++        if (!e.Cancel) { ObserveCloseIntent("WindowClose"); PrepareClose(); }
+     }
+ 
+     private void PrepareClose()
+@@ -686,6 +695,7 @@ internal sealed partial class RegionOverlay : Window
+         _traceAnomaly |= _gesture != FrameGesture.None ||
+             (ChromeState == FrameChromeState.Ready && (!ToolbarVisible || _chip.Visibility != Visibility.Visible));
+         TraceState(OverlayEvent.Closing);
++        CloseToolbarDiagnostics();
+         AdvanceDiagnosticRevision();
+         _closed = true;
+         _toolbar.Visibility = _chip.Visibility = Visibility.Collapsed;
+@@ -710,6 +720,7 @@ internal sealed partial class RegionOverlay : Window
+         _trace.Clear();
+         base.OnClosed(e);
+         TraceLiveOnly(OverlayEvent.WindowClosed);
++        QueueToolbarSummary();
+         DetachDiagnostics();
+     }
+ 
+@@ -741,7 +752,7 @@ internal sealed partial class RegionOverlay : Window
+             cursor = _lastPoint;
+             if (useLastPoint) return true;
+             Failure = new Win32Exception(error, "Die Zeigerposition konnte nicht gelesen werden.");
+-            Cancel();
++            Cancel("CursorReadFailed");
+             return false;
+         }
+         cursor = point;
+diff --git a/src/KairosCapture/KairosCapture.csproj b/src/KairosCapture/KairosCapture.csproj
+index fd4fb16..b6d26d0 100644
+--- a/src/KairosCapture/KairosCapture.csproj
++++ b/src/KairosCapture/KairosCapture.csproj
+@@ -14,10 +14,12 @@
+     <Company>Kairos Capture</Company>
+     <Description>Screenshots und Texterkennung für Windows</Description>
+     <Deterministic>true</Deterministic>
++    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+     <!-- WPF owns PerMonitorV2 in the manifest; WinForms is used only for tray and clipboard. -->
+     <NoWarn>$(NoWarn);WFO0003</NoWarn>
+   </PropertyGroup>
+   <ItemGroup>
++    <InternalsVisibleTo Include="ToolbarProbeFixture" />
+     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
+   </ItemGroup>
+ </Project>
+diff --git a/tests/ToolbarProbeFixture/Program.cs b/tests/ToolbarProbeFixture/Program.cs
+index 611d18f..ecc113c 100644
+--- a/tests/ToolbarProbeFixture/Program.cs
++++ b/tests/ToolbarProbeFixture/Program.cs
+@@ -13,6 +13,7 @@ using System.Text.Json.Serialization;
+ using System.Threading.Tasks;
+ using System.Windows;
+ using System.Windows.Controls;
++using System.Windows.Controls.Primitives;
+ using System.Windows.Input;
+ using System.Windows.Interop;
+ using System.Windows.Media;
+@@ -85,6 +86,7 @@ internal static class Program
+             DiagnosticGeometry(host, overlay, native, out RegionOverlay.DiagnosticRect toolbarScreen, out RegionOverlay.DiagnosticRect sceneScreen);
+             Evidence["physicalBounds"] = bounds;
+             Evidence["measuredToolbar"] = toolbarScreen;
++            Evidence["toolbarActions"] = ActionLayout(overlay);
+             Evidence["dpi"] = native.WindowDpi;
+             Evidence["hostStyles"] = "0x" + GetWindowLongPtr(handle, -20).ToInt64().ToString("X");
+             Evidence["initialHostAndLayoutMs"] = Stopwatch.GetElapsedTime(setupStarted).TotalMilliseconds;
+@@ -273,6 +275,7 @@ internal static class Program
+             complete = CompleteCallbackMeasurement.Run(overlay, frozen, desktop, area, scene, IntPtr.Zero, false,
+                 GuardSafety, report => Evidence["largeCompleteCallbacks"] = report);
+             for (int i = 0; i < 6; i++) reference = BuildReference(overlay, frozen, desktop, area, scene, IntPtr.Zero, samples);
++            Evidence["largeToolbarActions"] = ActionLayout(overlay);
+             Require(reference!.Area.Width == (int)overlay.Toolbar.ActualWidth, "Large scene did not retain measured full toolbar area.");
+         }
+         finally { host.Content = null; overlay.Close(); }
+@@ -354,6 +357,20 @@ internal static class Program
+     }
+     internal static FrameworkElement ToolbarSurface(RegionOverlay overlay) => (FrameworkElement)typeof(RegionOverlay)
+         .GetField("_toolbarSurface", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(overlay)!;
++    private static object ActionLayout(RegionOverlay overlay)
++    {
++        string[] actions = Buttons(overlay.Toolbar).Select(button => button.Tag).OfType<string>().TakeLast(6).ToArray();
++        Require(actions.SequenceEqual(new[] { "Ocr", "Close", "Pin", "Save", "Copy", "Check" }),
++            "Reference parity must use the current actual Copy/Check buttons.");
++        return new { actions, width = overlay.Toolbar.ActualWidth, height = overlay.Toolbar.ActualHeight };
++    }
++    private static IEnumerable<ButtonBase> Buttons(DependencyObject root)
++    {
++        if (root is ButtonBase button) yield return button;
++        if (root is Border border && border.Child != null) foreach (var child in Buttons(border.Child)) yield return child;
++        else if (root is ContentControl { Content: DependencyObject content }) foreach (var child in Buttons(content)) yield return child;
++        else if (root is Panel panel) foreach (UIElement item in panel.Children) foreach (var child in Buttons(item)) yield return child;
++    }
+     private static void GuardSafety()
+     {
+         Require(GetForegroundWindow() == ExpectedForeground, "Foreground guard failed. Stop all native fixture execution without restoration.");

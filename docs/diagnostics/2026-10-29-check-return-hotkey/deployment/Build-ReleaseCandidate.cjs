@@ -1,0 +1,12 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const { root } = require('./Build-LiveHost.cjs');
+const engine = require('./Deployment.Engine.cjs');
+const { candidate } = require('./Release.Binding.cjs');
+const output = process.argv[2] ? path.resolve(process.argv[2]) : path.join(root, 'artifacts/check-return-deployment-prep/release-candidate.json');
+engine.requireSafePath(path.join(root, 'artifacts/check-return-deployment-prep'), output);
+const value = candidate(root, path.join(root, 'artifacts/check-return-ready'));
+fs.mkdirSync(path.dirname(output), { recursive: true });
+fs.writeFileSync(output, JSON.stringify(value, null, 2) + '\n');
+console.log(JSON.stringify({ state: 'Prepared', preparationOnly: true, deploymentAuthorized: false, path: output, sha256: engine.sha(fs.readFileSync(output)), buildInputs: value.buildInputs.length }));

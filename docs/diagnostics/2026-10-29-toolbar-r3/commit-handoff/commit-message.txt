@@ -1,0 +1,9 @@
+Tray-Neustart und rechtsbündige Toolbar mit R3-Diagnose ergänzen
+
+Bindet Bildschirmproben an historische Kontexte und bewahrt Missing-Befunde mit einer begrenzten Folgeprobe. Die Ursache der sporadisch fehlenden Darstellung bleibt offen.
+
+Ergänzt den abgesicherten Neustart am selben EXE-Pfad und richtet die Toolbar rechts an der Auswahl aus. Regressionen prüfen Prozessübergabe, Geometrie, Kontextzuordnung und Retention.
+
+Dokumentiert die geprüfte Auslieferung am Standardpfad und die zwei ausstehenden Nutzerabnahmen. PowerShell-Helfer prüfen die neue PID und die zugehörige letzte Overlay-Sitzung.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

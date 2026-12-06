@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-28T23:35:23.7104880+00:00",
+  "head": "d68d01b4f4de5e5a2f76e8cbd0171350c58927d5",
+  "originDev": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "processes": [
+    {
+      "ProcessId": 33224,
+      "ParentProcessId": 13928,
+      "ExecutablePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "CreationDate": "2026-10-28T22:10:52.701474+01:00",
+      "CommandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" "
+    }
+  ],
+  "settings": {
+    "Hotkey": "Strg+Alt+A",
+    "OverlayDiagnosticsEnabled": true
+  },
+  "snapshot": {
+    "Algorithm": "SHA256",
+    "Hash": "900CD1D7C02007C44C8C5BD5970608CE10535FA3B8198CCC289177CBB5CDB7D8",
+    "Path": "C:\\Users\\Axel_desktop\\AppData\\Local\\KairosCapture\\logs-snapshot-20261029-missing\\overlay-sessions.log"
+  },
+  "standardExe": {
+    "Algorithm": "SHA256",
+    "Hash": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10",
+    "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+  },
+  "standardDll": {
+    "Algorithm": "SHA256",
+    "Hash": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18",
+    "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.dll"
+  }
+}

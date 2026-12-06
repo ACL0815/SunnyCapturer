@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "productPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+  "fixtureCopy": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\native build spaces\\bin\\KairosCapture.dll",
+  "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+  "fixtureExeSha256": "07C5E387BA3F2CC3DDCDCCA6767B151009D4ED34B2550FA33F393CDE4B7BB4CC",
+  "fixtureDllSha256": "A1C800997C06C089D44F95D99BD4BC1BFBDC8F2F676EBB0874CEDE1ECA8D6B86"
+}

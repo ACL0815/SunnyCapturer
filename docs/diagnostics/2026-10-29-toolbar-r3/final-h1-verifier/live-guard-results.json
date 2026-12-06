@@ -1,0 +1,70 @@
+[
+  {
+    "name": "current-restart-before-click",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Test-TrayRestart.ps1"
+    ],
+    "expected": 2,
+    "exit": 2,
+    "pid": 49568,
+    "startUtc": "2026-10-29T13:38:38.5464786Z",
+    "endUtc": "2026-10-29T13:38:40.2247076Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\current-restart-before-click.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\current-restart-before-click.stderr.txt"
+  },
+  {
+    "name": "current-last-live-summary",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Show-OverlaySession.ps1"
+    ],
+    "expected": 2,
+    "exit": 2,
+    "pid": 50080,
+    "startUtc": "2026-10-29T13:38:40.3066694Z",
+    "endUtc": "2026-10-29T13:38:41.8252585Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\current-last-live-summary.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\current-last-live-summary.stderr.txt"
+  },
+  {
+    "name": "fixture-file-is-not-live",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-output\\marked-missing-repeat-waiting.log"
+    ],
+    "expected": 2,
+    "exit": 2,
+    "pid": 71404,
+    "startUtc": "2026-10-29T13:38:41.8426936Z",
+    "endUtc": "2026-10-29T13:38:43.7030562Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\fixture-file-is-not-live.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\fixture-file-is-not-live.stderr.txt"
+  },
+  {
+    "name": "missing-log-rejected",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\intentionally-absent.log"
+    ],
+    "expected": 2,
+    "exit": 2,
+    "pid": 45796,
+    "startUtc": "2026-10-29T13:38:43.7175296Z",
+    "endUtc": "2026-10-29T13:38:44.5655363Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\missing-log-rejected.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\missing-log-rejected.stderr.txt"
+  }
+]

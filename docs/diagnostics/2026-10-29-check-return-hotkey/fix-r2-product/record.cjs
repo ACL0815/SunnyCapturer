@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const root='C:/Users/Axel_desktop/.t3/projects/kapture',diag=path.join(root,'docs/diagnostics/2026-10-29-check-return-hotkey');
+const git=(args,index)=>cp.execFileSync('git',args,{cwd:root,env:{...process.env,...(index?{GIT_INDEX_FILE:path.join(diag,index)}:{})},encoding:'utf8'});
+const before=git(['write-tree'],'fix-r1-integrated.index').trim();
+const current=JSON.parse(fs.readFileSync(path.join(diag,'fix-r2-product-identity.json')));
+const patch=cp.execFileSync('git',['diff','--binary',before,current.tree],{cwd:root});
+fs.writeFileSync(path.join(diag,'fix-r2-product/FIXDIFF.patch'),patch);
+const identity={...current,previousTree:before,fixSha256:crypto.createHash('sha256').update(patch).digest('hex'),executor:'in-thread codex/gpt-6.1-sol xhigh',native:'pending (idle window)'};
+fs.writeFileSync(path.join(diag,'fix-r2-product/identity.json'),JSON.stringify(identity,null,2));
+fs.appendFileSync(path.join(diag,'decisions.tsv'),[new Date().toISOString(),'fix','Finish combined product and operational fixround2','Source-backed parser cause plus retained native Pin path and tested deployment corrections','fix-r2-product/identity.json; fix-r2-deployment/operation-report.md','safe product suites passed; fresh R3 review next; no commit'].join('\t')+'\n');
+fs.appendFileSync(path.join(diag,'decisions.tsv'),[new Date().toISOString(),'trail','Label the 13 rows stamped 16:34:05 as retrospective records of earlier actions','Those timestamps record append time rather than original event time; do not rewrite history','update-trail.cjs','supersedes any inference of contemporaneous event times in those rows'].join('\t')+'\n');
+console.log(JSON.stringify({before,after:current.tree,fixSha256:identity.fixSha256,files:current.files.length}));

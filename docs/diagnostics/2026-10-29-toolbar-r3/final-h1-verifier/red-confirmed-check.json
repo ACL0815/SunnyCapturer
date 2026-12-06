@@ -1,0 +1,11 @@
+{
+  "oldHash": "9952E19469ABC45B86178732DA97E04389096FC063C86DF26F5C30A2737655DC",
+  "controlPass": true,
+  "H1Pass": false,
+  "problems": [
+    "lastProbe.BeforeReference has no historical context.",
+    "lastProbe.BeforeRecheck has no historical context."
+  ],
+  "storedLineSha256": "C40893E494C272173ED8912E8D576D8E43942907112D68CA348180D1A7FCE492",
+  "initialAttempt": "Original h1-red command exit 1 was a loader failure from using .ps1 rather than the actual .ps1.txt source. It is excluded as RED evidence. Corrected copy is byte-identical; h1-red-confirmed is the genuine RED."
+}

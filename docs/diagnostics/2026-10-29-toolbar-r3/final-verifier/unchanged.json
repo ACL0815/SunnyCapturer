@@ -1,0 +1,19 @@
+{
+  "head": true,
+  "branch": true,
+  "indexSha256": true,
+  "stash0": true,
+  "gitignoreSha256": true,
+  "patchSha256": true,
+  "product": true,
+  "allSource": true,
+  "release": true,
+  "releaseMvid": true,
+  "runtime": true,
+  "standardFiles": true,
+  "settings": true,
+  "snapshot": true,
+  "autostart": true,
+  "shortcut": true,
+  "foreignEvidence": true
+}

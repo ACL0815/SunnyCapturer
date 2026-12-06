@@ -1,0 +1,21 @@
+{
+  "name": "product-build",
+  "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "arguments": [
+    "build",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+    "-c",
+    "Release",
+    "-r",
+    "win-x64",
+    "--self-contained",
+    "false",
+    "--nologo",
+    "-p:UseSharedCompilation=false",
+    "-nodeReuse:false",
+    "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red\\product-obj\\ -p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red\\product-obj\\ -p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red\\product-bin\\"
+  ],
+  "pid": 47980,
+  "exitCode": 1,
+  "expected": 0
+}

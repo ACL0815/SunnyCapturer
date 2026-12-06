@@ -27,6 +27,13 @@
   <Border Style="{StaticResource GlassPanel}" Padding="16" Margin="0,0,0,12"><StackPanel>
    <StackPanel Orientation="Horizontal" Margin="0,0,0,12"><Path Data="{StaticResource Glyph.Capture}" Style="{StaticResource GlassIcon}" Stroke="{StaticResource LavenderBrush}"/><TextBlock Text="Aufnahme" FontSize="16" FontWeight="SemiBold" Margin="10,0,0,0"/></StackPanel>
    <Grid Margin="0,0,0,10"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="190"/></Grid.ColumnDefinitions><TextBlock Text="Tastenkürzel" VerticalAlignment="Center"/><TextBox x:Name="HotkeyBox" Grid.Column="1" IsReadOnly="True" Padding="10,7" TextAlignment="Center" PreviewKeyDown="Hotkey_KeyDown" ToolTip="Anklicken und Kombination drücken · Strg, Alt oder Win + Buchstabe/Zahl/F-Taste"/></Grid>
+   <TextBlock Text="Rückkehr nach Fertig" Foreground="{StaticResource MutedBrush}" FontSize="12"/>
+   <Grid Margin="0,5,0,3"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <TextBox x:Name="CheckReturnHotkeyBox" Padding="10,7" ToolTip="Kombination als Text eingeben, z. B. LeftAlt+Tab. Leer deaktiviert die Rückkehr."/>
+    <Button x:Name="CheckReturnApply" Grid.Column="1" Content="Übernehmen" Click="CheckReturnApply_Click" Style="{StaticResource SmallButton}" Margin="8,0,0,0"/>
+   </Grid>
+   <TextBlock x:Name="CheckReturnError" Foreground="#FFB0AA" TextWrapping="Wrap" FontSize="12" Visibility="Collapsed" Margin="0,0,0,3"/>
+   <TextBlock Text="Nur wenn die vorherige Anwendung noch nicht vorn ist. Leer lassen zum Deaktivieren." Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" FontSize="12" Margin="0,0,0,10"/>
    <TextBlock Text="Speicherordner" Foreground="{StaticResource MutedBrush}" FontSize="12"/>
    <Grid Margin="0,5,0,9"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
     <TextBlock x:Name="FolderText" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" FontSize="12" ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}"/>

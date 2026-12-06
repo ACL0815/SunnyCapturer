@@ -1,0 +1,73 @@
+{
+  "base": "d68d01b4f4de5e5a2f76e8cbd0171350c58927d5",
+  "patchSha256": "7CB2530B65BFB901E92165A9A42E02C3E93327DD76FCA344D16C0FA3DCC4847B",
+  "patchBytes": 69923,
+  "files": [
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "sha256": "483B0C2B9FC2A659D65A57BDF1A23EC3224B2522BDF7048F47C981DD861EBCB9"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "src/KairosCapture/AppRestart.cs",
+      "sha256": "9DB0C1EB7479A0B1395145212656EE8D6C4CF8669B28CBD7E6D11B18217648AB"
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+      "sha256": "0AC2D251F1F217C4CB5FEA396D8E5F8A4DA2CEAFFBFD17256DFA05437B2A7020"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "AF18A16EA13A078A8F1F20EC166E60CF682ECBC5E0D48DF8B3C8897A46A1097A"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "sha256": "F1862FCD56D90F137B0112BA2ACCE1C2E02A9178BAFA9F129ECB69B26410E25A"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "sha256": "D53E142D2EB6F4714D0A63A16B9BA3A0AF8D7BACA1282D09C759E64A1083943D"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "sha256": "AE9F1E3D13247F1F4CB3B11A75E8ACD30679C4E193D552BEE7D7FD22162E65B4"
+    },
+    {
+      "path": "src/KairosCapture/RestartSelfChecks.cs",
+      "sha256": "5CFB88BF5181A0E3773CF1AA7B4074802B6ADBCF74637B6D9BD76A10A99B8116"
+    },
+    {
+      "path": "src/KairosCapture/TrayMenu.cs",
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "tests/RestartProcessFixture/Program.cs",
+      "sha256": "A617DCF68E1272D2570E879D0F81FF9C59BB5279127D990F5F8251C4D339A9A2"
+    },
+    {
+      "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    }
+  ],
+  "reverseApplyCheck": true,
+  "indexDiffEmpty": true
+}

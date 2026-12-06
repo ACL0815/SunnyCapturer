@@ -1,0 +1,25 @@
+ .../run-series.ps1                                 |  82 ++++
+ .../2026-10-22-toolbar-final-fix-r3/argv-echo.ps1  |   6 +
+ .../compile-fixture.ps1                            |  29 ++
+ .../test-runner-arguments.ps1                      |  49 +++
+ .../run-screen-fixture.ps1                         |  51 +++
+ .../run-verification.ps1                           |  80 ++++
+ .../verification-environment.ps1                   |  80 ++++
+ src/KairosCapture/App.OverlayDiagnostics.cs        |  62 ++-
+ src/KairosCapture/App.xaml.cs                      |   1 +
+ src/KairosCapture/AppDiagnostics.cs                |   1 +
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |   1 +
+ .../Capture/RegionOverlay.Diagnostics.cs           |  32 +-
+ .../Capture/RegionOverlay.ToolbarDiagnostics.cs    | 426 +++++++++++++++++++++
+ src/KairosCapture/Capture/RegionOverlay.cs         |  39 +-
+ src/KairosCapture/Capture/ToolbarProbeReference.cs | 177 +++++++++
+ .../Capture/ToolbarProbeRegressionChecks.cs        | 329 ++++++++++++++++
+ .../Capture/ToolbarProbeSelfChecks.cs              | 281 ++++++++++++++
+ src/KairosCapture/Capture/ToolbarScreenProbe.cs    | 271 +++++++++++++
+ src/KairosCapture/KairosCapture.csproj             |   2 +
+ .../CompleteCallbackMeasurement.cs                 | 161 ++++++++
+ tests/ToolbarProbeFixture/FullReferenceBaseline.cs |  86 +++++
+ tests/ToolbarProbeFixture/Program.cs               | 394 +++++++++++++++++++
+ tests/ToolbarProbeFixture/Round1Reference.cs       | 176 +++++++++
+ .../ToolbarProbeFixture/ToolbarProbeFixture.csproj |  21 +
+ 24 files changed, 2817 insertions(+), 20 deletions(-)

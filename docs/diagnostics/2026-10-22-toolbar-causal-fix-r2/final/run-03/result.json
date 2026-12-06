@@ -1,0 +1,6248 @@
+{
+  "startedUtc": "2026-10-22T17:58:40.8493852+00:00",
+  "fixtureIdentity": {
+    "Id": 34636,
+    "startUtc": "2026-10-22T17:58:40.5387618Z",
+    "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.exe"
+  },
+  "productProcessesBefore": [
+    "64188/2026-10-21T15:31:22.6098923Z"
+  ],
+  "productAssemblySha256": "69F7CBD4CEFCB1F3FE2B2CB4BCF6B92EFAA2AEEC2D0DA4DA782DA60CC0105637",
+  "limitations": [
+    "No RegionOverlay HWND, native input, global hotkey, tray, clipboard, save, settings, or ordinary app startup.",
+    "One monitor at the observed DPI. Mixed DPI, HDR, hardware compositor variants and the original incident remain unverified.",
+    "Reference timings include prepare, three Scene RTBs, assemble and validity callbacks. The large Scene uses a small safe viewport and is only a component measurement. It is not full native desktop integration or a latency guarantee."
+  ],
+  "inputDesktop": "Default",
+  "physicalBounds": {
+    "Location": {
+      "IsEmpty": false,
+      "X": 24,
+      "Y": 24
+    },
+    "Size": {
+      "IsEmpty": false,
+      "Width": 1024,
+      "Height": 640
+    },
+    "X": 24,
+    "Y": 24,
+    "Width": 1024,
+    "Height": 640,
+    "Left": 24,
+    "Top": 24,
+    "Right": 1048,
+    "Bottom": 664,
+    "IsEmpty": false
+  },
+  "measuredToolbar": {
+    "Status": "Known",
+    "X": 48,
+    "Y": 406,
+    "Width": 1000,
+    "Height": 54,
+    "Code": 0
+  },
+  "dpi": {
+    "Status": "Known",
+    "Value": 96,
+    "Code": 0
+  },
+  "hostStyles": "0x80800A8",
+  "initialHostAndLayoutMs": 1530.3421,
+  "completeCallbacks": {
+    "rows": [
+      {
+        "round": 0,
+        "variant": "product",
+        "wallMs": 236.9527,
+        "cpuMs": 203.125,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 1.4502
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 16.8712
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 34.9725
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.4675
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.4301
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 11.2353
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.3952
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0199
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0095
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 5.624
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0229
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0067
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0108
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 7.5003
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0322
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0084
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.5815
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0073
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.1273
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.4667
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 16.0707
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.2544
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.1445
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0198
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0217
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0208
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 13.5211
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.1013
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.018
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0029
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 1.7104
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 3.4813
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0068
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0069
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 8.1764
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0521
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0096
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.013
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 7.8801
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0405
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0137
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0128
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 7.2772
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0317
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0102
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0113
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.4344
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0046
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0037
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 4.7142
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0287
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 34.2945,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 11.2229,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.6112,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.4845,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.5745,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 3.4723,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 8.1605,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.8632,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.2636,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.4241,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          2.3025,
+          1.1591,
+          0.8178,
+          0.7098,
+          0.6337,
+          0.6373,
+          0.557,
+          0.6731,
+          0.8921,
+          0.8989,
+          0.4913,
+          0.4982,
+          0.4878,
+          0.6949,
+          0.4894,
+          0.5011,
+          0.4917,
+          0.5684,
+          1.2672,
+          0.7068,
+          0.9843,
+          0.6692,
+          0.9401,
+          0.758,
+          0.5057,
+          0.4585
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 0,
+        "variant": "round1",
+        "wallMs": 198.3714,
+        "cpuMs": 156.25,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0212
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 6.4617
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 44.777
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.4475
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.3988
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.1572
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0275
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0098
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0097
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 5.2063
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0438
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0061
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0027
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0062
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0085
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 6.5111
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0298
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0061
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0074
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.7599
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0118
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.1736
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0071
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.1836
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.026
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0203
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.1224
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 13.1759
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0486
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 1.5729
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 28.9989
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0101
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 5.2878
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0256
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0066
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0084
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.0635
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0213
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0097
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 6.2853
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0267
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0096
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.3926
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0074
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0055
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0059
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.215
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0143
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 44.189,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.1456,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.197,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.5015,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.7519,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 28.9869,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.2782,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.0536,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.2737,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.3856,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.7435,
+          0.608,
+          0.9243,
+          0.7882,
+          0.6268,
+          0.8402,
+          0.4944,
+          0.6293,
+          0.4957,
+          0.6614,
+          0.4618,
+          0.8392,
+          0.5506,
+          0.6644,
+          0.4482,
+          0.4538,
+          0.5763,
+          0.5349,
+          0.6264,
+          0.463,
+          0.6467,
+          0.463,
+          0.8786,
+          0.6603,
+          0.6605,
+          0.6541
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 1,
+        "variant": "round1",
+        "wallMs": 174.4209,
+        "cpuMs": 156.25,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.1386
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.019
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0079
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.4032
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 28.1605
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0082
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0119
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.2099
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0396
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0117
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 5.461
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0217
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0063
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0088
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 5.7427
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0205
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0085
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 0.9609
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0052
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0035
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0038
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.1003
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0334
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 14.3272
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.009
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.8003
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 36.1724
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.035
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0162
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 5.9927
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0236
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.008
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0096
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 5.4725
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0301
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0103
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.011
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 5.5312
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0257
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.01
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0215
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.9243
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0649
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0033
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0054
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0039
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.6762
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0485
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 28.1148,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.199,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.4512,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.7327,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.9563,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 36.1389,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.9804,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.4625,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.5213,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.9127,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.9653,
+          0.7099,
+          0.7169,
+          0.5806,
+          0.7476,
+          0.7009,
+          0.8568,
+          0.614,
+          0.4545,
+          0.6295,
+          0.4612,
+          0.4376,
+          0.4582,
+          1.1139,
+          0.896,
+          0.726,
+          0.814,
+          0.9792,
+          0.6233,
+          0.4496,
+          0.7104,
+          0.4759,
+          0.6139,
+          0.5858,
+          0.5247,
+          0.4459
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 1,
+        "variant": "product",
+        "wallMs": 129.4748,
+        "cpuMs": 78.125,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0178
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 1.6279
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 3.6772
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0134
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0384
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 5.8154
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0571
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0374
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0269
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 6.5034
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0243
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0088
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 5.7781
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0229
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0063
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.008
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 0.9485
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0052
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0036
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0063
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.0986
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0192
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0244
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 13.6694
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 1.6777
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 3.4897
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 5.9555
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0321
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0086
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0124
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.4719
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0387
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0095
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0137
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 7.6447
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0499
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0135
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0113
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.1905
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0071
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0041
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0041
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 0.7831
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0119
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 3.5651,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.8038,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.4883,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.7681,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.9436,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 3.4658,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.9423,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.4585,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.6314,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.1839,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.6465,
+          0.4397,
+          0.4503,
+          0.6038,
+          0.5982,
+          0.6639,
+          0.7134,
+          0.6585,
+          0.4442,
+          0.6324,
+          0.4438,
+          0.4332,
+          0.4386,
+          0.6108,
+          0.4606,
+          0.5952,
+          0.606,
+          0.4587,
+          0.8412,
+          0.5901,
+          0.8624,
+          0.6038,
+          0.8661,
+          0.679,
+          0.4397,
+          0.4396
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 2,
+        "variant": "product",
+        "wallMs": 152.5422,
+        "cpuMs": 156.25,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0234
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0088
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0055
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.1377
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 4.0361
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0189
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0171
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.9187
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.1296
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0265
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0143
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 7.2946
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0291
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0084
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0119
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 7.27
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.051
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0233
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0516
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.7912
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.015
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0119
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0062
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 16.5566
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0316
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0321
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 16.3678
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0115
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.2502
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 8.9726
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0145
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0128
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 7.8385
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0289
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0058
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0082
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.6091
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0282
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.006
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0088
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 7.2643
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0264
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0099
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.5202
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0138
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0053
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0043
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 0.8035
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0749
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 4.0233,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.9039,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.2818,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.2579,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.7733,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 8.9482,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.8288,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.5979,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.2534,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.5092,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.8349,
+          0.6429,
+          0.442,
+          0.6976,
+          0.5749,
+          0.976,
+          0.8216,
+          0.8351,
+          0.6673,
+          0.819,
+          0.9506,
+          0.6848,
+          0.7076,
+          0.8533,
+          0.6751,
+          1.2493,
+          1.2514,
+          0.6925,
+          0.5966,
+          0.4231,
+          0.6269,
+          0.4254,
+          0.8131,
+          0.608,
+          0.8178,
+          0.4485
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 2,
+        "variant": "round1",
+        "wallMs": 195.7784,
+        "cpuMs": 250,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0115
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0067
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0027
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 1.44
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 37.7507
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0973
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0164
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.7093
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0408
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0105
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0136
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 6.7342
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0294
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.011
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0124
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 7.394
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0333
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.013
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0215
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.3254
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0391
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0082
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0069
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.8712
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0241
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0372
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 14.7975
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0086
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.3721
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 38.1303
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.01
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 6.1258
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.1138
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0122
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0041
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0124
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0131
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.6936
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0317
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0073
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.009
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 5.6315
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0273
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0362
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.011
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.078
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0066
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0046
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0049
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 0.8036
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0145
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 37.7362,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.6941,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.7218,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.3799,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.3159,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 38.114,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.115,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.6826,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.6209,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.0724,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.5788,
+          0.4119,
+          0.4444,
+          0.7794,
+          0.5235,
+          0.9965,
+          0.5928,
+          0.8344,
+          0.6282,
+          0.7876,
+          0.6177,
+          0.6178,
+          0.792,
+          0.7276,
+          0.8422,
+          0.6009,
+          0.5515,
+          0.4291,
+          0.6356,
+          0.7297,
+          0.6079,
+          0.438,
+          0.6508,
+          0.5877,
+          0.4229,
+          0.4223
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 3,
+        "variant": "round1",
+        "wallMs": 208.5035,
+        "cpuMs": 312.5,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.061
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.2157
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 39.9109
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0284
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0125
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 5.5634
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0216
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 6.5569
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0204
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0068
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0104
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 5.8787
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0215
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0066
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 0.9202
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0058
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0041
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0044
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 17.409
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.1497
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0492
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0054
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0304
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 15.5178
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0658
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.384
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 39.8541
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0155
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.015
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 8.2329
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0488
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0123
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 7.0577
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0274
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0112
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 6.5679
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0218
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0072
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0087
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.6936
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0212
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0169
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0079
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.2084
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0199
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 39.8715,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 5.552,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.5479,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.8696,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.9154,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 39.8317,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 8.2182,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.0445,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.5568,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.6799,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.8859,
+          0.606,
+          1.0091,
+          0.9922,
+          0.5201,
+          0.5996,
+          1.1129,
+          0.5997,
+          0.4257,
+          0.5972,
+          0.44,
+          0.4189,
+          0.4555,
+          1.1092,
+          0.642,
+          0.8495,
+          1.2495,
+          0.6662,
+          1.7822,
+          0.5986,
+          0.7429,
+          0.5374,
+          0.603,
+          0.4535,
+          0.924,
+          0.7457
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 3,
+        "variant": "product",
+        "wallMs": 152.6901,
+        "cpuMs": 250,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0157
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.0397
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 4.8968
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0201
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0181
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.38
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.04
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0367
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.053
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 6.6565
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0305
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0076
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 6.7117
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0249
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0062
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0086
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.1429
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.008
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0062
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0053
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 15.0488
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.019
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0386
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0297
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0039
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0417
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 14.7982
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.2429
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.179
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 10.21
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0629
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0238
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 7.9364
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.038
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0112
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.9065
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.1352
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0165
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0179
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 7.7317
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.028
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0187
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.3492
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0101
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0068
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0058
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.1165
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0178
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 4.8768,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.3671,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.6373,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.7002,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.135,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 10.1906,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.9238,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.8963,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.7181,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.3382,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.7622,
+          0.5153,
+          0.8899,
+          0.7112,
+          0.5315,
+          0.736,
+          0.7117,
+          0.8094,
+          0.5708,
+          0.6365,
+          0.5679,
+          0.437,
+          0.418,
+          0.8395,
+          0.6791,
+          0.637,
+          0.9002,
+          0.6315,
+          0.9212,
+          0.9747,
+          0.7844,
+          0.9449,
+          0.8169,
+          0.6246,
+          0.6369,
+          0.6366
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 4,
+        "variant": "product",
+        "wallMs": 138.4668,
+        "cpuMs": 234.375,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0232
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 1.8959
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 3.6906
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0313
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0206
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 7.3754
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.032
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0094
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0127
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 7.5427
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0395
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0248
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0133
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 8.0772
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0249
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0089
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0092
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.8303
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0205
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.006
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0087
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 15.6274
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0332
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0341
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0167
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0185
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 14.8713
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0073
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.1181
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 4.7448
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 7.4055
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.048
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0178
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0121
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.1154
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0201
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0051
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.008
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 6.3486
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0195
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0057
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.3421
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0096
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0067
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0056
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.1326
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0215
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 3.6748,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.3569,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.5298,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 8.0659,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.7755,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 4.7279,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.3944,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.1044,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.3404,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.3335,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.9892,
+          0.4382,
+          0.4188,
+          0.6939,
+          0.6102,
+          0.8542,
+          0.9226,
+          0.9119,
+          0.7819,
+          0.8067,
+          0.5983,
+          1.0927,
+          0.5647,
+          0.8076,
+          0.6794,
+          0.7718,
+          0.7322,
+          0.5847,
+          0.9706,
+          0.4959,
+          0.6429,
+          0.5915,
+          0.5845,
+          0.4379,
+          0.8368,
+          0.6053
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 4,
+        "variant": "round1",
+        "wallMs": 207.7047,
+        "cpuMs": 375,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0184
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.1048
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 42.6058
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0182
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0101
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.2989
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0204
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0068
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.01
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 6.6667
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0259
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0115
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 7.5301
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0275
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0144
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0233
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 2.0493
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.1178
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0099
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0041
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0056
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 16.9429
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.2804
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.2267
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 16.0702
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0085
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 2.6572
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 37.5316
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.073
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0249
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 6.9182
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0523
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0103
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0182
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.659
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0336
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.015
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0136
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 5.6636
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0194
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0057
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0075
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.0891
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0126
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.006
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0065
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 0.9571
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0153
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 42.5929,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.289,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.6559,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.5178,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 2.0331,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 37.5123,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.9021,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.643,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 5.6489,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.0813,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.8062,
+          0.6144,
+          0.6389,
+          0.5416,
+          0.4207,
+          0.5911,
+          0.4348,
+          0.7751,
+          0.59,
+          0.8131,
+          0.9422,
+          0.6715,
+          2.3956,
+          0.8744,
+          0.6292,
+          1.0108,
+          0.7948,
+          0.5752,
+          0.9003,
+          0.6546,
+          0.8312,
+          0.5956,
+          0.5713,
+          0.429,
+          0.5971,
+          0.6061
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 5,
+        "variant": "round1",
+        "wallMs": 185.6145,
+        "cpuMs": 234.375,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0158
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.8726
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 30.5608
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0844
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0188
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 7.2371
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0281
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 7.4094
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0299
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0076
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0109
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 6.2259
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0227
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.01
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0083
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 0.952
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0057
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0044
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0044
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.4607
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0451
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0226
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0029
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0138
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 15.2235
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0572
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 3.6973
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 33.4655
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0241
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0125
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 7.0459
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.043
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0081
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0143
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 7.3886
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0276
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0079
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 7.2867
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0311
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0075
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0092
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.3497
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0063
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0057
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0046
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.5116
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0821
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 30.5399,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.2232,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.3967,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.214,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 0.9472,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 33.4458,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 7.0349,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 7.3773,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 7.2758,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.3441,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.9128,
+          0.6525,
+          0.8004,
+          0.7822,
+          0.6396,
+          0.9214,
+          0.5696,
+          1.0589,
+          0.4841,
+          0.7738,
+          0.4136,
+          0.4682,
+          0.4038,
+          1.5848,
+          0.8354,
+          0.6349,
+          0.6247,
+          0.6445,
+          0.7165,
+          0.5032,
+          0.7649,
+          0.5533,
+          0.7802,
+          0.5431,
+          0.5373,
+          0.52
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      },
+      {
+        "round": 5,
+        "variant": "product",
+        "wallMs": 123.6722,
+        "cpuMs": 218.75,
+        "callbacks": [
+          {
+            "Priority": "Send",
+            "Stages": [],
+            "ms": 0.0136
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "dispatch",
+              "build-setup"
+            ],
+            "ms": 2.084
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-prepare"
+            ],
+            "ms": 4.4375
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0121
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0097
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-0"
+            ],
+            "ms": 6.7037
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0279
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0067
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0108
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-1"
+            ],
+            "ms": 5.7892
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0275
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0093
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0111
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-scene-patch-2"
+            ],
+            "ms": 6.8798
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0297
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0067
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0117
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "build-assemble"
+            ],
+            "ms": 1.0989
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0101
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0091
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0045
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "queue-native"
+            ],
+            "ms": 14.7384
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0239
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0211
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "native-continuation"
+            ],
+            "ms": 14.1866
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0629
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0109
+          },
+          {
+            "Priority": "Input",
+            "Stages": [],
+            "ms": 0.0038
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-setup",
+              "recheck-setup"
+            ],
+            "ms": 1.9657
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-prepare"
+            ],
+            "ms": 3.9212
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0318
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.015
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-0"
+            ],
+            "ms": 6.0584
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0426
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0076
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0172
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-1"
+            ],
+            "ms": 6.6561
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0276
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0079
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0126
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-scene-patch-2"
+            ],
+            "ms": 6.5733
+          },
+          {
+            "Priority": "Render",
+            "Stages": [],
+            "ms": 0.0352
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0075
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0114
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "recheck-assemble"
+            ],
+            "ms": 1.1108
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0108
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0053
+          },
+          {
+            "Priority": "Background",
+            "Stages": [],
+            "ms": 0.0134
+          },
+          {
+            "Priority": "Background",
+            "Stages": [
+              "final-comparison"
+            ],
+            "ms": 1.0949
+          },
+          {
+            "Priority": "ApplicationIdle",
+            "Stages": [],
+            "ms": 0.0154
+          }
+        ],
+        "costs": [
+          {
+            "Stage": "prepare",
+            "Milliseconds": 4.4075,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.6917,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 5.7769,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.8664,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.091,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "prepare",
+            "Milliseconds": 3.9087,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-0",
+            "Milliseconds": 6.0419,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-1",
+            "Milliseconds": 6.6424,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "scene-patch-2",
+            "Milliseconds": 6.5595,
+            "RenderedPixels": 1024,
+            "BufferedPixels": 54000,
+            "Completed": true
+          },
+          {
+            "Stage": "assemble",
+            "Milliseconds": 1.1048,
+            "RenderedPixels": 0,
+            "BufferedPixels": 54000,
+            "Completed": true
+          }
+        ],
+        "validationMs": [
+          0.8244,
+          0.5926,
+          0.9618,
+          0.6315,
+          0.4193,
+          0.7922,
+          0.5546,
+          0.6881,
+          0.66,
+          0.7699,
+          0.4902,
+          0.541,
+          0.4353,
+          0.7449,
+          0.6125,
+          0.5637,
+          0.9069,
+          0.4287,
+          1.0716,
+          0.6298,
+          0.779,
+          0.6111,
+          0.7739,
+          0.4819,
+          0.5264,
+          0.5889
+        ],
+        "included": 3072,
+        "controls": 2,
+        "nativeVerdict": "Drawn",
+        "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      }
+    ],
+    "nativeCapture": true,
+    "parity": "Exact full Present, Absent, Included, Area, Client and both Controls per pair.",
+    "coverage": "Dispatcher hooks enclose setup, private snapshot/key guards, preparation, RTBs, assembly, native submission and continuations, initial and recheck. The disconnected RegionOverlay uses native facts from the safe host. Positive product HWND mapping, real success driver, publication and real sink latency remain unverified."
+  },
+  "normalReferenceSamples": [
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.8698,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.2357,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 4.5757,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 5.199,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.077,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 5.2357,
+      "computeMs": 17.957200000000004,
+      "wallMs": 48.629,
+      "baselineMs": 51.3219,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.2308,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.1717,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 3.9963,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 4.6065,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0603,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 5.1717,
+      "computeMs": 16.0656,
+      "wallMs": 46.7228,
+      "baselineMs": 24.6999,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.721,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 4.4039,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 4.6245,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 4.3993,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0815,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 4.6245,
+      "computeMs": 16.2302,
+      "wallMs": 45.1685,
+      "baselineMs": 27.6853,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 3.5488,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.8932,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 5.8522,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 5.0676,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0638,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 5.8932,
+      "computeMs": 20.4256,
+      "wallMs": 50.2511,
+      "baselineMs": 27.1723,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.0953,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 4.3962,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 3.7742,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 4.668,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.0581,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 4.668,
+      "computeMs": 14.991800000000001,
+      "wallMs": 45.9759,
+      "baselineMs": 31.6392,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    },
+    {
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.2688,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 5.525,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-1",
+          "Milliseconds": 5.3041,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-2",
+          "Milliseconds": 5.1388,
+          "RenderedPixels": 1024,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "assemble",
+          "Milliseconds": 0.084,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        }
+      ],
+      "maxCallbackMs": 5.525,
+      "computeMs": 18.3207,
+      "wallMs": 50.42,
+      "baselineMs": 30.5028,
+      "differentRgb": 0,
+      "included": 3072,
+      "presentSha256": "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+    }
+  ],
+  "siteSelectionProfileMs": [
+    2.1212,
+    2.257,
+    2.3595,
+    1.6581,
+    2.0968
+  ],
+  "referenceCancellation": [
+    {
+      "beforePrepare": true,
+      "cancelled": true,
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 0.2321,
+          "RenderedPixels": 0,
+          "BufferedPixels": 0,
+          "Completed": false
+        }
+      ]
+    },
+    {
+      "beforePrepare": false,
+      "cancelled": true,
+      "costs": [
+        {
+          "Stage": "prepare",
+          "Milliseconds": 2.8375,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": true
+        },
+        {
+          "Stage": "scene-patch-0",
+          "Milliseconds": 0.0406,
+          "RenderedPixels": 0,
+          "BufferedPixels": 54000,
+          "Completed": false
+        }
+      ]
+    }
+  ],
+  "includedPixels": 3072,
+  "referenceDiscriminativePixels": 2906,
+  "scenarios": {
+    "drawn": {
+      "Sequence": 1,
+      "Verdict": "Drawn",
+      "Reason": "None",
+      "Drawn": true,
+      "Discriminative": 2906,
+      "Present": 2896,
+      "Absent": 0,
+      "ControlsMatched": 0,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 27.7639
+    },
+    "missing": {
+      "Sequence": 2,
+      "Verdict": "Missing",
+      "Reason": "None",
+      "Drawn": false,
+      "Discriminative": 2906,
+      "Present": 0,
+      "Absent": 2906,
+      "ControlsMatched": 2,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 47.3023
+    },
+    "ambiguous": {
+      "Sequence": 3,
+      "Verdict": "Ambiguous",
+      "Reason": "MixedPixels",
+      "Drawn": null,
+      "Discriminative": 2906,
+      "Present": 1823,
+      "Absent": 1081,
+      "ControlsMatched": 0,
+      "Before": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "After": {
+        "Geometry": {
+          "Window": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Client": {
+            "Status": "Known",
+            "X": 0,
+            "Y": 0,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "ClientScreen": {
+            "Status": "Known",
+            "X": 24,
+            "Y": 24,
+            "Width": 1024,
+            "Height": 640,
+            "Code": 0
+          },
+          "Visible": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          },
+          "Iconic": {
+            "Status": "Known",
+            "Value": 0,
+            "Code": 0
+          },
+          "WindowDpi": {
+            "Status": "Known",
+            "Value": 96,
+            "Code": 0
+          },
+          "MonitorStatus": "Known",
+          "MonitorCode": 0,
+          "Monitors": [
+            {
+              "Index": 0,
+              "Primary": true,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1600,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 3840,
+                "Height": 1552,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 1,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": -3840,
+                "Y": 541,
+                "Width": 3840,
+                "Height": 2088,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 144,
+                "Code": 0
+              }
+            },
+            {
+              "Index": 2,
+              "Primary": false,
+              "Bounds": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2160,
+                "Code": 0
+              },
+              "Workarea": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 1600,
+                "Width": 3840,
+                "Height": 2040,
+                "Code": 0
+              },
+              "DpiX": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              },
+              "DpiY": {
+                "Status": "Known",
+                "Value": 240,
+                "Code": 0
+              }
+            }
+          ],
+          "ProcessAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "ThreadAwareness": {
+            "Status": "Known",
+            "Value": 2,
+            "Code": 0
+          },
+          "PerMonitorV2": {
+            "Status": "Known",
+            "Value": 1,
+            "Code": 0
+          }
+        },
+        "Cloaked": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Topmost": {
+          "Status": "Known",
+          "Value": 1,
+          "Code": 0
+        },
+        "Foreground": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "ForegroundOwnProcess": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        },
+        "Occluded": {
+          "Status": "Known",
+          "Value": 0,
+          "Code": 0
+        }
+      },
+      "Code": 0,
+      "CaptureMs": 40.7906
+    }
+  },
+  "error": "System.InvalidOperationException: Foreground guard failed. Stop all native fixture execution without restoration.\r\n   at Program.Require(Boolean value, String message) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 362\r\n   at Program.GuardSafety() in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 359\r\n   at Program.Pump(Int32 milliseconds) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 353\r\n   at Program.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 125",
+  "productProcessesAfter": [
+    "64188/2026-10-21T15:31:22.6098923Z"
+  ],
+  "foregroundUnchangedAtExit": false,
+  "exitCode": 1,
+  "finishedUtc": "2026-10-22T17:58:47.2786364+00:00"
+}

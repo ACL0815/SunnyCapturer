@@ -14,10 +14,13 @@
     <Company>Kairos Capture</Company>
     <Description>Screenshots und Texterkennung für Windows</Description>
     <Deterministic>true</Deterministic>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
     <!-- WPF owns PerMonitorV2 in the manifest; WinForms is used only for tray and clipboard. -->
     <NoWarn>$(NoWarn);WFO0003</NoWarn>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="ToolbarProbeFixture" />
+    <InternalsVisibleTo Include="CheckReturnFixture" />
     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
   </ItemGroup>
 </Project>

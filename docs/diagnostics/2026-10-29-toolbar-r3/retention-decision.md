@@ -1,0 +1,13 @@
+# Retentionsentscheidung nach belegter Ursache
+
+Die frische Sol-xhigh-Diagnose belegt den Modellfehler. Zwei rotierende 1-MiB-Dateien garantieren keine dauerhaft nutzbaren 2 MiB Historie. Der Prüfvertrag muss die letzten 24 eindeutigen Sitzungen nach jedem Append und nach mehreren Ersetzungen von .previous kontrollieren. Die bisherige Prüfung von 36 identischen Zeilen ist dafür unzureichend.
+
+Der Runner gibt den ursachenbasierten Abschluss von Fixrunde 1 frei. Die Änderung bleibt innerhalb des bestehenden Summary-Writers und der ProbeEvidence-Eigentumsgrenze. Die Daten werden einmal je Evidence und kompakt statt als wiederholte Vollsnapshots geschrieben. Semantisch unterschiedliche Kontexte bleiben getrennt. Die Projektion auf gezielte Diagnosefelder wird ausdrücklich beschrieben. Zusätzliche Rohbilder und persönliche Inhalte werden nicht geschrieben.
+
+Das Ziel ist belastbare Retention, keine unveränderliche 1-MiB-Dateigröße. Diese Dateigröße und die spätere 64-KiB-Zeilenschranke waren Entscheidungen des Runners, keine vom Nutzer verlangte Grenze. Der Worker darf die Summary-Segmentkapazität deshalb reversibel und begrenzt auf höchstens 8 MiB pro Segment erhöhen, vorzugsweise 4 MiB, wenn der unabhängig aufgebauten Maximalfall damit besteht. Die bestehende Zwei-Segment-Rotation bleibt. Der Umfang muss aus dem gemessenen vollständigen Maximalfall und einem nach jedem Append geprüften Mindestbestand von 24 Sitzungen mit Reserve folgen. Die Kapazität bloß nominell zu addieren ist unzulässig. Die neue Policy und ihr maximaler Plattenbedarf werden dokumentiert.
+
+Weitere allgemeine Kompressions- oder Serializer-Schichten werden nicht allein eingeführt, um die alte Dateigröße zu halten. Bereits vorhandene Kompaktierung kann erhalten bleiben, soweit sie verständlich, verlustfrei in den zugesagten Feldern und vollständig geprüft ist. Eine größere Logdatei ersetzt die Beseitigung mehrfach serialisierter Vollkontexte nicht.
+
+Zusätzlich muss ReferenceRelation zwischen einem tatsächlich festgestellten Changed und einem nicht ausführbaren Vergleich unterscheiden. Die letzte leere verify.ps1 wird durch einen funktionierenden Runner mit explizitem RepositoryRoot ersetzt. Historische Fehlläufe und der abgebrochene Stand bleiben als Belege erhalten.
+
+Der Providerabbruch war ein Infrastrukturfehler. Ein frischer Sol-xhigh-Worker übernimmt den erhaltenen Stand in einem neuen isolierten Worktree als einmaligen Infrastruktur-Retry. Diagnoseleiter und Fixbudget werden nicht zurückgesetzt. Vor einer Freigabe folgen Fixdiff-Review und frische unabhängige Verifikation am integrierten realen Artefakt.

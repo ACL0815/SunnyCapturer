@@ -1,0 +1,5 @@
+{
+  "command": "git -c core.autocrlf=false -c core.safecrlf=false apply --reverse --check docs/diagnostics/2026-10-22-toolbar-verification-input/current-source.patch",
+  "exitCode": 1,
+  "mutation": false
+}

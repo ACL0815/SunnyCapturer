@@ -1,0 +1,546 @@
+[
+  {
+    "name": "identity",
+    "ms": 202.7458,
+    "utc": "2026-10-29T14:32:20.1977503Z",
+    "value": {
+      "pid": 24780,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "main-foreground-alt"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1529.5439,
+    "utc": "2026-10-29T14:32:21.5244512Z",
+    "value": {
+      "target": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "tid": 42552,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 859284
+      },
+      "before": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "thread": 13292,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "thread": 13292,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 1650.2609,
+    "utc": "2026-10-29T14:32:21.6451684Z",
+    "value": {
+      "hwnd": 859284,
+      "x": 900,
+      "y": 175,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 1837.2515,
+    "utc": "2026-10-29T14:32:21.8321598Z",
+    "value": {
+      "target": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "tid": 42552,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 859284
+      },
+      "after": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "thread": 42552,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1990.3803,
+    "utc": "2026-10-29T14:32:21.9852916Z",
+    "value": {
+      "target": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "before": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "thread": 42552,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "thread": 13292,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 2174.8407,
+    "utc": "2026-10-29T14:32:22.169749Z",
+    "value": {
+      "target": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382337024,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      },
+      "before": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "thread": 13292,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "before-capture",
+    "ms": 2176.0648,
+    "utc": "2026-10-29T14:32:22.1709716Z",
+    "value": {
+      "foreground": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382337024,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      },
+      "visibility": "Visible"
+    }
+  },
+  {
+    "name": "overlay-visible",
+    "ms": 2684.9127,
+    "utc": "2026-10-29T14:32:22.6798207Z",
+    "value": {
+      "foreground": {
+        "hwnd": 17237506,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "overlay": {
+        "hwnd": 17237506,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 369623040,
+        "exStyle": 8,
+        "ownerHwnd": 1252308,
+        "rootOwner": 17237506
+      },
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "before-check",
+    "ms": 2709.0323,
+    "utc": "2026-10-29T14:32:22.7039399Z",
+    "value": {
+      "foreground": {
+        "hwnd": 17237506,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "tooltip": "Fertig \u00B7 Bild kopieren und zur letzten Anwendung zur\u00FCckkehren",
+      "physicalInput": true
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 2786.1966,
+    "utc": "2026-10-29T14:32:22.7811052Z",
+    "value": {
+      "hwnd": 17237506,
+      "x": -2847,
+      "y": 559,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "copy-sink",
+    "ms": 2876.2333,
+    "utc": "2026-10-29T14:32:22.8711407Z",
+    "value": {
+      "PixelWidth": 450,
+      "PixelHeight": 300,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\original-20261029T143210440\\main-foreground-alt.copied.png",
+      "sha256": "185FF4E40937C55B21EE61084297B1F68188C789FBFD7CB9AAFAF5E129291CEF"
+    }
+  },
+  {
+    "name": "overlay-closing",
+    "ms": 2880.4399,
+    "utc": "2026-10-29T14:32:22.8753473Z",
+    "value": {
+      "foreground": {
+        "hwnd": 17237506,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "overlay-closed-event",
+    "ms": 2950.2713,
+    "utc": "2026-10-29T14:32:22.9451821Z",
+    "value": {
+      "foreground": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "thread": 13292,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "capture-returned",
+    "ms": 3040.0292,
+    "utc": "2026-10-29T14:32:23.0349369Z",
+    "value": {
+      "foreground": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "completion": "Copied",
+      "ReturnToPreviousForeground": true,
+      "Copies": 1,
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "after-settle",
+    "ms": 3351.3305,
+    "utc": "2026-10-29T14:32:23.3462378Z",
+    "value": {
+      "foreground": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "thread": 52324,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "pre-input-key-state",
+    "ms": 3355.4284,
+    "utc": "2026-10-29T14:32:23.3503355Z",
+    "value": {
+      "held": []
+    }
+  },
+  {
+    "name": "send-input",
+    "ms": 3377.2044,
+    "utc": "2026-10-29T14:32:23.3721119Z",
+    "value": {
+      "sent": 4,
+      "expected": 4,
+      "sequence": "Alt down, Tab down, Tab up, Alt up"
+    }
+  },
+  {
+    "name": "keys-released",
+    "ms": 3797.1275,
+    "utc": "2026-10-29T14:32:23.7920351Z",
+    "value": {
+      "altDown": false,
+      "tabDown": false
+    }
+  },
+  {
+    "name": "post-check-alt-result",
+    "ms": 3800.0119,
+    "utc": "2026-10-29T14:32:23.7949191Z",
+    "value": {
+      "foreground": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "thread": 42552,
+        "owned": true
+      },
+      "A": {
+        "hwnd": 113973330,
+        "pid": 19804,
+        "tid": 13292,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 113973330
+      },
+      "B": {
+        "hwnd": 859284,
+        "pid": 3076,
+        "tid": 42552,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 859284
+      },
+      "owner": {
+        "hwnd": 1252308,
+        "pid": 24780,
+        "tid": 52324,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 113901568,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 1252308
+      }
+    }
+  },
+  {
+    "name": "passed",
+    "ms": 3820.1608,
+    "utc": "2026-10-29T14:32:23.8150687Z",
+    "value": {
+      "Copies": 1
+    }
+  }
+]

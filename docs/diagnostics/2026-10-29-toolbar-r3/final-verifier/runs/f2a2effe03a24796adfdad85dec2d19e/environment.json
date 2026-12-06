@@ -1,0 +1,17 @@
+{
+  "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+  "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\dotnet-home",
+  "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+  "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+  "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+  "DOTNET_NOLOGO": "1",
+  "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+  "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp",
+  "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-packages",
+  "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-http",
+  "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\nuget-plugins",
+  "MSBUILDDISABLENODEREUSE": "1",
+  "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs",
+  "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp",
+  "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\temp"
+}

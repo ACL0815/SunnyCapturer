@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Counts and absent 16:49",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 exact boundary lines",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Closed line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Deactivated line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 first Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 GestureEnded exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 CaptureLost exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Rendered exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 ToolbarMeasured exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Closing exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 intentional capture release",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 exact selection",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 ToolbarMeasured historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Closing historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 Rendered precedes toolbar arrangement",
+    "passed": true
+  },
+  {
+    "name": "Capture 38 historical desktop and window DPI",
+    "passed": true
+  },
+  {
+    "name": "Capture 39 exact boundary lines",
+    "passed": true
+  },
+  {
+    "name": "Capture 39 Closed line",
+    "passed": true
+  },
+  {
+    "name": "Capture 39 Deactivated line",
+    "passed": true
+  },
+  {
+    "name": "39 remains Empty without gesture or capture request",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 exact boundary lines",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Closed line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Deactivated line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 first Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 GestureEnded exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 CaptureLost exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Rendered exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 ToolbarMeasured exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Closing exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 intentional capture release",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 exact selection",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 ToolbarMeasured historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Closing historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 Rendered precedes toolbar arrangement",
+    "passed": true
+  },
+  {
+    "name": "Capture 40 historical desktop and window DPI",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 exact boundary lines",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Closed line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Deactivated line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 first Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 GestureEnded exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 CaptureLost exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Rendered exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 ToolbarMeasured exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Closing exact Ready line",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 intentional capture release",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 exact selection",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 ToolbarMeasured historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Closing historical geometry, no pixel verdict",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 Rendered precedes toolbar arrangement",
+    "passed": true
+  },
+  {
+    "name": "Capture 41 historical desktop and window DPI",
+    "passed": true
+  },
+  {
+    "name": "No logged output/failure/anomaly events from enumerated set",
+    "passed": true
+  }
+]

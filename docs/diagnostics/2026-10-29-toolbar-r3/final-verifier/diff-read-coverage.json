@@ -1,0 +1,13 @@
+{
+  "patch": "r2-final/full-product.patch",
+  "lineCount": 1997,
+  "readBlocks": [
+    "1-418",
+    "419-758",
+    "759-1241",
+    "1242-1534",
+    "1535-EOF"
+  ],
+  "complete": true,
+  "productFiles": 18
+}

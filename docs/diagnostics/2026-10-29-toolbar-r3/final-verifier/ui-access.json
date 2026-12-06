@@ -1,0 +1,49 @@
+{
+  "verdict": "could not run",
+  "provider": "codex",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "xhigh",
+  "serviceTier": "default",
+  "providerEvidence": "Read-only mcp__t3_code__t3_thread_configure({}) returned modelSelection instanceId codex, model gpt-6.1-sol, reasoningEffort xhigh, serviceTier default.",
+  "observations": [
+    {
+      "tool": "mcp__cua_repl.js",
+      "code": "await cua.getState();",
+      "result": {
+        "apps": [],
+        "browsers": [],
+        "errors": [
+          "Native apps: Error: Computer Use native pipe is unavailable: failed to connect native pipe: Das System kann die angegebene Datei nicht finden. (os error 2)",
+          "Browsers: Error: The browser access host is unavailable"
+        ]
+      }
+    },
+    {
+      "tool": "mcp__node_repl__js",
+      "code": "if (!globalThis.sky) { const { sky } = await import(\"@oai/sky\"); globalThis.sky = sky; }",
+      "result": "Initialization succeeded. No UI input."
+    },
+    {
+      "tool": "mcp__node_repl__js",
+      "code": "try { globalThis.verifierSkyWindows = await sky.list_windows(); nodeRepl.write(JSON.stringify(verifierSkyWindows)); } catch (error) { nodeRepl.write(String(error)); }",
+      "result": "Error: Computer Use native pipe is unavailable: failed to connect native pipe: Das System kann die angegebene Datei nicht finden. (os error 2)"
+    }
+  ],
+  "toolDiscovery": "No additional VNC, remote desktop, desktop capture, list_windows, listWindows or computer_use endpoint found in enabled functions ALL_TOOLS metadata. The two documented Windows APIs were checked. Prior infrastructure retry was already documented in review-decision-r3.md.",
+  "inputsSent": 0,
+  "productNormalLaunches": 0,
+  "deploymentPerformed": false,
+  "productInstanceStopped": false,
+  "overlayOffProven": false,
+  "openGates": [
+    "Positive absence of capture overlay, output dialog and save dialog.",
+    "Deployment with verified backup to unchanged standard path.",
+    "Exactly one P1 launch after deployment and real tray click P1 to P2, exactly one new PID, same executable path, parent exit and one tray icon.",
+    "Real global hotkey and RegionOverlay HWND, selection drag, right alignment pixels, clamps, vertical flip and glass crop on current Mixed-DPI arrangement.",
+    "Ctrl+Shift+F12 at real RegionOverlay HWND with one grouped SnapshotRequested event and matching mark, result, evidence and contexts.",
+    "Real HWND RenderMode, Style, ExStyle, Layered, UsesPerPixelOpacity and real UTF8 session summary size."
+  ],
+  "minimumHumanAction": "Restore the native Windows Computer Use connection for this session. Opening a tray menu alone does not repair the missing pipe. Once connected, if taskbar targeting is still unavailable, one manual right-click on the real Kairos tray icon can expose the menu for a fresh supported window observation. Do not close a live capture or stop the product blindly.",
+  "balloon": "Only restart failure event and production ShowBalloonTip wiring were checked. No balloon was observed. No risky live error was induced.",
+  "outputPending": "Not an additional mandatory live gate under real-verification-scope.md. Synchronous dispatcher and owned file dialog limit simultaneous key processing. Offscreen adapter tests do not prove live HWND input."
+}

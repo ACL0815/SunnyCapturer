@@ -1,0 +1,1001 @@
+[
+  {
+    "name": "restart-later-single",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-none",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-two",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-baseline-pid",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-equal-time",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-older-time",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-other-cim-path",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-other-native-path",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-native-before-cim",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "restart-cim-10tick-difference",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "actual-producer-control",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "actual-producer-control-output.json"
+    }
+  },
+  {
+    "name": "actual-producer-control-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "actual-producer-control-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "actual-producer-valid-mark-plus-closed-last",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "actual-producer-valid-mark-plus-closed-last-output.json"
+    }
+  },
+  {
+    "name": "actual-producer-valid-mark-plus-closed-last-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "actual-producer-valid-mark-plus-closed-last-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "producer-mark-completed-retained-ready",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "producer-independent-last-unknown-closed-without-contexts",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "same-producer-mark-last-slot-omitted-control",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "same-producer-mark-last-slot-omitted-control-output.json"
+    }
+  },
+  {
+    "name": "same-producer-mark-last-slot-omitted-control-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "same-producer-mark-last-slot-omitted-control-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-0",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-0-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-0-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-0-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-0-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-1",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-1-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-1-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-1-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-1-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-2",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-2-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-2-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-2-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-2-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-3",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-3-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-3-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-3-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-3-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-4",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-4-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-4-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-4-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-4-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-5",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-5-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-5-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-5-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-5-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-6",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-6-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-6-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-6-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-6-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-7",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-7-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-7-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-7-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-7-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-8",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-8-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-8-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-8-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-8-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-9",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-9-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-9-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-9-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-9-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-10",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-10-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-10-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-10-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-10-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-11",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-11-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-11-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-11-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-11-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-12",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-12-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-12-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-12-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-12-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-13",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-13-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-13-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-13-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-13-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-14",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": {
+      "problems": [],
+      "output": "measured-layout-14-output.json"
+    }
+  },
+  {
+    "name": "measured-layout-14-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-14-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-layout-14-render-status",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "measured-toolbar-multiple-heights",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-old-build",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "Last line belongs to a different build."
+      ],
+      "output": "negative-old-build-output.json"
+    }
+  },
+  {
+    "name": "negative-old-build-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-old-build-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-old-process",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "Last line is stale, future-dated, or outside this process lifetime. Run immediately after capture."
+      ],
+      "output": "negative-old-process-output.json"
+    }
+  },
+  {
+    "name": "negative-old-process-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-old-process-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-stale",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "Last line is stale, future-dated, or outside this process lifetime. Run immediately after capture."
+      ],
+      "output": "negative-stale-output.json"
+    }
+  },
+  {
+    "name": "negative-stale-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-stale-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-two-marks",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "This acceptance capture requires exactly one manual mark."
+      ],
+      "output": "negative-two-marks-output.json"
+    }
+  },
+  {
+    "name": "negative-two-marks-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-two-marks-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-mark-sequence",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "marks[0] has no matching completed result.",
+        "marks[0].result has mismatched Result/Evidence identity."
+      ],
+      "output": "negative-mark-sequence-output.json"
+    }
+  },
+  {
+    "name": "negative-mark-sequence-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-mark-sequence-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-context-id",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "lastProbe.BeforeReference has invalid ContextId.",
+        "firstNonDrawn.BeforeReference has invalid ContextId.",
+        "firstMarkedNonDrawn.BeforeReference has invalid ContextId.",
+        "marks[0].result.BeforeReference has invalid ContextId."
+      ],
+      "output": "negative-context-id-output.json"
+    }
+  },
+  {
+    "name": "negative-context-id-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-context-id-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-phase-time",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "lastProbe context phases do not bracket this capture.",
+        "firstNonDrawn context phases do not bracket this capture.",
+        "firstMarkedNonDrawn context phases do not bracket this capture.",
+        "marks[0].result context phases do not bracket this capture.",
+        "No matching historical Ready probe geometry is available."
+      ],
+      "output": "negative-phase-time-output.json"
+    }
+  },
+  {
+    "name": "negative-phase-time-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-phase-time-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-closed-mark-context",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "lastProbe.BeforeReference unavailable: Context is not the matching Ready revision.",
+        "lastProbe.BeforeRecheck unavailable: Context is not the matching Ready revision.",
+        "firstNonDrawn.BeforeReference unavailable: Context is not the matching Ready revision.",
+        "firstNonDrawn.BeforeRecheck unavailable: Context is not the matching Ready revision.",
+        "firstMarkedNonDrawn.BeforeReference unavailable: Context is not the matching Ready revision.",
+        "firstMarkedNonDrawn.BeforeRecheck unavailable: Context is not the matching Ready revision.",
+        "marks[0].result.BeforeReference unavailable: Context is not the matching Ready revision.",
+        "marks[0].result.BeforeRecheck unavailable: Context is not the matching Ready revision.",
+        "No matching historical Ready probe geometry is available."
+      ],
+      "output": "negative-closed-mark-context-output.json"
+    }
+  },
+  {
+    "name": "negative-closed-mark-context-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-closed-mark-context-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-misaligned",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "lastProbe.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "lastProbe.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "lastProbe.BeforeRecheck geometry differs from right alignment/clamps/flip.",
+        "lastProbe.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "firstNonDrawn.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "firstNonDrawn.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "firstNonDrawn.BeforeRecheck geometry differs from right alignment/clamps/flip.",
+        "firstNonDrawn.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "firstMarkedNonDrawn.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "firstMarkedNonDrawn.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "firstMarkedNonDrawn.BeforeRecheck geometry differs from right alignment/clamps/flip.",
+        "firstMarkedNonDrawn.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "marks[0].result.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "marks[0].result.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "marks[0].result.BeforeRecheck geometry differs from right alignment/clamps/flip.",
+        "marks[0].result.BeforeRecheck glass crop differs from the same probe toolbar geometry."
+      ],
+      "output": "negative-misaligned-output.json"
+    }
+  },
+  {
+    "name": "negative-misaligned-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-misaligned-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-bad-crop",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "lastProbe.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "lastProbe.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "firstNonDrawn.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "firstNonDrawn.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "firstMarkedNonDrawn.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "firstMarkedNonDrawn.BeforeRecheck glass crop differs from the same probe toolbar geometry.",
+        "marks[0].result.BeforeReference glass crop differs from the same probe toolbar geometry.",
+        "marks[0].result.BeforeRecheck glass crop differs from the same probe toolbar geometry."
+      ],
+      "output": "negative-bad-crop-output.json"
+    }
+  },
+  {
+    "name": "negative-bad-crop-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "negative-bad-crop-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "no-crlf",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "Last stored line does not have its complete actual CRLF."
+      ],
+      "output": "no-crlf-output.json"
+    }
+  },
+  {
+    "name": "no-crlf-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "no-crlf-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "lf-only",
+    "expected": false,
+    "actual": false,
+    "pass": true,
+    "detail": {
+      "problems": [
+        "Last stored line does not have its complete actual CRLF."
+      ],
+      "output": "lf-only-output.json"
+    }
+  },
+  {
+    "name": "lf-only-bytes",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "lf-only-fixture-label",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "reader-empty",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "reader-invalid-utf8",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "reader-bad-last-line",
+    "expected": true,
+    "actual": true,
+    "pass": true,
+    "detail": null
+  }
+]

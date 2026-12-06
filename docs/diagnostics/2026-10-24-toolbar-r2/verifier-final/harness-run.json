@@ -1,0 +1,130 @@
+{
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "expectedHead": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "utc": "2026-10-24T01:31:02.7979410+00:00",
+  "product": {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+    "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+  },
+  "commands": [
+    {
+      "name": "compile",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\OffProof.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "--nologo",
+        "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\obj\\",
+        "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\obj\\",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false"
+      ],
+      "result": {
+        "Id": 23904,
+        "StartTimeUtc": "2026-10-24T01:30:49.8147961Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "off-never-ready",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "off-never-ready",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\off-never-ready.json"
+      ],
+      "result": {
+        "Id": 90472,
+        "StartTimeUtc": "2026-10-24T01:30:54.6349345Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "off-close",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "off-close",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\off-close.json"
+      ],
+      "result": {
+        "Id": 86568,
+        "StartTimeUtc": "2026-10-24T01:30:55.5042554Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "off-close-dragging",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "off-close-dragging",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\off-close-dragging.json"
+      ],
+      "result": {
+        "Id": 49856,
+        "StartTimeUtc": "2026-10-24T01:30:57.0884846Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "off-shutdown",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "off-shutdown",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\off-shutdown.json"
+      ],
+      "result": {
+        "Id": 16704,
+        "StartTimeUtc": "2026-10-24T01:30:58.6297465Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "on-control",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "on-control",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\on-control.json"
+      ],
+      "result": {
+        "Id": 53688,
+        "StartTimeUtc": "2026-10-24T01:31:00.1995254Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    },
+    {
+      "name": "on-shutdown",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "on-shutdown",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\on-shutdown.json"
+      ],
+      "result": {
+        "Id": 72820,
+        "StartTimeUtc": "2026-10-24T01:31:01.3267786Z",
+        "ExitCode": 0,
+        "HasExited": true,
+        "TimedOut": false
+      }
+    }
+  ],
+  "exitCode": 0
+}

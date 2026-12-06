@@ -1,0 +1,55 @@
+[
+  {
+    "name": "identity",
+    "ms": 82.9526,
+    "utc": "2026-10-29T14:24:58.4189225Z",
+    "value": {
+      "pid": 73424,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "owner-foreground"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 959.5463,
+    "utc": "2026-10-29T14:24:59.2954122Z",
+    "value": {
+      "target": {
+        "hwnd": 22027672,
+        "pid": 73188,
+        "tid": 11852,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 22027672
+      },
+      "before": {
+        "hwnd": 1908130,
+        "pid": 52236,
+        "thread": 28828,
+        "owned": false
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 1908130,
+        "pid": 52236,
+        "thread": 28828,
+        "owned": false
+      }
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 988.9701,
+    "utc": "2026-10-29T14:24:59.3248357Z",
+    "value": {
+      "error": "System.Exception: Owned foreground setup denied. No input sent.\r\n   at Harness.Activate(IntPtr h) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 178\r\n   at Harness.RunCapture() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 76\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 65"
+    }
+  }
+]

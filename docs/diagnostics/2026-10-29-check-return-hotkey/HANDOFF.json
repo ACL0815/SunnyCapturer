@@ -1,0 +1,47 @@
+{
+  "commit": "0323e2eed748b2c168b0314bca43204a39993ada",
+  "tree": "fbe664f89ebfd240a7c3807f53d9a03af161c200",
+  "trackedClean": true,
+  "readyExeSha256": "aeda1ea4cd6258856ea82f12f97d0607571f25befdd9ed28c299ca2e25d964a3",
+  "matrixPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\final-verifier-r2\\MATRIX.md",
+  "matrixSha256": "1c7ba630947ff25d5798dc7b5c0f81bccbfd9fff3e02627b7fd7da7115e968b1",
+  "manifestPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verified-release.json",
+  "report": "docs/diagnostics/2026-10-29-check-return-hotkey.md",
+  "deployment": {
+    "attemptTime": "2026-10-29T18:17:34.374Z",
+    "state": "Pending",
+    "reason": "Pending input gate",
+    "exit": 2,
+    "hostEffects": {
+      "stopAttempted": false,
+      "stopStatus": "not-attempted",
+      "stoppedIdentity": null,
+      "startAttempted": false,
+      "startedIdentity": null
+    },
+    "observedIdentities": [],
+    "observations": [],
+    "priorRuntimeChangeEvidence": "artifacts/final-verifier-r2-20261029/runtime-change.json",
+    "settings": {
+      "bytes": 784,
+      "sha256": "66d71e58c392d08a6f109f4e2cc740db14e7840da2b3f3b1a06547070aaa4671",
+      "OverlayDiagnosticsEnabled": true,
+      "WelcomeShown": true,
+      "CheckReturnHotkeyPresent": false,
+      "CheckReturnHotkey": null
+    },
+    "settingsByteIdentical": true,
+    "backupCreated": false,
+    "receipt": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\runs\\live-2026-10-29T18-17-34-578Z-38438343-cde1-412c-80a3-e6223ed697a8\\receipt.json",
+    "standardInstallationReplaced": false
+  },
+  "command": "node C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Deploy-CheckReturn.cjs --deploy --manifest C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verified-release.json",
+  "pending": [
+    "native return and Pin bounds: pending (idle window)",
+    "pending user acceptance",
+    "actual deployment: Pending input gate"
+  ],
+  "fixroundsUsed": 3,
+  "noPush": true,
+  "noPr": true
+}

@@ -1,0 +1,310 @@
+{
+  "initialSnapshot": "docs/diagnostics/2026-10-24-toolbar-r2/initial-index.txt",
+  "snapshotFormat": "git diff --cached --name-only",
+  "initialStagedPaths": 74,
+  "currentStagedPaths": 25,
+  "deltaCount": 49,
+  "delta": [
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/README.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/baseline-run.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/build.stdout.txt",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/desktop-preflight.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/desktop-preflight.ps1",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/final-verification.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/PixelProbe.csproj",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/Program.cs",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt1-commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/binary-hashes.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/dragging-screen.png",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/ready-render.png",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/ready-screen.png",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/report-check.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/run-baseline.ps1",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/run-pixel-probe.ps1",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-baseline/self-test/self-test.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-decisions.tsv",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-design-decision.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-design-review.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-dispatch.tsv",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-grounding.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/final-verification.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/binary-hashes.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/commands.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/recovery-first-result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/reference-correction-pass.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/result.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-implementation/self-test/self-test.json",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "docs/diagnostics/2026-10-22-toolbar-integration.json",
+      "SideIndicator": "<="
+    }
+  ],
+  "initialSnapshotSha256": "D72F283ABBE3AF7DF494F9231ED0D2CD4C9588A8498B4F99D71C40E3F9396ED0",
+  "currentIndexSha256": "1BF8A9CF04C95414086E8BB38B95F164E5DEB5626549C3EF0549752349ADB76D",
+  "indexLastWriteUtc": "2026-10-24T01:12:52.3779489Z",
+  "currentGitStatus": [
+    "A  docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "AM docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "M  src/KairosCapture/App.OverlayDiagnostics.cs",
+    "M  src/KairosCapture/App.xaml.cs",
+    "M  src/KairosCapture/AppDiagnostics.cs",
+    "M  src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "M  src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "A  src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "M  src/KairosCapture/Capture/RegionOverlay.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "A  src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "M  src/KairosCapture/KairosCapture.csproj",
+    "A  tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+    "A  tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "A  tests/ToolbarProbeFixture/Program.cs",
+    "A  tests/ToolbarProbeFixture/Round1Reference.cs",
+    "A  tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-baseline/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/copy-identity.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-safety.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/fix.diff",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/input-evidence.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-measurement.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/summary.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review-final-r3.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review-origin.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-decisions.tsv",
+    "?? docs/diagnostics/2026-10-22-toolbar-design-decision.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-design-review.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/",
+    "?? docs/diagnostics/2026-10-22-toolbar-dispatch.tsv",
+    "?? docs/diagnostics/2026-10-22-toolbar-escalation.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/MATRIX.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/copy-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/final-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/final-safety.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/fix.diff",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/fixture-compile.json",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green product spaces/\"",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/n1-red-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/n1-red/",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-green argument paths/\"",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red argument paths/\"",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/write-final-manifest.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-handoff-identity.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-handoff.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-grounding.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/final-verification.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/self-test/",
+    "?? docs/diagnostics/2026-10-22-toolbar-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-origin-integration/",
+    "?? docs/diagnostics/2026-10-22-toolbar-performance-diagnosis.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-opus-integrated-r2-blocked.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-opus-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-sol-integrated-r2.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-sol-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-verification-input/",
+    "?? docs/diagnostics/2026-10-22-toolbar-verifier-matrix.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-verifier/",
+    "?? docs/diagnostics/2026-10-24-toolbar-opus-review/",
+    "?? docs/diagnostics/2026-10-24-toolbar-r2/",
+    "?? docs/diagnostics/2026-10-24-toolbar-review-addendum.md"
+  ],
+  "cause": "Logical staging changed during shared-checkout work. The writer was not traced. This worker issued no git add, reset, restore, checkout, commit, or command explicitly writing the index. A logical unstage is not explained by optional git status stat-cache refresh."
+}

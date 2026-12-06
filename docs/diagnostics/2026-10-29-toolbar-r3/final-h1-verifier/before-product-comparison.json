@@ -1,0 +1,74 @@
+[
+  {
+    "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/AppDiagnostics.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/AppRestart.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/MainWindow.xaml.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/RestartSelfChecks.cs",
+    "pass": true
+  },
+  {
+    "path": "src/KairosCapture/TrayMenu.cs",
+    "pass": true
+  },
+  {
+    "path": "tests/RestartProcessFixture/Program.cs",
+    "pass": true
+  },
+  {
+    "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+    "pass": true
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/Program.cs",
+    "pass": true
+  }
+]

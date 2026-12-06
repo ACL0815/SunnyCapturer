@@ -1,0 +1,30 @@
+[
+  {
+    "case": "drawn",
+    "verdict": "Drawn",
+    "reason": "None",
+    "drawn": true,
+    "controls": 0
+  },
+  {
+    "case": "missing",
+    "verdict": "Missing",
+    "reason": "None",
+    "drawn": false,
+    "controls": 2
+  },
+  {
+    "case": "ambiguous",
+    "verdict": "Ambiguous",
+    "reason": "MixedPixels",
+    "drawn": null,
+    "controls": 0
+  },
+  {
+    "case": "occluded",
+    "verdict": "Unknown",
+    "reason": "Occluded",
+    "drawn": null,
+    "controls": 0
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "role": "review-decision",
+    "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md",
+    "sha256": "E2A1ED213296B5C9208D0FF981E43C700A3D11E9826941854C460B230AE975BE"
+  },
+  {
+    "role": "round1-handoff",
+    "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-22-toolbar-review-fix-r1/HANDOFF.md",
+    "sha256": "39AFBD749DA04FA2E6BE348A6C557EA6C0E03CAD1C875937845E1139DF6BE61F"
+  },
+  {
+    "role": "round1-integration",
+    "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json",
+    "sha256": "8C4A5847A1440E4F39437DF4F58D28B2768FF8DC94828C35F75389FE4F25362C"
+  },
+  {
+    "role": "immutable-diagnosis",
+    "path": "C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-f27b6853/docs/diagnostics/2026-10-22-toolbar-diagnosis-xhigh/HANDOFF.md",
+    "sha256": "1A55E74D95F49C9A226600D47E68D0CD0A1FDF82F4700121A080B3A3BAA709FB"
+  },
+  {
+    "role": "immutable-diagnosis",
+    "path": "C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-f27b6853/docs/diagnostics/2026-10-22-toolbar-diagnosis-xhigh/MATRIX.md",
+    "sha256": "084C77122919633D1137F6D6A1348D69C3ACFB4BF59B51E8C538F2EA9BD78D7C"
+  },
+  {
+    "role": "immutable-diagnosis",
+    "path": "C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-f27b6853/docs/diagnostics/2026-10-22-toolbar-diagnosis-xhigh/summary.json",
+    "sha256": "550F1D86D47DDC9F463B85CB4C37E9274A40EBCE751BA9DB4BA9BFC8CD6E8173"
+  },
+  {
+    "role": "immutable-diagnosis",
+    "path": "C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-f27b6853/docs/diagnostics/2026-10-22-toolbar-diagnosis-xhigh/cause-final/result.json",
+    "sha256": "E2D44561AF0817B7FAF6EA13B8389157C5085CC578E404F33DF7052BF1135A3D"
+  }
+]

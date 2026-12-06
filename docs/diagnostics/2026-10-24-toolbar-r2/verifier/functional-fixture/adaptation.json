@@ -1,0 +1,63 @@
+{
+  "original": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Program.cs",
+  "originalSha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331",
+  "functionalSha256": "FD2E69045028F53777124AC91E8F5E01F06046F40334B4F068A65340FF8E254F",
+  "edits": [
+    {
+      "name": "setup timer",
+      "removed": "            long setupStarted = Stopwatch.GetTimestamp();\n",
+      "replacement": ""
+    },
+    {
+      "name": "benchmark and repeated reference loops",
+      "removed": "            Evidence[\"initialHostAndLayoutMs\"] = Stopwatch.GetElapsedTime(setupStarted).TotalMilliseconds;\n            Evidence[\"completeCallbacks\"] = CompleteCallbackMeasurement.Run(overlay, frozen, bounds, toolbarScreen, sceneScreen,\n                handle, true, GuardSafety, report => Evidence[\"completeCallbacks\"] = report);\n            var samples = new List<object>();\n            Request reference = BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, samples);\n            for (int i = 0; i < 5; i++) BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, samples);\n            Evidence[\"normalReferenceSamples\"] = samples;\n            var siteCosts = new List<double>();\n            MethodInfo sites = typeof(ToolbarProbeReference).GetMethod(\"SampleSites\", BindingFlags.Static | BindingFlags.NonPublic)!;\n            for (int i = 0; i < 5; i++)\n            {\n                long begun = Stopwatch.GetTimestamp();\n                sites.Invoke(null, new object[] { overlay.Toolbar, ToolbarSurface(overlay), RoundOut(toolbarScreen) });\n                siteCosts.Add(Stopwatch.GetElapsedTime(begun).TotalMilliseconds);\n            }\n            Evidence[\"siteSelectionProfileMs\"] = siteCosts;\n            Evidence[\"referenceCancellation\"]",
+      "replacement": "            var samples = new List<object>();\n            Request reference = BuildReference(overlay, frozen, bounds, toolbarScreen, sceneScreen, handle, samples);\n            Evidence[\"referenceCancellation\"]"
+    },
+    {
+      "name": "close timings",
+      "removed": "            var closeTimes = new List<double>();\n            for (int i = 0; i < 6; i++)\n            {\n                var closing = NewOverlay(frozen, bounds, true);\n                closing.SetRegion(new(140, 120, width - 280, 250));\n                closing.PreviewRoot.Measure(new(width, height)); closing.PreviewRoot.Arrange(new Rect(0, 0, width, height)); closing.PreviewRoot.UpdateLayout();\n                start = Stopwatch.GetTimestamp(); closing.Cancel(); closeTimes.Add(Stopwatch.GetElapsedTime(start).TotalMilliseconds);\n                Require(closing.SummaryWrite!.Wait(3000), \"Owned summary writer did not drain.\");\n                Require(closing.SummaryWrite.Result.Status == RegionOverlay.LogWriteStatus.Suppressed, \"Injected fixture summary sink must remain isolated.\");\n            }\n            Evidence[\"closeColdMs\"] = closeTimes[0]; Evidence[\"closeWarmMs\"] = closeTimes.Skip(1).ToArray();\n            Evidence[\"productionAdapter\"]",
+      "replacement": "            var closing = NewOverlay(frozen, bounds, true);\n            closing.SetRegion(new(140, 120, width - 280, 250));\n            closing.PreviewRoot.Measure(new(width, height));\n            closing.PreviewRoot.Arrange(new Rect(0, 0, width, height)); closing.PreviewRoot.UpdateLayout();\n            closing.Cancel();\n            Require(closing.SummaryWrite!.Wait(3000), \"Owned summary writer did not drain.\");\n            Require(closing.SummaryWrite.Result.Status == RegionOverlay.LogWriteStatus.Suppressed, \"Injected summary sink remains isolated.\");\n            Evidence[\"productionAdapter\"]"
+    },
+    {
+      "name": "large scene benchmark call",
+      "removed": "            Evidence[\"largeSceneComponent\"] = LargeSceneTimings(host, bounds);\n",
+      "replacement": ""
+    },
+    {
+      "name": "unused timing variable",
+      "removed": "            long start;\n",
+      "replacement": ""
+    },
+    {
+      "name": "reference timer result",
+      "removed": "        double wall = Stopwatch.GetElapsedTime(start).TotalMilliseconds;\n",
+      "replacement": ""
+    },
+    {
+      "name": "baseline timer declaration",
+      "removed": "        double? baselineMs = null;\n",
+      "replacement": ""
+    },
+    {
+      "name": "baseline timer start",
+      "removed": "            start = Stopwatch.GetTimestamp();\n",
+      "replacement": ""
+    },
+    {
+      "name": "baseline timer result",
+      "removed": "            baselineMs = Stopwatch.GetElapsedTime(start).TotalMilliseconds;\n",
+      "replacement": ""
+    },
+    {
+      "name": "reference timing output",
+      "removed": "        samples.Add(new { costs, maxCallbackMs = costs.Max(c => c.Milliseconds), computeMs = costs.Sum(c => c.Milliseconds),\n            wallMs = wall, baselineMs, differentRgb, included = result.Included.Count(v => v != 0),\n            presentSha256 = Convert.ToHexString(SHA256.HashData(result.Present.Bgra.AsSpan())) });",
+      "replacement": "        samples.Add(new { differentRgb, included = result.Included.Count(v => v != 0) });"
+    },
+    {
+      "name": "large scene benchmark method",
+      "removed": "    private static object LargeSceneTimings(Window host, Drawing.Rectangle viewport)\n    {\n        var desktop = new Drawing.Rectangle(viewport.X, viewport.Y, 7680, 2160);\n        BitmapSource frozen = Pattern(desktop.Width, desktop.Height);\n        var overlay = NewOverlay(frozen, desktop);\n        overlay.SetRegion(new(140, 120, 744, 250));\n        var root = (FrameworkElement)overlay.Content; overlay.Content = null;\n        var canvas = new Canvas { Width = viewport.Width, Height = viewport.Height, ClipToBounds = true };\n        canvas.Children.Add(root); host.Content = canvas;\n        root.Width = desktop.Width; root.Height = desktop.Height;\n        host.UpdateLayout(); Pump();\n        var area = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,\n            desktop.X + Canvas.GetLeft(overlay.Toolbar), desktop.Y + Canvas.GetTop(overlay.Toolbar), overlay.Toolbar.ActualWidth, overlay.Toolbar.ActualHeight);\n        var scene = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known, desktop.X, desktop.Y, desktop.Width, desktop.Height);\n        var samples = new List<object>();\n        object? complete = null;\n        Request? reference = null;\n        try\n        {\n            complete = CompleteCallbackMeasurement.Run(overlay, frozen, desktop, area, scene, IntPtr.Zero, false,\n                GuardSafety, report => Evidence[\"largeCompleteCallbacks\"] = report);\n            for (int i = 0; i < 6; i++) reference = BuildReference(overlay, frozen, desktop, area, scene, IntPtr.Zero, samples);\n            Evidence[\"largeToolbarActions\"] = ActionLayout(overlay);\n            Require(reference!.Area.Width == (int)overlay.Toolbar.ActualWidth, \"Large scene did not retain measured full toolbar area.\");\n        }\n        finally { host.Content = null; overlay.Close(); }\n        return new { sceneWidth = 7680, sceneHeight = 2160, viewport.Width, viewport.Height, samples, completeCallbacks = complete,\n            nativeIntegration = false, limitation = \"Full-size synthetic Scene and screenshot render through a small safe viewport. No large desktop native capture or product HWND was exercised.\" };\n    }\n\n    private static RegionOverlay NewOverlay",
+      "replacement": "    private static RegionOverlay NewOverlay"
+    }
+  ],
+  "reason": "One functional native fixture run without benchmark loops. Public runner, tests and product sources stay frozen. Product diagnostic timestamps remain incidental metadata."
+}

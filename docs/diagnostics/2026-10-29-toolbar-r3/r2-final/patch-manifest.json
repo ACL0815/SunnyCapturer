@@ -1,0 +1,557 @@
+{
+  "base": "d68d01b4f4de5e5a2f76e8cbd0171350c58927d5",
+  "previousRoot": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9",
+  "files": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "bytes": 6116,
+      "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7",
+      "previousSha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7"
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "bytes": 11751,
+      "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535",
+      "previousSha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "bytes": 50102,
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458",
+      "previousSha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "src/KairosCapture/AppRestart.cs",
+      "bytes": 4476,
+      "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B",
+      "previousSha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "bytes": 153802,
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4",
+      "previousSha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "bytes": 37334,
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695",
+      "previousSha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+      "bytes": 13194,
+      "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584",
+      "previousSha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "bytes": 38926,
+      "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E",
+      "previousSha256": "733A1B6C7F7974EBC2EBE85516F626E96FC9FAE9216C67D8ED22AACA5F34305A"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "bytes": 44515,
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4",
+      "previousSha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+      "bytes": 17051,
+      "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378",
+      "previousSha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "bytes": 41384,
+      "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409",
+      "previousSha256": "A91D70F8E37E75DC4DB0A414CA90C27193ED14AF58B925AF6CD27E7B5CB09269"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "bytes": 22880,
+      "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5",
+      "previousSha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "bytes": 21151,
+      "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009",
+      "previousSha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+    },
+    {
+      "path": "src/KairosCapture/RestartSelfChecks.cs",
+      "bytes": 7263,
+      "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176",
+      "previousSha256": "8D0E38DB3A066555091B7C1BC340EEBB1427AEBD320D64769CCF25089E1A2207"
+    },
+    {
+      "path": "src/KairosCapture/TrayMenu.cs",
+      "bytes": 10001,
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F",
+      "previousSha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "tests/RestartProcessFixture/Program.cs",
+      "bytes": 6040,
+      "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042",
+      "previousSha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+    },
+    {
+      "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+      "bytes": 408,
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7",
+      "previousSha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "bytes": 29737,
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7",
+      "previousSha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    }
+  ],
+  "patches": [
+    {
+      "path": "full-product.patch",
+      "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B"
+    },
+    {
+      "path": "fix-only.patch",
+      "sha256": "B8878D64915772833CB002A1C7E94DC745ABF815AC578CB259251D8DB9119FAE"
+    }
+  ],
+  "checks": [
+    {
+      "arguments": [
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--name-only",
+        "HEAD",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--binary",
+        "--no-ext-diff",
+        "HEAD",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/AppRestart.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/AppRestart.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/RestartSelfChecks.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/RestartSelfChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/Program.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/Program.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/RestartProcessFixture.csproj"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/RestartProcessFixture.csproj', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/App.OverlayDiagnostics.cs",
+        "src/KairosCapture/App.OverlayDiagnostics.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/App.xaml.cs",
+        "src/KairosCapture/App.xaml.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/AppDiagnostics.cs",
+        "src/KairosCapture/AppDiagnostics.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/AppRestart.cs",
+        "src/KairosCapture/AppRestart.cs"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/AppRestart.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/KairosCapture/AppRestart.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/OverlaySelfChecks.cs",
+        "src/KairosCapture/Capture/OverlaySelfChecks.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+        "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+        "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+        "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs"
+      ],
+      "exitCode": 1,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/RegionOverlay.cs",
+        "src/KairosCapture/Capture/RegionOverlay.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+        "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+        "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+        "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/MainWindow.xaml.cs",
+        "src/KairosCapture/MainWindow.xaml.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/RestartSelfChecks.cs",
+        "src/KairosCapture/RestartSelfChecks.cs"
+      ],
+      "exitCode": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/RestartSelfChecks.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/KairosCapture/RestartSelfChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/src/KairosCapture/TrayMenu.cs",
+        "src/KairosCapture/TrayMenu.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/tests/RestartProcessFixture/Program.cs",
+        "tests/RestartProcessFixture/Program.cs"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/tests/RestartProcessFixture/Program.cs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tests/RestartProcessFixture/Program.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/tests/RestartProcessFixture/RestartProcessFixture.csproj",
+        "tests/RestartProcessFixture/RestartProcessFixture.csproj"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/tests/RestartProcessFixture/RestartProcessFixture.csproj', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tests/RestartProcessFixture/RestartProcessFixture.csproj', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/baseline/tests/ToolbarProbeFixture/Program.cs",
+        "tests/ToolbarProbeFixture/Program.cs"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--reverse",
+        "--check",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\full-product.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--check",
+        "--directory=docs/diagnostics/2026-10-29-toolbar-r3/r2-final/apply-full",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\full-product.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--directory=docs/diagnostics/2026-10-29-toolbar-r3/r2-final/apply-full",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\full-product.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--stat",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\full-product.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--reverse",
+        "--check",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\fix-only.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--check",
+        "--directory=docs/diagnostics/2026-10-29-toolbar-r3/r2-final/apply-fix",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\fix-only.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--directory=docs/diagnostics/2026-10-29-toolbar-r3/r2-final/apply-fix",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\fix-only.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "apply",
+        "--stat",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\fix-only.patch"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "diff",
+        "--check",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exitCode": 0,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--cached",
+        "--quiet"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-parse",
+        "HEAD"
+      ],
+      "exitCode": 0,
+      "stderr": ""
+    }
+  ],
+  "indexUntouched": true,
+  "reconstructionMatches": true
+}

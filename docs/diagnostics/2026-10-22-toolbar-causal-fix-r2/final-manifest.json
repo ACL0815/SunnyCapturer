@@ -1,0 +1,830 @@
+{
+  "recordedUtc": "2026-10-22T18:12:00.830Z",
+  "checkout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+  "head": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "base": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "round": "review-fix 2 of maximum 3, Sol-xhigh diagnosis stage 1",
+  "integratedRound1ManifestSha256": "3CFEA9AD2D66217E5830DBB7932BD7661E147E2903C00388C4D646B7B0DEFDA3",
+  "files": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "beforeSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "afterSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "beforeSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "afterSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "beforeSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "afterSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "beforeSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "afterSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "beforeSha256": "7E776F7EC36BAD460523971A5473B04E4C296389F3B44A72271AD6B666C341B4",
+      "afterSha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "beforeSha256": "9720AFB71031BE3B37F61111D2FDDDD8CEA83C760836B52A2D0097BEF7EBB180",
+      "afterSha256": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "beforeSha256": "D80E3B4630E821A5791D523F5CE937691CBE841AD846E80ACD97589D35C19062",
+      "afterSha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "beforeSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "afterSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "beforeSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "afterSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "beforeSha256": "A06CA1D4BA15F69BBBA1EAE52A1C950877F7159DC840D95554943DE26AF363A5",
+      "afterSha256": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "changed": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "beforeSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "afterSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "beforeSha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "afterSha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "beforeSha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "afterSha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "beforeSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "afterSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "beforeSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "afterSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "beforeSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "afterSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "beforeSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "afterSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "beforeSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "afterSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+      "beforeSha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "afterSha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+      "beforeSha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "afterSha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "beforeSha256": null,
+      "afterSha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "changed": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "beforeSha256": null,
+      "afterSha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "beforeSha256": null,
+      "afterSha256": "A976A9B1E40CA1A1F22B2B2E9A2E9694C3793EE4EDAE723922EC6FFDC0219ADD",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+      "beforeSha256": null,
+      "afterSha256": "2C41E6032AE201FFF4925BA8C10A49D89C972D1D15CF2859924E0E5FAC10B15B",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+      "beforeSha256": null,
+      "afterSha256": "A51C3E1518A0C242217ED7275A1D503EA3646858CA1760ABB6329A6C9BE699E4",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+      "beforeSha256": null,
+      "afterSha256": "63EFF0CCA267132E7ADF3D61AFBD04E8669F81A4D7BDE2D103DA372E8BBADEED",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+      "beforeSha256": null,
+      "afterSha256": "D2A5AD77792F16A8F9E682A4B7FF2A31D6CE9BE535DF6320B00A60BDE160CD9A",
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+      "beforeSha256": null,
+      "afterSha256": "56165F95CCA135EF0C7CC0A8616E8EA62F27FC2DF6F79B7C8A93FF0F003DD65C",
+      "changed": true
+    }
+  ],
+  "allMeasuredSourceFiles": [
+    {
+      "path": "tests/ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "finalSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "finalSha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\Program.cs",
+      "sha256": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "finalSha256": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "finalSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "finalSha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml.cs",
+      "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "finalSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "finalSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml",
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6",
+      "finalSha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\app.manifest",
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA",
+      "finalSha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\AppSettings.cs",
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8",
+      "finalSha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\AppDiagnostics.cs",
+      "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "finalSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\TrayMenu.cs",
+      "sha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420",
+      "finalSha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Theme.xaml",
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4",
+      "finalSha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF",
+      "finalSha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F",
+      "finalSha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D",
+      "finalSha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628",
+      "finalSha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1",
+      "finalSha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C",
+      "finalSha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2",
+      "finalSha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59",
+      "finalSha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA",
+      "finalSha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD",
+      "finalSha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\OcrResultWindow.cs",
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C",
+      "finalSha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+      "sha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD",
+      "finalSha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml",
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1",
+      "finalSha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.ico",
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27",
+      "finalSha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.csproj",
+      "sha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "finalSha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Icons.xaml",
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150",
+      "finalSha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\GlassWindow.cs",
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729",
+      "finalSha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Glass.xaml",
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD",
+      "finalSha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "sha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "finalSha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54",
+      "finalSha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4",
+      "finalSha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE",
+      "finalSha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "sha256": "44DB67FB81D340FB99EF1DCC5BBE53CDADD53B934E0FCAA04E2C1AA95371737D",
+      "finalSha256": "44DB67FB81D340FB99EF1DCC5BBE53CDADD53B934E0FCAA04E2C1AA95371737D",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+      "sha256": "7ECC175D429F9D5189EDAFFF05E61C7552E979DBEE9F12A20275503987D25933",
+      "finalSha256": "7ECC175D429F9D5189EDAFFF05E61C7552E979DBEE9F12A20275503987D25933",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921",
+      "finalSha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "finalSha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "finalSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "sha256": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "finalSha256": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C",
+      "finalSha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "sha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "finalSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "finalSha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "finalSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "finalSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA",
+      "finalSha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA",
+      "unchangedSinceMeasurement": true
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876",
+      "finalSha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876",
+      "unchangedSinceMeasurement": true
+    }
+  ],
+  "fixDiffSha256": "44928DF32BBA794CEDFC923F67430587FBDCF66FC91BA9D3F3A2E785906AC1A0",
+  "buildCommands": [
+    {
+      "name": "sdk-info",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "--info"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:54:34.9382249+00:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\sdk-info.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\sdk-info.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:54:43.0153861+00:00"
+    },
+    {
+      "name": "build",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "--nologo",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\obj\\",
+        "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\obj\\",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false",
+        "-bl:C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\build.binlog"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:54:43.0731867+00:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\build.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\build.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:55:21.2919711+00:00"
+    },
+    {
+      "name": "self-test",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.exe",
+      "arguments": [
+        "--self-test",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\self-test"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:55:21.4738401+00:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\self-test.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\self-test.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:56:36.7910989+00:00"
+    }
+  ],
+  "buildBinaries": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.deps.json",
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.dll",
+      "bytes": 1015808,
+      "sha256": "69F7CBD4CEFCB1F3FE2B2CB4BCF6B92EFAA2AEEC2D0DA4DA782DA60CC0105637"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.exe",
+      "bytes": 262656,
+      "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.pdb",
+      "bytes": 181372,
+      "sha256": "9A04273BD3334A449B91575EADF707113825487738B83765D5CA0F1B9FAFCC37"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "seriesCommands": [
+    {
+      "name": "fixture-build",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\bin\\KairosCapture.dll",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\obj\\",
+        "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\obj\\",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:58:07.4511762+00:00",
+      "first": null,
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\build\\stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\build\\stderr.log",
+      "pid": 79160,
+      "startTimeUtc": "2026-10-22T17:58:07.4706384Z",
+      "exitCode": 0,
+      "exited": true,
+      "finishedUtc": "2026-10-22T17:58:12.6763539+00:00"
+    },
+    {
+      "name": "fixture-01",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "--owned-synthetic-only",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-01"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:58:12.7501571+00:00",
+      "first": "product",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-01\\stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-01\\stderr.log",
+      "pid": 82572,
+      "startTimeUtc": "2026-10-22T17:58:12.7560676Z",
+      "exitCode": 0,
+      "exited": true,
+      "finishedUtc": "2026-10-22T17:58:23.9496646+00:00"
+    },
+    {
+      "name": "fixture-02",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "--owned-synthetic-only",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-02"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:58:24.0270543+00:00",
+      "first": "round1",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-02\\stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-02\\stderr.log",
+      "pid": 73476,
+      "startTimeUtc": "2026-10-22T17:58:24.0336675Z",
+      "exitCode": 0,
+      "exited": true,
+      "finishedUtc": "2026-10-22T17:58:40.4385260+00:00"
+    },
+    {
+      "name": "fixture-03",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "--owned-synthetic-only",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-03"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+      "startedUtc": "2026-10-22T17:58:40.5322225+00:00",
+      "first": "product",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-03\\stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-03\\stderr.log",
+      "pid": 34636,
+      "startTimeUtc": "2026-10-22T17:58:40.5387618Z",
+      "exitCode": 1,
+      "exited": true,
+      "finishedUtc": "2026-10-22T17:58:48.0304311+00:00"
+    }
+  ],
+  "fixtureBinaries": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\KairosCapture.dll",
+      "bytes": 1015808,
+      "sha256": "69F7CBD4CEFCB1F3FE2B2CB4BCF6B92EFAA2AEEC2D0DA4DA782DA60CC0105637"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\KairosCapture.pdb",
+      "bytes": 181372,
+      "sha256": "9A04273BD3334A449B91575EADF707113825487738B83765D5CA0F1B9FAFCC37"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.deps.json",
+      "bytes": 3274,
+      "sha256": "223CC0DA79EBF41FAC0A079F5872698748149CB0BA0915D189320EF752E9E3D3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.dll",
+      "bytes": 83968,
+      "sha256": "DAD656B9105FEC49DC5A30BAA43C32EAFB6828379BEC331F65D40C282AE75532"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "bytes": 163328,
+      "sha256": "E45A136EC1F3D9736B42E8123F8A4E0806D5CCC758C305EA69C96DCCFD45E724"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.pdb",
+      "bytes": 25308,
+      "sha256": "B8832D5A1CB7FB53E28FABC71B82FB37DD584FFFAFE9E03070F6B22DB2E8BD19"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\fixture\\bin\\ToolbarProbeFixture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    }
+  ],
+  "productAssemblySha256": "69F7CBD4CEFCB1F3FE2B2CB4BCF6B92EFAA2AEEC2D0DA4DA782DA60CC0105637",
+  "fixtureAssemblySha256": "DAD656B9105FEC49DC5A30BAA43C32EAFB6828379BEC331F65D40C282AE75532",
+  "selfTests": {
+    "schemaVersion": 1,
+    "timestampUtc": "2026-10-22T17:56:36.5833909+00:00",
+    "passed": true,
+    "exitCode": 0,
+    "checks": [
+      {
+        "name": "capture",
+        "status": "passed",
+        "durationMs": 91,
+        "errors": []
+      },
+      {
+        "name": "editor",
+        "status": "passed",
+        "durationMs": 1327,
+        "errors": []
+      },
+      {
+        "name": "overlay",
+        "status": "passed",
+        "durationMs": 40238,
+        "errors": []
+      },
+      {
+        "name": "toolbar-probe",
+        "status": "passed",
+        "durationMs": 4782,
+        "errors": []
+      },
+      {
+        "name": "openai",
+        "status": "passed",
+        "durationMs": 24319,
+        "errors": []
+      },
+      {
+        "name": "shell",
+        "status": "passed",
+        "durationMs": 3081,
+        "errors": []
+      },
+      {
+        "name": "settings",
+        "status": "passed",
+        "durationMs": 80,
+        "errors": []
+      },
+      {
+        "name": "hotkey",
+        "status": "passed",
+        "durationMs": 14,
+        "errors": []
+      },
+      {
+        "name": "ocr-result",
+        "status": "passed",
+        "durationMs": 31,
+        "errors": []
+      },
+      {
+        "name": "tray",
+        "status": "passed",
+        "durationMs": 430,
+        "errors": []
+      }
+    ],
+    "limitations": [
+      "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+      "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+    ]
+  },
+  "statuses": {
+    "releaseBuild": "pass",
+    "existingTenSuites": "pass",
+    "nativeCompleteProcesses": 2,
+    "nativePlannedProcesses": 5,
+    "boundedSeries": "fail at run-03 foreground guard; no native retries",
+    "exactReferenceParity": "pass in both completed processes, initial and recheck, normal and large",
+    "fullRenderSampledRgbParity": "pass with zero RGB differences in both completed processes",
+    "remainingRuns": "could not run after mandatory safety stop",
+    "findingA": "OPEN. The proven repeated effect-boundary transform has a narrow correction. The absence of noticeable delay remains unproved.",
+    "historicalCause": "OPEN",
+    "cleanupAndSourceIdentity": true,
+    "foregroundSafety": "fail retained in run-03",
+    "independentReview": "not performed; parent owns review and verifier"
+  },
+  "commitCreated": false,
+  "pushed": false,
+  "pullRequestCreated": false,
+  "delegatedTasks": 0
+}

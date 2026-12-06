@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-29T17:53:45.280Z",
+  "round": 3,
+  "limit": 3,
+  "files": [
+    {
+      "file": "deployment/Release.Binding.cjs",
+      "sha256": "b8e24233857d051db7246f73232f0a4dad3ac88a46bd8225c38b97af7ca90e18"
+    },
+    {
+      "file": "deployment/Test-ReleaseBinding.cjs",
+      "sha256": "71558dfde40c2f8750d6835d035641813722d461865ab50982564a53d5e6a52a"
+    },
+    {
+      "file": "deployment/Deployment.Engine.cjs",
+      "sha256": "8b91f53fa698d897e55ee8d1ec2989b49411019c230420e99c189e1ff3831cd7"
+    },
+    {
+      "file": "deployment/Test-Deployment.cjs",
+      "sha256": "07660bf8e2084855a9c780d60ef2717d88557b4f94a5d1b16c03ecc3c2d0603d"
+    },
+    {
+      "file": "deployment/Prepare-CheckReturn.cjs",
+      "sha256": "ec36f77bd1fe502e6771901617c22cc85d376c1a4969167fe0856bb7b124e1c1"
+    }
+  ],
+  "productSourceUnchanged": true,
+  "productTree": "fbe664f89ebfd240a7c3807f53d9a03af161c200",
+  "readyExeSha256": "aeda1ea4cd6258856ea82f12f97d0607571f25befdd9ed28c299ca2e25d964a3",
+  "fixSha256": "04cc734761253fa2ac88be6ca78e377e4f37f58b626ee340ae4e92da5b05482c"
+}

@@ -1,0 +1,6 @@
+Konfigurierbaren Rücksprung nach Haken-Kopie ergänzen
+
+Rückkehrkombination nach dem Kopieren bedingt und mit ausgeglichener
+Tastenfreigabe senden. Einstellungen und sichere Produktprüfungen ergänzen.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

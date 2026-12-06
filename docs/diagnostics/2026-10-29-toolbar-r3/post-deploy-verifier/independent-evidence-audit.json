@@ -1,0 +1,513 @@
+{
+  "checks": {
+    "actualSourceSet54": true,
+    "storedNativeGuards": true,
+    "firstAttemptSafe": true,
+    "stopAfterGuard": true,
+    "singleShellStart": true,
+    "normalModules": true,
+    "noReparsePoints": true,
+    "historicalBuild": true,
+    "historicalProcessFixtures": true,
+    "historicalNegativeGates": true,
+    "historicalRetention": true
+  },
+  "guards": [
+    {
+      "name": "guard-before-backup",
+      "pass": true,
+      "utc": "2026-10-29T12:14:28.5158976Z",
+      "all": 852,
+      "target": 17,
+      "related": 17,
+      "blocked": 0,
+      "errors": [],
+      "threads": 10,
+      "source": "Reparsed historical complete native metadata, not a new live observation"
+    },
+    {
+      "name": "guard-before-stop-1",
+      "pass": true,
+      "utc": "2026-10-29T12:14:30.4590814Z",
+      "all": 852,
+      "target": 17,
+      "related": 17,
+      "blocked": 0,
+      "errors": [],
+      "threads": 11,
+      "source": "Reparsed historical complete native metadata, not a new live observation"
+    },
+    {
+      "name": "guard-before-stop-2",
+      "pass": true,
+      "utc": "2026-10-29T12:14:31.2859064Z",
+      "all": 852,
+      "target": 17,
+      "related": 17,
+      "blocked": 0,
+      "errors": [],
+      "threads": 11,
+      "source": "Reparsed historical complete native metadata, not a new live observation"
+    }
+  ],
+  "stop": {
+    "utc": "2026-10-29T12:14:32.2863517Z",
+    "command": "Kill held P0 process handle after second immediate native guard; WaitForExit(10000)",
+    "exit": 0,
+    "data": {
+      "remainingProcesses": 0,
+      "p0": {
+        "pid": 33224,
+        "parentPid": 13928,
+        "creationUtc": "2026-10-28T21:10:52.7014740Z",
+        "creationTicks": 639288186527014740,
+        "nativeCreationUtc": "2026-10-28T21:10:52.7014749Z",
+        "nativeCreationTicks": 639288186527014749,
+        "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+        "sessionId": 1,
+        "executionState": null
+      },
+      "requestedUtc": "2026-10-29T12:14:31.6785112Z",
+      "endedUtc": "2026-10-29T12:14:31.8154160Z",
+      "exitCode": -1
+    }
+  },
+  "start": [
+    {
+      "utc": "2026-10-29T12:14:43.0664254Z",
+      "command": "Start-Process standard EXE once, no arguments, inherited environment; inspect live P1 and loaded system runtime",
+      "exit": 0,
+      "data": {
+        "pid": 26460,
+        "parentPid": 21792,
+        "creationUtc": "2026-10-29T12:14:37.6170040Z",
+        "creationTicks": 639288728776170040,
+        "nativeCreationUtc": "2026-10-29T12:14:37.6170047Z",
+        "nativeCreationTicks": 639288728776170047,
+        "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+        "sessionId": 1,
+        "executionState": null
+      }
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "src\\KairosCapture\\app.manifest",
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+    },
+    {
+      "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml",
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml.cs",
+      "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+    },
+    {
+      "path": "src\\KairosCapture\\AppDiagnostics.cs",
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "src\\KairosCapture\\AppRestart.cs",
+      "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+    },
+    {
+      "path": "src\\KairosCapture\\AppSettings.cs",
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+      "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ProbeEvidence.cs",
+      "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeMaximumChecks.cs",
+      "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+    },
+    {
+      "path": "src\\KairosCapture\\Glass.xaml",
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+    },
+    {
+      "path": "src\\KairosCapture\\GlassWindow.cs",
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+    },
+    {
+      "path": "src\\KairosCapture\\Icons.xaml",
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.csproj",
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.ico",
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml",
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+      "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+    },
+    {
+      "path": "src\\KairosCapture\\OcrResultWindow.cs",
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+    },
+    {
+      "path": "src\\KairosCapture\\RestartSelfChecks.cs",
+      "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+    },
+    {
+      "path": "src\\KairosCapture\\Theme.xaml",
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+    },
+    {
+      "path": "src\\KairosCapture\\TrayMenu.cs",
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "tests\\RestartProcessFixture\\Program.cs",
+      "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+    },
+    {
+      "path": "tests\\RestartProcessFixture\\RestartProcessFixture.csproj",
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Program.cs",
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    }
+  ],
+  "moduleChecks": [
+    {
+      "name": "hostpolicy.dll",
+      "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\hostpolicy.dll",
+      "pass": true
+    },
+    {
+      "name": "coreclr.dll",
+      "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\coreclr.dll",
+      "pass": true
+    },
+    {
+      "name": "wpfgfx_cor3.dll",
+      "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\10.0.12\\wpfgfx_cor3.dll",
+      "pass": true
+    },
+    {
+      "name": "hostfxr.dll",
+      "path": "C:\\Program Files\\dotnet\\host\\fxr\\10.0.12\\hostfxr.dll",
+      "pass": true
+    }
+  ],
+  "reparsePoints": [],
+  "historicalFixtures": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0",
+      "pass": true,
+      "results": [
+        {
+          "scenario": "wait-for-exit",
+          "passed": true,
+          "childPid": 41404,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "already-exited",
+          "passed": true,
+          "childPid": 56796,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "creation-changed",
+          "passed": true,
+          "childPid": 31448,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "timeout",
+          "passed": true,
+          "childPid": 49872,
+          "exitCode": 2,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5",
+      "pass": true,
+      "results": [
+        {
+          "scenario": "wait-for-exit",
+          "passed": true,
+          "childPid": 38720,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "already-exited",
+          "passed": true,
+          "childPid": 21584,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "creation-changed",
+          "passed": true,
+          "childPid": 7272,
+          "exitCode": 0,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        },
+        {
+          "scenario": "timeout",
+          "passed": true,
+          "childPid": 38236,
+          "exitCode": 2,
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\toolbar-r3-final-verifier-20261029-7cfa22754661405f8549ff270e2e4b42\\fixture with spaces\\KairosCapture.exe"
+        }
+      ]
+    }
+  ],
+  "historicalGates": [
+    {
+      "name": "apphost-invalid-private",
+      "pass": true,
+      "pid": 72648,
+      "exit": 2,
+      "lines": 1,
+      "line": "2026-10-29T11:47:12.2498672+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+      "exclusiveLog": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs\\application.log",
+      "source": "Historical isolated per-process gate evidence, identity-bound"
+    },
+    {
+      "name": "apphost-invalid-extra",
+      "pass": true,
+      "pid": 64760,
+      "exit": 2,
+      "lines": 1,
+      "line": "2026-10-29T11:47:12.5877368+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+      "exclusiveLog": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs\\application.log",
+      "source": "Historical isolated per-process gate evidence, identity-bound"
+    },
+    {
+      "name": "apphost-parent-timeout",
+      "pass": true,
+      "pid": 27028,
+      "exit": 2,
+      "lines": 1,
+      "line": "2026-10-29T11:47:27.9088342+00:00 Restart startup gate=TimedOut parentPid=39716 creationUtcTicks=639288710488282557 waitLimitMs=15000 elapsedMs=15017",
+      "exclusiveLog": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs\\application.log",
+      "source": "Historical isolated per-process gate evidence, identity-bound"
+    }
+  ],
+  "reusedRetention": {
+    "passed": true,
+    "kind": "Independent parser of synthetic Release output. No live HWND or presentation claim.",
+    "run": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e",
+    "summary": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\maximum-toolbar-summary.json",
+    "summaryBytes": 156014,
+    "summarySha256": "EA90B8F1EBB8097FE910F92354CA899692C0B6F052421FE6FEFF79593F8DBD4C",
+    "evidence": 11,
+    "distinctContextBodies": 22,
+    "referencedContextBodies": 22,
+    "slots": 11,
+    "schema": 1,
+    "process": 43808,
+    "build": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+    "appends": 109,
+    "rotations": 4,
+    "minimumAfterFirstRotation": 27,
+    "maximumWrittenLineBytes": 156221,
+    "retentionComparisonBytes": 182361,
+    "segmentLimitBytes": 4194304,
+    "maximumTwoSegmentBytes": 8388608,
+    "reserveAfter24MaximumLines": 445000,
+    "segments": [
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log.previous",
+        "bytes": 4061725,
+        "rows": 26,
+        "sha256": "C954763770C92CB65B5636FE767F665CED8172D18675630DC952216AEF3EF1CC"
+      },
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log",
+        "bytes": 781105,
+        "rows": 5,
+        "sha256": "E1EAC8D69CA3FB1C76FE08D324519F715FB9BDFA11462A3DD331FC2E581E9416"
+      }
+    ],
+    "actualRetainedIds": [
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ]
+  },
+  "buildStdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\build.stdout.log",
+  "commands": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\commands.json",
+  "reuse": "Build/process/gate/retention evidence is reused after exact 54-source, 12-release and standard identity binding. Existing evidence is never rewritten."
+}

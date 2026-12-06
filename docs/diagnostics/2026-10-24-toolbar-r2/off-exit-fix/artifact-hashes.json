@@ -1,0 +1,162 @@
+[
+  {
+    "path": "build/bin/KairosCapture.dll",
+    "bytes": 1042432,
+    "sha256": "D81711C828A3D71ACC153D9B51618B5E3095CF7B953D88B9DDC014154B046C35"
+  },
+  {
+    "path": "harness-build/bin/ExitLockChecks.dll",
+    "bytes": 14336,
+    "sha256": "EE794EB0194B35F17193C507C7272504E5BA238534E886CC30674F28685A159B"
+  },
+  {
+    "path": "harness/Program.cs",
+    "bytes": 10243,
+    "sha256": "719A106E2B7D845ED06A7748DE0B2ADCA198BD3E1E2B40BF3BB9C096D5933D3D"
+  },
+  {
+    "path": "harness/ExitLockChecks.csproj",
+    "bytes": 365,
+    "sha256": "F5DEC603F7BD5420916E78654DAED4187FDF5DD4A92F8C6CA7FCEBE440074C43"
+  },
+  {
+    "path": "App.xaml.cs.before",
+    "bytes": 10862,
+    "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF"
+  },
+  {
+    "path": "single-file.diff",
+    "bytes": 548,
+    "sha256": "C0A2A2F8F7684E9EE6DAF842AA944B65D58BC069F9A6F009FD2EB37E84BD3CF4"
+  },
+  {
+    "path": "guard-check.json",
+    "bytes": 287,
+    "sha256": "98BD275E4332EC476DBA1BBB9B7CCEFFF3300E3295A98A83818EFB4BA29029E9"
+  },
+  {
+    "path": "red/completed-never-used.json",
+    "bytes": 1009,
+    "sha256": "B3E34BA388D3236B669A84713F9728BD4C97E6264C2DE519FF17CB7B5A51A4FE"
+  },
+  {
+    "path": "red/completed-used.json",
+    "bytes": 1003,
+    "sha256": "CA598730F8CFD2196B679AEAB0A7002C71096FC04BE992314DD9C4BB2A4EFDC7"
+  },
+  {
+    "path": "red/pending-completes.json",
+    "bytes": 738,
+    "sha256": "42511C3BA7DCA371E16B9A0C4400FB4FEE030D4E2DE53CB79C051BA389F4C716"
+  },
+  {
+    "path": "red/pending-bounded.json",
+    "bytes": 736,
+    "sha256": "AB1DAA71D0BE54DEEA2BBA36B9F0AD56DE022B5A4F616A59EEA46BADCDD9498C"
+  },
+  {
+    "path": "green/completed-never-used.json",
+    "bytes": 592,
+    "sha256": "F4333F559785C584C6CAF583C38907DF84E73478169C57ADC2849A3823FC8BC0"
+  },
+  {
+    "path": "green/completed-used.json",
+    "bytes": 586,
+    "sha256": "742165309B633D0150C3F5D0389D19B270871D81789F17A8DB91F57723038B79"
+  },
+  {
+    "path": "green/pending-completes.json",
+    "bytes": 741,
+    "sha256": "16DFFCA39640F2AF7FD06911A98EE269B6CDEB21B040EB60EE153BA3A72F7B59"
+  },
+  {
+    "path": "green/pending-bounded.json",
+    "bytes": 739,
+    "sha256": "08C436AA9DBD77421B30E1F75D60DAA634D012A0AECA6B13333510C1BA43580A"
+  },
+  {
+    "path": "build/self-test/self-test.json",
+    "bytes": 1527,
+    "sha256": "BA40DACCDE13BC1F56CB2E62A604A700D482641F671D8E02C898305AAD6F4861"
+  },
+  {
+    "path": "build/baseline-run.json",
+    "bytes": 32426,
+    "sha256": "52B5754B25DB9760D20B9853DEE4D18F2A1ABDE8D0A3D2E70049C0F3D7BD061D"
+  },
+  {
+    "path": "HANDOFF.md",
+    "bytes": 4342,
+    "sha256": "12B1608FDD68CA24F4144631759ED8D2135303DC36E999F7C9A26B804D65B545"
+  },
+  {
+    "path": "RED.md",
+    "bytes": 1930,
+    "sha256": "3680A040320841BA4099367F7F9B4F51F70AADF46FF3E910187A801BFE0DE853"
+  },
+  {
+    "path": "GREEN.md",
+    "bytes": 2545,
+    "sha256": "8DF892FB8E8DA774B8752CEEB912FAC3FAAAED21F9CF36CF1187F59E90EEA4D5"
+  },
+  {
+    "path": "COMMANDS.md",
+    "bytes": 3446,
+    "sha256": "481A95355766D9E1A38380E70035279D727F7024C23FBF16C271514E93E6E102"
+  },
+  {
+    "path": "capture-baseline.ps1",
+    "bytes": 2056,
+    "sha256": "60F047B1F911D1C0F9AD544654DD2580371D36577EFDBE481D2309E1E46DC249"
+  },
+  {
+    "path": "apply-guard.ps1",
+    "bytes": 1682,
+    "sha256": "EFD9AFAC9FCA68B686143B599602654FE890E210A197E0708ABD8C568F888179"
+  },
+  {
+    "path": "build-harness.ps1",
+    "bytes": 1417,
+    "sha256": "BA31694E8CF0119191E2EA71587D8032515E094CF5F5158FC3FB1FAFB0E83268"
+  },
+  {
+    "path": "run-lock-checks.ps1",
+    "bytes": 2328,
+    "sha256": "04F4281A41999DEB3F03C2CD79227D06196CC7BA7C11748091FB165DCAEB0F7F"
+  },
+  {
+    "path": "verify-preservation.ps1",
+    "bytes": 7889,
+    "sha256": "5DD83BAD599C1505BB26394B1C2CF3AB220E2CBD8A11D458EE5A9DA534962201"
+  },
+  {
+    "path": "baseline.json",
+    "bytes": 150466,
+    "sha256": "886BB5278340A01A9166CAB0C2439AD7719F3D835D098DA38FF0C23DA65040AD"
+  },
+  {
+    "path": "patch.json",
+    "bytes": 510,
+    "sha256": "8709DC60D9456D3AB4C742E4C1CF0E35957FBDF4AFB87C60E7E60DBCDFB2A48F"
+  },
+  {
+    "path": "preservation.json",
+    "bytes": 8527,
+    "sha256": "D7A7EB17F50CF0C9816A5DDCDC33975532AA800DC41247464644DE9F5BC1347A"
+  },
+  {
+    "path": "red/commands.json",
+    "bytes": 10543,
+    "sha256": "106E3A39644B0BC971E589A2486FBC135598EE29E4155A29FE4C7300A776F655"
+  },
+  {
+    "path": "green/commands.json",
+    "bytes": 10633,
+    "sha256": "68009D2ECB68BC77B890D433E2DC7CB88DB3EE8CD230B348633FA27BF532226E"
+  },
+  {
+    "path": "harness-build.json",
+    "bytes": 2735,
+    "sha256": "F2292BAA39F67D44B28F90DCD0E6C2C4F3DD9FF2519137AB81E34374C0817C29"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "path": "REPORT.md",
+    "bytes": 18338,
+    "sha256": "FB2D6714C280FE8579FAFDE51C98E996B1D21CEAB478D358AD26A3328EDEB2C0"
+  },
+  {
+    "path": "verify.ps1",
+    "bytes": 10265,
+    "sha256": "26BD38F7F2127770C3703447FF65108697E812B2391567AA694A99BD76E519BB"
+  },
+  {
+    "path": "identity.ps1",
+    "bytes": 4903,
+    "sha256": "29215A8BE111B6957B77ED6B80C1D6C6B9310B00477FBF6785CCAAF9E77DF559"
+  },
+  {
+    "path": "package.cjs",
+    "bytes": 5086,
+    "sha256": "1946E52379D72C5204C8FDA400921EACB0D78097CBC7785CE157D0FF59264367"
+  },
+  {
+    "path": "summarize.cjs",
+    "bytes": 5854,
+    "sha256": "CCEDDB9337826890F9E74408CBD2CDC0545D50DAA07D81B6589F7F4A073A17AF"
+  },
+  {
+    "path": "verification-matrix.md",
+    "bytes": 4259,
+    "sha256": "E8A0E3EF5B71629687A4076252905CC9A19C546FEE2742D964D0A19F526D97A9"
+  },
+  {
+    "path": "runtime-selection.json",
+    "bytes": 423,
+    "sha256": "B69E2237FC96CEEC1D6EC25DC3B912EDD9D85A8E42AFA47E0B093C22BDA02F56"
+  },
+  {
+    "path": "retention-metrics.json",
+    "bytes": 2573,
+    "sha256": "EF1F4F5AD86FF3C518C084C6D47DEED79584EB3276376A856E221DFE5A70F9D9"
+  },
+  {
+    "path": "product-gate-evidence.json",
+    "bytes": 621,
+    "sha256": "7C3036454B958D328277B1E48E77736CE2D6F26749F42E9FBA73F45CD2DBC6ED"
+  },
+  {
+    "path": "patch-manifest.json",
+    "bytes": 14280,
+    "sha256": "E56991B503BCD68A42C18186991FB9B77017400302355FE4C4B8DEAD85C9308F"
+  },
+  {
+    "path": "staging-manifest.json",
+    "bytes": 6518,
+    "sha256": "536C7615323DBC16201D693EE9B8BD5B2B0539CA862E62670E94BEB577AFD2BC"
+  },
+  {
+    "path": "identity-summary.json",
+    "bytes": 1449,
+    "sha256": "A9CBB6F3021A4B61F6DC8DC657C5B7B225BCF3798DFD908E80FF555AD98D9FE6"
+  },
+  {
+    "path": "runner-invocations.json",
+    "bytes": 1927,
+    "sha256": "1BFEB5E14995B0205E43F968E29E83065A0E2D3ACEAC86DA00836D794F777F25"
+  },
+  {
+    "path": "closure-check.json",
+    "bytes": 234,
+    "sha256": "C24E40B7FC47088A7A0C3909F0A7C6C55D28DF7A4971473B79C697174C2CA281"
+  },
+  {
+    "path": "seed-manifest.json",
+    "bytes": 5918,
+    "sha256": "33A7F3A9C225C5AA657B625B7771215A0E3D66D77719B7084DA50CCE0890A1AD"
+  },
+  {
+    "path": "safety-before.json",
+    "bytes": 560,
+    "sha256": "7048C934045FF9B14DFB7834FCB73642319D3734F9D377671FEA997820B52D3D"
+  },
+  {
+    "path": "safety-after.json",
+    "bytes": 560,
+    "sha256": "9AEA2BB51F1E3A4ED01244112D96F6CA3436A6BF8F68270115A962BF46CC85D7"
+  },
+  {
+    "path": "files.txt",
+    "bytes": 828,
+    "sha256": "C7C1453FD7DCB6B3EDDB3118269E4447CCD246EE160F5394C561091D0D395513"
+  },
+  {
+    "path": "full-diffstat.txt",
+    "bytes": 1234,
+    "sha256": "973D33BE63E946E930C6CD0983560F9A501461B9E52844032F418478421970D4"
+  },
+  {
+    "path": "fix-diffstat.txt",
+    "bytes": 780,
+    "sha256": "4B4B03001F8E92CE17EBC53C3CF29312548AE900FD8FBA1D2E883D85A3B86439"
+  },
+  {
+    "path": "full-product.patch",
+    "bytes": 131843,
+    "sha256": "7F502E1B993159913ACA90F942AFCD119C48A4F2C9A7246AF97A97F20E9293FD"
+  },
+  {
+    "path": "fix-only.patch",
+    "bytes": 86145,
+    "sha256": "04762D4B96411DC3B3FB549166F536B1E039A10F847A3886999CB030E0D6DD88"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "startedUtc": "2026-10-22T15:07:01.6975548+00:00",
+  "processId": 81144,
+  "baselineDllSha256": "CDE485485BD929956423A0179FB128AC6995DA680CC100415D76ADE4CC731C19",
+  "limitations": [
+    "The product overlay HWND is never created. Its visual tree is hosted in an owned nonactivating WPF window.",
+    "Gestures call the product\u0027s internal pointer methods. No native pointer events, input injection, real mouse capture, or product activation are tested.",
+    "One monitor and one current desktop DPI are tested. Mixed-DPI and full-desktop placement are not tested."
+  ],
+  "threadDesktop": "Default",
+  "inputDesktop": "Default",
+  "hostExtendedStyles": "0x80800A8",
+  "physicalBounds": {
+    "left": 24,
+    "top": 24,
+    "width": 1024,
+    "height": 640
+  },
+  "dpi": 96,
+  "calibrationSamples": 2560,
+  "calibrationMatches": 2560,
+  "selection": {
+    "X": 140,
+    "Y": 120,
+    "Width": 744,
+    "Height": 250
+  },
+  "toolbarBounds": {
+    "X": 24,
+    "Y": 382,
+    "Width": 1000,
+    "Height": 54
+  },
+  "toolbarVisible": true,
+  "goldHandleCentersMatched": 0,
+  "toolbarChangedPixelsAfterRelease": 0,
+  "error": "System.InvalidOperationException: Native screen pixels do not show all handles and the released toolbar.\r\n   at Program.Main() in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\Program.cs:line 152",
+  "exitCode": 1,
+  "finishedUtc": "2026-10-22T15:07:04.7312059+00:00"
+}

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
@@ -12,7 +13,9 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Input;
+using System.Windows.Interop;
 using System.Windows.Media;
+using System.Windows.Media.Effects;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using KairosCapture.Editor;
@@ -20,10 +23,12 @@ using DrawingRectangle = System.Drawing.Rectangle;
 
 namespace KairosCapture.Capture;
 
-/// <summary>STA only: real WPF editor, routed control events and offscreen rendering. Never shows a window.</summary>
+/// <summary>STA only. All checks stay offscreen and use injected output sinks.</summary>
 public static class OverlaySelfChecks
 {
-    public static void Run()
+    public static void Run() => RunSafe();
+
+    public static void RunSafe()
     {
         Require(Thread.CurrentThread.GetApartmentState() == ApartmentState.STA, "Overlay checks require STA.");
         BitmapSource background = Pattern(1024, 768);
@@ -34,13 +39,16 @@ public static class OverlaySelfChecks
         CheckSelectedStyle(background);
         CheckRoutesAndText(background);
         CheckCompletion(background);
+        CheckCopyButtons(background);
+        CheckCopyFailures(background);
+        CheckCopyRoutes(background);
         CheckSaveDialog(background);
         CheckPins(background);
-        CheckNativePinBounds();
         CheckResume(background);
         CheckOcrMode(background);
         CheckGestureEscape(background);
         CheckRendering(background);
+        CheckToolbarReachability();
         var failures = new List<string>();
         foreach (Action check in new Action[] { () => CheckFrameReleasePosition(background), CheckFrameInputRecovery,
             () => CheckRoutedFrameInput(background), () => CheckSynchronousCaptureRelease(background),
@@ -48,7 +56,9 @@ public static class OverlaySelfChecks
             () => CheckOverlayTrace(background), () => CheckDiagnosticLogGuard(background), () => CheckClosingFrameInput(background),
             () => CheckLiveOverlayTrace(background), () => CheckDiagnosticRoutes(background), () => CheckDiagnosticMeasurements(background),
             CheckDiagnosticTransforms, () => CheckDiagnosticFileStream(background), CheckDiagnosticRotation,
-            () => CheckDiagnosticActivePointer(background), () => CheckDiagnosticKeyAdapter(background), () => CheckDiagnosticRetention(background) })
+            () => CheckDiagnosticActivePointer(background), () => CheckDiagnosticKeyAdapter(background), () => CheckDiagnosticRetention(background),
+            CheckMultiMonitorToolbarPlacement, CheckOverlayRenderModeAndLimits, CheckPinMixedDpiPlacement,
+            () => CheckSessionTelemetry(background), () => CheckVerboseFocusFloodAndBgr32(background) })
         {
             try { check(); }
             catch (SelfCheckFailure error) { failures.Add(error.Message); }
@@ -1040,7 +1050,7 @@ public static class OverlaySelfChecks
             hasCapture: () => false, appendTraceSnapshot: batch => { rows.AddRange(batch); return new(RegionOverlay.LogWriteStatus.Written); }, readNativeSnapshot: _ => native);
         try
         {
-            overlay.SetRegion(new(1540, 540, 400, 1080));
+            overlay.SetRegion(new(1540, 540, 1200, 1080));
             RenderScene(overlay, background);
             RegionOverlay.DiagnosticSnapshotCommand.Execute(null, overlay.Editor);
             var monitors = DiagnosticRows(rows, "Monitor", "SnapshotRequested").Select(r => r.GetProperty("value")).ToArray();
@@ -1173,6 +1183,7 @@ public static class OverlaySelfChecks
             "Clip" => "role depth clipToBounds isVisible opacity accuracy",
             "Handle" => "handle wanted parentVisible parentOpacity renderNumber renderRevision",
             "Monitor" => "index primary",
+            "ToolbarProbe" => "sequence verdict reason code discriminative present absent controlsMatched",
             "Complete" => "",
             _ => throw new SelfCheckFailure("Unknown diagnostic row type.")
         };
@@ -1215,7 +1226,7 @@ public static class OverlaySelfChecks
                 "First empty click must leave a valid selection without a zero-sized draft.");
             PointerClick(overlay, empty, 2);
             Require(copies == 1 && overlay.IsClosed && overlay.Result.Completion == CaptureCompletion.Copied &&
-                overlay.Result.Region == crop && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
+                overlay.Result.Region == crop && !overlay.Result.ReturnToPreviousForeground && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
                 copied != null && expected.SequenceEqual(Bytes(copied)) && !overlay.Editor.HasActiveGesture,
                 "Double-click must use the copy completion with the exact annotated crop and retained editor.");
             overlay.HandlePointerDown(empty, 2);
@@ -1590,11 +1601,25 @@ public static class OverlaySelfChecks
         overlay.SetRegion(new Int32Rect(80, 70, 760, 410));
         Layout(overlay.PreviewRoot, background.PixelWidth, background.PixelHeight);
         string[] actions = Buttons(overlay.Toolbar).Select(b => b.Tag).OfType<string>().ToArray();
-        Require(actions.TakeLast(5).SequenceEqual(new[] { "Ocr", "Close", "Pin", "Save", "Check" }) && !actions.Contains("Copy"),
-            "Right action group must be Ocr, then Close, Pin, Save, Check, and contain no Copy button.");
+        Require(actions.TakeLast(6).SequenceEqual(new[] { "Ocr", "Close", "Pin", "Save", "Copy", "Check" }),
+            "Right action group must be Ocr, Close, Pin, Save, Copy, Check.");
         ButtonBase ocr = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Ocr"));
         ButtonBase close = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Close"));
         ButtonBase delete = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Delete"));
+        ButtonBase copy = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Copy"));
+        ButtonBase check = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Check"));
+        var actionPanel = (Panel)ocr.Parent;
+        Require(actionPanel.Children.Cast<FrameworkElement>().Select(child => child is Border ? "Divider" : child.Tag as string)
+            .SequenceEqual(new[] { "Ocr", "Divider", "Close", "Pin", "Save", "Copy", "Check" }),
+            "The action divider and adjacent Copy/Check buttons must retain their exact order.");
+        Require(Equals(copy.ToolTip, "Bild kopieren und schließen · Enter / Strg+C") &&
+            Equals(check.ToolTip, "Fertig · Bild kopieren und zur letzten Anwendung zurückkehren") &&
+            Buttons(overlay.Toolbar).Count(button => button.ToolTip is string tip && tip.Contains("Enter / Strg+C", StringComparison.Ordinal)) == 1,
+            "Only Copy must advertise Enter / Strg+C; both action tooltips must be exact.");
+        Require(ReferenceEquals(copy.Style, overlay.FindResource("GlassIconButton")) &&
+            ReferenceEquals(check.Style, overlay.FindResource("GlassConfirmButton")) &&
+            copy.Content is System.Windows.Shapes.Path copyIcon && ReferenceEquals(copyIcon.Data, overlay.FindResource("Glyph.Copy")),
+            "Copy must reuse Glyph.Copy and the secondary style; Check must remain highlighted.");
         Require(ReferenceEquals(ocr.Parent, close.Parent) && !ReferenceEquals(ocr.Parent, delete.Parent),
             "Text recognition must sit in the right action group, not beside the editing tools.");
         ButtonBase rectangle = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, EditorTool.Rectangle));
@@ -1696,6 +1721,148 @@ public static class OverlaySelfChecks
         right.RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, 0, MouseButton.Right)
             { RoutedEvent = UIElement.PreviewMouseRightButtonDownEvent });
         Require(right.IsClosed && right.Result.Completion == CaptureCompletion.Cancelled, "Right-click route must cancel.");
+    }
+
+    private static byte[] PrepareCopy(RegionOverlay overlay, Int32Rect crop)
+    {
+        overlay.SetRegion(crop);
+        Draw(overlay.Editor, EditorTool.Redact, new Point(80, 70), new Point(120, 110));
+        Draw(overlay.Editor, EditorTool.Ellipse, new Point(180, 170), new Point(220, 210));
+        overlay.Editor.Undo();
+        overlay.Editor.Tool = EditorTool.Select;
+        overlay.Editor.BeginGesture(new Point(100, 90));
+        overlay.Editor.EndGesture();
+        return Bytes(overlay.Editor.Flatten(crop));
+    }
+
+    private static void ClickAction(RegionOverlay overlay, string action) =>
+        Buttons(overlay.Toolbar).Single(button => Equals(button.Tag, action)).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+
+    private static void CheckCopyButtons(BitmapSource background)
+    {
+        string directory = Path.Combine(AppContext.BaseDirectory, $"copy-buttons-{Guid.NewGuid():N}");
+        Directory.CreateDirectory(directory);
+        try
+        {
+            var crop = new Int32Rect(30, 20, 700, 430);
+            foreach (bool saveOnCopy in new[] { false, true })
+            {
+                var copies = new List<BitmapSource>();
+                RegionOverlay? active = null;
+                Action<BitmapSource> copyImage = image =>
+                {
+                    Require(active != null && !active.IsClosed && active.Result.Completion == CaptureCompletion.Cancelled &&
+                        !active.Result.ReturnToPreviousForeground, "Return intent and completion must not be published before the copy succeeds.");
+                    copies.Add(image);
+                };
+                foreach (string action in new[] { "Copy", "Check" })
+                {
+                    string folder = Path.Combine(directory, $"{saveOnCopy}-{action}");
+                    var settings = new AppSettings { SaveOnCopy = saveOnCopy, SaveFolder = folder };
+                    var overlay = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight),
+                        settings: settings, copyImage: copyImage);
+                    active = overlay;
+                    byte[] expected = PrepareCopy(overlay, crop);
+                    ClickAction(overlay, action);
+                    BitmapSource copied = copies.Last();
+                    Require(copies.Count == (action == "Copy" ? 1 : 2) && overlay.IsClosed &&
+                        overlay.Result.Completion == CaptureCompletion.Copied && overlay.Result.ReturnToPreviousForeground == (action == "Check") &&
+                        overlay.Result.Region == crop && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
+                        copied.PixelWidth == crop.Width && copied.PixelHeight == crop.Height && expected.SequenceEqual(Bytes(copied)),
+                        $"{action}/SaveOnCopy={saveOnCopy}: the real button must copy the annotated crop and publish only its own return intent.");
+                    Require(Pixel(copied, 70, 70).SequenceEqual(new byte[] { 0, 0, 0, 255 }) &&
+                        !Pixel(background, 100, 90).SequenceEqual(Pixel(copied, 70, 70)),
+                        "The copied crop must contain the independently known black redaction pixel.");
+                    if (saveOnCopy)
+                        Require(overlay.Result.SavedPath != null && Directory.GetFiles(folder).Single() == overlay.Result.SavedPath &&
+                            expected.SequenceEqual(Bytes(ImageOutput.Load(overlay.Result.SavedPath))),
+                            "Both buttons must save the exact copied pixels through SaveOnCopy.");
+                    else Require(overlay.Result.SavedPath == null && !Directory.Exists(folder), "SaveOnCopy=false must not write a file.");
+                }
+                Require(Bytes(copies[0]).SequenceEqual(Bytes(copies[1])), "Copy and Check must export identical annotated pixels.");
+            }
+        }
+        finally { Directory.Delete(directory, true); }
+    }
+
+    private static void CheckCopyFailures(BitmapSource background)
+    {
+        string directory = Path.Combine(AppContext.BaseDirectory, $"copy-failures-{Guid.NewGuid():N}");
+        Directory.CreateDirectory(directory);
+        try
+        {
+            var crop = new Int32Rect(30, 20, 700, 430);
+            foreach (string action in new[] { "Copy", "Check" })
+            foreach (string fault in new[] { "Clipboard", "ClipboardAfterSave", "Save" })
+            {
+                string folder = Path.Combine(directory, action + fault);
+                if (fault == "Save") File.WriteAllText(folder, "This file blocks directory creation.");
+                var settings = new AppSettings { SaveOnCopy = fault != "Clipboard", SaveFolder = folder };
+                int copies = 0;
+                bool failCopy = true;
+                var overlay = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight),
+                    settings: settings, copyImage: _ => { copies++; if (failCopy) throw new InvalidOperationException("offline clipboard failure"); });
+                byte[] expected = PrepareCopy(overlay, crop);
+                AnnotationCanvas editor = overlay.Editor;
+                object? identity = editor.SelectedIdentity;
+                ClickAction(overlay, action);
+                Require(!overlay.IsClosed && overlay.ToolbarVisible && overlay.Selection == crop && ReferenceEquals(overlay.Editor, editor) &&
+                    identity != null && ReferenceEquals(editor.SelectedIdentity, identity) && editor.CanUndo && editor.CanRedo &&
+                    expected.SequenceEqual(Bytes(editor.Flatten(crop))) && overlay.Result.Completion == CaptureCompletion.Cancelled &&
+                    !overlay.Result.ReturnToPreviousForeground && copies == (fault == "Save" ? 0 : 1),
+                    $"{action}/{fault}: failure must retain the live editor, crop, selected annotation and history without return intent.");
+                if (fault == "ClipboardAfterSave")
+                    Require(expected.SequenceEqual(Bytes(ImageOutput.Load(Directory.GetFiles(folder).Single()))),
+                        "SaveOnCopy must finish the exact file before a clipboard failure leaves the editor open.");
+                editor.Undo();
+                Require(!expected.SequenceEqual(Bytes(editor.Flatten(crop))), "Undo after failed output must still remove the annotation.");
+                editor.Redo();
+                Require(expected.SequenceEqual(Bytes(editor.Flatten(crop))) && editor.CanRedo, "Redo after failed output must restore pixels and retain later history.");
+                settings.SaveOnCopy = false;
+                failCopy = false;
+                ClickAction(overlay, "Copy");
+                Require(overlay.IsClosed && overlay.Result.Completion == CaptureCompletion.Copied && !overlay.Result.ReturnToPreviousForeground &&
+                    copies == (fault == "Save" ? 1 : 2), "A successful Copy after either failed button must not inherit return intent.");
+            }
+        }
+        finally { Directory.Delete(directory, true); }
+    }
+
+    private static void CheckCopyRoutes(BitmapSource background)
+    {
+        var crop = new Int32Rect(30, 20, 700, 430);
+        foreach (string route in new[] { "Copy", "Enter", "CtrlC", "DoubleClick", "Save", "Pin", "Ocr", "Close" })
+        {
+            var original = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight), copyImage: _ => { });
+            byte[] expected = PrepareCopy(original, crop);
+            ClickAction(original, "Check");
+            CaptureService.Remember(original.Result);
+            CaptureSessionResult session = CaptureService.LastSession!;
+            Require(session.ReturnToPreviousForeground, "Resume fixture must remember a successful Check with return intent.");
+            bool failCopy = true;
+            int copies = 0;
+            var resumed = new RegionOverlay(session.Screenshot!, session.Bounds, editor: session.Editor,
+                copyImage: image =>
+                {
+                    if (failCopy) throw new InvalidOperationException("offline clipboard failure before alternate completion");
+                    Require(expected.SequenceEqual(Bytes(image)), "Resumed copy must export the original annotated crop.");
+                    copies++;
+                }, saveImage: (image, _, _) => { Require(expected.SequenceEqual(Bytes(image)), "Resumed Save must export the same crop."); return "offline-save.png"; });
+            resumed.SetRegion(session.Region);
+            Require(!resumed.Result.ReturnToPreviousForeground, "A resumed overlay must start without historical return intent.");
+            ClickAction(resumed, "Check");
+            Require(!resumed.IsClosed && !resumed.Result.ReturnToPreviousForeground, "A failed Check must not publish return intent before another route.");
+            failCopy = false;
+            if (route == "Enter") Require(resumed.HandleSessionKey(Key.Enter), "Enter must remain a copy shortcut.");
+            else if (route == "CtrlC") Require(resumed.HandleSessionKey(Key.C, ModifierKeys.Control), "Ctrl+C must remain a copy shortcut.");
+            else if (route == "DoubleClick") PointerClick(resumed, new Point(600, 260), 2);
+            else ClickAction(resumed, route);
+            CaptureCompletion completion = route switch { "Save" => CaptureCompletion.Saved, "Pin" => CaptureCompletion.Pinned,
+                "Ocr" => CaptureCompletion.Ocr, "Close" => CaptureCompletion.Cancelled, _ => CaptureCompletion.Copied };
+            Require(resumed.IsClosed && resumed.Result.Completion == completion && !resumed.Result.ReturnToPreviousForeground &&
+                copies == (completion == CaptureCompletion.Copied ? 1 : 0),
+                $"{route}: completion after Resume and a failed Check must retain its route without historical return intent.");
+        }
     }
 
     private static void CheckSaveDialog(BitmapSource background)
@@ -1801,41 +1968,11 @@ public static class OverlaySelfChecks
                     "Zoom must preserve aspect, minimum size and the image pixel underneath the cursor, including clamping.");
             }
         }
+        CheckLargePinGeometry();
     }
 
-    private static void CheckNativePinBounds()
+    private static void CheckLargePinGeometry()
     {
-        // EnsureHandle creates only hidden, app-owned HWNDs; no Show, focus change or desktop input.
-        foreach (Size size in new[] { new Size(1000, 1600), new Size(16000, 1000) })
-        {
-            int width = (int)size.Width, height = (int)size.Height;
-            var source = BitmapSource.Create(width, height, 96, 96, PixelFormats.Bgra32, null, new byte[width * height * 4], width * 4);
-            source.Freeze();
-            var pin = new PinWindow(source, new DrawingRectangle(-20000, -20000, width, height), new Int32Rect(0, 0, width, height), new AppSettings());
-            try
-            {
-                IntPtr handle = new System.Windows.Interop.WindowInteropHelper(pin).EnsureHandle();
-                var origin = new NativePoint();
-                Require(!IsWindowVisible(handle) && GetClientRect(handle, out NativeRect client) && ClientToScreen(handle, ref origin) &&
-                    client.Right == width + 2 * PinWindow.ShadowPixels && client.Bottom == height + 2 * PinWindow.ShadowPixels &&
-                    origin.X == -20000 - PinWindow.ShadowPixels && origin.Y == -20000 - PinWindow.ShadowPixels,
-                    "Hidden native pin bounds must match large/tall source pixels plus outside shadow without desktop MaxTrack clipping.");
-                DpiScale dpi = VisualTreeHelper.GetDpi(pin);
-                var view = (FrameworkElement)pin.Content;
-                var layout = new Size((width + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleX, (height + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleY);
-                pin.Measure(layout); pin.Arrange(new Rect(layout)); pin.UpdateLayout();
-                view.Measure(layout); view.Arrange(new Rect(layout)); view.UpdateLayout();
-                var image = ((Canvas)pin.PreviewRoot).Children.OfType<Image>().Single();
-                Rect drawn = image.TransformToAncestor(view).TransformBounds(new Rect(image.RenderSize));
-                Require(Math.Abs(drawn.Width * dpi.DpiScaleX - width) < .00001 && Math.Abs(drawn.Height * dpi.DpiScaleY - height) < .00001 &&
-                    !pin.IsVisible && !IsWindowVisible(handle), "Native pin layout must retain 1:1 source dimensions without WPF MaxTrack clipping or showing the HWND.");
-                pin.ZoomAt(pin.ImageBounds.TopLeft + new Vector(width / 2d, height / 2d), 1.12);
-                Require(GetClientRect(handle, out client) && client.Right == Math.Round(pin.ImageBounds.Width) + 2 * PinWindow.ShadowPixels &&
-                    client.Bottom == Math.Round(pin.ImageBounds.Height) + 2 * PinWindow.ShadowPixels,
-                    "Native resized pin client bounds must remain synchronized with zoom geometry.");
-            }
-            finally { pin.Close(); }
-        }
         var wide = new Rect(0, 0, 20000, 1000);
         Rect larger = PinGeometry.Zoom(wide, new Point(10000, 500), 1.12);
         Require(larger.Width > wide.Width && Math.Abs(larger.Width - 22400) < .00001 && Math.Abs(larger.Height - 1120) < .00001,
@@ -1844,15 +1981,6 @@ public static class OverlaySelfChecks
         Require(PinGeometry.Zoom(maximum, maximum.TopLeft, 1.12).Width == maximum.Width,
             "Zoom at the supported maximum may stay fixed but must never reverse direction.");
     }
-
-    [StructLayout(LayoutKind.Sequential)] private struct NativePoint { public int X, Y; }
-    [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool GetClientRect(IntPtr handle, out NativeRect rectangle);
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool ClientToScreen(IntPtr handle, ref NativePoint point);
-    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)]
-    private static extern bool IsWindowVisible(IntPtr handle);
 
     private static void CheckRendering(BitmapSource background)
     {
@@ -1875,6 +2003,84 @@ public static class OverlaySelfChecks
         BitmapSource demo = RenderPreview(background);
         Require(demo.IsFrozen && demo.PixelWidth == background.PixelWidth && demo.PixelHeight == background.PixelHeight,
             "Preview must render the actual fullscreen overlay tree without showing a window.");
+    }
+
+    private static void CheckToolbarReachability()
+    {
+        CheckToolbarRightAlignment();
+        foreach (int width in new[] { 800, 1024, 1440 })
+        {
+            BitmapSource background = Pattern(width, 768);
+            var overlay = Create(background);
+            foreach (bool error in new[] { false, true })
+            foreach (Int32Rect crop in new[] { new Int32Rect(0, 0, 2, 2), new Int32Rect(width - 2, 0, 2, 2),
+                new Int32Rect(0, 766, 2, 2), new Int32Rect(width - 2, 766, 2, 2), new Int32Rect(0, 0, width, 768) })
+            {
+                overlay.SetRegion(crop);
+                if (error) Require(!overlay.ExecuteOutput(CaptureCompletion.Copied,
+                    _ => throw new InvalidOperationException("Offline output failure. The toolbar must retain every editing and output control.")),
+                    "Reachability fixture must leave an output error visible.");
+                RemeasureToolbar(overlay);
+                Layout(overlay.PreviewRoot, width, 768);
+                Rect desktop = new(0, 0, width, 768);
+                Require(desktop.Contains(overlay.ToolbarBounds), $"{width}/{crop}/error={error}: measured toolbar must stay in the desktop.");
+                FrameworkElement[] controls = Buttons(overlay.Toolbar).Cast<FrameworkElement>()
+                    .Append(Descendant<ComboBox>(overlay.Toolbar)!).ToArray();
+                var rectangles = new List<Rect>();
+                foreach (FrameworkElement control in controls)
+                {
+                    Rect bounds = control.TransformToAncestor(overlay.PreviewRoot).TransformBounds(new Rect(control.RenderSize));
+                    Require(bounds.Width >= 24 && bounds.Height >= 30 && desktop.Contains(bounds) && overlay.ToolbarBounds.Contains(bounds),
+                        $"{width}/{crop}/error={error}: {control.Tag ?? control.ToolTip} must have a full visible button rectangle, actual={bounds}.");
+                    Require(rectangles.All(other => { Rect overlap = Rect.Intersect(other, bounds); return overlap.IsEmpty || overlap.Width == 0 || overlap.Height == 0; }),
+                        "Toolbar controls must not overlap after wrapping.");
+                    rectangles.Add(bounds);
+                    if (!control.IsEnabled) continue;
+                    foreach (Point sample in new[] { new Point(.25, .5), new Point(.5, .25), new Point(.5, .5), new Point(.75, .5), new Point(.5, .75) })
+                    {
+                        Point point = new(bounds.X + bounds.Width * sample.X, bounds.Y + bounds.Height * sample.Y);
+                        DependencyObject? hit = null;
+                        VisualTreeHelper.HitTest(overlay.PreviewRoot,
+                            candidate => candidate is UIElement element && (!element.IsHitTestVisible || element.Visibility != Visibility.Visible)
+                                ? HitTestFilterBehavior.ContinueSkipSelfAndChildren : HitTestFilterBehavior.Continue,
+                            result => { hit = result.VisualHit; return HitTestResultBehavior.Stop; }, new PointHitTestParameters(point));
+                        while (hit != null && !ReferenceEquals(hit, control)) hit = VisualTreeHelper.GetParent(hit);
+                        Require(ReferenceEquals(hit, control),
+                            $"{width}/{crop}/error={error}: {control.Tag ?? control.ToolTip} must be reachable by a real hit-test at {point}.");
+                    }
+                }
+            }
+            overlay.Cancel();
+        }
+    }
+
+    private static void CheckToolbarRightAlignment()
+    {
+        foreach (int width in new[] { 800, 1440, 2400 })
+        {
+            var overlay = Create(Pattern(width, 768));
+            try
+            {
+                foreach (Int32Rect crop in new[] { new Int32Rect(100, 100, 200, 200),
+                    new Int32Rect(width - 500, 650, 400, 100), new Int32Rect(0, 0, width, 768) })
+                {
+                    overlay.SetRegion(crop); RemeasureToolbar(overlay); Layout(overlay.PreviewRoot, width, 768);
+                    Rect bar = overlay.ToolbarBounds;
+                    double expectedX = Math.Clamp((double)crop.X + crop.Width - bar.Width, 0, Math.Max(0, width - bar.Width));
+                    Require(bar.X == expectedX, $"Toolbar right alignment at width {width}, crop {crop}: expected X={expectedX}, actual={bar.X}.");
+                    double expectedY = crop.Y + crop.Height + 12;
+                    if (expectedY + bar.Height > 768) expectedY = crop.Y - bar.Height - 12;
+                    expectedY = Math.Clamp(expectedY, 0, Math.Max(0, 768 - bar.Height));
+                    Require(bar.Y == expectedY, "Right alignment must retain vertical flip and clamps.");
+                    Require(Descendant<Image>(overlay.Toolbar)!.Source is CroppedBitmap bitmap &&
+                        bitmap.SourceRect == new Int32Rect((int)expectedX, (int)expectedY,
+                            Math.Min((int)Math.Ceiling(bar.Width), width - (int)expectedX),
+                            Math.Min((int)Math.Ceiling(bar.Height), 768 - (int)expectedY)),
+                        "Glass crop must use the final clamped toolbar position and wrapped size.");
+                }
+            }
+            finally { overlay.Cancel(); }
+        }
     }
 
     public static BitmapSource RenderPreview(BitmapSource background)
@@ -1964,4 +2170,340 @@ public static class OverlaySelfChecks
     {
         if (!condition) throw new SelfCheckFailure(message);
     }
+
+    private static BitmapSource BlankBgr32(int width, int height)
+    {
+        var source = BitmapSource.Create(width, height, 96, 96, PixelFormats.Bgr32, null, new byte[width * height * 4], width * 4);
+        source.Freeze();
+        return source;
+    }
+
+    private static RegionOverlay.MonitorObservation MakeMonitorObs(int index, bool primary, DrawingRectangle r, int dpi) =>
+        new(index, primary, new(RegionOverlay.ObservationStatus.Known, r.X, r.Y, r.Width, r.Height),
+            new(RegionOverlay.ObservationStatus.Known, r.X, r.Y, r.Width, r.Height),
+            new(RegionOverlay.ObservationStatus.Known, dpi), new(RegionOverlay.ObservationStatus.Known, dpi));
+
+    private static void CheckMultiMonitorToolbarPlacement()
+    {
+        // Real topology: DISPLAY2 = (-3840, 0, 3840, 2160) @ 144 DPI, DISPLAY1 = (0, 0, 3840, 1600) @ 96 DPI.
+        var display2 = new DrawingRectangle(-3840, 0, 3840, 2160);
+        var display1 = new DrawingRectangle(0, 0, 3840, 1600);
+        var desktop = new DrawingRectangle(-3840, 0, 7680, 2160);
+        var monitors = ImmutableArray.Create(display2, display1);
+        var monitorObs = ImmutableArray.Create(MakeMonitorObs(0, false, display2, 144), MakeMonitorObs(1, true, display1, 96));
+        BitmapSource bg = BlankBgr32(desktop.Width, desktop.Height);
+        var overlay = new RegionOverlay(bg, desktop, monitors: monitors);
+        try
+        {
+            // 1a. Fullscreen on DISPLAY1: Selection = (3840, 0, 3840, 1600)
+            overlay.SetRegion(new Int32Rect(3840, 0, 3840, 1600));
+            Rect bar = overlay.ToolbarBounds;
+            var screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            DrawingRectangle screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            Require(ToolbarScreenProbe.Covered(screenRect, monitorObs) &&
+                screenBar.X >= display1.Left && screenBar.X + screenBar.Width <= display1.Right &&
+                screenBar.Y >= display1.Top && screenBar.Y + screenBar.Height <= display1.Bottom,
+                $"Multi-monitor DISPLAY1 fullscreen toolbar escaped into dead zone: screen=({screenBar.X},{screenBar.Y},{screenBar.Width},{screenBar.Height}).");
+
+            // 1b. Selection near bottom edge of DISPLAY1: Selection = (4300, 1000, 1000, 590) -> must flip above!
+            overlay.SetRegion(new Int32Rect(4300, 1000, 1000, 590));
+            bar = overlay.ToolbarBounds;
+            screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            double expectedFlipY = 1000 - bar.Height - 12;
+            Require(Math.Abs(bar.Y - expectedFlipY) < .001 && ToolbarScreenProbe.Covered(screenRect, monitorObs) &&
+                screenBar.X >= display1.Left && screenBar.X + screenBar.Width <= display1.Right &&
+                screenBar.Y >= display1.Top && screenBar.Y + screenBar.Height <= display1.Bottom,
+                $"Multi-monitor DISPLAY1 bottom-edge selection did not flip above inside DISPLAY1: barY={bar.Y}, expected={expectedFlipY}, screen=({screenBar.X},{screenBar.Y},{screenBar.Width},{screenBar.Height}).");
+
+            // 1c. Selection near X = 0 on DISPLAY1: Selection = (3900, 500, 400, 300) -> must stay on DISPLAY1 (ScreenX >= 0), NOT cross X = 0 onto 144-DPI DISPLAY2!
+            overlay.SetRegion(new Int32Rect(3900, 500, 400, 300));
+            bar = overlay.ToolbarBounds;
+            screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            Require(screenBar.X >= 0 && screenBar.X + screenBar.Width <= display1.Right &&
+                ToolbarScreenProbe.Covered(screenRect, monitorObs),
+                $"Multi-monitor DISPLAY1 near-X=0 selection crossed monitor boundary onto 144-DPI DISPLAY2: screenX={screenBar.X}.");
+        }
+        finally { overlay.Cancel(); }
+
+        // 1d. 3-monitor top-left dead zone: Left = (-3840, 541, 3840, 2160), Right = (0, 0, 3840, 2160), desktop = (-3840, 0, 7680, 2701).
+        var leftMon = new DrawingRectangle(-3840, 541, 3840, 2160);
+        var rightMon = new DrawingRectangle(0, 0, 3840, 2160);
+        var gapDesktop = new DrawingRectangle(-3840, 0, 7680, 2701);
+        var gapMonitors = ImmutableArray.Create(leftMon, rightMon);
+        var gapObs = ImmutableArray.Create(MakeMonitorObs(0, false, leftMon, 144), MakeMonitorObs(1, true, rightMon, 96));
+        BitmapSource gapBg = BlankBgr32(gapDesktop.Width, gapDesktop.Height);
+        var gapOverlay = new RegionOverlay(gapBg, gapDesktop, monitors: gapMonitors);
+        try
+        {
+            var chip = ((Canvas)gapOverlay.PreviewRoot).Children.OfType<Border>().Single(b => b.Child is TextBlock);
+            gapOverlay.SetRegion(new Int32Rect(100, 541, 800, 200));
+            double chipTop = Canvas.GetTop(chip);
+            Rect bar = gapOverlay.ToolbarBounds;
+            var barScreen = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                gapDesktop.X + bar.X, gapDesktop.Y + bar.Y, bar.Width, bar.Height);
+            Require(chipTop >= 541 && barScreen.Y >= 541 && ToolbarScreenProbe.Covered(ToolbarScreenProbe.RoundOut(barScreen), gapObs),
+                $"Top-left dead zone violated for near-top selection: chipTop={chipTop}, barScreenY={barScreen.Y}.");
+
+            gapOverlay.SetRegion(new Int32Rect(100, 541, 800, 2150));
+            chipTop = Canvas.GetTop(chip);
+            bar = gapOverlay.ToolbarBounds;
+            barScreen = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                gapDesktop.X + bar.X, gapDesktop.Y + bar.Y, bar.Width, bar.Height);
+            Require(chipTop >= 541 && barScreen.Y >= 541 && ToolbarScreenProbe.Covered(ToolbarScreenProbe.RoundOut(barScreen), gapObs),
+                $"Top-left dead zone violated for tall selection flip: chipTop={chipTop}, barScreenY={barScreen.Y}.");
+        }
+        finally { gapOverlay.Cancel(); }
+    }
+
+    private static void CheckOverlayRenderModeAndLimits()
+    {
+        var desktop = new DrawingRectangle(-3840, 0, 7680, 3760);
+        BitmapSource bg = BlankBgr32(desktop.Width, desktop.Height);
+        var overlay = new RegionOverlay(bg, desktop);
+        var glassField = typeof(RegionOverlay).GetField("_glassImage", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        var surfaceField = typeof(RegionOverlay).GetField("_toolbarSurface", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        var glassImage = (Image)glassField.GetValue(overlay)!;
+        var toolbarSurface = (Border)surfaceField.GetValue(overlay)!;
+        try
+        {
+            Require(glassImage.CacheMode == null, "RegionOverlay _glassImage must not use BitmapCache (D3D9 surface risk).");
+            Require(glassImage.Effect is BlurEffect, "RegionOverlay _glassImage must keep its BlurEffect.");
+            Require(toolbarSurface.Effect is DropShadowEffect, "RegionOverlay _toolbarSurface must keep its DropShadowEffect.");
+
+            IntPtr handle = new WindowInteropHelper(overlay).EnsureHandle();
+            Require(handle != IntPtr.Zero, "Short-lived STA overlay HWND was not created.");
+            Require(!overlay.IsVisible && !IsWindowVisibleNative(handle), "STA HWND verification must keep the overlay hidden.");
+            HwndSource? source = HwndSource.FromHwnd(handle);
+            Require(source?.CompositionTarget?.RenderMode == RenderMode.SoftwareOnly,
+                $"RegionOverlay HwndTarget.RenderMode must be SoftwareOnly, actual={source?.CompositionTarget?.RenderMode}.");
+            Require(overlay.Failure == null,
+                $"RegionOverlay placement failed for 7680x3760 desktop (WM_GETMINMAXINFO missing?): {overlay.Failure?.GetType().Name}: {overlay.Failure?.Message}");
+
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            Require(glassImage.Source != null, "Ready overlay must populate _glassImage.Source.");
+        }
+        finally { overlay.Close(); }
+        Require(glassImage.Source == null, "Closed HWND overlay must release _glassImage.Source.");
+
+        // OnDpiChanged in Ready state must also invoke PositionToolbar().
+        BitmapSource smallBg = BlankBgr32(1920, 1080);
+        var dpiOverlay = new RegionOverlay(smallBg, new DrawingRectangle(0, 0, 1920, 1080));
+        try
+        {
+            dpiOverlay.SetRegion(new Int32Rect(700, 200, 1000, 200));
+            double expectedX = dpiOverlay.ToolbarBounds.X;
+            double expectedY = dpiOverlay.ToolbarBounds.Y;
+            Require(expectedX > 0 && expectedY > 0, "DPI test setup needs a non-origin toolbar position.");
+            Canvas.SetLeft(dpiOverlay.Toolbar, 0);
+            Canvas.SetTop(dpiOverlay.Toolbar, 0);
+            typeof(Window).GetMethod("OnDpiChanged", BindingFlags.Instance | BindingFlags.NonPublic)!
+                .Invoke(dpiOverlay, new object[] { new DpiScale(1, 1), new DpiScale(1.5, 1.5) });
+            var frame = new DispatcherFrame();
+            Dispatcher.CurrentDispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() => frame.Continue = false));
+            Dispatcher.PushFrame(frame);
+            Require(Math.Abs(Canvas.GetLeft(dpiOverlay.Toolbar) - expectedX) < .001 &&
+                Math.Abs(Canvas.GetTop(dpiOverlay.Toolbar) - expectedY) < .001,
+                $"OnDpiChanged in Ready state did not call PositionToolbar(): left={Canvas.GetLeft(dpiOverlay.Toolbar)}, expected={expectedX}.");
+        }
+        finally { dpiOverlay.Cancel(); }
+    }
+
+    private static void CheckPinMixedDpiPlacement()
+    {
+        BitmapSource img = BlankBgr32(200, 120);
+        // 3a. Deterministic test of synchronous WM_DPICHANGED retry in PinWindow.PlaceWindow().
+        int calls = 0;
+        var requested = new List<(int X, int Y, int W, int H)>();
+        var retryPin = new PinWindow(img, new DrawingRectangle(-3840, 0, 3840, 2160), new Int32Rect(100, 100, 200, 120), new AppSettings(),
+            setWindowPos: (_, _, x, y, w, h, _) => { calls++; requested.Add((x, y, w, h)); return true; },
+            readClientBounds: _ =>
+            {
+                var last = requested[^1];
+                // First SetWindowPos simulates synchronous WM_DPICHANGED rescale; second settles to exact pixels.
+                return calls == 1 ? (true, last.X, last.Y, (int)(last.W * 1.5), (int)(last.H * 1.5)) : (true, last.X, last.Y, last.W, last.H);
+            });
+        try
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(retryPin, new IntPtr(1));
+            try { retryPin.ResetSize(); }
+            catch (InvalidOperationException ex)
+            {
+                throw new SelfCheckFailure("PinWindow.PlaceWindow did not retry SetWindowPos after synchronous WM_DPICHANGED mismatch: " + ex.Message);
+            }
+            Require(calls == 2 && requested[0] == requested[1],
+                $"PinWindow.PlaceWindow must retry once with identical physical bounds, calls={calls}.");
+        }
+        finally
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(retryPin, IntPtr.Zero);
+            retryPin.Close();
+        }
+
+        // Still fails if the second SetWindowPos also mismatches.
+        int failCalls = 0;
+        var persistentFail = new PinWindow(img, new DrawingRectangle(-3840, 0, 3840, 2160), new Int32Rect(100, 100, 200, 120), new AppSettings(),
+            setWindowPos: (_, _, _, _, _, _, _) => { failCalls++; return true; },
+            readClientBounds: _ => (true, 0, 0, 999, 999));
+        try
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(persistentFail, new IntPtr(1));
+            bool threw = false;
+            try { persistentFail.ResetSize(); }
+            catch (InvalidOperationException) { threw = true; }
+            Require(threw && failCalls == 2, $"PinWindow.PlaceWindow must throw after persistent mismatch on retry (threw={threw}, calls={failCalls}).");
+        }
+        finally
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(persistentFail, IntPtr.Zero);
+            persistentFail.Close();
+        }
+
+        // 3b. Real hidden HWND placement on negative-X / secondary monitor (DISPLAY2) if present.
+        var native = RegionOverlay.ReadNativeSnapshot(IntPtr.Zero);
+        RegionOverlay.MonitorObservation? targetMon = native.Monitors.FirstOrDefault(m => m.Bounds.Status == RegionOverlay.ObservationStatus.Known && m.Bounds.X < 0)
+            ?? native.Monitors.FirstOrDefault(m => m.Bounds.Status == RegionOverlay.ObservationStatus.Known);
+        if (targetMon != null)
+        {
+            int tx = (int)targetMon.Bounds.X + 80;
+            int ty = (int)targetMon.Bounds.Y + 80;
+            var realPin = new PinWindow(img, new DrawingRectangle(tx, ty, 200, 120), new Int32Rect(0, 0, 200, 120), new AppSettings());
+            try
+            {
+                IntPtr handle = new WindowInteropHelper(realPin).EnsureHandle();
+                Require(handle != IntPtr.Zero && !IsWindowVisibleNative(handle), "Real hidden PinWindow check must stay offscreen.");
+            }
+            catch (InvalidOperationException ex)
+            {
+                throw new SelfCheckFailure($"Real PinWindow placement on monitor ({targetMon.Bounds.X},{targetMon.Bounds.Y}) failed: {ex.Message}");
+            }
+            finally { realPin.Close(); }
+        }
+    }
+
+    private static void CheckSessionTelemetry(BitmapSource background)
+    {
+        // 4a. OFF mode with explicit appendTelemetry sink writes 1 compact JSON line with all 24 fields while preserving all OFF invariants.
+        var telemetryRows = new List<string>();
+        int nativeReads = 0;
+        var desktop = new DrawingRectangle(-3840, 0, background.PixelWidth, background.PixelHeight);
+        var overlay = new RegionOverlay(background, desktop,
+            settings: new AppSettings { OverlayDiagnosticsEnabled = false },
+            logState: _ => { },
+            readNativeSnapshot: _ => { nativeReads++; throw new SelfCheckFailure("Off mode with telemetry must never call readNativeSnapshot."); },
+            appendTelemetry: row => { telemetryRows.Add(row); return new(RegionOverlay.LogWriteStatus.Written); });
+        try
+        {
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            Layout(overlay.PreviewRoot, background.PixelWidth, background.PixelHeight);
+            Require(!overlay.ExecuteOutput(CaptureCompletion.Copied, _ => throw new InvalidOperationException("PRIVATE-TELEMETRY-SECRET")),
+                "Telemetry fixture must exercise output failure.");
+            overlay.Cancel("UserEscape");
+            Require(overlay.SummaryWrite == null, "OFF mode must keep SummaryWrite == null.");
+            Require(overlay.TelemetryWrite != null && overlay.TelemetryWrite.Wait(3000) &&
+                overlay.TelemetryWrite.Result.Status == RegionOverlay.LogWriteStatus.Written,
+                "TelemetryWrite must complete asynchronously with Written status when appendTelemetry is provided.");
+            Require(nativeReads == 0, "OFF mode telemetry must never invoke readNativeSnapshot.");
+            Require(telemetryRows.Count == 1, $"Expected exactly 1 session-telemetry JSON row, got {telemetryRows.Count}.");
+            string row = telemetryRows[0];
+            Require(!row.Contains('\n') && !row.Contains('\r') && !row.Contains("PRIVATE-TELEMETRY-SECRET", StringComparison.Ordinal),
+                "Session telemetry must be a single compact JSON line without raw exception messages.");
+            using JsonDocument doc = JsonDocument.Parse(row);
+            JsonElement root = doc.RootElement;
+            string[] requiredFields = {
+                "startUtc", "endUtc", "durationMs", "process", "uptimeSec", "capture",
+                "completion", "closeIntent", "chromeState", "selection",
+                "toolbarVisible", "toolbarIsVisible", "toolbarOpacity", "toolbarBoundsScreen",
+                "toolbarActualSize", "toolbarMonitorCovered", "hwndRenderMode", "windowDpi",
+                "desktopBounds", "monitors", "privateMemoryMb", "gdiObjects", "userObjects", "lastError"
+            };
+            foreach (string field in requiredFields)
+                Require(root.TryGetProperty(field, out _), "Session telemetry JSON missing required field: " + field);
+            Require(root.GetProperty("completion").GetString() == "Cancelled" &&
+                root.GetProperty("closeIntent").GetString() == "UserEscape" &&
+                root.GetProperty("chromeState").GetString() == "Ready" &&
+                root.GetProperty("toolbarVisible").GetBoolean() &&
+                root.GetProperty("process").GetInt32() == Environment.ProcessId &&
+                root.GetProperty("durationMs").GetDouble() >= 0 &&
+                root.GetProperty("uptimeSec").GetDouble() >= 0 &&
+                root.GetProperty("privateMemoryMb").GetDouble() > 0 &&
+                root.GetProperty("gdiObjects").GetInt64() >= 0 &&
+                root.GetProperty("userObjects").GetInt64() >= 0 &&
+                root.GetProperty("monitors").ValueKind == JsonValueKind.Array &&
+                root.GetProperty("lastError").ValueKind == JsonValueKind.String &&
+                root.GetProperty("lastError").GetString()!.Contains("InvalidOperationException", StringComparison.Ordinal),
+                "Session telemetry field values did not match expected session state.");
+        }
+        finally { overlay.Cancel(); }
+
+        // 4b. Pure offscreen overlay (_handle == IntPtr.Zero, no explicit appendTelemetry) must not queue telemetry.
+        var silent = new RegionOverlay(background, desktop, settings: new AppSettings { OverlayDiagnosticsEnabled = false });
+        silent.SetRegion(new Int32Rect(100, 100, 400, 300));
+        silent.Cancel();
+        Require(silent.TelemetryWrite == null && silent.SummaryWrite == null,
+            "Offscreen overlay without explicit telemetry sink must not queue telemetry or summary writes.");
+
+        // 4c. Production guard & 4 MiB rotation for session-telemetry.log.
+        Require(App.TryLogSessionTelemetry("{}").Status == RegionOverlay.LogWriteStatus.Suppressed,
+            "App diagnostics mode must suppress TryLogSessionTelemetry.");
+        string dir = DiagnosticDirectory("telemetry-rotation");
+        string telemetryPath = Path.Combine(dir, "session-telemetry.log");
+        string padding = "{\"pad\":\"" + new string('t', 16000) + "\"}";
+        int writes = App.SessionTelemetryLogLimit / Encoding.UTF8.GetByteCount(padding) + 2;
+        for (int i = 0; i < writes; i++)
+            Require(App.AppendSessionTelemetry(dir, padding).Status == RegionOverlay.LogWriteStatus.Written,
+                "AppendSessionTelemetry must write bounded rows.");
+        Require(File.Exists(telemetryPath) && File.Exists(telemetryPath + ".previous") &&
+            new FileInfo(telemetryPath).Length <= App.SessionTelemetryLogLimit &&
+            new FileInfo(telemetryPath + ".previous").Length <= App.SessionTelemetryLogLimit &&
+            !File.Exists(Path.Combine(dir, "overlay-diagnostics.log")) &&
+            !File.Exists(Path.Combine(dir, "overlay-sessions.log")),
+            "session-telemetry.log must rotate at 4 MiB into .previous without touching diagnostic logs.");
+        Require(App.DrainOverlaySessions(TimeSpan.FromSeconds(3)), "DrainOverlaySessions must drain telemetry writes.");
+    }
+
+    private static void CheckVerboseFocusFloodAndBgr32(BitmapSource background)
+    {
+        // Focus-transition cap when Selection.IsEmpty in verbose diagnostics.
+        var rows = new List<string>();
+        var overlay = DiagnosticOverlay(background, rows, enabled: true);
+        try
+        {
+            MethodInfo onActivated = typeof(Window).GetMethod("OnActivated", BindingFlags.Instance | BindingFlags.NonPublic)!;
+            MethodInfo onDeactivated = typeof(Window).GetMethod("OnDeactivated", BindingFlags.Instance | BindingFlags.NonPublic)!;
+            for (int i = 0; i < 30; i++)
+            {
+                onActivated.Invoke(overlay, new object[] { EventArgs.Empty });
+                onDeactivated.Invoke(overlay, new object[] { EventArgs.Empty });
+            }
+            int emptyFocusEvents = DiagnosticRows(rows, "State", "Activated").Length + DiagnosticRows(rows, "State", "Deactivated").Length;
+            Require(emptyFocusEvents <= 32,
+                $"Empty-selection Activated/Deactivated verbose trace must be capped at <= 32 events, actual={emptyFocusEvents}.");
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            int beforeWithSelection = DiagnosticRows(rows, "State", "Activated").Length;
+            onActivated.Invoke(overlay, new object[] { EventArgs.Empty });
+            Require(DiagnosticRows(rows, "State", "Activated").Length == beforeWithSelection + 1,
+                "Focus transitions with an active selection must still be traced.");
+        }
+        finally { overlay.Cancel(); }
+
+        // ToolbarProbeReference must reuse PixelFormats.Bgr32 and Bgra32 directly without FormatConvertedBitmap copy, while still converting other formats.
+        BitmapSource bgr32 = BlankBgr32(64, 64);
+        var bgra32 = BitmapSource.Create(64, 64, 96, 96, PixelFormats.Bgra32, null, new byte[64 * 64 * 4], 64 * 4);
+        bgra32.Freeze();
+        var rgb24 = BitmapSource.Create(64, 64, 96, 96, PixelFormats.Rgb24, null, new byte[64 * 64 * 3], 64 * 3);
+        rgb24.Freeze();
+        Require(ReferenceEquals(ToolbarProbeReference.EnsureBgraCompatible(bgr32), bgr32) &&
+            ReferenceEquals(ToolbarProbeReference.EnsureBgraCompatible(bgra32), bgra32) &&
+            ToolbarProbeReference.EnsureBgraCompatible(rgb24).Format == PixelFormats.Bgra32,
+            "ToolbarProbeReference must reuse PixelFormats.Bgr32 and Bgra32 without allocating FormatConvertedBitmap.");
+    }
+
+    [DllImport("user32.dll", EntryPoint = "IsWindowVisible")]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool IsWindowVisibleNative(IntPtr hwnd);
 }

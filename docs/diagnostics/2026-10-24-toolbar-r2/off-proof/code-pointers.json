@@ -1,0 +1,3055 @@
+[
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "start": 82,
+    "end": 109,
+    "claim": "OFF gate precedes trace, native reader, routed command and diagnostic event subscriptions",
+    "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+    "lines": [
+      {
+        "number": 82,
+        "text": ""
+      },
+      {
+        "number": 83,
+        "text": "    private void InitializeDiagnostics(Func<ImmutableArray<string>, LogWriteResult>? appendSnapshot, Func<IntPtr, NativeOverlaySnapshot>? nativeReader)"
+      },
+      {
+        "number": 84,
+        "text": "    {"
+      },
+      {
+        "number": 85,
+        "text": "        if (!_settings.OverlayDiagnosticsEnabled) return;"
+      },
+      {
+        "number": 86,
+        "text": "        _readNativeSnapshot = nativeReader ?? ReadNativeSnapshot;"
+      },
+      {
+        "number": 87,
+        "text": "        _liveTrace = new(_traceId, appendSnapshot ?? App.TryLogOverlayTraceSnapshot);"
+      },
+      {
+        "number": 88,
+        "text": "        CommandBindings.Add(new CommandBinding(DiagnosticSnapshotCommand,"
+      },
+      {
+        "number": 89,
+        "text": "            (_, e) => { TraceLiveOnly(OverlayEvent.SnapshotRequested); MarkToolbarProbe(); e.Handled = true; },"
+      },
+      {
+        "number": 90,
+        "text": "            (_, e) => { e.CanExecute = !_liveTrace.Terminal; e.Handled = true; }));"
+      },
+      {
+        "number": 91,
+        "text": "        Loaded += OnDiagnosticLoaded;"
+      },
+      {
+        "number": 92,
+        "text": "        foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })"
+      },
+      {
+        "number": 93,
+        "text": "        {"
+      },
+      {
+        "number": 94,
+        "text": "            element.SizeChanged += OnDiagnosticSizeChanged;"
+      },
+      {
+        "number": 95,
+        "text": "            element.IsVisibleChanged += OnDiagnosticVisibilityChanged;"
+      },
+      {
+        "number": 96,
+        "text": "        }"
+      },
+      {
+        "number": 97,
+        "text": "        _scene.LayoutUpdated += OnDiagnosticLayoutUpdated;"
+      },
+      {
+        "number": 98,
+        "text": "    }"
+      },
+      {
+        "number": 99,
+        "text": ""
+      },
+      {
+        "number": 100,
+        "text": "    private void DetachDiagnostics()"
+      },
+      {
+        "number": 101,
+        "text": "    {"
+      },
+      {
+        "number": 102,
+        "text": "        if (_liveTrace == null) return;"
+      },
+      {
+        "number": 103,
+        "text": "        DetachToolbarWait();"
+      },
+      {
+        "number": 104,
+        "text": "        Loaded -= OnDiagnosticLoaded;"
+      },
+      {
+        "number": 105,
+        "text": "        foreach (FrameworkElement element in new FrameworkElement[] { _scene, _toolbar, _chip, _chrome })"
+      },
+      {
+        "number": 106,
+        "text": "        {"
+      },
+      {
+        "number": 107,
+        "text": "            element.SizeChanged -= OnDiagnosticSizeChanged;"
+      },
+      {
+        "number": 108,
+        "text": "            element.IsVisibleChanged -= OnDiagnosticVisibilityChanged;"
+      },
+      {
+        "number": 109,
+        "text": "        }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "start": 117,
+    "end": 174,
+    "claim": "Region, layout, DPI and live-trace guards precede snapshot and scheduler work",
+    "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+    "lines": [
+      {
+        "number": 117,
+        "text": "    private void AdvanceDiagnosticRevision() { if (_liveTrace != null) _visualRevision++; }"
+      },
+      {
+        "number": 118,
+        "text": "    private void ObserveRegionDiagnosticChange()"
+      },
+      {
+        "number": 119,
+        "text": "    {"
+      },
+      {
+        "number": 120,
+        "text": "        if (_liveTrace == null) return;"
+      },
+      {
+        "number": 121,
+        "text": "        var current = new RegionObservation(Selection, _gesture, _frameHandle, _lastGestureEnd, ChromeState, _lastPoint);"
+      },
+      {
+        "number": 122,
+        "text": "        if (_lastRegionObservation == current) return;"
+      },
+      {
+        "number": 123,
+        "text": "        _lastRegionObservation = current;"
+      },
+      {
+        "number": 124,
+        "text": "        _visualRevision++;"
+      },
+      {
+        "number": 125,
+        "text": "    }"
+      },
+      {
+        "number": 126,
+        "text": "    private void ObserveCalculatedChrome()"
+      },
+      {
+        "number": 127,
+        "text": "    {"
+      },
+      {
+        "number": 128,
+        "text": "        if (_liveTrace == null) return;"
+      },
+      {
+        "number": 129,
+        "text": "        var toolbar = DiagnosticRect.Known(ToolbarBounds);"
+      },
+      {
+        "number": 130,
+        "text": "        var chip = DiagnosticRect.Known(new(Canvas.GetLeft(_chip), Canvas.GetTop(_chip), _chip.DesiredSize.Width, _chip.DesiredSize.Height));"
+      },
+      {
+        "number": 131,
+        "text": "        if (_calculatedToolbar != toolbar || _calculatedChip != chip || _calculatedSelection != Selection) _visualRevision++;"
+      },
+      {
+        "number": 132,
+        "text": "        _calculatedRevision = _visualRevision;"
+      },
+      {
+        "number": 133,
+        "text": "        _calculatedSelection = Selection;"
+      },
+      {
+        "number": 134,
+        "text": "        _calculatedToolbar = toolbar;"
+      },
+      {
+        "number": 135,
+        "text": "        _calculatedChip = chip;"
+      },
+      {
+        "number": 136,
+        "text": "    }"
+      },
+      {
+        "number": 137,
+        "text": "    private void ObserveDpiChange(DpiScale before, DpiScale after)"
+      },
+      {
+        "number": 138,
+        "text": "    {"
+      },
+      {
+        "number": 139,
+        "text": "        if (_liveTrace == null) return;"
+      },
+      {
+        "number": 140,
+        "text": "        _previousDpi = DiagnosticRect.Known(new(0, 0, before.DpiScaleX, before.DpiScaleY));"
+      },
+      {
+        "number": 141,
+        "text": "        _currentDpi = DiagnosticRect.Known(new(0, 0, after.DpiScaleX, after.DpiScaleY));"
+      },
+      {
+        "number": 142,
+        "text": "        TraceLiveOnly(OverlayEvent.DpiChanged);"
+      },
+      {
+        "number": 143,
+        "text": "    }"
+      },
+      {
+        "number": 144,
+        "text": "    private void ObserveChromeRender(List<SubmittedHandle> submitted)"
+      },
+      {
+        "number": 145,
+        "text": "    {"
+      },
+      {
+        "number": 146,
+        "text": "        _lastChromeRender = new(_lastChromeRender.Number + 1, Stopwatch.GetTimestamp(), _visualRevision, ChromeState,"
+      },
+      {
+        "number": 147,
+        "text": "            SelectionRect(), submitted.ToImmutableArray());"
+      },
+      {
+        "number": 148,
+        "text": "        TraceLiveOnly(OverlayEvent.Rendered);"
+      },
+      {
+        "number": 149,
+        "text": "    }"
+      },
+      {
+        "number": 150,
+        "text": "    private bool RouteDiagnosticKey(Key key, ModifierKeys modifiers)"
+      },
+      {
+        "number": 151,
+        "text": "    {"
+      },
+      {
+        "number": 152,
+        "text": "        if (_liveTrace == null || _liveTrace.Terminal || key != DiagnosticSnapshotGesture.Key || modifiers != DiagnosticSnapshotGesture.Modifiers) return false;"
+      },
+      {
+        "number": 153,
+        "text": "        DiagnosticSnapshotCommand.Execute(null, this);"
+      },
+      {
+        "number": 154,
+        "text": "        return true;"
+      },
+      {
+        "number": 155,
+        "text": "    }"
+      },
+      {
+        "number": 156,
+        "text": ""
+      },
+      {
+        "number": 157,
+        "text": "    private void TraceLiveOnly(OverlayEvent reason, DependencyObject? source = null, int data = 0, bool onlyIfChanged = false)"
+      },
+      {
+        "number": 158,
+        "text": "    {"
+      },
+      {
+        "number": 159,
+        "text": "        if (_liveTrace == null || _liveTrace.Terminal || _diagnosticReading) return;"
+      },
+      {
+        "number": 160,
+        "text": "        _diagnosticReading = true;"
+      },
+      {
+        "number": 161,
+        "text": "        try"
+      },
+      {
+        "number": 162,
+        "text": "        {"
+      },
+      {
+        "number": 163,
+        "text": "            OverlaySnapshot snapshot = ReadDiagnosticSnapshot();"
+      },
+      {
+        "number": 164,
+        "text": "            ImmutableArray<string> values = FormatSnapshot(snapshot);"
+      },
+      {
+        "number": 165,
+        "text": "            string comparison = string.Join('\\n', values);"
+      },
+      {
+        "number": 166,
+        "text": "            if (onlyIfChanged && comparison == _lastDiagnosticValues) return;"
+      },
+      {
+        "number": 167,
+        "text": "            _lastDiagnosticValues = comparison;"
+      },
+      {
+        "number": 168,
+        "text": "            InputSource origin = source == null ? InputSource.None : source == this ? InputSource.Overlay :"
+      },
+      {
+        "number": 169,
+        "text": "                source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;"
+      },
+      {
+        "number": 170,
+        "text": "            _liveTrace.Record(reason, origin, data, values);"
+      },
+      {
+        "number": 171,
+        "text": "            AccumulateToolbarSession(snapshot, reason);"
+      },
+      {
+        "number": 172,
+        "text": "            if (reason is not (OverlayEvent.Closing or OverlayEvent.SnapshotRequested or OverlayEvent.ToolbarProbed)) ScheduleToolbarProbe(snapshot);"
+      },
+      {
+        "number": 173,
+        "text": "        }"
+      },
+      {
+        "number": 174,
+        "text": "        finally { _diagnosticReading = false; }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 56,
+    "end": 63,
+    "claim": "No session, collaborator storage or dispatcher shutdown subscription without live trace",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 56,
+        "text": "    private void InitializeToolbarDiagnostics(Func<string, LogWriteResult>? sink, Func<Request, Task<Result>>? run,"
+      },
+      {
+        "number": 57,
+        "text": "        Func<long, Request>? create)"
+      },
+      {
+        "number": 58,
+        "text": "    {"
+      },
+      {
+        "number": 59,
+        "text": "        if (_liveTrace == null) return;"
+      },
+      {
+        "number": 60,
+        "text": "        _toolbarSession = new(); _appendSessionSummary = sink;"
+      },
+      {
+        "number": 61,
+        "text": "        _runToolbarProbe = run ?? Queue.Submit; _createToolbarReference = create;"
+      },
+      {
+        "number": 62,
+        "text": "        Dispatcher.ShutdownStarted += OnToolbarDispatcherShutdown;"
+      },
+      {
+        "number": 63,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 92,
+    "end": 155,
+    "claim": "Session gate before Ready scheduling, manual marks and composition attachment",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 92,
+        "text": "    private void ScheduleToolbarProbe(OverlaySnapshot snapshot)"
+      },
+      {
+        "number": 93,
+        "text": "    {"
+      },
+      {
+        "number": 94,
+        "text": "        if (_toolbarSession is not { Closed: false } session) return;"
+      },
+      {
+        "number": 95,
+        "text": "        if (snapshot.State.Chrome != FrameChromeState.Ready)"
+      },
+      {
+        "number": 96,
+        "text": "        {"
+      },
+      {
+        "number": 97,
+        "text": "            _pendingAutoProbeKey = null;"
+      },
+      {
+        "number": 98,
+        "text": "            if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.LostReady);"
+      },
+      {
+        "number": 99,
+        "text": "            _lastAutoProbeKey = null;"
+      },
+      {
+        "number": 100,
+        "text": "            return;"
+      },
+      {
+        "number": 101,
+        "text": "        }"
+      },
+      {
+        "number": 102,
+        "text": "        string autoKey = ToolbarValidityKey(snapshot, false);"
+      },
+      {
+        "number": 103,
+        "text": "        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking)"
+      },
+      {
+        "number": 104,
+        "text": "        {"
+      },
+      {
+        "number": 105,
+        "text": "            _pendingAutoProbeKey = autoKey == _lastAutoProbeKey ? null : autoKey;"
+      },
+      {
+        "number": 106,
+        "text": "            return;"
+      },
+      {
+        "number": 107,
+        "text": "        }"
+      },
+      {
+        "number": 108,
+        "text": "        string key = ToolbarValidityKey(snapshot);"
+      },
+      {
+        "number": 109,
+        "text": "        if (_toolbarProbePhase == ToolbarProbePhase.WaitingFrames)"
+      },
+      {
+        "number": 110,
+        "text": "        {"
+      },
+      {
+        "number": 111,
+        "text": "            if (_toolbarProbeKey != key || (!_renderingSubscribed && _distinctProbeFrames < 3 && _handle != IntPtr.Zero))"
+      },
+      {
+        "number": 112,
+        "text": "                BeginToolbarWait(_probeSequence, key);"
+      },
+      {
+        "number": 113,
+        "text": "            return;"
+      },
+      {
+        "number": 114,
+        "text": "        }"
+      },
+      {
+        "number": 115,
+        "text": "        if (_lastAutoProbeKey == autoKey) return;"
+      },
+      {
+        "number": 116,
+        "text": "        _lastAutoProbeKey = autoKey;"
+      },
+      {
+        "number": 117,
+        "text": "        if (session.AutoRequests >= 6) { session.AutoSuppressed++; return; }"
+      },
+      {
+        "number": 118,
+        "text": "        session.AutoRequests++;"
+      },
+      {
+        "number": 119,
+        "text": "        BeginToolbarWait(_liveTrace!.Sequence, key);"
+      },
+      {
+        "number": 120,
+        "text": "    }"
+      },
+      {
+        "number": 121,
+        "text": ""
+      },
+      {
+        "number": 122,
+        "text": "    private void DrainPendingToolbarProbe()"
+      },
+      {
+        "number": 123,
+        "text": "    {"
+      },
+      {
+        "number": 124,
+        "text": "        string? pending = _pendingAutoProbeKey;"
+      },
+      {
+        "number": 125,
+        "text": "        _pendingAutoProbeKey = null;"
+      },
+      {
+        "number": 126,
+        "text": "        if (pending == null || _toolbarSession is not { Closed: false } ||"
+      },
+      {
+        "number": 127,
+        "text": "            _toolbarProbePhase != ToolbarProbePhase.Idle || Dispatcher.HasShutdownStarted) return;"
+      },
+      {
+        "number": 128,
+        "text": "        ScheduleToolbarProbe(ReadDiagnosticSnapshot());"
+      },
+      {
+        "number": 129,
+        "text": "    }"
+      },
+      {
+        "number": 130,
+        "text": ""
+      },
+      {
+        "number": 131,
+        "text": "    private void MarkToolbarProbe()"
+      },
+      {
+        "number": 132,
+        "text": "    {"
+      },
+      {
+        "number": 133,
+        "text": "        if (_toolbarSession is not { Closed: false } session) return;"
+      },
+      {
+        "number": 134,
+        "text": "        _pendingAutoProbeKey = null;"
+      },
+      {
+        "number": 135,
+        "text": "        long sequence = _liveTrace!.Sequence; DateTimeOffset utc = _liveTrace.LastUtc;"
+      },
+      {
+        "number": 136,
+        "text": "        if (session.Marks.Count == 4) { session.Marks.RemoveAt(0); session.MarkOverflow++; }"
+      },
+      {
+        "number": 137,
+        "text": "        if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Superseded);"
+      },
+      {
+        "number": 138,
+        "text": "        session.Marks.Add(new(sequence, utc, null));"
+      },
+      {
+        "number": 139,
+        "text": "        if (ChromeState != FrameChromeState.Ready) { PublishToolbarResult(Unknown(sequence, Reason.LostReady)); return; }"
+      },
+      {
+        "number": 140,
+        "text": "        BeginToolbarWait(sequence, ToolbarValidityKey(ReadDiagnosticSnapshot()));"
+      },
+      {
+        "number": 141,
+        "text": "    }"
+      },
+      {
+        "number": 142,
+        "text": ""
+      },
+      {
+        "number": 143,
+        "text": "    private void BeginToolbarWait(long sequence, string key)"
+      },
+      {
+        "number": 144,
+        "text": "    {"
+      },
+      {
+        "number": 145,
+        "text": "        DetachToolbarWait(); _probeGeneration++;"
+      },
+      {
+        "number": 146,
+        "text": "        _probeSequence = sequence; _toolbarProbeKey = key;"
+      },
+      {
+        "number": 147,
+        "text": "        _lastAutoProbeKey = ToolbarValidityKey(ReadDiagnosticSnapshot(), false);"
+      },
+      {
+        "number": 148,
+        "text": "        _distinctProbeFrames = 0; _lastCompositionTime = null;"
+      },
+      {
+        "number": 149,
+        "text": "        _toolbarProbePhase = ToolbarProbePhase.WaitingFrames;"
+      },
+      {
+        "number": 150,
+        "text": "        if (_handle != IntPtr.Zero)"
+      },
+      {
+        "number": 151,
+        "text": "        {"
+      },
+      {
+        "number": 152,
+        "text": "            CompositionTarget.Rendering += OnToolbarComposition;"
+      },
+      {
+        "number": 153,
+        "text": "            _renderingSubscribed = true;"
+      },
+      {
+        "number": 154,
+        "text": "        }"
+      },
+      {
+        "number": 155,
+        "text": "        ArmToolbarDeadline(500);"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 163,
+    "end": 208,
+    "claim": "Session gate before frame counters and posts, timer creation, and shutdown cleanup",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 163,
+        "text": "    internal void ObserveCompositionFrame(TimeSpan timestamp)"
+      },
+      {
+        "number": 164,
+        "text": "    {"
+      },
+      {
+        "number": 165,
+        "text": "        if (_toolbarSession is not { Closed: false } session || _toolbarProbePhase != ToolbarProbePhase.WaitingFrames) return;"
+      },
+      {
+        "number": 166,
+        "text": "        if (_distinctProbeFrames >= 3) return;"
+      },
+      {
+        "number": 167,
+        "text": "        session.CompositionCallbacks++;"
+      },
+      {
+        "number": 168,
+        "text": "        if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }"
+      },
+      {
+        "number": 169,
+        "text": "        string key = ToolbarValidityKey(ReadDiagnosticSnapshot());"
+      },
+      {
+        "number": 170,
+        "text": "        if (key != _toolbarProbeKey) BeginToolbarWait(_probeSequence, key);"
+      },
+      {
+        "number": 171,
+        "text": "        if (_lastCompositionTime == timestamp) return;"
+      },
+      {
+        "number": 172,
+        "text": "        _lastCompositionTime = timestamp; session.DistinctCompositionTimestamps++;"
+      },
+      {
+        "number": 173,
+        "text": "        if (++_distinctProbeFrames < 3) return;"
+      },
+      {
+        "number": 174,
+        "text": "        DetachToolbarWait(stopDeadline: false);"
+      },
+      {
+        "number": 175,
+        "text": "        long generation = _probeGeneration;"
+      },
+      {
+        "number": 176,
+        "text": "        Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>"
+      },
+      {
+        "number": 177,
+        "text": "        {"
+      },
+      {
+        "number": 178,
+        "text": "            if (_toolbarSession is { Closed: false } && _toolbarProbePhase == ToolbarProbePhase.WaitingFrames &&"
+      },
+      {
+        "number": 179,
+        "text": "                _distinctProbeFrames >= 3 && generation == _probeGeneration) DispatchToolbarProbe();"
+      },
+      {
+        "number": 180,
+        "text": "        }));"
+      },
+      {
+        "number": 181,
+        "text": "    }"
+      },
+      {
+        "number": 182,
+        "text": ""
+      },
+      {
+        "number": 183,
+        "text": "    private void ArmToolbarDeadline(int milliseconds)"
+      },
+      {
+        "number": 184,
+        "text": "    {"
+      },
+      {
+        "number": 185,
+        "text": "        _toolbarProbeTimer ??= new DispatcherTimer(DispatcherPriority.Background, Dispatcher);"
+      },
+      {
+        "number": 186,
+        "text": "        _toolbarProbeTimer.Stop(); _toolbarProbeTimer.Tick -= OnToolbarDeadline;"
+      },
+      {
+        "number": 187,
+        "text": "        _toolbarProbeTimer.Interval = TimeSpan.FromMilliseconds(milliseconds);"
+      },
+      {
+        "number": 188,
+        "text": "        _toolbarProbeTimer.Tick += OnToolbarDeadline; _toolbarProbeTimer.Start();"
+      },
+      {
+        "number": 189,
+        "text": "    }"
+      },
+      {
+        "number": 190,
+        "text": ""
+      },
+      {
+        "number": 191,
+        "text": "    private void OnToolbarDeadline(object? sender, EventArgs args) => ExpireToolbarProbe();"
+      },
+      {
+        "number": 192,
+        "text": "    private void OnToolbarDispatcherShutdown(object? sender, EventArgs args)"
+      },
+      {
+        "number": 193,
+        "text": "    {"
+      },
+      {
+        "number": 194,
+        "text": "        _pendingAutoProbeKey = null;"
+      },
+      {
+        "number": 195,
+        "text": "        if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.DispatcherShutdown);"
+      },
+      {
+        "number": 196,
+        "text": "        DetachToolbarWait();"
+      },
+      {
+        "number": 197,
+        "text": "    }"
+      },
+      {
+        "number": 198,
+        "text": "    internal void ExpireToolbarProbe()"
+      },
+      {
+        "number": 199,
+        "text": "    {"
+      },
+      {
+        "number": 200,
+        "text": "        if (_toolbarProbePhase != ToolbarProbePhase.Idle)"
+      },
+      {
+        "number": 201,
+        "text": "            InvalidateToolbarProbe(_toolbarProbePhase == ToolbarProbePhase.WaitingFrames ? Reason.NoFrames : Reason.Deadline);"
+      },
+      {
+        "number": 202,
+        "text": "    }"
+      },
+      {
+        "number": 203,
+        "text": ""
+      },
+      {
+        "number": 204,
+        "text": "    private void DetachToolbarWait(bool stopDeadline = true)"
+      },
+      {
+        "number": 205,
+        "text": "    {"
+      },
+      {
+        "number": 206,
+        "text": "        if (_renderingSubscribed) CompositionTarget.Rendering -= OnToolbarComposition;"
+      },
+      {
+        "number": 207,
+        "text": "        _renderingSubscribed = false;"
+      },
+      {
+        "number": 208,
+        "text": "        if (stopDeadline && _toolbarProbeTimer != null) { _toolbarProbeTimer.Stop(); _toolbarProbeTimer.Tick -= OnToolbarDeadline; }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 211,
+    "end": 300,
+    "claim": "Current request requires session before injected or actual reference creation and capture",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 211,
+        "text": "    private bool ToolbarRequestCurrent(long generation) => _toolbarSession is { Closed: false } &&"
+      },
+      {
+        "number": 212,
+        "text": "        generation == _probeGeneration && Stopwatch.GetTimestamp() <= _probeDeadline &&"
+      },
+      {
+        "number": 213,
+        "text": "        ChromeState == FrameChromeState.Ready && _toolbarProbeKey == ToolbarValidityKey(ReadDiagnosticSnapshot());"
+      },
+      {
+        "number": 214,
+        "text": ""
+      },
+      {
+        "number": 215,
+        "text": "    private async Task<Request> CreateToolbarReferenceAsync(long sequence, long generation, bool recheck)"
+      },
+      {
+        "number": 216,
+        "text": "    {"
+      },
+      {
+        "number": 217,
+        "text": "        void Record(ToolbarProbeReference.CallbackCost cost)"
+      },
+      {
+        "number": 218,
+        "text": "        {"
+      },
+      {
+        "number": 219,
+        "text": "            if (_toolbarSession is not { Closed: false } session || generation != _probeGeneration) return;"
+      },
+      {
+        "number": 220,
+        "text": "            if (session.ReferenceCallbacks.Count == 24) { session.ReferenceCallbacks.RemoveAt(0); session.ReferenceCallbackOverflow++; }"
+      },
+      {
+        "number": 221,
+        "text": "            session.ReferenceCallbacks.Add(cost with { Stage = (recheck ? \"recheck-\" : \"build-\") + cost.Stage });"
+      },
+      {
+        "number": 222,
+        "text": "            session.MaximumReferenceCallbackMs = Math.Max(session.MaximumReferenceCallbackMs, cost.Milliseconds);"
+      },
+      {
+        "number": 223,
+        "text": "            session.ReferenceRenderedPixels += cost.RenderedPixels;"
+      },
+      {
+        "number": 224,
+        "text": "            if (recheck) session.ReferenceRecheckMs += cost.Milliseconds; else session.ReferenceBuildMs += cost.Milliseconds;"
+      },
+      {
+        "number": 225,
+        "text": "        }"
+      },
+      {
+        "number": 226,
+        "text": "        long started = Stopwatch.GetTimestamp();"
+      },
+      {
+        "number": 227,
+        "text": "        OverlaySnapshot snapshot;"
+      },
+      {
+        "number": 228,
+        "text": "        try"
+      },
+      {
+        "number": 229,
+        "text": "        {"
+      },
+      {
+        "number": 230,
+        "text": "            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();"
+      },
+      {
+        "number": 231,
+        "text": "            if (_createToolbarReference != null) return _createToolbarReference(sequence);"
+      },
+      {
+        "number": 232,
+        "text": "            snapshot = ReadDiagnosticSnapshot();"
+      },
+      {
+        "number": 233,
+        "text": "            if (snapshot.Dpi.SceneToClient.Status != ObservationStatus.Known || snapshot.Dpi.ToDevice.Status != ObservationStatus.Known)"
+      },
+      {
+        "number": 234,
+        "text": "                throw new InvalidOperationException(\"Physical mapping is unavailable.\");"
+      },
+      {
+        "number": 235,
+        "text": "            Matrix mapping = snapshot.Dpi.SceneToClient.Matrix; mapping.Append(snapshot.Dpi.ToDevice.Matrix);"
+      },
+      {
+        "number": 236,
+        "text": "            if (Math.Abs(mapping.M11 - 1) > .000001 || Math.Abs(mapping.M22 - 1) > .000001 ||"
+      },
+      {
+        "number": 237,
+        "text": "                Math.Abs(mapping.M12) > .000001 || Math.Abs(mapping.M21) > .000001 || Math.Abs(mapping.OffsetX) > .000001 || Math.Abs(mapping.OffsetY) > .000001)"
+      },
+      {
+        "number": 238,
+        "text": "                throw new InvalidOperationException(\"Physical mapping is unsupported.\");"
+      },
+      {
+        "number": 239,
+        "text": "        }"
+      },
+      {
+        "number": 240,
+        "text": "        finally { Record(new(\"mapping\", Stopwatch.GetElapsedTime(started).TotalMilliseconds, 0, 0)); }"
+      },
+      {
+        "number": 241,
+        "text": "        ElementObservation toolbar = snapshot.Elements.Single(e => e.Role == ElementRole.Toolbar);"
+      },
+      {
+        "number": 242,
+        "text": "        ElementObservation scene = snapshot.Elements.Single(e => e.Role == ElementRole.Scene);"
+      },
+      {
+        "number": 243,
+        "text": "        return await ToolbarProbeReference.CreateAsync(sequence, _visualRevision, _handle, _bounds, _toolbar, _toolbarSurface, _scene, _screenshot,"
+      },
+      {
+        "number": 244,
+        "text": "            toolbar.MeasuredScreen, scene.MeasuredScreen, Selection, FrameHandles().Select(h => h.Center).ToImmutableArray(),"
+      },
+      {
+        "number": 245,
+        "text": "            snapshot.Elements.Single(e => e.Role == ElementRole.Chip).MeasuredScreen,"
+      },
+      {
+        "number": 246,
+        "text": "            () => ToolbarRequestCurrent(generation), Record);"
+      },
+      {
+        "number": 247,
+        "text": "    }"
+      },
+      {
+        "number": 248,
+        "text": ""
+      },
+      {
+        "number": 249,
+        "text": "    private void DispatchToolbarProbe()"
+      },
+      {
+        "number": 250,
+        "text": "    {"
+      },
+      {
+        "number": 251,
+        "text": "        DetachToolbarWait();"
+      },
+      {
+        "number": 252,
+        "text": "        _toolbarProbePhase = ToolbarProbePhase.Preparing;"
+      },
+      {
+        "number": 253,
+        "text": "        long generation = ++_probeGeneration;"
+      },
+      {
+        "number": 254,
+        "text": "        _probeDeadline = DeadlineAfter(1200);"
+      },
+      {
+        "number": 255,
+        "text": "        ArmToolbarDeadline(1200);"
+      },
+      {
+        "number": 256,
+        "text": "        _ = RunToolbarProbeAsync(generation, _probeSequence);"
+      },
+      {
+        "number": 257,
+        "text": "    }"
+      },
+      {
+        "number": 258,
+        "text": ""
+      },
+      {
+        "number": 259,
+        "text": "    private async Task RunToolbarProbeAsync(long generation, long sequence)"
+      },
+      {
+        "number": 260,
+        "text": "    {"
+      },
+      {
+        "number": 261,
+        "text": "        try"
+      },
+      {
+        "number": 262,
+        "text": "        {"
+      },
+      {
+        "number": 263,
+        "text": "            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();"
+      },
+      {
+        "number": 264,
+        "text": "            Request request = await CreateToolbarReferenceAsync(sequence, generation, false);"
+      },
+      {
+        "number": 265,
+        "text": "            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();"
+      },
+      {
+        "number": 266,
+        "text": "            _pendingToolbarRequest = request with { DeadlineTicks = _probeDeadline };"
+      },
+      {
+        "number": 267,
+        "text": "            _toolbarProbePhase = ToolbarProbePhase.Capturing;"
+      },
+      {
+        "number": 268,
+        "text": "            _toolbarSession!.Started++;"
+      },
+      {
+        "number": 269,
+        "text": "            Result result;"
+      },
+      {
+        "number": 270,
+        "text": "            try { result = await _runToolbarProbe!(_pendingToolbarRequest); }"
+      },
+      {
+        "number": 271,
+        "text": "            catch (Exception error) { result = Unknown(sequence, Reason.WorkerFailure, error.HResult); }"
+      },
+      {
+        "number": 272,
+        "text": "            await Dispatcher.InvokeAsync(() => { }, DispatcherPriority.Background);"
+      },
+      {
+        "number": 273,
+        "text": "            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();"
+      },
+      {
+        "number": 274,
+        "text": "            _toolbarProbePhase = ToolbarProbePhase.Rechecking;"
+      },
+      {
+        "number": 275,
+        "text": "            Request rechecked = await CreateToolbarReferenceAsync(sequence, generation, true);"
+      },
+      {
+        "number": 276,
+        "text": "            if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();"
+      },
+      {
+        "number": 277,
+        "text": "            if (!ToolbarProbeReference.SameReference(request, rechecked))"
+      },
+      {
+        "number": 278,
+        "text": "            {"
+      },
+      {
+        "number": 279,
+        "text": "                _toolbarSession!.Stale++;"
+      },
+      {
+        "number": 280,
+        "text": "                result = result with { Verdict = Verdict.Unknown, Reason = Reason.ReferenceInvalid };"
+      },
+      {
+        "number": 281,
+        "text": "            }"
+      },
+      {
+        "number": 282,
+        "text": "            DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;"
+      },
+      {
+        "number": 283,
+        "text": "            _toolbarSession!.Completed++;"
+      },
+      {
+        "number": 284,
+        "text": "            PublishToolbarResult(result);"
+      },
+      {
+        "number": 285,
+        "text": "            DrainPendingToolbarProbe();"
+      },
+      {
+        "number": 286,
+        "text": "        }"
+      },
+      {
+        "number": 287,
+        "text": "        catch (OperationCanceledException)"
+      },
+      {
+        "number": 288,
+        "text": "        {"
+      },
+      {
+        "number": 289,
+        "text": "            if (_toolbarSession is { Closed: false } session && generation == _probeGeneration)"
+      },
+      {
+        "number": 290,
+        "text": "            {"
+      },
+      {
+        "number": 291,
+        "text": "                session.Stale++;"
+      },
+      {
+        "number": 292,
+        "text": "                InvalidateToolbarProbe(Stopwatch.GetTimestamp() > _probeDeadline ? Reason.Deadline : Reason.ReferenceInvalid);"
+      },
+      {
+        "number": 293,
+        "text": "            }"
+      },
+      {
+        "number": 294,
+        "text": "        }"
+      },
+      {
+        "number": 295,
+        "text": "        catch (Exception error)"
+      },
+      {
+        "number": 296,
+        "text": "        {"
+      },
+      {
+        "number": 297,
+        "text": "            if (_toolbarSession is { Closed: false } && generation == _probeGeneration)"
+      },
+      {
+        "number": 298,
+        "text": "                InvalidateToolbarProbe(Reason.ReferenceInvalid, error.HResult);"
+      },
+      {
+        "number": 299,
+        "text": "        }"
+      },
+      {
+        "number": 300,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 328,
+    "end": 349,
+    "claim": "Close and summary paths return before work when session is absent",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 328,
+        "text": "    private void CloseToolbarDiagnostics()"
+      },
+      {
+        "number": 329,
+        "text": "    {"
+      },
+      {
+        "number": 330,
+        "text": "        if (_toolbarSession is not { Closed: false } session) return;"
+      },
+      {
+        "number": 331,
+        "text": "        _pendingAutoProbeKey = null;"
+      },
+      {
+        "number": 332,
+        "text": "        if (session.Last == null && _toolbarProbePhase == ToolbarProbePhase.Idle)"
+      },
+      {
+        "number": 333,
+        "text": "            PublishToolbarResult(Unknown(0, session.LastReady == null ? Reason.NeverReady : Reason.NotRequested));"
+      },
+      {
+        "number": 334,
+        "text": "        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking) session.AbandonedAtClose++;"
+      },
+      {
+        "number": 335,
+        "text": "        if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Closed);"
+      },
+      {
+        "number": 336,
+        "text": "        session.Closed = true; DetachToolbarWait();"
+      },
+      {
+        "number": 337,
+        "text": "        Dispatcher.ShutdownStarted -= OnToolbarDispatcherShutdown;"
+      },
+      {
+        "number": 338,
+        "text": "    }"
+      },
+      {
+        "number": 339,
+        "text": ""
+      },
+      {
+        "number": 340,
+        "text": "    private void ObserveCloseIntent(string reason)"
+      },
+      {
+        "number": 341,
+        "text": "    {"
+      },
+      {
+        "number": 342,
+        "text": "        if (_toolbarSession is { Closed: false } session) session.CloseIntent ??= reason;"
+      },
+      {
+        "number": 343,
+        "text": "    }"
+      },
+      {
+        "number": 344,
+        "text": ""
+      },
+      {
+        "number": 345,
+        "text": "    private void QueueToolbarSummary()"
+      },
+      {
+        "number": 346,
+        "text": "    {"
+      },
+      {
+        "number": 347,
+        "text": "        if (_toolbarSession is not { Queued: false } session) return;"
+      },
+      {
+        "number": 348,
+        "text": "        session.Queued = true;"
+      },
+      {
+        "number": 349,
+        "text": "        string row = Row(\"OverlaySession\", json =>"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "start": 396,
+    "end": 401,
+    "claim": "Summary write task is queued only at the end of the guarded summary method",
+    "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+    "lines": [
+      {
+        "number": 396,
+        "text": "            json.WriteNumber(\"verboseLastWriteCode\", _liveTrace.LastWriteCode);"
+      },
+      {
+        "number": 397,
+        "text": "            json.WriteNumber(\"priorSessionWriteFailures\", App.SessionWriteFailures);"
+      },
+      {
+        "number": 398,
+        "text": "            json.WriteNumber(\"priorSessionWriteSuppressions\", App.SessionWriteSuppressions);"
+      },
+      {
+        "number": 399,
+        "text": "        });"
+      },
+      {
+        "number": 400,
+        "text": "        SummaryWrite = App.QueueOverlaySession(row, _appendSessionSummary);"
+      },
+      {
+        "number": 401,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "start": 225,
+    "end": 237,
+    "claim": "Actual constructor invokes both guarded initializers and editor changes call live guard",
+    "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+    "lines": [
+      {
+        "number": 225,
+        "text": "        Content = new Viewbox { Stretch = Stretch.Fill, Child = _scene };"
+      },
+      {
+        "number": 226,
+        "text": "        Editor.Changed += OnEditorChanged;"
+      },
+      {
+        "number": 227,
+        "text": "        UpdateTools();"
+      },
+      {
+        "number": 228,
+        "text": "        InitializeDiagnostics(appendTraceSnapshot, readNativeSnapshot);"
+      },
+      {
+        "number": 229,
+        "text": "        InitializeToolbarDiagnostics(appendSessionSummary, runToolbarProbe, createToolbarReference);"
+      },
+      {
+        "number": 230,
+        "text": "        TraceState(OverlayEvent.Created);"
+      },
+      {
+        "number": 231,
+        "text": "    }"
+      },
+      {
+        "number": 232,
+        "text": ""
+      },
+      {
+        "number": 233,
+        "text": "    private void OnEditorChanged(object? sender, EventArgs e)"
+      },
+      {
+        "number": 234,
+        "text": "    {"
+      },
+      {
+        "number": 235,
+        "text": "        UpdateTools();"
+      },
+      {
+        "number": 236,
+        "text": "        TraceLiveOnly(OverlayEvent.EditorChanged, onlyIfChanged: true);"
+      },
+      {
+        "number": 237,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "start": 390,
+    "end": 435,
+    "claim": "Keyboard modifier guard read and actual tool-change route",
+    "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+    "lines": [
+      {
+        "number": 390,
+        "text": "    {"
+      },
+      {
+        "number": 391,
+        "text": "        base.OnPreviewMouseRightButtonDown(e);"
+      },
+      {
+        "number": 392,
+        "text": "        e.Handled = true;"
+      },
+      {
+        "number": 393,
+        "text": "        if (!_outputPending) Cancel(\"RightClick\");"
+      },
+      {
+        "number": 394,
+        "text": "    }"
+      },
+      {
+        "number": 395,
+        "text": ""
+      },
+      {
+        "number": 396,
+        "text": "    protected override void OnPreviewKeyDown(KeyEventArgs e)"
+      },
+      {
+        "number": 397,
+        "text": "    {"
+      },
+      {
+        "number": 398,
+        "text": "        base.OnPreviewKeyDown(e);"
+      },
+      {
+        "number": 399,
+        "text": "        if (RouteDiagnosticKey(e.Key, _readDiagnosticModifiers()))"
+      },
+      {
+        "number": 400,
+        "text": "        {"
+      },
+      {
+        "number": 401,
+        "text": "            e.Handled = true;"
+      },
+      {
+        "number": 402,
+        "text": "            return;"
+      },
+      {
+        "number": 403,
+        "text": "        }"
+      },
+      {
+        "number": 404,
+        "text": "        // The inline text box owns Space, Ctrl+C, Delete and local undo, including Esc to discard text."
+      },
+      {
+        "number": 405,
+        "text": "        if (IsControlSource(e.OriginalSource as DependencyObject) && Editor.IsEditingText) return;"
+      },
+      {
+        "number": 406,
+        "text": "        if (Editor.IsEditingText) return;"
+      },
+      {
+        "number": 407,
+        "text": "        e.Handled = HandleSessionKey(e.Key, Keyboard.Modifiers);"
+      },
+      {
+        "number": 408,
+        "text": "    }"
+      },
+      {
+        "number": 409,
+        "text": ""
+      },
+      {
+        "number": 410,
+        "text": "    internal bool HandleSessionKey(Key key, ModifierKeys modifiers = ModifierKeys.None)"
+      },
+      {
+        "number": 411,
+        "text": "    {"
+      },
+      {
+        "number": 412,
+        "text": "        if (_closed || _outputPending) return true;"
+      },
+      {
+        "number": 413,
+        "text": "        if (Editor.IsEditingText) return false;"
+      },
+      {
+        "number": 414,
+        "text": "        if (key == Key.Escape)"
+      },
+      {
+        "number": 415,
+        "text": "        {"
+      },
+      {
+        "number": 416,
+        "text": "            if (!_editing) Cancel(\"Escape\");"
+      },
+      {
+        "number": 417,
+        "text": "            else if (_gesture != FrameGesture.None) FinishFrameGesture(GestureEnd.Escape);"
+      },
+      {
+        "number": 418,
+        "text": "            else if (!Editor.HandleKey(Key.Escape)) Cancel(\"Escape\");"
+      },
+      {
+        "number": 419,
+        "text": "            return true;"
+      },
+      {
+        "number": 420,
+        "text": "        }"
+      },
+      {
+        "number": 421,
+        "text": "        if (Selection.IsEmpty) return false;"
+      },
+      {
+        "number": 422,
+        "text": "        if ((key == Key.C && modifiers == ModifierKeys.Control) || (key == Key.Enter && modifiers == ModifierKeys.None))"
+      },
+      {
+        "number": 423,
+        "text": "        { _ = CompleteAsync(CaptureCompletion.Copied); return true; }"
+      },
+      {
+        "number": 424,
+        "text": "        if (key == Key.S && modifiers == ModifierKeys.Control) { _ = CompleteAsync(CaptureCompletion.Saved); return true; }"
+      },
+      {
+        "number": 425,
+        "text": "        if (Editor.HandleKey(key, modifiers)) return true;"
+      },
+      {
+        "number": 426,
+        "text": "        if (key == Key.O && modifiers == ModifierKeys.None) { _ = CompleteAsync(CaptureCompletion.Ocr); return true; }"
+      },
+      {
+        "number": 427,
+        "text": "        // P belongs to Stift; I (pInnen) is the free pin shortcut."
+      },
+      {
+        "number": 428,
+        "text": "        if (key == Key.I && modifiers == ModifierKeys.None) { _ = CompleteAsync(CaptureCompletion.Pinned); return true; }"
+      },
+      {
+        "number": 429,
+        "text": "        if (modifiers == ModifierKeys.None)"
+      },
+      {
+        "number": 430,
+        "text": "        {"
+      },
+      {
+        "number": 431,
+        "text": "            EditorTool? tool = key switch { Key.V => EditorTool.Select, Key.R => EditorTool.Rectangle, Key.E => EditorTool.Ellipse,"
+      },
+      {
+        "number": 432,
+        "text": "                Key.A => EditorTool.Arrow, Key.P => EditorTool.Pen, Key.T => EditorTool.Text, Key.H => EditorTool.Highlight, Key.B => EditorTool.Redact, _ => null };"
+      },
+      {
+        "number": 433,
+        "text": "            if (tool != null) { Editor.Tool = tool.Value; UpdateTools(); TraceLiveOnly(OverlayEvent.ToolChanged); return true; }"
+      },
+      {
+        "number": 434,
+        "text": "        }"
+      },
+      {
+        "number": 435,
+        "text": "        return false;"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "start": 544,
+    "end": 570,
+    "claim": "Actual region, Ready and chrome changes",
+    "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+    "lines": [
+      {
+        "number": 544,
+        "text": "    internal void SetRegion(Int32Rect region)"
+      },
+      {
+        "number": 545,
+        "text": "    {"
+      },
+      {
+        "number": 546,
+        "text": "        if (_closed || _outputPending) return;"
+      },
+      {
+        "number": 547,
+        "text": "        if (region.X < 0 || region.Y < 0 || region.Width < 0 || region.Height < 0 ||"
+      },
+      {
+        "number": 548,
+        "text": "            (long)region.X + region.Width > _bounds.Width || (long)region.Y + region.Height > _bounds.Height)"
+      },
+      {
+        "number": 549,
+        "text": "            throw new ArgumentOutOfRangeException(nameof(region));"
+      },
+      {
+        "number": 550,
+        "text": "        Selection = region;"
+      },
+      {
+        "number": 551,
+        "text": "        RefreshRegion();"
+      },
+      {
+        "number": 552,
+        "text": "    }"
+      },
+      {
+        "number": 553,
+        "text": ""
+      },
+      {
+        "number": 554,
+        "text": "    private void RefreshRegion(OverlayEvent reason = OverlayEvent.RegionChanged)"
+      },
+      {
+        "number": 555,
+        "text": "    {"
+      },
+      {
+        "number": 556,
+        "text": "        long diagnosticRevision = _visualRevision;"
+      },
+      {
+        "number": 557,
+        "text": "        ObserveRegionDiagnosticChange();"
+      },
+      {
+        "number": 558,
+        "text": "        Visibility toolbarBefore = _toolbar.Visibility, chipBefore = _chip.Visibility;"
+      },
+      {
+        "number": 559,
+        "text": "        bool ready = Selection.Width >= 2 && Selection.Height >= 2;"
+      },
+      {
+        "number": 560,
+        "text": "        Editor.Clip = new RectangleGeometry(ready ? new Rect(Selection.X, Selection.Y, Selection.Width, Selection.Height) : Rect.Empty);"
+      },
+      {
+        "number": 561,
+        "text": "        Editor.IsHitTestVisible = ChromeState == FrameChromeState.Ready;"
+      },
+      {
+        "number": 562,
+        "text": "        _toolbar.Visibility = ChromeState == FrameChromeState.Ready ? Visibility.Visible : Visibility.Collapsed;"
+      },
+      {
+        "number": 563,
+        "text": "        _label.Text = $\"{Selection.Width} × {Selection.Height}\";"
+      },
+      {
+        "number": 564,
+        "text": "        _chip.Visibility = ChromeState == FrameChromeState.Ready ? Visibility.Visible : Visibility.Collapsed;"
+      },
+      {
+        "number": 565,
+        "text": "        PositionToolbar();"
+      },
+      {
+        "number": 566,
+        "text": "        _chrome.InvalidateVisual();"
+      },
+      {
+        "number": 567,
+        "text": "        if (toolbarBefore != _toolbar.Visibility || chipBefore != _chip.Visibility || reason != OverlayEvent.RegionChanged ||"
+      },
+      {
+        "number": 568,
+        "text": "            (_liveTrace != null && diagnosticRevision != _visualRevision))"
+      },
+      {
+        "number": 569,
+        "text": "            TraceState(reason);"
+      },
+      {
+        "number": 570,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "start": 676,
+    "end": 740,
+    "claim": "Actual Closing and Closed paths, guarded teardown, and existing OFF anomaly log",
+    "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+    "lines": [
+      {
+        "number": 676,
+        "text": "    internal void Cancel() => Cancel(\"ProgrammaticCancel\");"
+      },
+      {
+        "number": 677,
+        "text": ""
+      },
+      {
+        "number": 678,
+        "text": "    internal void Cancel(string intent)"
+      },
+      {
+        "number": 679,
+        "text": "    {"
+      },
+      {
+        "number": 680,
+        "text": "        if (_closed) return;"
+      },
+      {
+        "number": 681,
+        "text": "        Result = new CaptureSessionResult(CaptureCompletion.Cancelled);"
+      },
+      {
+        "number": 682,
+        "text": "        ObserveCloseIntent(intent);"
+      },
+      {
+        "number": 683,
+        "text": "        Close();"
+      },
+      {
+        "number": 684,
+        "text": "    }"
+      },
+      {
+        "number": 685,
+        "text": ""
+      },
+      {
+        "number": 686,
+        "text": "    protected override void OnClosing(CancelEventArgs e)"
+      },
+      {
+        "number": 687,
+        "text": "    {"
+      },
+      {
+        "number": 688,
+        "text": "        base.OnClosing(e);"
+      },
+      {
+        "number": 689,
+        "text": "        if (!e.Cancel) { ObserveCloseIntent(\"WindowClose\"); PrepareClose(); }"
+      },
+      {
+        "number": 690,
+        "text": "    }"
+      },
+      {
+        "number": 691,
+        "text": ""
+      },
+      {
+        "number": 692,
+        "text": "    private void PrepareClose()"
+      },
+      {
+        "number": 693,
+        "text": "    {"
+      },
+      {
+        "number": 694,
+        "text": "        if (_closed) return;"
+      },
+      {
+        "number": 695,
+        "text": "        _traceAnomaly |= _gesture != FrameGesture.None ||"
+      },
+      {
+        "number": 696,
+        "text": "            (ChromeState == FrameChromeState.Ready && (!ToolbarVisible || _chip.Visibility != Visibility.Visible));"
+      },
+      {
+        "number": 697,
+        "text": "        TraceState(OverlayEvent.Closing);"
+      },
+      {
+        "number": 698,
+        "text": "        CloseToolbarDiagnostics();"
+      },
+      {
+        "number": 699,
+        "text": "        AdvanceDiagnosticRevision();"
+      },
+      {
+        "number": 700,
+        "text": "        _closed = true;"
+      },
+      {
+        "number": 701,
+        "text": "        _toolbar.Visibility = _chip.Visibility = Visibility.Collapsed;"
+      },
+      {
+        "number": 702,
+        "text": "        Editor.IsHitTestVisible = false;"
+      },
+      {
+        "number": 703,
+        "text": "        _chrome.InvalidateVisual();"
+      },
+      {
+        "number": 704,
+        "text": "        TraceState(OverlayEvent.Closed);"
+      },
+      {
+        "number": 705,
+        "text": "        // Window destruction can release capture before OnClosed arrives."
+      },
+      {
+        "number": 706,
+        "text": "        _gesture = FrameGesture.None;"
+      },
+      {
+        "number": 707,
+        "text": "        if (!_rawAccepted && Result.Completion == CaptureCompletion.Cancelled) Selection = Int32Rect.Empty;"
+      },
+      {
+        "number": 708,
+        "text": "    }"
+      },
+      {
+        "number": 709,
+        "text": ""
+      },
+      {
+        "number": 710,
+        "text": "    protected override void OnClosed(EventArgs e)"
+      },
+      {
+        "number": 711,
+        "text": "    {"
+      },
+      {
+        "number": 712,
+        "text": "        PrepareClose();"
+      },
+      {
+        "number": 713,
+        "text": "        Editor.Changed -= OnEditorChanged;"
+      },
+      {
+        "number": 714,
+        "text": "        Editor.EndGesture(); Editor.CommitText();"
+      },
+      {
+        "number": 715,
+        "text": "        if (Editor.IsMouseCaptured) Editor.ReleaseMouseCapture();"
+      },
+      {
+        "number": 716,
+        "text": "        _scene.Children.Remove(Editor);"
+      },
+      {
+        "number": 717,
+        "text": "        Editor.Clip = null;"
+      },
+      {
+        "number": 718,
+        "text": "        if (_hasCapture()) _releaseCapture();"
+      },
+      {
+        "number": 719,
+        "text": "        if (_liveTrace == null && _traceAnomaly) _logState(string.Join(Environment.NewLine, _trace));"
+      },
+      {
+        "number": 720,
+        "text": "        _trace.Clear();"
+      },
+      {
+        "number": 721,
+        "text": "        base.OnClosed(e);"
+      },
+      {
+        "number": 722,
+        "text": "        TraceLiveOnly(OverlayEvent.WindowClosed);"
+      },
+      {
+        "number": 723,
+        "text": "        QueueToolbarSummary();"
+      },
+      {
+        "number": 724,
+        "text": "        DetachDiagnostics();"
+      },
+      {
+        "number": 725,
+        "text": "    }"
+      },
+      {
+        "number": 726,
+        "text": ""
+      },
+      {
+        "number": 727,
+        "text": "    private void TraceState(OverlayEvent reason, DependencyObject? source = null, int data = 0)"
+      },
+      {
+        "number": 728,
+        "text": "    {"
+      },
+      {
+        "number": 729,
+        "text": "        if (_liveTrace != null) { TraceLiveOnly(reason, source, data); return; }"
+      },
+      {
+        "number": 730,
+        "text": "        if (_closed && reason != OverlayEvent.Closed) return;"
+      },
+      {
+        "number": 731,
+        "text": "        _traceAnomaly |= reason is OverlayEvent.CursorReadFailed or OverlayEvent.SecondPress ||"
+      },
+      {
+        "number": 732,
+        "text": "            (reason == OverlayEvent.CaptureRequested && data == 0);"
+      },
+      {
+        "number": 733,
+        "text": "        if (_trace.Count == 20) { _trace.Dequeue(); _traceDropped++; }"
+      },
+      {
+        "number": 734,
+        "text": "        InputSource origin = source == null ? InputSource.None : source == this ? InputSource.Overlay :"
+      },
+      {
+        "number": 735,
+        "text": "            source == Editor ? InputSource.Editor : IsControlSource(source) ? InputSource.Control : InputSource.Other;"
+      },
+      {
+        "number": 736,
+        "text": "        _trace.Enqueue(string.Create(CultureInfo.InvariantCulture,"
+      },
+      {
+        "number": 737,
+        "text": "            $\"id={_traceId} event={reason} source={origin} gesture={_gesture} selection={Selection.X},{Selection.Y},{Selection.Width},{Selection.Height} \" +"
+      },
+      {
+        "number": 738,
+        "text": "            $\"toolbar={_toolbar.Visibility} chip={_chip.Visibility} chrome={ChromeState} handles={(ChromeState == FrameChromeState.Ready ? 8 : 0)} \" +"
+      },
+      {
+        "number": 739,
+        "text": "            $\"end={_lastGestureEnd} point={_lastPoint.X},{_lastPoint.Y} promoted={Convert.ToInt32(_pointerPromoted)} \" +"
+      },
+      {
+        "number": 740,
+        "text": "            $\"bounds={ToolbarBounds.X},{ToolbarBounds.Y},{ToolbarBounds.Width},{ToolbarBounds.Height} \" +"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "start": 776,
+    "end": 802,
+    "claim": "Ordinary chrome rendering omits diagnostic submitted-handle creation when OFF",
+    "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+    "lines": [
+      {
+        "number": 776,
+        "text": "    private sealed class FrameChrome(RegionOverlay overlay) : FrameworkElement"
+      },
+      {
+        "number": 777,
+        "text": "    {"
+      },
+      {
+        "number": 778,
+        "text": "        protected override void OnRender(DrawingContext dc)"
+      },
+      {
+        "number": 779,
+        "text": "        {"
+      },
+      {
+        "number": 780,
+        "text": "            var submitted = overlay._liveTrace == null ? null : new List<SubmittedHandle>();"
+      },
+      {
+        "number": 781,
+        "text": "            try"
+      },
+      {
+        "number": 782,
+        "text": "            {"
+      },
+      {
+        "number": 783,
+        "text": "                var full = new Rect(0, 0, Width, Height);"
+      },
+      {
+        "number": 784,
+        "text": "                Int32Rect s = overlay.Selection;"
+      },
+      {
+        "number": 785,
+        "text": "                var mask = new GeometryGroup { FillRule = FillRule.EvenOdd };"
+      },
+      {
+        "number": 786,
+        "text": "                mask.Children.Add(new RectangleGeometry(full));"
+      },
+      {
+        "number": 787,
+        "text": "                if (s.Width > 0 && s.Height > 0) mask.Children.Add(new RectangleGeometry(new Rect(s.X, s.Y, s.Width, s.Height)));"
+      },
+      {
+        "number": 788,
+        "text": "                dc.DrawGeometry(new SolidColorBrush(Color.FromArgb(150, 9, 14, 19)), null, mask);"
+      },
+      {
+        "number": 789,
+        "text": "                if (s.Width <= 0 || s.Height <= 0) return;"
+      },
+      {
+        "number": 790,
+        "text": "                dc.DrawRectangle(null, new Pen(Brush(\"#B097E9\"), 1), new Rect(s.X + .5, s.Y + .5, Math.Max(0, s.Width - 1), Math.Max(0, s.Height - 1)));"
+      },
+      {
+        "number": 791,
+        "text": "                if (overlay.ChromeState != FrameChromeState.Ready) return;"
+      },
+      {
+        "number": 792,
+        "text": "                foreach (var handle in overlay.FrameHandles())"
+      },
+      {
+        "number": 793,
+        "text": "                {"
+      },
+      {
+        "number": 794,
+        "text": "                    var rectangle = new Rect(handle.Center.X - 4, handle.Center.Y - 4, 8, 8);"
+      },
+      {
+        "number": 795,
+        "text": "                    dc.DrawRectangle(Brush(\"#D3B576\"), new Pen(Brush(\"#090E13\"), 1), rectangle);"
+      },
+      {
+        "number": 796,
+        "text": "                    submitted?.Add(new(handle.Handle, DiagnosticRect.Known(rectangle)));"
+      },
+      {
+        "number": 797,
+        "text": "                }"
+      },
+      {
+        "number": 798,
+        "text": "            }"
+      },
+      {
+        "number": 799,
+        "text": "            finally { if (submitted != null) overlay.ObserveChromeRender(submitted); }"
+      },
+      {
+        "number": 800,
+        "text": "        }"
+      },
+      {
+        "number": 801,
+        "text": "    }"
+      },
+      {
+        "number": 802,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "start": 23,
+    "end": 49,
+    "claim": "Actual reference builder posts WPF work only when called",
+    "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+    "lines": [
+      {
+        "number": 23,
+        "text": "    internal static async Task<Request> CreateAsync(long sequence, long revision, IntPtr window, Drawing.Rectangle desktop,"
+      },
+      {
+        "number": 24,
+        "text": "        FrameworkElement toolbar, FrameworkElement surface, FrameworkElement scene, BitmapSource frozen, DiagnosticRect measured, DiagnosticRect sceneScreen,"
+      },
+      {
+        "number": 25,
+        "text": "        Int32Rect selection, ImmutableArray<Point> handles, DiagnosticRect? excludedChrome = null,"
+      },
+      {
+        "number": 26,
+        "text": "        Func<bool>? isCurrent = null, Action<CallbackCost>? recordCost = null)"
+      },
+      {
+        "number": 27,
+        "text": "    {"
+      },
+      {
+        "number": 28,
+        "text": "        scene.Dispatcher.VerifyAccess();"
+      },
+      {
+        "number": 29,
+        "text": "        Builder? builder = null;"
+      },
+      {
+        "number": 30,
+        "text": "        async Task Step(string stage, Action action, int renderedPixels = 0)"
+      },
+      {
+        "number": 31,
+        "text": "        {"
+      },
+      {
+        "number": 32,
+        "text": "            await scene.Dispatcher.InvokeAsync(() =>"
+      },
+      {
+        "number": 33,
+        "text": "            {"
+      },
+      {
+        "number": 34,
+        "text": "                long started = Stopwatch.GetTimestamp();"
+      },
+      {
+        "number": 35,
+        "text": "                bool completed = false;"
+      },
+      {
+        "number": 36,
+        "text": "                try"
+      },
+      {
+        "number": 37,
+        "text": "                {"
+      },
+      {
+        "number": 38,
+        "text": "                    if (isCurrent?.Invoke() == false) throw new OperationCanceledException();"
+      },
+      {
+        "number": 39,
+        "text": "                    action(); completed = true;"
+      },
+      {
+        "number": 40,
+        "text": "                    if (isCurrent?.Invoke() == false) throw new OperationCanceledException();"
+      },
+      {
+        "number": 41,
+        "text": "                }"
+      },
+      {
+        "number": 42,
+        "text": "                finally"
+      },
+      {
+        "number": 43,
+        "text": "                {"
+      },
+      {
+        "number": 44,
+        "text": "                    recordCost?.Invoke(new(stage, Stopwatch.GetElapsedTime(started).TotalMilliseconds,"
+      },
+      {
+        "number": 45,
+        "text": "                        completed ? renderedPixels : 0, builder == null ? 0 : builder.Area.Width * builder.Area.Height, completed));"
+      },
+      {
+        "number": 46,
+        "text": "                }"
+      },
+      {
+        "number": 47,
+        "text": "            }, DispatcherPriority.Background);"
+      },
+      {
+        "number": 48,
+        "text": "        }"
+      },
+      {
+        "number": 49,
+        "text": "        await Step(\"prepare\", () => builder = new(desktop, toolbar, surface, frozen, measured, sceneScreen, selection, handles, excludedChrome));"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "start": 37,
+    "end": 87,
+    "claim": "Native capture queue starts worker work only on Submit",
+    "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+    "lines": [
+      {
+        "number": 37,
+        "text": "    internal static readonly CaptureQueue Queue = new(Run);"
+      },
+      {
+        "number": 38,
+        "text": "    internal static long DeadlineAfter(int milliseconds) => Stopwatch.GetTimestamp() + (long)(milliseconds * Stopwatch.Frequency / 1000d);"
+      },
+      {
+        "number": 39,
+        "text": "    internal static Result Unknown(long sequence, Reason reason, int code = 0) => new(sequence, Verdict.Unknown, reason, Code: code);"
+      },
+      {
+        "number": 40,
+        "text": ""
+      },
+      {
+        "number": 41,
+        "text": "    internal sealed class CaptureQueue(Func<Request, Result> capture)"
+      },
+      {
+        "number": 42,
+        "text": "    {"
+      },
+      {
+        "number": 43,
+        "text": "        private readonly object _gate = new();"
+      },
+      {
+        "number": 44,
+        "text": "        private (Request Request, TaskCompletionSource<Result> Completion)? _latest;"
+      },
+      {
+        "number": 45,
+        "text": "        private bool _running;"
+      },
+      {
+        "number": 46,
+        "text": "        internal Task<Result> Submit(Request request)"
+      },
+      {
+        "number": 47,
+        "text": "        {"
+      },
+      {
+        "number": 48,
+        "text": "            var completion = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously);"
+      },
+      {
+        "number": 49,
+        "text": "            lock (_gate)"
+      },
+      {
+        "number": 50,
+        "text": "            {"
+      },
+      {
+        "number": 51,
+        "text": "                if (_latest is { } replaced) replaced.Completion.SetResult(Unknown(replaced.Request.Sequence, Reason.Superseded));"
+      },
+      {
+        "number": 52,
+        "text": "                _latest = (request, completion);"
+      },
+      {
+        "number": 53,
+        "text": "                if (!_running) { _running = true; _ = Task.Run(Drain); }"
+      },
+      {
+        "number": 54,
+        "text": "            }"
+      },
+      {
+        "number": 55,
+        "text": "            return completion.Task;"
+      },
+      {
+        "number": 56,
+        "text": "        }"
+      },
+      {
+        "number": 57,
+        "text": "        private void Drain()"
+      },
+      {
+        "number": 58,
+        "text": "        {"
+      },
+      {
+        "number": 59,
+        "text": "            while (true)"
+      },
+      {
+        "number": 60,
+        "text": "            {"
+      },
+      {
+        "number": 61,
+        "text": "                (Request Request, TaskCompletionSource<Result> Completion) work;"
+      },
+      {
+        "number": 62,
+        "text": "                lock (_gate)"
+      },
+      {
+        "number": 63,
+        "text": "                {"
+      },
+      {
+        "number": 64,
+        "text": "                    if (_latest == null) { _running = false; return; }"
+      },
+      {
+        "number": 65,
+        "text": "                    work = _latest.Value; _latest = null;"
+      },
+      {
+        "number": 66,
+        "text": "                }"
+      },
+      {
+        "number": 67,
+        "text": "                Result result;"
+      },
+      {
+        "number": 68,
+        "text": "                try { result = Stopwatch.GetTimestamp() > work.Request.DeadlineTicks ? Unknown(work.Request.Sequence, Reason.Deadline) : capture(work.Request); }"
+      },
+      {
+        "number": 69,
+        "text": "                catch (Exception error) { result = Unknown(work.Request.Sequence, Reason.WorkerFailure, error.HResult); }"
+      },
+      {
+        "number": 70,
+        "text": "                work.Completion.SetResult(result);"
+      },
+      {
+        "number": 71,
+        "text": "            }"
+      },
+      {
+        "number": 72,
+        "text": "        }"
+      },
+      {
+        "number": 73,
+        "text": "    }"
+      },
+      {
+        "number": 74,
+        "text": ""
+      },
+      {
+        "number": 75,
+        "text": "    internal static Result Run(Request request)"
+      },
+      {
+        "number": 76,
+        "text": "    {"
+      },
+      {
+        "number": 77,
+        "text": "        if (request.Area.Width <= 0 || request.Area.Height <= 0 || request.Area.Width > ToolbarProbeReference.MaximumWidth ||"
+      },
+      {
+        "number": 78,
+        "text": "            request.Area.Height > ToolbarProbeReference.MaximumHeight || !request.Client.Contains(request.Area) ||"
+      },
+      {
+        "number": 79,
+        "text": "            request.Controls.Length > 2 || request.Controls.Any(c => c.Area.Width != 3 || c.Area.Height != 3 || !request.Client.Contains(c.Area)))"
+      },
+      {
+        "number": 80,
+        "text": "            return Unknown(request.Sequence, Reason.Geometry);"
+      },
+      {
+        "number": 81,
+        "text": "        if (Stopwatch.GetTimestamp() > request.DeadlineTicks) return Unknown(request.Sequence, Reason.Deadline);"
+      },
+      {
+        "number": 82,
+        "text": "        Result result = Classify(request, Observe(request));"
+      },
+      {
+        "number": 83,
+        "text": "        return Stopwatch.GetTimestamp() > request.DeadlineTicks ? result with { Verdict = Verdict.Unknown, Reason = Reason.Deadline } : result;"
+      },
+      {
+        "number": 84,
+        "text": "    }"
+      },
+      {
+        "number": 85,
+        "text": "    internal static Result Classify(Request request, Observation observation)"
+      },
+      {
+        "number": 86,
+        "text": "    {"
+      },
+      {
+        "number": 87,
+        "text": "        Result Finish(Verdict verdict, Reason reason, int d = 0, int p = 0, int a = 0, int controls = 0) =>"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "start": 179,
+    "end": 194,
+    "claim": "Native screen and control capture occurs in Observe",
+    "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+    "lines": [
+      {
+        "number": 179,
+        "text": "    internal static Observation Observe(Request request)"
+      },
+      {
+        "number": 180,
+        "text": "    {"
+      },
+      {
+        "number": 181,
+        "text": "        long started = Stopwatch.GetTimestamp();"
+      },
+      {
+        "number": 182,
+        "text": "        DateTimeOffset utc = DateTimeOffset.UtcNow;"
+      },
+      {
+        "number": 183,
+        "text": "        NativeFacts before = ReadFacts(request);"
+      },
+      {
+        "number": 184,
+        "text": "        Pixels? screen = null;"
+      },
+      {
+        "number": 185,
+        "text": "        var controls = ImmutableArray.CreateBuilder<Pixels>();"
+      },
+      {
+        "number": 186,
+        "text": "        int code = 0;"
+      },
+      {
+        "number": 187,
+        "text": "        try"
+      },
+      {
+        "number": 188,
+        "text": "        {"
+      },
+      {
+        "number": 189,
+        "text": "            screen = Capture(request.Area);"
+      },
+      {
+        "number": 190,
+        "text": "            foreach (Control control in request.Controls) controls.Add(Capture(control.Area));"
+      },
+      {
+        "number": 191,
+        "text": "        }"
+      },
+      {
+        "number": 192,
+        "text": "        catch (System.ComponentModel.Win32Exception error) { code = error.NativeErrorCode; }"
+      },
+      {
+        "number": 193,
+        "text": "        NativeFacts after = ReadFacts(request);"
+      },
+      {
+        "number": 194,
+        "text": "        return new(screen, controls.ToImmutable(), before, after, code, Stopwatch.GetElapsedTime(started).TotalMilliseconds,"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "start": 233,
+    "end": 251,
+    "claim": "Actual screen BitBlt implementation",
+    "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+    "lines": [
+      {
+        "number": 233,
+        "text": "    private static Pixels Capture(Drawing.Rectangle area)"
+      },
+      {
+        "number": 234,
+        "text": "    {"
+      },
+      {
+        "number": 235,
+        "text": "        using var bitmap = new Drawing.Bitmap(area.Width, area.Height, Drawing.Imaging.PixelFormat.Format32bppArgb);"
+      },
+      {
+        "number": 236,
+        "text": "        using (Drawing.Graphics graphics = Drawing.Graphics.FromImage(bitmap))"
+      },
+      {
+        "number": 237,
+        "text": "        {"
+      },
+      {
+        "number": 238,
+        "text": "            IntPtr source = GetDC(IntPtr.Zero);"
+      },
+      {
+        "number": 239,
+        "text": "            if (source == IntPtr.Zero) throw new System.ComponentModel.Win32Exception(Marshal.GetLastWin32Error());"
+      },
+      {
+        "number": 240,
+        "text": "            IntPtr target = graphics.GetHdc();"
+      },
+      {
+        "number": 241,
+        "text": "            try"
+      },
+      {
+        "number": 242,
+        "text": "            {"
+      },
+      {
+        "number": 243,
+        "text": "                if (!BitBlt(target, 0, 0, area.Width, area.Height, source, area.X, area.Y, 0x40CC0020))"
+      },
+      {
+        "number": 244,
+        "text": "                    throw new System.ComponentModel.Win32Exception(Marshal.GetLastWin32Error());"
+      },
+      {
+        "number": 245,
+        "text": "            }"
+      },
+      {
+        "number": 246,
+        "text": "            finally { graphics.ReleaseHdc(target); ReleaseDC(IntPtr.Zero, source); }"
+      },
+      {
+        "number": 247,
+        "text": "        }"
+      },
+      {
+        "number": 248,
+        "text": "        Drawing.Imaging.BitmapData data = bitmap.LockBits(new(0, 0, area.Width, area.Height), Drawing.Imaging.ImageLockMode.ReadOnly,"
+      },
+      {
+        "number": 249,
+        "text": "            Drawing.Imaging.PixelFormat.Format32bppArgb);"
+      },
+      {
+        "number": 250,
+        "text": "        try"
+      },
+      {
+        "number": 251,
+        "text": "        {"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+    "start": 22,
+    "end": 60,
+    "claim": "Session task queue and shutdown drain",
+    "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+    "lines": [
+      {
+        "number": 22,
+        "text": "    internal static Task<RegionOverlay.LogWriteResult> QueueOverlaySession(string row,"
+      },
+      {
+        "number": 23,
+        "text": "        Func<string, RegionOverlay.LogWriteResult>? sink = null)"
+      },
+      {
+        "number": 24,
+        "text": "    {"
+      },
+      {
+        "number": 25,
+        "text": "        lock (SessionQueueGate)"
+      },
+      {
+        "number": 26,
+        "text": "        {"
+      },
+      {
+        "number": 27,
+        "text": "            if (_pendingSessionWrites >= 64)"
+      },
+      {
+        "number": 28,
+        "text": "            {"
+      },
+      {
+        "number": 29,
+        "text": "                SessionWriteFailures++;"
+      },
+      {
+        "number": 30,
+        "text": "                LastSessionWrite = new(RegionOverlay.LogWriteStatus.Failed, 8);"
+      },
+      {
+        "number": 31,
+        "text": "                return Task.FromResult(LastSessionWrite);"
+      },
+      {
+        "number": 32,
+        "text": "            }"
+      },
+      {
+        "number": 33,
+        "text": "            _pendingSessionWrites++;"
+      },
+      {
+        "number": 34,
+        "text": "            Task<RegionOverlay.LogWriteResult> next = _sessionWrites.ContinueWith(_ =>"
+      },
+      {
+        "number": 35,
+        "text": "            {"
+      },
+      {
+        "number": 36,
+        "text": "                RegionOverlay.LogWriteResult result;"
+      },
+      {
+        "number": 37,
+        "text": "                try { result = (sink ?? TryLogOverlaySession)(row); }"
+      },
+      {
+        "number": 38,
+        "text": "                catch (Exception error) { result = new(RegionOverlay.LogWriteStatus.Failed, error.HResult); }"
+      },
+      {
+        "number": 39,
+        "text": "                lock (SessionQueueGate)"
+      },
+      {
+        "number": 40,
+        "text": "                {"
+      },
+      {
+        "number": 41,
+        "text": "                    LastSessionWrite = result;"
+      },
+      {
+        "number": 42,
+        "text": "                    if (result.Status == RegionOverlay.LogWriteStatus.Failed) SessionWriteFailures++;"
+      },
+      {
+        "number": 43,
+        "text": "                    if (result.Status == RegionOverlay.LogWriteStatus.Suppressed) SessionWriteSuppressions++;"
+      },
+      {
+        "number": 44,
+        "text": "                    _pendingSessionWrites--;"
+      },
+      {
+        "number": 45,
+        "text": "                }"
+      },
+      {
+        "number": 46,
+        "text": "                return result;"
+      },
+      {
+        "number": 47,
+        "text": "            }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);"
+      },
+      {
+        "number": 48,
+        "text": "            _sessionWrites = next;"
+      },
+      {
+        "number": 49,
+        "text": "            return next;"
+      },
+      {
+        "number": 50,
+        "text": "        }"
+      },
+      {
+        "number": 51,
+        "text": "    }"
+      },
+      {
+        "number": 52,
+        "text": ""
+      },
+      {
+        "number": 53,
+        "text": "    internal static bool DrainOverlaySessions(TimeSpan timeout)"
+      },
+      {
+        "number": 54,
+        "text": "    {"
+      },
+      {
+        "number": 55,
+        "text": "        Task pending;"
+      },
+      {
+        "number": 56,
+        "text": "        lock (SessionQueueGate) pending = _sessionWrites;"
+      },
+      {
+        "number": 57,
+        "text": "        return pending.Wait(timeout);"
+      },
+      {
+        "number": 58,
+        "text": "    }"
+      },
+      {
+        "number": 59,
+        "text": ""
+      },
+      {
+        "number": 60,
+        "text": "    internal static RegionOverlay.LogWriteResult TryLogOverlaySession(string row) => Current is App { _diagnostics: true }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "start": 208,
+    "end": 227,
+    "claim": "Existing App shutdown drains accepted session tasks without submitting new work",
+    "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+    "lines": [
+      {
+        "number": 208,
+        "text": "    protected override void OnSessionEnding(SessionEndingCancelEventArgs e)"
+      },
+      {
+        "number": 209,
+        "text": "    {"
+      },
+      {
+        "number": 210,
+        "text": "        IsExiting = true;"
+      },
+      {
+        "number": 211,
+        "text": "        base.OnSessionEnding(e);"
+      },
+      {
+        "number": 212,
+        "text": "    }"
+      },
+      {
+        "number": 213,
+        "text": ""
+      },
+      {
+        "number": 214,
+        "text": "    protected override void OnExit(ExitEventArgs e)"
+      },
+      {
+        "number": 215,
+        "text": "    {"
+      },
+      {
+        "number": 216,
+        "text": "        DrainOverlaySessions(TimeSpan.FromMilliseconds(250));"
+      },
+      {
+        "number": 217,
+        "text": "        IsExiting = true;"
+      },
+      {
+        "number": 218,
+        "text": "        ClosePins();"
+      },
+      {
+        "number": 219,
+        "text": "        _countdown?.Stop();"
+      },
+      {
+        "number": 220,
+        "text": "        if (_tray is not null)"
+      },
+      {
+        "number": 221,
+        "text": "        {"
+      },
+      {
+        "number": 222,
+        "text": "            _tray.Visible = false;"
+      },
+      {
+        "number": 223,
+        "text": "            _trayMenu?.Dispose();"
+      },
+      {
+        "number": 224,
+        "text": "            _tray.Dispose();"
+      },
+      {
+        "number": 225,
+        "text": "        }"
+      },
+      {
+        "number": 226,
+        "text": "        _trayIcon?.Dispose();"
+      },
+      {
+        "number": 227,
+        "text": "        base.OnExit(e);"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "start": 235,
+    "end": 253,
+    "claim": "Existing anomaly logger writes application.log rather than a new session",
+    "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+    "lines": [
+      {
+        "number": 235,
+        "text": "    internal static void LogOverlayDiagnostic(string diagnostic)"
+      },
+      {
+        "number": 236,
+        "text": "    {"
+      },
+      {
+        "number": 237,
+        "text": "        if (Current is App { _diagnostics: true }) return;"
+      },
+      {
+        "number": 238,
+        "text": "        AppendLog(\"Overlay \" + diagnostic);"
+      },
+      {
+        "number": 239,
+        "text": "    }"
+      },
+      {
+        "number": 240,
+        "text": ""
+      },
+      {
+        "number": 241,
+        "text": "    private static void AppendLog(string diagnostic)"
+      },
+      {
+        "number": 242,
+        "text": "    {"
+      },
+      {
+        "number": 243,
+        "text": "        try"
+      },
+      {
+        "number": 244,
+        "text": "        {"
+      },
+      {
+        "number": 245,
+        "text": "            // Never persist exception messages: provider URLs, tokens and image text can occur in them."
+      },
+      {
+        "number": 246,
+        "text": "            string directory = DiagnosticLogDirectory;"
+      },
+      {
+        "number": 247,
+        "text": "            Directory.CreateDirectory(directory);"
+      },
+      {
+        "number": 248,
+        "text": "            string path = Path.Combine(directory, \"application.log\");"
+      },
+      {
+        "number": 249,
+        "text": "            if (File.Exists(path) && new FileInfo(path).Length > 256 * 1024) File.Move(path, path + \".previous\", true);"
+      },
+      {
+        "number": 250,
+        "text": "            File.AppendAllText(path, $\"{DateTimeOffset.UtcNow:O} {diagnostic}{Environment.NewLine}\");"
+      },
+      {
+        "number": 251,
+        "text": "        }"
+      },
+      {
+        "number": 252,
+        "text": "        catch (Exception) { /* Diagnostics must never stop capture or error recovery. */ }"
+      },
+      {
+        "number": 253,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "start": 144,
+    "end": 168,
+    "claim": "Existing integrated OFF lifetime assertion extended by the external harness",
+    "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+    "lines": [
+      {
+        "number": 144,
+        "text": "    private static void OverlayLifetime()"
+      },
+      {
+        "number": 145,
+        "text": "    {"
+      },
+      {
+        "number": 146,
+        "text": "        foreach (bool enabled in new[] { false, true })"
+      },
+      {
+        "number": 147,
+        "text": "        {"
+      },
+      {
+        "number": 148,
+        "text": "            var lines = new List<string>(); var requests = new List<Request>(); var pending = new List<TaskCompletionSource<Result>>();"
+      },
+      {
+        "number": 149,
+        "text": "            int writerThread = 0, uiThread = Environment.CurrentManagedThreadId;"
+      },
+      {
+        "number": 150,
+        "text": "            var overlay = new RegionOverlay(Background(), new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = enabled },"
+      },
+      {
+        "number": 151,
+        "text": "                logState: _ => { }, readDiagnosticModifiers: () => ModifierKeys.Control | ModifierKeys.Shift,"
+      },
+      {
+        "number": 152,
+        "text": "                appendTraceSnapshot: _ => new(LogWriteStatus.Written), readNativeSnapshot: _ => Facts().Geometry,"
+      },
+      {
+        "number": 153,
+        "text": "                appendSessionSummary: row => { writerThread = Environment.CurrentManagedThreadId; lines.Add(row); return new(LogWriteStatus.Written); },"
+      },
+      {
+        "number": 154,
+        "text": "                runToolbarProbe: request => { requests.Add(request); var tcs = new TaskCompletionSource<Result>(TaskCreationOptions.RunContinuationsAsynchronously); pending.Add(tcs); return tcs.Task; },"
+      },
+      {
+        "number": 155,
+        "text": "                createToolbarReference: sequence => Fixture(sequence));"
+      },
+      {
+        "number": 156,
+        "text": "            overlay.SetRegion(new(100, 100, 300, 200)); Layout(overlay);"
+      },
+      {
+        "number": 157,
+        "text": "            Require(Mark(overlay) == enabled, \"Manual probe must keep the real keyboard adapter's enabled gate.\");"
+      },
+      {
+        "number": 158,
+        "text": "            overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16)); overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(16));"
+      },
+      {
+        "number": 159,
+        "text": "            overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(32));"
+      },
+      {
+        "number": 160,
+        "text": "            Require(requests.Count == 0, \"Duplicate composition timestamps must not dispatch early.\");"
+      },
+      {
+        "number": 161,
+        "text": "            overlay.ObserveCompositionFrame(TimeSpan.FromMilliseconds(48));"
+      },
+      {
+        "number": 162,
+        "text": "            Pump();"
+      },
+      {
+        "number": 163,
+        "text": "            if (!enabled)"
+      },
+      {
+        "number": 164,
+        "text": "            {"
+      },
+      {
+        "number": 165,
+        "text": "                overlay.Cancel(); Require(!overlay.ToolbarFrameWaitAttached && overlay.SummaryWrite == null && lines.Count == 0,"
+      },
+      {
+        "number": 166,
+        "text": "                    \"Diagnostics off must add no capture, subscription, or summary writer work.\"); continue;"
+      },
+      {
+        "number": 167,
+        "text": "            }"
+      },
+      {
+        "number": 168,
+        "text": "            Require(requests.Count == 1 && !overlay.ToolbarFrameWaitAttached, \"Three distinct frames must dispatch once and detach Rendering.\");"
+      }
+    ]
+  }
+]

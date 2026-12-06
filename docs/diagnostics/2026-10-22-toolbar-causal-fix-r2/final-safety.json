@@ -1,0 +1,1230 @@
+{
+  "recordedUtc": "2026-10-22T18:11:57.8626510+00:00",
+  "passed": false,
+  "head": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "rootSourceIdentity": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "expected": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "current": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "expected": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "current": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "expected": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "current": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "expected": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "current": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "expected": "7E776F7EC36BAD460523971A5473B04E4C296389F3B44A72271AD6B666C341B4",
+      "current": "7E776F7EC36BAD460523971A5473B04E4C296389F3B44A72271AD6B666C341B4",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "expected": "9720AFB71031BE3B37F61111D2FDDDD8CEA83C760836B52A2D0097BEF7EBB180",
+      "current": "9720AFB71031BE3B37F61111D2FDDDD8CEA83C760836B52A2D0097BEF7EBB180",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "expected": "D80E3B4630E821A5791D523F5CE937691CBE841AD846E80ACD97589D35C19062",
+      "current": "D80E3B4630E821A5791D523F5CE937691CBE841AD846E80ACD97589D35C19062",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "expected": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "current": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "expected": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "current": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "expected": "A06CA1D4BA15F69BBBA1EAE52A1C950877F7159DC840D95554943DE26AF363A5",
+      "current": "A06CA1D4BA15F69BBBA1EAE52A1C950877F7159DC840D95554943DE26AF363A5",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "expected": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "current": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "expected": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "current": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "expected": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "current": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "unchanged": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "expected": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "current": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "expected": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "current": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "unchanged": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "expected": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "current": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "expected": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "current": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "unchanged": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "expected": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "current": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "unchanged": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+      "expected": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "current": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "unchanged": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+      "expected": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "current": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "unchanged": true
+    }
+  ],
+  "measuredSourceIdentity": [
+    {
+      "path": "tests/ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "expected": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "current": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\Round1Reference.cs",
+      "expected": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "current": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\Program.cs",
+      "expected": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "current": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "expected": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "current": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "unchanged": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "expected": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "current": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml.cs",
+      "expected": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "current": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "expected": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "current": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml",
+      "expected": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6",
+      "current": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\app.manifest",
+      "expected": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA",
+      "current": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\AppSettings.cs",
+      "expected": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8",
+      "current": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\AppDiagnostics.cs",
+      "expected": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "current": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\TrayMenu.cs",
+      "expected": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420",
+      "current": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Theme.xaml",
+      "expected": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4",
+      "current": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "expected": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF",
+      "current": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "expected": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F",
+      "current": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+      "expected": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D",
+      "current": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "expected": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628",
+      "current": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "expected": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1",
+      "current": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "expected": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C",
+      "current": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "expected": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2",
+      "current": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "expected": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59",
+      "current": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "expected": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA",
+      "current": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "expected": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD",
+      "current": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\OcrResultWindow.cs",
+      "expected": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C",
+      "current": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+      "expected": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD",
+      "current": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml",
+      "expected": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1",
+      "current": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.ico",
+      "expected": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27",
+      "current": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.csproj",
+      "expected": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "current": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Icons.xaml",
+      "expected": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150",
+      "current": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\GlassWindow.cs",
+      "expected": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729",
+      "current": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Glass.xaml",
+      "expected": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD",
+      "current": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "expected": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "current": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "expected": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54",
+      "current": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "expected": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4",
+      "current": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "expected": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE",
+      "current": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "expected": "44DB67FB81D340FB99EF1DCC5BBE53CDADD53B934E0FCAA04E2C1AA95371737D",
+      "current": "44DB67FB81D340FB99EF1DCC5BBE53CDADD53B934E0FCAA04E2C1AA95371737D",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+      "expected": "7ECC175D429F9D5189EDAFFF05E61C7552E979DBEE9F12A20275503987D25933",
+      "current": "7ECC175D429F9D5189EDAFFF05E61C7552E979DBEE9F12A20275503987D25933",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "expected": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921",
+      "current": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "expected": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "current": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "expected": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "current": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "expected": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "current": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+      "expected": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C",
+      "current": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "expected": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "current": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "expected": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "current": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "expected": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "current": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "expected": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "current": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "expected": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA",
+      "current": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA",
+      "unchanged": true
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "expected": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876",
+      "current": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876",
+      "unchanged": true
+    }
+  ],
+  "productBuildSourceIdentity": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\TrayMenu.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Theme.xaml",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiService.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\OcrResultWindow.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\MainWindow.xaml.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\MainWindow.xaml",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\KairosCapture.ico",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\KairosCapture.csproj",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Icons.xaml",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\GlassWindow.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Glass.xaml",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\PinWindow.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\CaptureService.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\AppSettings.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\AppDiagnostics.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\App.xaml.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\App.xaml",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\app.manifest",
+      "unchanged": true
+    }
+  ],
+  "productBinarySha256": "69F7CBD4CEFCB1F3FE2B2CB4BCF6B92EFAA2AEEC2D0DA4DA782DA60CC0105637",
+  "fixtureBinarySha256": "DAD656B9105FEC49DC5A30BAA43C32EAFB6828379BEC331F65D40C282AE75532",
+  "ownedProcessesRemaining": [],
+  "recordedSeriesProcessesExited": [
+    {
+      "name": "fixture-build",
+      "pid": 79160,
+      "startTimeUtc": "2026-10-22T17:58:07.4706384Z",
+      "exitCode": 0,
+      "exited": true
+    },
+    {
+      "name": "fixture-01",
+      "pid": 82572,
+      "startTimeUtc": "2026-10-22T17:58:12.7560676Z",
+      "exitCode": 0,
+      "exited": true
+    },
+    {
+      "name": "fixture-02",
+      "pid": 73476,
+      "startTimeUtc": "2026-10-22T17:58:24.0336675Z",
+      "exitCode": 0,
+      "exited": true
+    },
+    {
+      "name": "fixture-03",
+      "pid": 34636,
+      "startTimeUtc": "2026-10-22T17:58:40.5387618Z",
+      "exitCode": 1,
+      "exited": true
+    }
+  ],
+  "cleanupAndSourceIdentityPassed": true,
+  "existingProducts": [
+    {
+      "pid": 64188,
+      "startUtc": "2026-10-21T15:31:22.6098923Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    }
+  ],
+  "rootProductUnchanged": true,
+  "nativeResults": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-01\\result.json",
+      "exit": 0,
+      "foregroundUnchanged": true,
+      "productBefore": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "productAfter": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "noOverlayHwnd": true,
+      "noMouseCapture": true,
+      "assemblyMatches": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-02\\result.json",
+      "exit": 0,
+      "foregroundUnchanged": true,
+      "productBefore": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "productAfter": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "noOverlayHwnd": true,
+      "noMouseCapture": true,
+      "assemblyMatches": true
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\final\\run-03\\result.json",
+      "exit": 1,
+      "foregroundUnchanged": false,
+      "productBefore": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "productAfter": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "noOverlayHwnd": null,
+      "noMouseCapture": null,
+      "assemblyMatches": true
+    }
+  ],
+  "writesOutsideAuthorizedPaths": [],
+  "gitStatus": [
+    " M src/KairosCapture/App.OverlayDiagnostics.cs",
+    " M src/KairosCapture/App.xaml.cs",
+    " M src/KairosCapture/AppDiagnostics.cs",
+    " M src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    " M src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    " M src/KairosCapture/Capture/RegionOverlay.cs",
+    " M src/KairosCapture/KairosCapture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analysis-exit.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/App.OverlayDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/App.xaml.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/AppDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/RegionOverlay.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/src/KairosCapture/KairosCapture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/tests/ToolbarProbeFixture/Program.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/before/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/copy-identity.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/diff-check.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-safety.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/build.binlog",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/diagnostic-logs/capture-retention-279ba52b68fe428a9685d3ebcd53b83c/overlay-diagnostics.log.previous",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/diagnostic-logs/capture-retention-279ba52b68fe428a9685d3ebcd53b83c/retention.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/diagnostic-logs/hard-rotation-e6c13ab1074c4b5da190851493a23864/overlay-diagnostics.log.previous",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/diagnostic-logs/hard-rotation-e6c13ab1074c4b5da190851493a23864/rotation.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/dotnet-home/.dotnet/10.0.401.dotnetFirstUseSentinel",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/dotnet-home/.dotnet/10.0.401.toolpath.sentinel",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.bcl.cryptography.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.dependencyinjection.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.logging.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.jsonwebtokens.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.logging.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.tokens.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.bcl.cryptography.10.0.2.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.dependencyinjection.abstractions.8.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.logging.abstractions.8.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.abstractions.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.jsonwebtokens.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.logging.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.tokens.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/repository_signatures_5.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/service_index.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_base.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_update.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_index.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net461/Microsoft.Bcl.Cryptography.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net462/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net8.0/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/netcoreapp2.0/Microsoft.Bcl.Cryptography.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.bcl.cryptography/10.0.2/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/LICENSE.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net462/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net6.0/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/LICENSE.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net462/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-01/result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-02/result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-03/result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/self-test/self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/series-commands.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/temp/KairosCapture-diagnostics-0023746159d9447aad54d47cb6ccecc1/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/temp/KairosCapture-diagnostics-201110ec3ecb4e18a7029c511140f90a/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/temp/KairosCapture-diagnostics-3ee181e24acc4e44ae97e616a7dbab28/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/fix.diff",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/input-evidence.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/App.OverlayDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/App.xaml.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/AppDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/RegionOverlay.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/src/KairosCapture/KairosCapture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/tests/ToolbarProbeFixture/Program.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/patchcheck/tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-measurement.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-process-observation.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/build.binlog",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/diagnostic-logs/capture-retention-caf4b2dd49f94ced9ba4a3a15ad4afb7/overlay-diagnostics.log.previous",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/diagnostic-logs/capture-retention-caf4b2dd49f94ced9ba4a3a15ad4afb7/retention.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/diagnostic-logs/hard-rotation-cd2b4ea23c0c44e1aad161069d2a13b6/overlay-diagnostics.log.previous",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/diagnostic-logs/hard-rotation-cd2b4ea23c0c44e1aad161069d2a13b6/rotation.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/dotnet-home/.dotnet/10.0.401.dotnetFirstUseSentinel",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/dotnet-home/.dotnet/10.0.401.toolpath.sentinel",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture-source/CompleteCallbackMeasurement.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture-source/FullReferenceBaseline.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture-source/Program.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture-source/Round1Reference.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture-source/ToolbarProbeFixture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture/binary-hashes.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture/commands.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture/result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.bcl.cryptography.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.dependencyinjection.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.extensions.logging.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.abstractions.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.jsonwebtokens.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.logging.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/list_microsoft.identitymodel.tokens.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.bcl.cryptography.10.0.2.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.dependencyinjection.abstractions.8.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.extensions.logging.abstractions.8.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.abstractions.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.jsonwebtokens.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.logging.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/nupkg_microsoft.identitymodel.tokens.8.23.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/repository_signatures_5.0.0.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/service_index.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_base.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_data_update.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-http/670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json/vuln_index.dat",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net461/Microsoft.Bcl.Cryptography.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net462/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/net8.0/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/buildTransitive/netcoreapp2.0/Microsoft.Bcl.Cryptography.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net10.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net462/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net8.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/net9.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.0/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/lib/netstandard2.1/Microsoft.Bcl.Cryptography.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/microsoft.bcl.cryptography.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.bcl.cryptography/10.0.2/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/LICENSE.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net462/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/net6.0/_._",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/Icon.png",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/LICENSE.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/PACKAGE.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/THIRD-PARTY-NOTICES.TXT",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net461/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net462/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/buildTransitive/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.targets",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net462/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net7.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.extensions.logging.abstractions/8.0.0/useSharedDesignerContext.txt",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net10.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net462/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net472/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net6.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net8.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/net9.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Abstractions.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.abstractions/8.23.0/microsoft.identitymodel.abstractions.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net462/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net472/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.JsonWebTokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.jsonwebtokens/8.23.0/microsoft.identitymodel.jsonwebtokens.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net10.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net462/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net472/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net6.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net8.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/net9.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Logging.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.logging/8.23.0/microsoft.identitymodel.logging.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.nupkg.metadata",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/.signature.p7s",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/README.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net10.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net462/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net472/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net6.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net8.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/net9.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.dll",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/lib/netstandard2.0/Microsoft.IdentityModel.Tokens.xml",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/nuget-packages/microsoft.identitymodel.tokens/8.23.0/microsoft.identitymodel.tokens.nuspec",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/self-test/self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/temp/KairosCapture-diagnostics-64299b48cd5240bfa6e30779cbb682bc/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/temp/KairosCapture-diagnostics-e3196516d8c943e78f805a5c58925f18/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/temp/KairosCapture-diagnostics-f6594c0c29324ed79d818efb857aa534/openai-session.lock",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/summary.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "?? src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "?? src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "?? src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "?? src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "?? src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "?? tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+    "?? tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "?? tests/ToolbarProbeFixture/Program.cs",
+    "?? tests/ToolbarProbeFixture/Round1Reference.cs",
+    "?? tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj"
+  ],
+  "independentReview": false,
+  "commitCreated": false
+}

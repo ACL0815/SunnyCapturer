@@ -1,0 +1,165 @@
+# branch.oid b44a54a279f267f6e4c2305e6cae462c992f0665
+# branch.head dev
+# branch.upstream origin/master
+# branch.ab +101 -0
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 0fa5cbb9900a71e81347879ffa2221d54a2fc423 docs/diagnostics/2026-10-22-toolbar-baseline/README.md
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 e10623c4eafe8cc9f256f8040c794ccce95a20bc docs/diagnostics/2026-10-22-toolbar-baseline/baseline-run.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 ad92d6e7174cc81cc1801dab56a9cc6551825a18 docs/diagnostics/2026-10-22-toolbar-baseline/build.stdout.txt
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 79409a0058062b092da9742c69e80e2081fb7685 docs/diagnostics/2026-10-22-toolbar-baseline/desktop-preflight.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 9169fcd44d32bd217950f0bdf0f660543d4be75b docs/diagnostics/2026-10-22-toolbar-baseline/desktop-preflight.ps1
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 b5fd8917fdcf562a0e92fc372f502b5944766fb0 docs/diagnostics/2026-10-22-toolbar-baseline/final-verification.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 d211388ec1e8da57a6cce533f85ab74cdac34888 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/PixelProbe.csproj
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 a907e89c346e50a4664e6bda0fc44b6de70ad61f docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/Program.cs
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 d88ec268581f7a14521df29c7a5cd3855eeb1443 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt1-commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 128d788001858b6bfb632948cf234cc9292050a5 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 5bf90cce885636087f965f8139d5954fc0541ded docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt2-result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 860d72d106c56d2334d0d72d49b580d482b3e75c docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 223fc3e16ec9994cb4ddc396cae9a4b9c1641b9d docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/attempt3-result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 0e5022e0b735a33fb389735d5d39b0abdc6f3343 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/binary-hashes.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 2cd85d3305da61568bb48e3a3cf70e00adaa0531 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 ec4dc1edc9655a87d93d7ea4ccb1ea4d9804a323 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/dragging-screen.png
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 910906198930eec8286fd81948a61754f549b14e docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/ready-render.png
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 6daed1396cc3e06bc16de57f91755663791f1602 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/ready-screen.png
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 71e4da0adffdbf31d73ebbe77ed25896c51b44a6 docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 6d517710f6feb16a5dc1ed7e6f0b4a91bf2bcc97 docs/diagnostics/2026-10-22-toolbar-baseline/report-check.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 566e1cd653cf1e4cb1dee9bf250788a12f1d6ca5 docs/diagnostics/2026-10-22-toolbar-baseline/run-baseline.ps1
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 648fcf4f03216585fa3e147ffcc361e61166c53d docs/diagnostics/2026-10-22-toolbar-baseline/run-pixel-probe.ps1
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 a8fc017a0d15aa77b34cd29e10e5c64195d58b8a docs/diagnostics/2026-10-22-toolbar-baseline/self-test/self-test.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 bcb1901c154c46fef77d48a7832e2dde247b2ebc docs/diagnostics/2026-10-22-toolbar-decisions.tsv
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 75abe3f6b473d9d146c1644f92eb779f41ba4d99 docs/diagnostics/2026-10-22-toolbar-design-decision.md
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 e05745cb4d85a13a1d602b49016cdd2888145453 docs/diagnostics/2026-10-22-toolbar-design-review.md
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 56d933e81a0b260efe7e1e0a25f443391cf96e52 docs/diagnostics/2026-10-22-toolbar-dispatch.tsv
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 4736e5b3aa639008f55b3584095da6c0c7be1e06 docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 d505eb5a68940d263bab049b157b408d48aabe59 docs/diagnostics/2026-10-22-toolbar-grounding.md
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 df70969fa061dc4615bbcac5d7dec5b32fd69b58 docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 4f901b7f07da1dcd4afaebffed32c14a56a246b5 docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 a5ae0820a8f879079fce90b42c60813cacdf13d2 docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 feea15e9de5dd62f08ecd53aebe3366e3a7e3732 docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 6d4e960ae8b1af961bf3d46274daec1f06981b14 docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 c87555215651722972081f34f4d92c62615bb7ce docs/diagnostics/2026-10-22-toolbar-implementation/final-verification.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 e910b6acfef5c0fce9b8e91f8e3018414e6137c4 docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 5020b24b6f5c9ccf8a239122f09d63a1759eb9c9 docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 9c26c2052798b32e6056c918aca606403d8bfb10 docs/diagnostics/2026-10-22-toolbar-implementation/fixture/binary-hashes.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 c71169d5f9b54a6d809879127af8884d5a5ca863 docs/diagnostics/2026-10-22-toolbar-implementation/fixture/commands.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 19e1568a436c17ff7cac30c0da04bcb85a939ddf docs/diagnostics/2026-10-22-toolbar-implementation/fixture/recovery-first-result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 01ba4bdbd7781f8c2f8ae6ec37404afdd3a6ae52 docs/diagnostics/2026-10-22-toolbar-implementation/fixture/reference-correction-pass.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 352095be5d7c9b2da1f10d4ce38124579b1aa14a docs/diagnostics/2026-10-22-toolbar-implementation/fixture/result.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 7cee5769961c830b0e60191ed06396ae5b1effd6 docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 91fd7aeb8156be56f058caef23b11153da07e7ec docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 8953a6fee967e802b810d9ec15c810c14ba98f87 docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 7768fb012c9b4304319fa127b275d7f49907fada docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 6510c29b1301e761565006949f3f3460f76e0b4a docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 5f9bb8a2f8f379e67d6113f05ce0d30cab8ae336 docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 e3c861279a5b5b32f466b49df7bf319c8968c6dc docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 51c566c4ac01a4c6e9e6ce5c775a13fa1d2b0b1e docs/diagnostics/2026-10-22-toolbar-implementation/self-test/self-test.json
+1 A. N... 000000 100644 100644 0000000000000000000000000000000000000000 1d6da68893e52e39b34ceee627605621d56828db docs/diagnostics/2026-10-22-toolbar-integration.json
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 8b1f791746005016340a22571b627d9b6899f0c8 docs/diagnostics/2026-10-22-toolbar-missing.md
+1 .M N... 100644 100644 100644 f1dbdd5d99090525adc78b39581f558f9bf79310 f1dbdd5d99090525adc78b39581f558f9bf79310 src/KairosCapture/App.OverlayDiagnostics.cs
+1 .M N... 100644 100644 100644 68e463aad531cdee61df73b1e140b026de8ae524 68e463aad531cdee61df73b1e140b026de8ae524 src/KairosCapture/App.xaml.cs
+1 .M N... 100644 100644 100644 ddb3038504452262d404787f8c79b29dc78bbc1a ddb3038504452262d404787f8c79b29dc78bbc1a src/KairosCapture/AppDiagnostics.cs
+1 .M N... 100644 100644 100644 2c1e5d43b6973d271b6aa06b4cd33bfd5abcb69b 2c1e5d43b6973d271b6aa06b4cd33bfd5abcb69b src/KairosCapture/Capture/OverlaySelfChecks.cs
+1 .M N... 100644 100644 100644 95550727151f58787f579085f6652cf754802089 95550727151f58787f579085f6652cf754802089 src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 36e46c293299340b792e1a361e1148d3434f4469 src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+1 .M N... 100644 100644 100644 f166e8327d62732eb1e246d90855d6b211271755 f166e8327d62732eb1e246d90855d6b211271755 src/KairosCapture/Capture/RegionOverlay.cs
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 919261f40f24035f4c6465b359f035128506c726 src/KairosCapture/Capture/ToolbarProbeReference.cs
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 7b19a94b2a256b6b1f78aa7b75896d16b31a5260 src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 00fda18d42a78719979302931421b1ba6104a593 src/KairosCapture/Capture/ToolbarScreenProbe.cs
+1 .M N... 100644 100644 100644 fd4fb164aaec92c5e4fb34c80b4832785acc1f90 fd4fb164aaec92c5e4fb34c80b4832785acc1f90 src/KairosCapture/KairosCapture.csproj
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 611d18f362dedc56e01f6a368c3cbb7efc49b64b tests/ToolbarProbeFixture/Program.cs
+1 AM N... 000000 100644 100644 0000000000000000000000000000000000000000 22d503302fcd12bbf2292f29a789cfa9bcec7871 tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2-integration.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/copy-identity.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-manifest.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-safety.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/baseline-run.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-01/result.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-02/result.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/run-03/result.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/self-test/self-test.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/series-commands.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/fix.diff
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/input-evidence.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-measurement.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/baseline-run.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture/commands.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/fixture/result.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/summary.json
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1
+? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs
+? docs/diagnostics/2026-10-22-toolbar-comment-review.md
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/binary-hashes.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/cause-final/commands.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/cause-final/result.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/copy-manifest.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/final-safety.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/premise.md
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/source-identity.json
+? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/summary.json
+? docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/.gitignore
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/HANDOFF.md
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/MATRIX.md
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/compile-fixture.ps1
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/compile-item-check.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/compile-items.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/exact-byte-recovery.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/fixture-compile.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/incoming.diff
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/integration-manifest.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/post-index.txt
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/post-staged.diff
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/post-status.txt
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/post-unstaged.diff
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/pre-index.bin
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/pre-staged.diff
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/pre-stash-status.txt
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/pre-state.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/pre-unstaged.diff
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/processes-after.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/processes-before.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/OverlaySelfChecks.cs.base
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/OverlaySelfChecks.cs.incoming
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/OverlaySelfChecks.cs.local
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/OverlaySelfChecks.cs.merged
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/RegionOverlay.cs.base
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/RegionOverlay.cs.incoming
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/RegionOverlay.cs.local
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/semantic-merge/RegionOverlay.cs.merged
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/stash-byte-preservation.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/unicode-path-supplement.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/verification-invocation.json
+? docs/diagnostics/2026-10-22-toolbar-origin-integration/write-manifest.ps1
+? docs/diagnostics/2026-10-22-toolbar-performance-diagnosis.md
+? docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/HANDOFF.md
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/analyze-evidence.mjs
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/control-search-profile-before.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/copy-manifest.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/final-load.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/final-manifest.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/final-safety.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/first-fix-self-test.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/first-green-self-test.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/first-safe-host-result.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/fix.diff
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/baseline-run.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/fixture/binary-hashes.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/fixture/commands.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/fixture/result.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/green/self-test/self-test.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/logical-search-parity-failure.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/baseline-run.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/red/self-test.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/second-fix-self-test.json
+? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/slow-prepare-result.json
+? docs/diagnostics/2026-10-22-toolbar-review-opus-r1.md
+? docs/diagnostics/2026-10-22-toolbar-review-sol-r1.md
+? src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+? tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs
+? tests/ToolbarProbeFixture/FullReferenceBaseline.cs
+? tests/ToolbarProbeFixture/Round1Reference.cs

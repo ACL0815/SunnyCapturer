@@ -1,0 +1,62 @@
+[
+  {
+    "name": "actual-partial-producer-accepted",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "unavailable-last-remains-visible",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "both-mark-phases-remain-bound",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "missing-required-mark-context-rejected",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "optional-identity-corruption-rejected",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "captured-probe-with-missing-context-rejected",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "pixel-verdict-with-missing-context-rejected",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "optional-alias-of-manual-mark-remains-required",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "optional-one-phase-can-be-unavailable",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "available-optional-phase-still-shown",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "available-optional-context-id-still-validated",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  },
+  {
+    "name": "available-context-revision-still-validated",
+    "passed": true,
+    "source": "Offscreen producer or synthetic boundary mutation, no live UI"
+  }
+]

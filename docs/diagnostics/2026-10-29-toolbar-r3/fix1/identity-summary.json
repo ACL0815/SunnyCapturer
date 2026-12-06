@@ -1,0 +1,32 @@
+{
+  "allBuildSourceFiles": 54,
+  "allBuildSourcesSha256": "20E6F0918704D499FD21DA4C15DB37F8947D27803710F126AA95666C82445FD1",
+  "productFiles": 18,
+  "productSourcesSha256": "4BA3CB2222412363CEB6AAF14B7709A4E6BB526D76B0DC38A369DC66C34A2848",
+  "canonicalization": "JSON.stringify of path/SHA256 pairs sorted with en localeCompare; forward-slash paths; uppercase file SHA256",
+  "dllMvid": "466d9b92-4a07-42b4-9bd8-777b267fc2d6",
+  "dllSha256": "E7CA70E566DF05C59F5C58953A013BEA837F7578DEBDAB40E4AF6EB2EA400D85",
+  "exeSha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B",
+  "patches": [
+    {
+      "path": "full-product.patch",
+      "bytes": 131843,
+      "sha256": "7F502E1B993159913ACA90F942AFCD119C48A4F2C9A7246AF97A97F20E9293FD"
+    },
+    {
+      "path": "fix-only.patch",
+      "bytes": 86145,
+      "sha256": "04762D4B96411DC3B3FB549166F536B1E039A10F847A3886999CB030E0D6DD88"
+    }
+  ],
+  "nativeFixtureProductMatches": true,
+  "red": {
+    "run": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef",
+    "allBuildSourcesSha256": "3F98C8DA50F59C83C31C604046D5FA631017FE510E76D7AD288348955A298A2F",
+    "changedSeedFiles": [
+      "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs"
+    ],
+    "addedTestFile": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+    "writerMatchesHead": true
+  }
+}

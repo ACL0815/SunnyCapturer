@@ -1,0 +1,60 @@
+[
+  {
+    "name": "product-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\product-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\product-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\product-bin\\"
+    ],
+    "pid": 39460,
+    "exitCode": 0,
+    "expected": 0
+  },
+  {
+    "name": "harness-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-hover-fix\\harness\\HoverChecks.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\product-bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\harness-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\harness-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\harness-bin\\"
+    ],
+    "pid": 30152,
+    "exitCode": 0,
+    "expected": 0
+  },
+  {
+    "name": "regression",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-e7622c32264a4d1f805b2b5d05984f7c\\harness-bin\\HoverChecks.dll",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-hover-fix\\red-e7622c32264a4d1f805b2b5d05984f7c\\result.json"
+    ],
+    "pid": 72396,
+    "exitCode": -532462766,
+    "expected": 1
+  }
+]

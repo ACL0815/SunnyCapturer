@@ -1,0 +1,525 @@
+{
+  "verifiedUtc": "2026-10-22T15:56:45.4567044+00:00",
+  "worktree": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+  "head": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "committed": false,
+  "independentReview": "Parent gates pending. No worker delegation.",
+  "predecessorFilesUnchangedSinceCopy": true,
+  "historicalReportPrefixUnchanged": true,
+  "historicalReportPrefixSha256": "F4E08F377A655732989FEFD7C71013AAE04F88647ADF3E1650E45B6D43047FE9",
+  "sourceFilesUnchangedSinceFinalBuild": true,
+  "sourceDiff": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "added": 58,
+      "deleted": 4,
+      "newFile": false
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "added": 1,
+      "deleted": 0,
+      "newFile": false
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "added": 1,
+      "deleted": 0,
+      "newFile": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "added": 17,
+      "deleted": 2,
+      "newFile": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "added": 19,
+      "deleted": 10,
+      "newFile": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "added": 359,
+      "deleted": 0,
+      "newFile": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "added": 88,
+      "deleted": 0,
+      "newFile": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "added": 279,
+      "deleted": 0,
+      "newFile": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "added": 271,
+      "deleted": 0,
+      "newFile": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "added": 231,
+      "deleted": 0,
+      "newFile": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "added": 17,
+      "deleted": 0,
+      "newFile": true
+    }
+  ],
+  "sourceDiffTotals": {
+    "files": 11,
+    "added": 1341.0,
+    "deleted": 16.0
+  },
+  "filesExcludingThisManifest": [
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+      "bytes": 90,
+      "sha256": "17E29A2D89A69992BA97B0788C1860A7818E14F40DF75C54B9B19125601EBF17"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json",
+      "bytes": 1584,
+      "sha256": "6F5AAF9477327702BE560C66CE0BD78C8A669776AC4B7B5A1BAF34B70457A4EB"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json",
+      "bytes": 1595,
+      "sha256": "A33F8394F45458D83912DD9139A2AAB55909D36FE3AAEBC00F4991F2B4994794"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json",
+      "bytes": 19549,
+      "sha256": "EDDB4AEBA920BBFA553BFC53E18D9E1AEA6C3606C032C8107CBA0147F6CD43E9"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-commands.json",
+      "bytes": 2371,
+      "sha256": "1B7DE6B9168028894B0AFE3EC56CD15476ECF34AF8170DAA99B4D7C1AF6E84F4"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-result.json",
+      "bytes": 11272,
+      "sha256": "91E11E572C168FADFB897F22D7B973F660151E9906BB3A1E28F412A867184C5A"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/binary-hashes.json",
+      "bytes": 3835,
+      "sha256": "792E83D28AA62C897A315F10E0E4AF42F7929FFF95798E9587207207C0FC6EF5"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/commands.json",
+      "bytes": 2371,
+      "sha256": "F0FED412E6BCF26FA669E4B5FE6E24FF6FE168075B86456369589C44A56EC2A6"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/recovery-first-result.json",
+      "bytes": 38892,
+      "sha256": "9427542B172B6ADCC73BF18486F7B38EE349BF0078B809B988A5246BAE082939"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/reference-correction-pass.json",
+      "bytes": 38892,
+      "sha256": "DBB4CAC7E5C6982AB071BF78728578302928D632843BCA7263CE0FC863FA0432"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/fixture/result.json",
+      "bytes": 38893,
+      "sha256": "B7709CBF8EACE3FB33A7B9BE1B5AC58D7CEFA9A5D95E370F3CBCC7BABACCDB4A"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+      "bytes": 15942,
+      "sha256": "C6731014501455226C3E83E7625170854BF4D787C90112D3257833827EAC0F6E"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json",
+      "bytes": 19549,
+      "sha256": "62F1981C9D501EC274DB4275F53699D1ED92FEEF0441D2B897E71AA92A2C0855"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json",
+      "bytes": 7118,
+      "sha256": "8659A1F2495FC362F3F4E0A0FA0F71C09FB9D85DFCEBD873B61DEC18061E1107"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json",
+      "bytes": 2140,
+      "sha256": "DD428213DDF0F467D6D2F80450175B7CD5D4739449F6EBAEAB11292765A3F0B5"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json",
+      "bytes": 19549,
+      "sha256": "977B22F4D9197F26772949310B65E0CE00253D2ECED5BF47A9AEECE304991BD8"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json",
+      "bytes": 1527,
+      "sha256": "228D33A79F6FB7145BAB58328162E9FAFCA11F22EBE392FF24BCC93A53C25296"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "bytes": 2912,
+      "sha256": "11EDFA177A5E46015EDE3E23798720FB098BC299B765FC1AFD3AF834D6709E9F"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "bytes": 5221,
+      "sha256": "3729F5B09690BA063E8691B6849505654C757453EF6BDB837DE8FF69BDB68D70"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/self-test/self-test.json",
+      "bytes": 1527,
+      "sha256": "64DCAA88582E9C4861A43AF4DC0E60ED0C3785F621F29F29248D37A56B750A85"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+      "bytes": 28747,
+      "sha256": "0C0C8E8F53DC6A3227C66287DD33B3D92C0ECC52B205655A6D52B3CDE26866B1"
+    },
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "bytes": 6112,
+      "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "bytes": 10862,
+      "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "bytes": 49880,
+      "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "bytes": 44191,
+      "sha256": "419747341F47A486EA23E9750E75819DF6B3CC5F711005F666A74D6D5C4488EC"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "bytes": 36212,
+      "sha256": "957D3FAB96F2DDAE7403C729B2D54EFA249DF6C7331C7188DC172E8589F3ECE1"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "bytes": 21292,
+      "sha256": "3081BA854DC61641C7C0A4A9DBCE02A9063720F59AD018B96BADC1558B427F16"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "bytes": 5924,
+      "sha256": "E45D6851D82157B6ADCF686A60DC306E01AB225758A43CED138AB6D4285CB4B1"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "bytes": 21654,
+      "sha256": "09A15EB007C61C0926DD5ADE48253E66A36DB35AA5D4E97C37581D687BAA42DF"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "bytes": 18535,
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "bytes": 16549,
+      "sha256": "D074074399E7C667C1B2935536CE55169017FE662BFE708A7A5AD9C40A52D968"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "bytes": 622,
+      "sha256": "0F9D755F4A2D4E368CCD6AA885840E3DBBD369501F746808642D72C24B1D2335"
+    }
+  ],
+  "finalBuildCommands": [
+    {
+      "name": "sdk-info",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "--info"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+      "startedUtc": "2026-10-22T17:51:14.9464145+02:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\sdk-info.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\sdk-info.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:51:15.5179474+02:00"
+    },
+    {
+      "name": "build",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "--nologo",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\obj\\",
+        "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\obj\\",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false",
+        "-bl:C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\build.binlog"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+      "startedUtc": "2026-10-22T17:51:15.5320695+02:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\build.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\build.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:51:21.5086054+02:00"
+    },
+    {
+      "name": "self-test",
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.exe",
+      "arguments": [
+        "--self-test",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\self-test"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+      "startedUtc": "2026-10-22T17:51:21.5352277+02:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\self-test.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\self-test.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:52:06.4975926+02:00"
+    }
+  ],
+  "selfTestExit": 0,
+  "suites": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 52,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 685,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "durationMs": 15350,
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "passed",
+      "durationMs": 2622,
+      "errors": []
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 23989,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "durationMs": 1587,
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 36,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 1,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 17,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 149,
+      "errors": []
+    }
+  ],
+  "nativeFixtureCommands": [
+    {
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\obj\\",
+        "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\obj\\",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+      "startedUtc": "2026-10-22T17:52:14.6233886+02:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:52:18.9327074+02:00"
+    },
+    {
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "--owned-synthetic-only",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture"
+      ],
+      "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40",
+      "startedUtc": "2026-10-22T17:52:18.9567292+02:00",
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-run.stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-run.stderr.log",
+      "exitCode": 0,
+      "finishedUtc": "2026-10-22T17:52:22.5431137+02:00"
+    }
+  ],
+  "nativeFixtureExit": 0,
+  "nativeCases": [
+    {
+      "case": "drawn",
+      "verdict": "Drawn",
+      "reason": "None",
+      "controlsMatched": 0
+    },
+    {
+      "case": "missing",
+      "verdict": "Missing",
+      "reason": "None",
+      "controlsMatched": 2
+    },
+    {
+      "case": "ambiguous",
+      "verdict": "Ambiguous",
+      "reason": "MixedPixels",
+      "controlsMatched": 0
+    },
+    {
+      "case": "occluded",
+      "verdict": "Unknown",
+      "reason": "Occluded",
+      "controlsMatched": 0
+    }
+  ],
+  "nativeSafety": {
+    "productProcessesBefore": [
+      "64188/2026-10-21T15:31:22.6098923Z"
+    ],
+    "productProcessesAfter": [
+      "64188/2026-10-21T15:31:22.6098923Z"
+    ],
+    "foregroundUnchanged": true,
+    "foregroundUnchangedAtExit": true,
+    "productOverlayHwndCreated": false,
+    "mouseCaptured": false
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.exe",
+      "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.dll",
+      "sha256": "B449C215C6C96470CEDF1CC160260119ED49BBFD2CCF75CA16A92CFD26E150DA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.exe",
+      "sha256": "E45A136EC1F3D9736B42E8123F8A4E0806D5CCC758C305EA69C96DCCFD45E724"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.dll",
+      "sha256": "762073B698A1E3085CB32094A66D57F24F73C278DDA9DE4C82C43B6B55285B1B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\KairosCapture.dll",
+      "sha256": "B449C215C6C96470CEDF1CC160260119ED49BBFD2CCF75CA16A92CFD26E150DA"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\build.stdout.log",
+      "sha256": "DB6FFA5357B823B1FBE0FE156673CF2AEE48393E631A4436D749D3709F6FF15F"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\build.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stdout.log",
+      "sha256": "E34B753CF1A842E1E8E62541A887932EE4EF57976E4989AEB1630C3A6380BE0C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\pixel-build.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    }
+  ],
+  "exactExecutablePathsChecked": [
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.exe",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.exe",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-33d9fb33\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.exe",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-33d9fb33\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\fixture\\bin\\ToolbarProbeFixture.exe"
+  ],
+  "remainingOwnedFixtureOrSelfTestProcesses": [],
+  "gitStatus": [
+    " M src/KairosCapture/App.OverlayDiagnostics.cs",
+    " M src/KairosCapture/App.xaml.cs",
+    " M src/KairosCapture/AppDiagnostics.cs",
+    " M src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    " M src/KairosCapture/Capture/RegionOverlay.cs",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-commands.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/attempt1-result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/binary-hashes.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/commands.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/recovery-first-result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/reference-correction-pass.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/result.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/self-test/self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "?? src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "?? src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "?? src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "?? src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "?? tests/ToolbarProbeFixture/Program.cs",
+    "?? tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj"
+  ],
+  "limitations": [
+    "Original cause OPEN. No original failure reproduction.",
+    "Synthetic host only at 96 DPI. Mixed-DPI transitions, HDR, hardware paths and product activation unverified.",
+    "Cold/warm timing uses suppressed sinks. Reference budget is checked after work and cannot preempt WPF.",
+    "No crash durability guarantee. Parent no-comments, both family reviews and independent final verification remain pending."
+  ]
+}

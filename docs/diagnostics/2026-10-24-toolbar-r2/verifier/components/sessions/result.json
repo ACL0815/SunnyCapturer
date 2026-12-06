@@ -1,0 +1,1446 @@
+{
+  "exitCode": 0,
+  "error": null,
+  "checks": [
+    {
+      "name": "Measured toolbar placed above a low selection, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "No product HWND, enabled=False",
+      "passed": true
+    },
+    {
+      "name": "Off produces no session file or writer task",
+      "passed": true
+    },
+    {
+      "name": "Measured toolbar placed above a low selection, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "No product HWND, enabled=True",
+      "passed": true
+    },
+    {
+      "name": "Actual terminal summary persisted",
+      "passed": true
+    },
+    {
+      "name": "Exactly one physical session line",
+      "passed": true
+    },
+    {
+      "name": "Schema and explicit terminal unknown reason",
+      "passed": true
+    },
+    {
+      "name": "LastReady retains actual geometry and appearance",
+      "passed": true
+    },
+    {
+      "name": "Identity times and synthetic monitor evidence retained",
+      "passed": true
+    },
+    {
+      "name": "Privacy key type",
+      "passed": true
+    },
+    {
+      "name": "Privacy key schema",
+      "passed": true
+    },
+    {
+      "name": "Privacy key run",
+      "passed": true
+    },
+    {
+      "name": "Privacy key build",
+      "passed": true
+    },
+    {
+      "name": "Privacy key process",
+      "passed": true
+    },
+    {
+      "name": "Privacy key processStartUtc",
+      "passed": true
+    },
+    {
+      "name": "Privacy key capture",
+      "passed": true
+    },
+    {
+      "name": "Privacy key startUtc",
+      "passed": true
+    },
+    {
+      "name": "Privacy key endUtc",
+      "passed": true
+    },
+    {
+      "name": "Privacy key closeStartedUtc",
+      "passed": true
+    },
+    {
+      "name": "Privacy key startTicks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key endTicks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key frequency",
+      "passed": true
+    },
+    {
+      "name": "Privacy key durationMs",
+      "passed": true
+    },
+    {
+      "name": "Privacy key completion",
+      "passed": true
+    },
+    {
+      "name": "Privacy key endReason",
+      "passed": true
+    },
+    {
+      "name": "Privacy key closeIntent",
+      "passed": true
+    },
+    {
+      "name": "Privacy key failureCode",
+      "passed": true
+    },
+    {
+      "name": "Privacy key rawAccepted",
+      "passed": true
+    },
+    {
+      "name": "Privacy key preCloseChrome",
+      "passed": true
+    },
+    {
+      "name": "Privacy key preCloseGesture",
+      "passed": true
+    },
+    {
+      "name": "Privacy key gestureEnd",
+      "passed": true
+    },
+    {
+      "name": "Privacy key terminalChrome",
+      "passed": true
+    },
+    {
+      "name": "Privacy key terminalGesture",
+      "passed": true
+    },
+    {
+      "name": "Privacy key editing",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ocr",
+      "passed": true
+    },
+    {
+      "name": "Privacy key readyEntries",
+      "passed": true
+    },
+    {
+      "name": "Privacy key lastReady",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Sequence",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Utc",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Visibility",
+      "passed": true
+    },
+    {
+      "name": "Privacy key IsVisible",
+      "passed": true
+    },
+    {
+      "name": "Privacy key EffectiveOpacity",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Calculated",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key MeasuredScreen",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ActualWidth",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ActualHeight",
+      "passed": true
+    },
+    {
+      "name": "Privacy key chromeOnRenderAfterReady",
+      "passed": true
+    },
+    {
+      "name": "Privacy key compositionCallbacksDuringWait",
+      "passed": true
+    },
+    {
+      "name": "Privacy key distinctCompositionTimestampsDuringWait",
+      "passed": true
+    },
+    {
+      "name": "Privacy key nativeAtEnd",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Window",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Client",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ClientScreen",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Visible",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Iconic",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key WindowDpi",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key MonitorStatus",
+      "passed": true
+    },
+    {
+      "name": "Privacy key MonitorCode",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Monitors",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Index",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Primary",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Bounds",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Workarea",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key DpiX",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key DpiY",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ProcessAwareness",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ThreadAwareness",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key PerMonitorV2",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Value",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key dpiAtEnd",
+      "passed": true
+    },
+    {
+      "name": "Privacy key WindowX",
+      "passed": true
+    },
+    {
+      "name": "Privacy key WindowY",
+      "passed": true
+    },
+    {
+      "name": "Privacy key SceneX",
+      "passed": true
+    },
+    {
+      "name": "Privacy key SceneY",
+      "passed": true
+    },
+    {
+      "name": "Privacy key ToDevice",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M11",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M12",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M21",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M22",
+      "passed": true
+    },
+    {
+      "name": "Privacy key OffsetX",
+      "passed": true
+    },
+    {
+      "name": "Privacy key OffsetY",
+      "passed": true
+    },
+    {
+      "name": "Privacy key SceneToClient",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M11",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M12",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M21",
+      "passed": true
+    },
+    {
+      "name": "Privacy key M22",
+      "passed": true
+    },
+    {
+      "name": "Privacy key OffsetX",
+      "passed": true
+    },
+    {
+      "name": "Privacy key OffsetY",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Previous",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Current",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Status",
+      "passed": true
+    },
+    {
+      "name": "Privacy key X",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Y",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Width",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Height",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key started",
+      "passed": true
+    },
+    {
+      "name": "Privacy key completed",
+      "passed": true
+    },
+    {
+      "name": "Privacy key stale",
+      "passed": true
+    },
+    {
+      "name": "Privacy key abandonedAtClose",
+      "passed": true
+    },
+    {
+      "name": "Privacy key autoSuppressed",
+      "passed": true
+    },
+    {
+      "name": "Privacy key markOverflow",
+      "passed": true
+    },
+    {
+      "name": "Privacy key referenceBuildMs",
+      "passed": true
+    },
+    {
+      "name": "Privacy key referenceRecheckMs",
+      "passed": true
+    },
+    {
+      "name": "Privacy key lastProbe",
+      "passed": true
+    },
+    {
+      "name": "Privacy key seq",
+      "passed": true
+    },
+    {
+      "name": "Privacy key verdict",
+      "passed": true
+    },
+    {
+      "name": "Privacy key reason",
+      "passed": true
+    },
+    {
+      "name": "Privacy key drawn",
+      "passed": true
+    },
+    {
+      "name": "Privacy key discriminative",
+      "passed": true
+    },
+    {
+      "name": "Privacy key present",
+      "passed": true
+    },
+    {
+      "name": "Privacy key absent",
+      "passed": true
+    },
+    {
+      "name": "Privacy key controlsMatched",
+      "passed": true
+    },
+    {
+      "name": "Privacy key code",
+      "passed": true
+    },
+    {
+      "name": "Privacy key captureMs",
+      "passed": true
+    },
+    {
+      "name": "Privacy key revision",
+      "passed": true
+    },
+    {
+      "name": "Privacy key captureStartedTicks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key captureEndedTicks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key firstNonDrawn",
+      "passed": true
+    },
+    {
+      "name": "Privacy key firstMissing",
+      "passed": true
+    },
+    {
+      "name": "Privacy key verdictCounts",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Drawn",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Missing",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Ambiguous",
+      "passed": true
+    },
+    {
+      "name": "Privacy key Unknown",
+      "passed": true
+    },
+    {
+      "name": "Privacy key maximumReferenceCallbackMs",
+      "passed": true
+    },
+    {
+      "name": "Privacy key referenceRenderedPixels",
+      "passed": true
+    },
+    {
+      "name": "Privacy key referenceCallbackOverflow",
+      "passed": true
+    },
+    {
+      "name": "Privacy key referenceCallbacks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key firstMarkedNonDrawn",
+      "passed": true
+    },
+    {
+      "name": "Privacy key firstMarkedMissing",
+      "passed": true
+    },
+    {
+      "name": "Privacy key marks",
+      "passed": true
+    },
+    {
+      "name": "Privacy key verboseLastSeq",
+      "passed": true
+    },
+    {
+      "name": "Privacy key verboseWriteFailures",
+      "passed": true
+    },
+    {
+      "name": "Privacy key verboseLastWriteCode",
+      "passed": true
+    },
+    {
+      "name": "Privacy key priorSessionWriteFailures",
+      "passed": true
+    },
+    {
+      "name": "Privacy key priorSessionWriteSuppressions",
+      "passed": true
+    },
+    {
+      "name": "An existing overlay keeps its constructor diagnostic setting after the settings object changes, initial=False",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic session and terminal effects follow the constructor setting, initial=False",
+      "passed": true
+    },
+    {
+      "name": "An existing overlay keeps its constructor diagnostic setting after the settings object changes, initial=True",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic session and terminal effects follow the constructor setting, initial=True",
+      "passed": true
+    },
+    {
+      "name": "No product HWND before Copy",
+      "passed": true
+    },
+    {
+      "name": "Actual Copy button copies once, closes and preserves its return intent",
+      "passed": true
+    },
+    {
+      "name": "No product HWND before Check",
+      "passed": true
+    },
+    {
+      "name": "Actual Check button copies once, closes and preserves its return intent",
+      "passed": true
+    },
+    {
+      "name": "Session tasks complete before testing App.OnExit",
+      "passed": true
+    },
+    {
+      "name": "Actual App.OnExit drains an already completed session task without adding queue work",
+      "passed": true
+    },
+    {
+      "name": "Queue first sink entered",
+      "passed": true
+    },
+    {
+      "name": "65th pending session rejected with explicit code",
+      "passed": true
+    },
+    {
+      "name": "Bounded drain does not wait for blocked sink",
+      "passed": true
+    },
+    {
+      "name": "Accepted queue drains after release",
+      "passed": true
+    },
+    {
+      "name": "Sink exception does not poison subsequent writes",
+      "passed": true
+    },
+    {
+      "name": "Session seed persisted",
+      "passed": true
+    },
+    {
+      "name": "Rejected multiline leaves previous evidence intact",
+      "passed": true
+    },
+    {
+      "name": "Oversized row rejected before mutation",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 0",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 1",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 2",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 3",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 4",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 5",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 6",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 7",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 8",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 9",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 10",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 11",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 12",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 13",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 14",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 15",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 16",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation write 17",
+      "passed": true
+    },
+    {
+      "name": "Verbose rotation preserves independent session seed",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 0",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 1",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 2",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 3",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 4",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 5",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 6",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 7",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 8",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 9",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 10",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 11",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 12",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 13",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 14",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 15",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 16",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 17",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 18",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 19",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 20",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 21",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 22",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 23",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 24",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 25",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 26",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 27",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 28",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 29",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 30",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 31",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 32",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 33",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 34",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 35",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 36",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 37",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 38",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 39",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 40",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 41",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 42",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 43",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 44",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 45",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 46",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 47",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 48",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 49",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 50",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 51",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 52",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 53",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 54",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 55",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 56",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 57",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 58",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 59",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 60",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 61",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 62",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 63",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 64",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 65",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 66",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 67",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 68",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 69",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 70",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 71",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 72",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 73",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 74",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 75",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 76",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 77",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 78",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 79",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 80",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 81",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 82",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 83",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 84",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 85",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 86",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 87",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 88",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 89",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 90",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 91",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 92",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 93",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 94",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 95",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 96",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 97",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 98",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 99",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 100",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 101",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 102",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 103",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 104",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 105",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 106",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 107",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 108",
+      "passed": true
+    },
+    {
+      "name": "Session rotation write 109",
+      "passed": true
+    },
+    {
+      "name": "Independent session segments bounded at one MiB",
+      "passed": true
+    }
+  ],
+  "nativeProductWindowCreated": false,
+  "syntheticNativeFacts": true,
+  "actualFileSink": true,
+  "realScreenCapture": false
+}

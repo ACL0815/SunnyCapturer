@@ -1,0 +1,1332 @@
+diff --git a/src/KairosCapture/App.xaml.cs b/src/KairosCapture/App.xaml.cs
+index 4377fb6df335ab6b7c0dd89d4646bb73bb746181..6bae65927e21cbd75ec4091e6b3143dfcd184b5b 100644
+--- a/src/KairosCapture/App.xaml.cs
++++ b/src/KairosCapture/App.xaml.cs
+@@ -32,7 +32,7 @@ public partial class App : Application
+             IsExiting = true; Shutdown(2); return;
+         }
+         base.OnStartup(e);
+-        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
++        _diagnostics = startupArgs.Length > 0 && (startupArgs[0] is "--self-test" or "--self-check" or "--self-test-safe" or "--openai-probe" or "--openai-ocr-probe" || startupArgs[0].StartsWith("--render-", StringComparison.Ordinal));
+         DispatcherUnhandledException += OnDispatcherException;
+         AppDomain.CurrentDomain.UnhandledException += (_, args) =>
+         {
+@@ -245,6 +245,7 @@ public partial class App : Application
+ 
+     internal static void LogOpenAiDiagnostic(string diagnostic) => AppendLog("OpenAI: " + diagnostic);
+     internal static void LogRestartGate(string diagnostic) => AppendLog("Restart startup " + diagnostic);
++    internal static void LogCheckReturn(string diagnostic) => AppendLog("Check return " + diagnostic);
+ 
+     internal static void LogOverlayDiagnostic(string diagnostic)
+     {
+diff --git a/src/KairosCapture/AppDiagnostics.cs b/src/KairosCapture/AppDiagnostics.cs
+index 52400f462228c6bffa7d83745955d9a939887b45..3c07c111af29fd79c283788e6bb5abfeaca94191 100644
+--- a/src/KairosCapture/AppDiagnostics.cs
++++ b/src/KairosCapture/AppDiagnostics.cs
+@@ -81,18 +81,20 @@ internal static class AppDiagnostics
+             File.WriteAllBytes(previewPath, ImageOutput.EncodePng(EditorSelfChecks.RenderPreview(CreateDemoBitmap())));
+             return 0;
+         }
+-        if (args[0] is not ("--self-test" or "--self-check")) return 2;
++        if (args[0] is not ("--self-test" or "--self-check" or "--self-test-safe")) return 2;
++        bool safe = args[0] == "--self-test-safe";
+         string directory = Path.GetFullPath(args[1]);
+         Directory.CreateDirectory(directory);
+         var results = new List<CheckResult>();
+         RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
+-        RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
++        RunCheck(results, "overlay", () => { if (safe) OverlaySelfChecks.RunSafe(); else OverlaySelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "openai", OpenAiSelfChecks.Run);
+         RunCheck(results, "shell", CheckShell);
+         RunCheck(results, "settings", CheckSettings);
+         RunCheck(results, "hotkey", CheckHotkey);
++        RunCheck(results, "check-return", () => { CheckReturnSelfChecks.Run(); return Array.Empty<string>(); });
+         RunCheck(results, "ocr-result", CheckOcrResult);
+         RunCheck(results, "tray", CheckTray);
+         RunCheck(results, "restart", () => { RestartSelfChecks.Run(); return Array.Empty<string>(); });
+@@ -102,6 +104,9 @@ internal static class AppDiagnostics
+             schemaVersion = 1,
+             timestampUtc = DateTimeOffset.UtcNow,
+             passed,
++            mode = safe ? "safe-offscreen" : "full-including-native-pin",
++            nativeChecks = new[] { new { name = "native-pin-z-order", status = safe ? "pending (idle window)" : "included in overlay", reason = "Requires a separate idle-gated native run and user acceptance." },
++                new { name = "check-return-foreground", status = "pending (idle window)", reason = "Injected checks do not prove native foreground behavior." } },
+             exitCode = passed ? 0 : 1,
+             checks = results,
+             limitations = new[] { "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+@@ -540,7 +545,7 @@ internal static class AppDiagnostics
+         return Array.Empty<string>();
+     }
+ 
+-    private static void AwaitOnDispatcher(Task operation)
++    internal static void AwaitOnDispatcher(Task operation)
+     {
+         var frame = new DispatcherFrame();
+         var watch = Stopwatch.StartNew();
+diff --git a/src/KairosCapture/AppSettings.cs b/src/KairosCapture/AppSettings.cs
+index 2bf778e47196fec58fc8a60833ee50ce6d048a7a..9c629b38a02a0ee54d9c7805cddca945ed814fbd 100644
+--- a/src/KairosCapture/AppSettings.cs
++++ b/src/KairosCapture/AppSettings.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.IO;
++using System.Diagnostics.CodeAnalysis;
+ using System.Text.Json;
+ using KairosCapture.Capture;
+ 
+@@ -20,6 +21,19 @@ internal sealed class AppSettings
+     }
+ 
+     public string Hotkey { get; set; } = "Strg+Alt+A";
++    internal ReturnChord CheckReturnChord { get; private set; } = ReturnChord.Default;
++    internal string? CheckReturnDiagnostic { get; private set; }
++    [AllowNull]
++    public string CheckReturnHotkey
++    {
++        get => CheckReturnChord.ToString();
++        set
++        {
++            bool valid = ReturnChord.TryParse(value, out ReturnChord chord);
++            CheckReturnChord = chord;
++            CheckReturnDiagnostic = valid ? null : "Invalid CheckReturnHotkey disabled";
++        }
++    }
+     public string SaveFolder { get; set; } = DefaultSaveFolder;
+     public bool SaveWithoutDialog { get; set; }
+     public bool SaveOnCopy { get; set; }
+@@ -40,6 +54,7 @@ internal sealed class AppSettings
+             value.Model ??= "";
+             value.AccountKey ??= "";
+             value.RecentFiles ??= Array.Empty<string>();
++            if (value.CheckReturnDiagnostic is { } diagnostic) App.LogCheckReturn(diagnostic);
+             return value;
+         }
+         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or ArgumentException or NotSupportedException)
+diff --git a/src/KairosCapture/Capture/CaptureService.cs b/src/KairosCapture/Capture/CaptureService.cs
+index 0f011e208eaaffbbfaded555d2b385459594ca30..d1a86e6339e9687ceebe8c34585c5edf27b02eff 100644
+--- a/src/KairosCapture/Capture/CaptureService.cs
++++ b/src/KairosCapture/Capture/CaptureService.cs
+@@ -34,67 +34,73 @@ public static class CaptureService
+         if (Interlocked.CompareExchange(ref _capturing, 1, 0) != 0)
+             return new(CaptureCompletion.Cancelled);
+ 
+-        Visibility visibility = owner.Visibility;
+-        WindowState state = owner.WindowState;
+-        bool ownerClosed = false;
+-        IntPtr previousForeground = GetForegroundWindow();
+-        RegionOverlay? overlay = null;
+-        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+-        void OnOwnerClosed(object? sender, EventArgs args)
+-        {
+-            ownerClosed = true;
+-            lifetime.Cancel();
+-            overlay?.Cancel();
+-        }
+-        owner.Closed += OnOwnerClosed;
+         try
+         {
+-            CaptureStateChanged?.Invoke(null, EventArgs.Empty);
+-            owner.Hide();
+-            if (visibility == Visibility.Visible) await Task.Delay(100, lifetime.Token);
+-            if (ownerClosed)
+-                return new(CaptureCompletion.Cancelled);
+-
+-            lifetime.Token.ThrowIfCancellationRequested();
+-            // A tray action may have shown the owner during the delay. Hide again without
+-            // yielding, then wait for this application's queued compositor work to finish.
+-            owner.Hide();
+-            Marshal.ThrowExceptionForHR(DwmFlush());
+-            CaptureSessionResult? previous = mode == CaptureMode.Resume ? LastSession : null;
+-            if (mode == CaptureMode.Resume && previous == null) return new(CaptureCompletion.Cancelled);
+-            Rectangle bounds = previous?.Bounds ?? GetVirtualBounds();
+-            BitmapSource screenshot = previous?.Screenshot ?? CaptureDesktop(bounds);
+-            lifetime.Token.ThrowIfCancellationRequested();
+-            overlay = new RegionOverlay(screenshot, bounds, settings: settings, ocrMode: mode == CaptureMode.Ocr, editor: previous?.Editor) { Owner = owner };
+-            if (previous != null) overlay.SetRegion(previous.Region);
+-            else if (mode == CaptureMode.Fullscreen)
++            Visibility visibility = Visibility.Hidden;
++            WindowState state = WindowState.Normal;
++            bool ownerClosed = false;
++            IntPtr previousForeground = IntPtr.Zero;
++            CheckReturnSession? checkReturn = null;
++            RegionOverlay? overlay = null;
++            using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
++            void OnOwnerClosed(object? sender, EventArgs args)
++            {
++                ownerClosed = true;
++                lifetime.Cancel();
++                overlay?.Cancel();
++            }
++            try
+             {
+-                var monitor = System.Windows.Forms.Screen.FromPoint(System.Windows.Forms.Cursor.Position).Bounds;
+-                Rectangle selected = Rectangle.Intersect(bounds, monitor);
+-                overlay.SetRegion(new Int32Rect(selected.X - bounds.X, selected.Y - bounds.Y, selected.Width, selected.Height));
++                owner.Closed += OnOwnerClosed;
++                visibility = owner.Visibility;
++                state = owner.WindowState;
++                previousForeground = GetForegroundWindow();
++                checkReturn = new(settings.CheckReturnChord, new NativeCheckReturnDesktop(owner.Dispatcher));
++                CaptureStateChanged?.Invoke(null, EventArgs.Empty);
++                owner.Hide();
++                if (visibility == Visibility.Visible) await Task.Delay(100, lifetime.Token);
++                if (ownerClosed)
++                    return new(CaptureCompletion.Cancelled);
++
++                lifetime.Token.ThrowIfCancellationRequested();
++                // A tray action may have shown the owner during the delay. Hide again without
++                // yielding, then wait for this application's queued compositor work to finish.
++                owner.Hide();
++                Marshal.ThrowExceptionForHR(DwmFlush());
++                checkReturn.FreezeSource();
++                CaptureSessionResult? previous = mode == CaptureMode.Resume ? LastSession : null;
++                if (mode == CaptureMode.Resume && previous == null) return new(CaptureCompletion.Cancelled);
++                Rectangle bounds = previous?.Bounds ?? GetVirtualBounds();
++                BitmapSource screenshot = previous?.Screenshot ?? CaptureDesktop(bounds);
++                lifetime.Token.ThrowIfCancellationRequested();
++                overlay = new RegionOverlay(screenshot, bounds, settings: settings, ocrMode: mode == CaptureMode.Ocr, editor: previous?.Editor) { Owner = owner };
++                if (previous != null) overlay.SetRegion(previous.Region);
++                else if (mode == CaptureMode.Fullscreen)
++                {
++                    var monitor = System.Windows.Forms.Screen.FromPoint(System.Windows.Forms.Cursor.Position).Bounds;
++                    Rectangle selected = Rectangle.Intersect(bounds, monitor);
++                    overlay.SetRegion(new Int32Rect(selected.X - bounds.X, selected.Y - bounds.Y, selected.Width, selected.Height));
++                }
++                using CancellationTokenRegistration cancelSelection = lifetime.Token.Register(() =>
++                {
++                    if (!owner.Dispatcher.HasShutdownStarted)
++                        owner.Dispatcher.BeginInvoke(new Action(() => overlay.Cancel()));
++                });
++                lifetime.Token.ThrowIfCancellationRequested();
++                overlay.ShowDialog();
++                lifetime.Token.ThrowIfCancellationRequested();
++                if (ownerClosed)
++                    return new(CaptureCompletion.Cancelled);
++                if (overlay.Failure is not null)
++                    throw overlay.Failure;
++                Remember(overlay.Result);
++                return overlay.Result;
+             }
+-            using CancellationTokenRegistration cancelSelection = lifetime.Token.Register(() =>
++            catch (OperationCanceledException) when (ownerClosed && !cancellationToken.IsCancellationRequested)
+             {
+-                if (!owner.Dispatcher.HasShutdownStarted)
+-                    owner.Dispatcher.BeginInvoke(new Action(() => overlay.Cancel()));
+-            });
+-            lifetime.Token.ThrowIfCancellationRequested();
+-            overlay.ShowDialog();
+-            lifetime.Token.ThrowIfCancellationRequested();
+-            if (ownerClosed)
+                 return new(CaptureCompletion.Cancelled);
+-            if (overlay.Failure is not null)
+-                throw overlay.Failure;
+-            Remember(overlay.Result);
+-            return overlay.Result;
+-        }
+-        catch (OperationCanceledException) when (ownerClosed && !cancellationToken.IsCancellationRequested)
+-        {
+-            return new(CaptureCompletion.Cancelled);
+-        }
+-        finally
+-        {
+-            try
++            }
++            finally
+             {
+                 overlay?.Cancel();
+                 owner.Closed -= OnOwnerClosed;
+@@ -115,14 +121,20 @@ public static class CaptureService
+                         owner.Visibility = visibility;
+                     }
+                 }
+-                if ((overlay?.Result.Completion == CaptureCompletion.Pinned || overlay?.Result.ReturnToPreviousForeground == true) && previousForeground != IntPtr.Zero && IsWindow(previousForeground))
++                if (overlay?.Result.Completion == CaptureCompletion.Pinned && previousForeground != IntPtr.Zero && IsWindow(previousForeground))
+                     SetForegroundWindow(previousForeground);
++                if (checkReturn != null && overlay is { Result.Completion: CaptureCompletion.Copied, Result.ReturnToPreviousForeground: true })
++                {
++                    CheckReturnOutcome outcome = await checkReturn.CompleteAsync(overlay.Result, lifetime.Token);
++                    App.LogCheckReturn($"{outcome.Status}; accepted={outcome.Delivery?.Accepted}; expected={outcome.Delivery?.Expected}; " +
++                        $"cleanup={outcome.Delivery?.CleanupSucceeded}; observedKind={outcome.Observed?.Kind}; observed={outcome.Observed?.Window.Handle}");
++                }
+             }
+-            finally
+-            {
+-                Interlocked.Exchange(ref _capturing, 0);
+-                CaptureStateChanged?.Invoke(null, EventArgs.Empty);
+-            }
++        }
++        finally
++        {
++            Interlocked.Exchange(ref _capturing, 0);
++            CaptureStateChanged?.Invoke(null, EventArgs.Empty);
+         }
+     }
+ 
+diff --git a/src/KairosCapture/Capture/CheckReturnSelfChecks.cs b/src/KairosCapture/Capture/CheckReturnSelfChecks.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..090a7dd1c9f101a9c2dc5b397752bd1a81a97389
+--- /dev/null
++++ b/src/KairosCapture/Capture/CheckReturnSelfChecks.cs
+@@ -0,0 +1,288 @@
++using System;
++using System.Collections.Generic;
++using System.IO;
++using System.Linq;
++using System.Text.Json;
++using System.Threading;
++using System.Threading.Tasks;
++using System.Windows;
++using System.Windows.Controls;
++using System.Windows.Interop;
++using System.Windows.Media;
++using System.Windows.Media.Imaging;
++
++namespace KairosCapture.Capture;
++
++internal static class CheckReturnSelfChecks
++{
++    private static readonly ReturnWindow A = new(new IntPtr(101), 11, 12), B = new(new IntPtr(102), 11, 12), C = new(new IntPtr(103), 13, 14);
++    private static readonly ReturnForeground ForegroundA = new(A, ReturnWindowKind.External), ForegroundB = new(B, ReturnWindowKind.External),
++        ForegroundC = new(C, ReturnWindowKind.External), Kairos = new(new(new IntPtr(201), 20, 21), ReturnWindowKind.Kairos);
++    private static readonly CaptureSessionResult Check = new(CaptureCompletion.Copied) { ReturnToPreviousForeground = true };
++
++    internal static void Run()
++    {
++        CheckParser();
++        CheckSettings();
++        CheckUi();
++        CheckSender();
++        AppDiagnostics.AwaitOnDispatcher(CheckLifecycleAsync());
++        CheckRealCompletion();
++    }
++
++    private static void CheckParser()
++    {
++        Require(ReturnChord.Default.ToString() == "LeftAlt+Tab" && ReturnChord.Default.CreateBatch().SequenceEqual(new ReturnKeyEvent[]
++            { new(new(0xA4), false), new(new(9), false), new(new(9), true), new(new(0xA4), true) }), "Default must be exactly left Alt plus Tab.");
++        foreach ((string text, string canonical) in new[] { ("Alt+Tab", "LeftAlt+Tab"), ("Strg+Umschalt+f8", "LeftCtrl+LeftShift+F8"),
++            ("RWin+RShift+RAlt+RCtrl+7", "RightCtrl+RightAlt+RightShift+RightWin+7"), ("Control+Escape", "LeftCtrl+Escape"),
++            ("Win+Right", "LeftWin+Right"), ("Tab", "Tab"), ("  ", "") })
++        {
++            Require(ReturnChord.TryParse(text, out ReturnChord chord) && chord.ToString() == canonical, "Return parser rejected " + text);
++            Require(ReturnChord.TryParse(chord.ToString(), out ReturnChord again) && chord.CreateBatch().SequenceEqual(again.CreateBatch()), "Return chord must roundtrip.");
++        }
++        foreach (string? invalid in new string?[] { null, "+Tab", "Alt+", "Ctrl++A", "Ctrl+Ctrl+A", "LCtrl+RCtrl+A", "Alt+Shift", "F0", "F25", "F01", "12345", "None", "0x41", "Alt+Tab+X" })
++            Require(!ReturnChord.TryParse(invalid, out _), "Malformed chord accepted: " + invalid);
++        ReturnChord.TryParse("RightCtrl+RightAlt+RightShift+RightWin+Delete", out ReturnChord right);
++        ReturnKeyEvent[] events = right.CreateBatch();
++        Require(events.Select(item => item.Key.VirtualKey).SequenceEqual(new ushort[] { 0xA3, 0xA5, 0xA1, 0x5C, 0x2E, 0x2E, 0x5C, 0xA1, 0xA5, 0xA3 }) &&
++            events.Select(item => item.Key.Extended).SequenceEqual(new[] { true, true, false, true, true, true, true, false, true, true }), "Side keys and extended flags must match.");
++        Require(!HotkeyGesture.TryParse("LeftAlt+Tab", out _) && !HotkeyGesture.TryParse("Alt+Tab", out _) &&
++            HotkeyGesture.TryParse("Ctrl+Alt+A", out _), "Return parser must not change global registration semantics.");
++    }
++
++    private static void CheckSettings()
++    {
++        string directory = Path.Combine(Path.GetTempPath(), "kairos-check-return-settings-" + Guid.NewGuid().ToString("N"));
++        Directory.CreateDirectory(directory);
++        string path = Path.Combine(directory, "settings.json");
++        try
++        {
++            foreach ((string json, string expected, bool diagnostic) in new[] { ("{}", "LeftAlt+Tab", false),
++                ("{\"CheckReturnHotkey\":null}", "", true), ("{\"CheckReturnHotkey\":\"broken\"}", "", true),
++                ("{\"CheckReturnHotkey\":\"\"}", "", false), ("{\"CheckReturnHotkey\":\"  \"}", "", false),
++                ("{\"CheckReturnHotkey\":\"Strg+F8\"}", "LeftCtrl+F8", false) })
++            {
++                File.WriteAllText(path, json);
++                AppSettings settings = AppSettings.Load(path);
++                Require(settings.CheckReturnHotkey == expected && (settings.CheckReturnDiagnostic != null) == diagnostic, "Persisted return setting normalization failed.");
++                settings.Save(path);
++                Require(AppSettings.Load(path).CheckReturnHotkey == expected &&
++                    JsonDocument.Parse(File.ReadAllText(path)).RootElement.GetProperty("CheckReturnHotkey").GetString() == expected, "Return preference must survive save and reload, including disabled.");
++            }
++        }
++        finally { Directory.Delete(directory, true); }
++    }
++
++    private static void CheckUi()
++    {
++        var window = new MainWindow(diagnosticsMode: true);
++        try
++        {
++            var text = (TextBox)window.FindName("CheckReturnHotkeyBox");
++            var apply = (Button)window.FindName("CheckReturnApply");
++            var error = (TextBlock)window.FindName("CheckReturnError");
++            Require(!text.IsReadOnly && text.Text == "LeftAlt+Tab", "Return UI must use editable text with the default chord.");
++            int saves = 0;
++            window.SettingsChanged += () => saves++;
++            text.Text = "RAlt+Tab";
++            apply.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
++            Require(window.Settings.CheckReturnHotkey == "RightAlt+Tab" && text.Text == "RightAlt+Tab" && saves == 1, "Apply must persist a validated chord.");
++            text.Text = "Ctrl++A";
++            apply.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
++            Require(window.Settings.CheckReturnHotkey == "RightAlt+Tab" && saves == 1 && error.Visibility == Visibility.Visible, "Invalid edits must retain the last valid preference and show an inline error.");
++            text.Text = " ";
++            apply.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
++            Require(window.Settings.CheckReturnChord.IsDisabled && text.Text == "" && saves == 2 && error.Visibility == Visibility.Collapsed, "Empty Apply must disable return.");
++            Require(!window.IsVisible && new WindowInteropHelper(window).Handle == IntPtr.Zero, "Return UI checks must never create a native window.");
++        }
++        finally { window.Close(); }
++    }
++
++    private static void CheckSender()
++    {
++        Require(ReturnInputSender.Send(ReturnChord.Disabled, _ => throw new InvalidOperationException("Disabled must not submit input")) is
++            { Accepted: 0, Expected: 0, SenderFailed: false, CleanupSucceeded: true }, "Disabled must never reach the raw sender.");
++        ReturnChord.TryParse("RightCtrl+RightAlt+RightShift+RightWin+Delete", out ReturnChord sided);
++        foreach (ReturnChord chord in new[] { ReturnChord.Default, sided })
++        {
++            ReturnKeyEvent[] batch = chord.CreateBatch();
++            for (int prefix = 0; prefix <= batch.Length; prefix++)
++            foreach (bool throws in new[] { false, true })
++            {
++                var held = new HashSet<ReturnKey>();
++                var calls = new List<ReturnKeyEvent[]>();
++                uint Send(ReturnKeyEvent[] events)
++                {
++                    calls.Add(events);
++                    foreach (ReturnKeyEvent item in calls.Count == 1 ? events.Take(prefix) : events)
++                    { if (item.Up) held.Remove(item.Key); else held.Add(item.Key); }
++                    if (calls.Count == 1 && throws) throw new InvalidOperationException("after accepted prefix");
++                    return (uint)(calls.Count == 1 ? prefix : events.Length);
++                }
++                ReturnDelivery delivery = ReturnInputSender.Send(chord, Send);
++                Require(held.Count == 0 && calls[0].SequenceEqual(batch) && calls.Skip(1).All(call => call.Length == 1 && call[0].Up) &&
++                    delivery.SenderFailed == throws && delivery.CleanupSucceeded && delivery.Accepted == (throws ? null : (uint?)prefix),
++                    $"Prefix {prefix}, throw={throws}: one balanced attempt and release-only cleanup must clear all possibly owned keys.");
++                var pressed = new List<ReturnKey>();
++                foreach (ReturnKeyEvent item in batch.Take(prefix)) { if (!item.Up) pressed.Add(item.Key); else pressed.Remove(item.Key); }
++                ReturnKey[] expected = throws ? batch.Where(item => !item.Up).Select(item => item.Key).Reverse().ToArray() : pressed.AsEnumerable().Reverse().ToArray();
++                Require(calls.Skip(1).Select(call => call[0].Key).SequenceEqual(expected), "Cleanup must release exactly the possible keys in reverse order.");
++                if (!throws && prefix == batch.Length) Require(calls.Count == 1, "Complete insertion must not retry or compensate.");
++            }
++            foreach (string fault in new[] { "short-once", "throw-once", "always-short", "always-throw" })
++            {
++                var attempts = new Dictionary<ReturnKey, int>();
++                int calls = 0;
++                ReturnDelivery delivery = ReturnInputSender.Send(chord, events =>
++                {
++                    if (++calls == 1) throw new InvalidOperationException("uncertain submission");
++                    Require(events.Length == 1 && events[0].Up, "Cleanup must never replay down events.");
++                    ReturnKey key = events[0].Key;
++                    int count = attempts.TryGetValue(key, out int old) ? old + 1 : 1;
++                    attempts[key] = count;
++                    if (fault.EndsWith("throw", StringComparison.Ordinal) || fault == "throw-once" && count == 1) throw new InvalidOperationException("cleanup failure");
++                    return fault == "always-short" || fault == "short-once" && count == 1 ? 0u : 1u;
++                });
++                Require(attempts.Count == batch.Count(item => !item.Up) && attempts.Values.All(value => value == 2) &&
++                    delivery.CleanupSucceeded == fault.EndsWith("once", StringComparison.Ordinal), "Cleanup must retry each key independently, twice at most, and report OS rejection.");
++            }
++        }
++    }
++
++    private static async Task CheckLifecycleAsync()
++    {
++        foreach (string chordText in new[] { "LeftAlt+Tab", "Ctrl+F8", "RightWin+Right", "Tab" })
++        {
++            ReturnChord.TryParse(chordText, out ReturnChord chord);
++            var already = new Desktop();
++            var session = new CheckReturnSession(chord, already);
++            session.FreezeSource();
++            Require((await session.CompleteAsync(Check)).Status == "AlreadyReturned" && already.Batches.Count == 0, "Already at source must suppress EVERY chord.");
++        }
++        foreach (CaptureSessionResult result in new CaptureSessionResult[] { new(CaptureCompletion.Cancelled), new(CaptureCompletion.Copied),
++            new CaptureSessionResult(CaptureCompletion.Saved) { ReturnToPreviousForeground = true }, new CaptureSessionResult(CaptureCompletion.Pinned) { ReturnToPreviousForeground = true } })
++        {
++            var desktop = new Desktop(); var session = Start(desktop); desktop.Foreground = ForegroundB;
++            Require((await session.CompleteAsync(result)).Status == "NoIntent" && desktop.Batches.Count == 0 && desktop.Settles == 0, "No Check intent must not replay a remembered Resume intent or Pin.");
++        }
++        var disabled = new Desktop(); var off = Start(disabled, ReturnChord.Disabled); disabled.Foreground = ForegroundB;
++        Require((await off.CompleteAsync(Check)).Status == "Disabled" && disabled.Batches.Count == 0, "Empty disables return.");
++        var fallback = new Desktop { Foreground = Kairos };
++        var fallbackSession = new CheckReturnSession(ReturnChord.Default, fallback);
++        fallback.Foreground = ForegroundA; fallbackSession.FreezeSource(); fallback.Foreground = ForegroundB;
++        Require((await fallbackSession.CompleteAsync(Check)).Status == "Submitted" && fallback.Batches.Count == 1, "External pre-overlay source must replace an ineligible Kairos entry.");
++        var preferred = new Desktop(); var preferredSession = new CheckReturnSession(ReturnChord.Default, preferred);
++        preferred.Foreground = ForegroundC; preferredSession.FreezeSource(); preferred.Foreground = ForegroundA;
++        Require((await preferredSession.CompleteAsync(Check)).Status == "AlreadyReturned", "Eligible entry source must win over pre-overlay foreground.");
++        var missing = new Desktop { Foreground = Kairos }; var missingSession = Start(missing); missing.Foreground = ForegroundA; missingSession.FreezeSource();
++        Require((await missingSession.CompleteAsync(Check)).Status == "UnknownSource" && missing.Batches.Count == 0, "Source must never be guessed after close.");
++        var stale = new Desktop(); var staleSession = Start(stale); stale.Valid = false;
++        Require((await staleSession.CompleteAsync(Check)).Status == "StaleSource", "Reused HWND with changed PID or TID must be rejected.");
++        foreach ((string status, Action<Desktop> configure) in new (string, Action<Desktop>)[] {
++            ("HeldInput", d => d.Input = new(1, true)), ("UnknownInput", d => d.Input = null),
++            ("InterveningInput", d => d.OnSettle = () => d.Input = new(2, false)),
++            ("ForegroundChanged", d => d.OnDelay = () => d.Foreground = ForegroundC),
++            ("UnknownForeground", d => d.Foreground = default),
++            ("StaleSource", d => d.OnDelay = () => d.Valid = false),
++            ("ForegroundTimeout", d => { d.Foreground = Kairos; d.RealDelay = true; }) })
++        {
++            var desktop = new Desktop(); var session = Start(desktop); desktop.Foreground = ForegroundB; configure(desktop);
++            Require((await session.CompleteAsync(Check)).Status == status && desktop.Batches.Count == 0, "Return must skip safely on " + status);
++        }
++        foreach (string change in new[] { "input", "held", "foreground", "identity", "source" })
++        {
++            var desktop = new Desktop(); var session = Start(desktop); desktop.Foreground = ForegroundB;
++            desktop.OnObserve = count =>
++            {
++                if (count != 5) return;
++                if (change == "input") desktop.Input = new(2, false);
++                if (change == "held") desktop.Input = new(1, true);
++                if (change == "foreground") desktop.Foreground = ForegroundC;
++                if (change == "source") desktop.Foreground = ForegroundA;
++            };
++            if (change == "identity") desktop.OnValidate = count => { if (count == 4) desktop.Valid = false; };
++            CheckReturnOutcome outcome = await session.CompleteAsync(Check);
++            Require(desktop.Batches.Count == 0 && outcome.Status == (change == "input" ? "InterveningInput" : change == "held" ? "HeldInput" :
++                change == "identity" ? "StaleSource" : change == "source" ? "AlreadyReturned" : "ForegroundChanged"), "Final no-yield recheck must catch " + change);
++        }
++        var afterKairos = new Desktop(); var afterKairosSession = Start(afterKairos); afterKairos.Foreground = Kairos;
++        afterKairos.OnDelay = () => afterKairos.Foreground = ForegroundB;
++        Require((await afterKairosSession.CompleteAsync(Check)).Status == "Submitted" && afterKairos.Batches.Count == 1, "Necessary observation may wait for Kairos to yield to stable external foreground.");
++        var once = new Desktop(); var single = Start(once); once.Foreground = ForegroundB;
++        var settle = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
++        once.Settle = settle.Task;
++        Task<CheckReturnOutcome> first = single.CompleteAsync(Check), second = single.CompleteAsync(Check);
++        Require(ReferenceEquals(first, second) && once.Batches.Count == 0, "Async completion must be cached before dispatcher settle.");
++        settle.SetResult();
++        CheckReturnOutcome delivered = await first;
++        Require(delivered.Status == "Submitted" && delivered.Delivery?.Accepted == 4 && delivered.Observed == ForegroundB && once.Batches.Count == 1,
++            "Input acceptance and observed destination must remain separate evidence, even for distinct same-PID windows.");
++        await single.CompleteAsync(Check);
++        Require(once.Batches.Count == 1, "Completion must never send twice.");
++        var reentrant = new Desktop(); var reentrantSession = Start(reentrant); reentrant.Foreground = ForegroundB;
++        Task<CheckReturnOutcome>? nested = null;
++        reentrant.OnSend = () => { if (reentrant.Batches.Count == 1) nested = reentrantSession.CompleteAsync(Check); };
++        Task<CheckReturnOutcome> outer = reentrantSession.CompleteAsync(Check);
++        await outer;
++        Require(ReferenceEquals(outer, nested) && reentrant.Batches.Count == 1, "Synchronous re-entry at the sender must reuse the cached completion.");
++        var cancelled = new Desktop(); var cancelledSession = Start(cancelled); cancelled.Foreground = ForegroundB;
++        using var cts = new CancellationTokenSource(); cancelled.OnSettle = cts.Cancel;
++        Require((await cancelledSession.CompleteAsync(Check, cts.Token)).Status == "Cancelled" && cancelled.Batches.Count == 0, "Cancellation during settle must suppress return.");
++        var broken = new Desktop(); var brokenSession = Start(broken); broken.OnSettle = () => throw new InvalidOperationException("settle failed");
++        Require((await brokenSession.CompleteAsync(Check)).Status == "ObservationFailed", "Return failure must be diagnostic and retain successful copy.");
++        var unreadable = new Desktop(); var unreadableSession = Start(unreadable); unreadable.Foreground = ForegroundB;
++        unreadable.OnObserve = count => { if (count == 6) throw new InvalidOperationException("post-send observation failed"); };
++        CheckReturnOutcome unknownDestination = await unreadableSession.CompleteAsync(Check);
++        Require(unknownDestination.Status == "ObservationFailedAfterSubmission" && unknownDestination.Delivery?.Accepted == 4 && unreadable.Batches.Count == 1,
++            "A failed destination observation must retain accepted-input evidence without retry.");
++        using var preCancelled = new CancellationTokenSource(); preCancelled.Cancel();
++        var noStart = new Desktop(); var noStartSession = Start(noStart);
++        Require((await noStartSession.CompleteAsync(Check, preCancelled.Token)).Status == "Cancelled" && noStart.Settles == 0 && noStart.Batches.Count == 0,
++            "Pre-cancelled completion must not settle or send.");
++    }
++
++    private static CheckReturnSession Start(Desktop desktop, ReturnChord? chord = null)
++    { var session = new CheckReturnSession(chord ?? ReturnChord.Default, desktop); session.FreezeSource(); return session; }
++
++    private static void CheckRealCompletion()
++    {
++        var desktop = new Desktop(); var session = Start(desktop);
++        BitmapSource image = BitmapSource.Create(20, 20, 96, 96, PixelFormats.Bgra32, null, new byte[1600], 80);
++        int copies = 0;
++        var overlay = new RegionOverlay(image, new System.Drawing.Rectangle(0, 0, 20, 20), copyImage: _ => copies++);
++        overlay.SetRegion(new Int32Rect(0, 0, 20, 20));
++        var check = Descendants(overlay.Toolbar).OfType<Button>().Single(button => Equals(button.Tag, "Check"));
++        check.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
++        desktop.Foreground = ForegroundB;
++        desktop.OnSettle = () => Require(overlay.IsClosed && copies == 1 && new WindowInteropHelper(overlay).Handle == IntPtr.Zero,
++            "Return settle must follow actual successful Check close without any native overlay.");
++        Require(session.CompleteAsync(overlay.Result).GetAwaiter().GetResult().Status == "Submitted" && copies == 1, "Actual Check result must use the return policy after copy success.");
++    }
++
++    private static IEnumerable<DependencyObject> Descendants(DependencyObject root)
++    {
++        for (int i = 0; i < VisualTreeHelper.GetChildrenCount(root); i++)
++        { DependencyObject child = VisualTreeHelper.GetChild(root, i); yield return child; foreach (DependencyObject descendant in Descendants(child)) yield return descendant; }
++    }
++
++    private sealed class Desktop : ICheckReturnDesktop
++    {
++        internal ReturnForeground Foreground = ForegroundA;
++        internal ReturnInput? Input = new(1, false);
++        internal bool Valid = true, RealDelay;
++        internal int Settles, Observations, Validations;
++        internal Action? OnSettle, OnDelay, OnSend;
++        internal Action<int>? OnObserve, OnValidate;
++        internal Task Settle = Task.CompletedTask;
++        internal List<ReturnKeyEvent[]> Batches = new();
++        public ReturnForeground ObserveForeground() { Observations++; OnObserve?.Invoke(Observations); return Foreground; }
++        public bool IsSourceValid(ReturnWindow window) { Validations++; OnValidate?.Invoke(Validations); return Valid && window == A; }
++        public ReturnInput? ReadInput() => Input;
++        public Task SettleAsync() { Settles++; OnSettle?.Invoke(); return Settle; }
++        public Task DelayAsync(TimeSpan delay, CancellationToken cancellationToken) { OnDelay?.Invoke(); return RealDelay ? Task.Delay(delay, cancellationToken) : Task.CompletedTask; }
++        public uint Send(ReturnKeyEvent[] events) { Batches.Add(events); OnSend?.Invoke(); return (uint)events.Length; }
++    }
++
++    private static void Require(bool condition, string message) { if (!condition) throw new SelfCheckFailure(message); }
++}
+diff --git a/src/KairosCapture/Capture/CheckReturnSession.cs b/src/KairosCapture/Capture/CheckReturnSession.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..9ca6e1fcf59872949ffc0f8bdec9b2c2151f0be8
+--- /dev/null
++++ b/src/KairosCapture/Capture/CheckReturnSession.cs
+@@ -0,0 +1,123 @@
++using System;
++using System.Diagnostics;
++using System.Threading;
++using System.Threading.Tasks;
++
++namespace KairosCapture.Capture;
++
++internal readonly record struct ReturnWindow(IntPtr Handle, uint ProcessId, uint ThreadId);
++internal enum ReturnWindowKind { Unknown, Kairos, External }
++internal readonly record struct ReturnForeground(ReturnWindow Window, ReturnWindowKind Kind);
++internal readonly record struct ReturnInput(uint LastInputTick, bool Held);
++internal sealed record CheckReturnOutcome(string Status, ReturnDelivery? Delivery = null, ReturnForeground? Observed = null);
++
++internal interface ICheckReturnDesktop
++{
++    ReturnForeground ObserveForeground();
++    bool IsSourceValid(ReturnWindow window);
++    ReturnInput? ReadInput();
++    Task SettleAsync();
++    Task DelayAsync(TimeSpan delay, CancellationToken cancellationToken);
++    uint Send(ReturnKeyEvent[] events);
++}
++
++internal sealed class CheckReturnSession
++{
++    private readonly ReturnChord _chord;
++    private readonly ICheckReturnDesktop _desktop;
++    private readonly ReturnForeground _entry;
++    private ReturnWindow? _source;
++    private bool _sourceFrozen;
++    private readonly object _completionLock = new();
++    private Task<CheckReturnOutcome>? _completion;
++
++    internal CheckReturnSession(ReturnChord chord, ICheckReturnDesktop desktop)
++    {
++        _chord = chord; _desktop = desktop;
++        try { _entry = desktop.ObserveForeground(); }
++        catch (Exception) { _entry = default; }
++    }
++
++    internal void FreezeSource()
++    {
++        if (_sourceFrozen) return;
++        _sourceFrozen = true;
++        try
++        {
++            ReturnForeground beforeOverlay = _desktop.ObserveForeground();
++            if (_entry.Kind == ReturnWindowKind.External && _desktop.IsSourceValid(_entry.Window)) _source = _entry.Window;
++            else if (beforeOverlay.Kind == ReturnWindowKind.External && _desktop.IsSourceValid(beforeOverlay.Window)) _source = beforeOverlay.Window;
++        }
++        catch (Exception) { _source = null; }
++    }
++
++    internal Task<CheckReturnOutcome> CompleteAsync(CaptureSessionResult result, CancellationToken cancellationToken = default)
++    {
++        lock (_completionLock)
++        {
++            if (_completion != null) return _completion;
++            var completion = new TaskCompletionSource<CheckReturnOutcome>(TaskCreationOptions.RunContinuationsAsynchronously);
++            _completion = completion.Task;
++            _ = FinishAsync();
++            return _completion;
++
++            async Task FinishAsync() => completion.TrySetResult(await CompleteCoreAsync(result, cancellationToken));
++        }
++    }
++
++    private async Task<CheckReturnOutcome> CompleteCoreAsync(CaptureSessionResult result, CancellationToken cancellationToken)
++    {
++        try
++        {
++            if (result.Completion != CaptureCompletion.Copied || !result.ReturnToPreviousForeground) return new("NoIntent");
++            if (_chord.IsDisabled) return new("Disabled");
++            if (_source is not { } source) return new("UnknownSource");
++            if (cancellationToken.IsCancellationRequested) return new("Cancelled");
++            ReturnInput? initial = _desktop.ReadInput();
++            await _desktop.SettleAsync();
++            var budget = Stopwatch.StartNew();
++            ReturnForeground? stable = null;
++            while (true)
++            {
++                if (cancellationToken.IsCancellationRequested) return new("Cancelled");
++                if (budget.Elapsed.TotalMilliseconds > 500) return new("ForegroundTimeout");
++                if (!_desktop.IsSourceValid(source)) return new("StaleSource");
++                ReturnForeground current = _desktop.ObserveForeground();
++                if (current.Kind == ReturnWindowKind.External && current.Window == source) return new("AlreadyReturned", Observed: current);
++                if (initial is null || _desktop.ReadInput() is not { } input) return new("UnknownInput");
++                if (input.Held) return new("HeldInput");
++                if (input.LastInputTick != initial.Value.LastInputTick) return new("InterveningInput");
++                if (current.Kind == ReturnWindowKind.Unknown) return new("UnknownForeground");
++                if (stable is { } previous && current != previous) return new("ForegroundChanged", Observed: current);
++                if (current.Kind == ReturnWindowKind.External)
++                {
++                    if (stable != null) break;
++                    stable = current;
++                }
++                double remaining = 500 - budget.Elapsed.TotalMilliseconds;
++                if (remaining <= 0) return new("ForegroundTimeout", Observed: current);
++                await _desktop.DelayAsync(TimeSpan.FromMilliseconds(Math.Min(25, remaining)), cancellationToken);
++                if (budget.Elapsed.TotalMilliseconds > 500) return new("ForegroundTimeout");
++            }
++
++            if (cancellationToken.IsCancellationRequested) return new("Cancelled");
++            if (!_desktop.IsSourceValid(source)) return new("StaleSource");
++            ReturnForeground final = _desktop.ObserveForeground();
++            if (final.Kind == ReturnWindowKind.External && final.Window == source) return new("AlreadyReturned", Observed: final);
++            if (final != stable) return new("ForegroundChanged", Observed: final);
++            if (_desktop.ReadInput() is not { } last) return new("UnknownInput");
++            if (last.Held) return new("HeldInput");
++            if (last.LastInputTick != initial.Value.LastInputTick) return new("InterveningInput");
++            if (cancellationToken.IsCancellationRequested) return new("Cancelled");
++            if (budget.Elapsed.TotalMilliseconds > 500) return new("ForegroundTimeout");
++            ReturnDelivery delivery = ReturnInputSender.Send(_chord, _desktop.Send);
++            ReturnForeground observed;
++            try { observed = _desktop.ObserveForeground(); }
++            catch (Exception) { return new("ObservationFailedAfterSubmission", delivery); }
++            return new(!delivery.CleanupSucceeded ? "CleanupFailed" : delivery.SenderFailed ? "SenderFailed" :
++                delivery.Accepted != delivery.Expected ? "PartialSubmission" : "Submitted", delivery, observed);
++        }
++        catch (OperationCanceledException) { return new("Cancelled"); }
++        catch (Exception) { return new("ObservationFailed"); }
++    }
++}
+diff --git a/src/KairosCapture/Capture/NativeCheckReturnDesktop.cs b/src/KairosCapture/Capture/NativeCheckReturnDesktop.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..fcd7581445630fd680f477bb97dea0489665745a
+--- /dev/null
++++ b/src/KairosCapture/Capture/NativeCheckReturnDesktop.cs
+@@ -0,0 +1,98 @@
++using System;
++using System.Diagnostics;
++using System.Runtime.InteropServices;
++using System.Text;
++using System.Threading;
++using System.Threading.Tasks;
++using System.Windows.Threading;
++
++namespace KairosCapture.Capture;
++
++internal sealed class NativeCheckReturnDesktop(Dispatcher dispatcher) : ICheckReturnDesktop
++{
++    internal static readonly UIntPtr InputTag = new(0x4B435254u);
++
++    public ReturnForeground ObserveForeground()
++    {
++        IntPtr handle = GetForegroundWindow();
++        uint tid = GetWindowThreadProcessId(handle, out uint pid);
++        var identity = new ReturnWindow(handle, pid, tid);
++        ReturnWindowKind kind = handle == IntPtr.Zero || tid == 0 ? ReturnWindowKind.Unknown : ClassifyProcess(pid);
++        if (kind == ReturnWindowKind.External && !IsApplication(handle)) kind = ReturnWindowKind.Unknown;
++        return new(identity, kind);
++    }
++
++    public bool IsSourceValid(ReturnWindow window) => window.Handle != IntPtr.Zero && window.ProcessId != Environment.ProcessId &&
++        window.ProcessId != 0 && window.ThreadId != 0 && IsWindow(window.Handle) && IsApplication(window.Handle) &&
++        GetWindowThreadProcessId(window.Handle, out uint pid) == window.ThreadId && pid == window.ProcessId && ClassifyProcess(pid) == ReturnWindowKind.External;
++
++    private static ReturnWindowKind ClassifyProcess(uint pid)
++    {
++        if (pid == Environment.ProcessId) return ReturnWindowKind.Kairos;
++        if (pid == 0) return ReturnWindowKind.Unknown;
++        try
++        {
++            using Process process = Process.GetProcessById(checked((int)pid));
++            return string.Equals(process.ProcessName, "KairosCapture", StringComparison.OrdinalIgnoreCase) ? ReturnWindowKind.Kairos : ReturnWindowKind.External;
++        }
++        catch (Exception) { return ReturnWindowKind.Unknown; }
++    }
++
++    private static bool IsApplication(IntPtr handle)
++    {
++        if (!IsWindowVisible(handle) || GetAncestor(handle, 2) != handle || handle == GetShellWindow() || handle == GetDesktopWindow()) return false;
++        long style = GetWindowLongPtr(handle, -16).ToInt64(), extended = GetWindowLongPtr(handle, -20).ToInt64();
++        if ((style & 0x40000000L) != 0 || (extended & (0x80L | 0x08000000L)) != 0) return false;
++        var name = new StringBuilder(256);
++        if (GetClassName(handle, name, name.Capacity) == 0 || name.ToString() is "Progman" or "WorkerW" or "Shell_TrayWnd" or "Shell_SecondaryTrayWnd") return false;
++        return DwmGetWindowAttribute(handle, 14, out int cloaked, sizeof(int)) == 0 && cloaked == 0;
++    }
++
++    public ReturnInput? ReadInput()
++    {
++        var info = new LastInputInfo { Size = (uint)Marshal.SizeOf<LastInputInfo>() };
++        if (!GetLastInputInfo(ref info)) return null;
++        bool held = false;
++        for (int key = 1; key < 255; key++) held |= (GetAsyncKeyState(key) & 0x8000) != 0;
++        var confirm = new LastInputInfo { Size = info.Size };
++        if (!GetLastInputInfo(ref confirm) || confirm.Time != info.Time) return null;
++        return new(info.Time, held);
++    }
++
++    public async Task SettleAsync() => await dispatcher.InvokeAsync(() => { }, DispatcherPriority.ContextIdle);
++    public Task DelayAsync(TimeSpan delay, CancellationToken cancellationToken) => Task.Delay(delay, cancellationToken);
++
++    public uint Send(ReturnKeyEvent[] events)
++    {
++        var inputs = new NativeInput[events.Length];
++        for (int i = 0; i < events.Length; i++)
++            inputs[i] = new NativeInput { Type = 1, Data = new InputUnion { Keyboard = new KeyboardInput
++                { VirtualKey = events[i].Key.VirtualKey, Flags = (events[i].Up ? 2u : 0u) | (events[i].Key.Extended ? 1u : 0u), ExtraInfo = InputTag } } };
++        return SendInput((uint)inputs.Length, inputs, Marshal.SizeOf<NativeInput>());
++    }
++
++    [StructLayout(LayoutKind.Sequential)] private struct LastInputInfo { internal uint Size, Time; }
++    [StructLayout(LayoutKind.Sequential)] private struct NativeInput { internal uint Type; internal InputUnion Data; }
++    [StructLayout(LayoutKind.Explicit)] private struct InputUnion
++    {
++        [FieldOffset(0)] internal KeyboardInput Keyboard;
++        [FieldOffset(0)] internal MouseInput Mouse;
++    }
++    [StructLayout(LayoutKind.Sequential)] private struct KeyboardInput
++    { internal ushort VirtualKey, ScanCode; internal uint Flags, Time; internal UIntPtr ExtraInfo; }
++    [StructLayout(LayoutKind.Sequential)] private struct MouseInput
++    { internal int X, Y; internal uint MouseData, Flags, Time; internal UIntPtr ExtraInfo; }
++    [DllImport("user32.dll")] private static extern IntPtr GetForegroundWindow();
++    [DllImport("user32.dll")] private static extern IntPtr GetShellWindow();
++    [DllImport("user32.dll")] private static extern IntPtr GetDesktopWindow();
++    [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr window, out uint processId);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool IsWindow(IntPtr window);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool IsWindowVisible(IntPtr window);
++    [DllImport("user32.dll")] private static extern IntPtr GetAncestor(IntPtr window, uint flags);
++    [DllImport("user32.dll", EntryPoint = "GetWindowLongPtrW")] private static extern IntPtr GetWindowLongPtr(IntPtr window, int index);
++    [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern int GetClassName(IntPtr window, StringBuilder name, int count);
++    [DllImport("dwmapi.dll")] private static extern int DwmGetWindowAttribute(IntPtr window, int attribute, out int value, int size);
++    [DllImport("user32.dll")] private static extern short GetAsyncKeyState(int key);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool GetLastInputInfo(ref LastInputInfo info);
++    [DllImport("user32.dll", SetLastError = true)] private static extern uint SendInput(uint count, NativeInput[] inputs, int size);
++}
+diff --git a/src/KairosCapture/Capture/OverlaySelfChecks.cs b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+index 4094cbbcc72834425473340378f6fc3688663cf6..703042733b352d24b6a44682ceb1e3fe8c0936f0 100644
+--- a/src/KairosCapture/Capture/OverlaySelfChecks.cs
++++ b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+@@ -20,10 +20,14 @@ using DrawingRectangle = System.Drawing.Rectangle;
+ 
+ namespace KairosCapture.Capture;
+ 
+-/// <summary>STA only: real WPF editor, routed control events and offscreen rendering. Never shows a window.</summary>
++/// <summary>STA only. The full entry includes native pin Z-order checks. RunSafe stays offscreen.</summary>
+ public static class OverlaySelfChecks
+ {
+-    public static void Run()
++    public static void Run() => Run(includeNativePin: true);
++
++    public static void RunSafe() => Run(includeNativePin: false);
++
++    private static void Run(bool includeNativePin)
+     {
+         Require(Thread.CurrentThread.GetApartmentState() == ApartmentState.STA, "Overlay checks require STA.");
+         BitmapSource background = Pattern(1024, 768);
+@@ -39,7 +43,7 @@ public static class OverlaySelfChecks
+         CheckCopyRoutes(background);
+         CheckSaveDialog(background);
+         CheckPins(background);
+-        CheckNativePinBounds();
++        if (includeNativePin) CheckNativePinBounds();
+         CheckResume(background);
+         CheckOcrMode(background);
+         CheckGestureEscape(background);
+@@ -1966,7 +1970,7 @@ public static class OverlaySelfChecks
+ 
+     private static void CheckNativePinBounds()
+     {
+-        // EnsureHandle creates only hidden, app-owned HWNDs; no Show, focus change or desktop input.
++        // EnsureHandle changes native pin Z-order. Only the full, inactive-desktop entry may run this check.
+         foreach (Size size in new[] { new Size(1000, 1600), new Size(16000, 1000) })
+         {
+             int width = (int)size.Width, height = (int)size.Height;
+diff --git a/src/KairosCapture/Capture/ReturnChord.cs b/src/KairosCapture/Capture/ReturnChord.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..caa97d6c439ae661258c14a9998ecf25b5612237
+--- /dev/null
++++ b/src/KairosCapture/Capture/ReturnChord.cs
+@@ -0,0 +1,127 @@
++using System;
++using System.Collections.Generic;
++using System.Collections.Immutable;
++using System.Globalization;
++using System.Linq;
++
++namespace KairosCapture.Capture;
++
++internal readonly record struct ReturnKey(ushort VirtualKey, bool Extended = false);
++internal readonly record struct ReturnKeyEvent(ReturnKey Key, bool Up);
++
++internal sealed class ReturnChord
++{
++    internal static ReturnChord Disabled { get; } = new([], default, "");
++    internal static ReturnChord Default { get; } = new([new(0xA4)], new(0x09), "LeftAlt+Tab");
++    private readonly ImmutableArray<ReturnKey> _modifiers;
++    private readonly ReturnKey _key;
++    private readonly string _text;
++    internal bool IsDisabled => _text.Length == 0;
++
++    private ReturnChord(ImmutableArray<ReturnKey> modifiers, ReturnKey key, string text)
++    { _modifiers = modifiers; _key = key; _text = text; }
++
++    internal ReturnKeyEvent[] CreateBatch()
++    {
++        if (IsDisabled) return [];
++        return _modifiers.Select(key => new ReturnKeyEvent(key, false))
++            .Append(new(_key, false)).Append(new(_key, true))
++            .Concat(_modifiers.Reverse().Select(key => new ReturnKeyEvent(key, true))).ToArray();
++    }
++
++    internal static bool TryParse(string? text, out ReturnChord chord)
++    {
++        chord = Disabled;
++        if (text == null) return false;
++        if (string.IsNullOrWhiteSpace(text)) return true;
++        string[] parts = text.Split('+', StringSplitOptions.TrimEntries);
++        var modifiers = new SortedDictionary<int, (ReturnKey Key, string Name)>();
++        foreach (string part in parts[..^1])
++        {
++            (int family, int vk, bool extended, string name) = part.ToUpperInvariant() switch
++            {
++                "CTRL" or "CONTROL" or "STRG" or "LEFTCTRL" or "LEFTCONTROL" or "LCTRL" or "LSTRG" => (0, 0xA2, false, "LeftCtrl"),
++                "RIGHTCTRL" or "RIGHTCONTROL" or "RCTRL" or "RSTRG" => (0, 0xA3, true, "RightCtrl"),
++                "ALT" or "LEFTALT" or "LALT" => (1, 0xA4, false, "LeftAlt"),
++                "RIGHTALT" or "RALT" or "ALTGR" => (1, 0xA5, true, "RightAlt"),
++                "SHIFT" or "UMSCHALT" or "LEFTSHIFT" or "LSHIFT" => (2, 0xA0, false, "LeftShift"),
++                "RIGHTSHIFT" or "RSHIFT" => (2, 0xA1, false, "RightShift"),
++                "WIN" or "WINDOWS" or "LEFTWIN" or "LWIN" => (3, 0x5B, true, "LeftWin"),
++                "RIGHTWIN" or "RWIN" => (3, 0x5C, true, "RightWin"),
++                _ => (-1, 0, false, "")
++            };
++            if (family < 0 || !modifiers.TryAdd(family, (new((ushort)vk, extended), name))) return false;
++        }
++        if (!TryKey(parts[^1], out ReturnKey key, out string keyName)) return false;
++        chord = new(modifiers.Values.Select(value => value.Key).ToImmutableArray(), key,
++            string.Join('+', modifiers.Values.Select(value => value.Name).Append(keyName)));
++        return true;
++    }
++
++    private static bool TryKey(string text, out ReturnKey key, out string name)
++    {
++        name = text.ToUpperInvariant();
++        key = default;
++        if (name.Length == 1 && char.IsAsciiLetterOrDigit(name[0])) key = new(name[0]);
++        else if (name.StartsWith('F') && int.TryParse(name.AsSpan(1), NumberStyles.None, CultureInfo.InvariantCulture, out int f) &&
++            f is >= 1 and <= 24 && name == "F" + f.ToString(CultureInfo.InvariantCulture)) key = new((ushort)(0x70 + f - 1));
++        else
++        {
++            (int vk, bool extended, string canonical) = name switch
++            {
++                "TAB" => (0x09, false, "Tab"), "ENTER" or "RETURN" => (0x0D, false, "Enter"),
++                "ESC" or "ESCAPE" => (0x1B, false, "Escape"), "SPACE" or "LEERTASTE" => (0x20, false, "Space"),
++                "BACK" or "BACKSPACE" => (0x08, false, "Backspace"),
++                "DELETE" or "DEL" or "ENTF" => (0x2E, true, "Delete"), "INSERT" or "INS" or "EINFG" => (0x2D, true, "Insert"),
++                "HOME" or "POS1" => (0x24, true, "Home"), "END" or "ENDE" => (0x23, true, "End"),
++                "PAGEUP" => (0x21, true, "PageUp"), "PAGEDOWN" => (0x22, true, "PageDown"),
++                "LEFT" => (0x25, true, "Left"), "UP" => (0x26, true, "Up"),
++                "RIGHT" => (0x27, true, "Right"), "DOWN" => (0x28, true, "Down"), _ => (0, false, "")
++            };
++            if (vk == 0) return false;
++            key = new((ushort)vk, extended); name = canonical;
++        }
++        return true;
++    }
++
++    public override string ToString() => _text;
++}
++
++internal sealed record ReturnDelivery(uint? Accepted, int Expected, bool SenderFailed, bool CleanupSucceeded);
++
++internal static class ReturnInputSender
++{
++    internal static ReturnDelivery Send(ReturnChord chord, Func<ReturnKeyEvent[], uint> rawSend)
++    {
++        ReturnKeyEvent[] batch = chord.CreateBatch();
++        if (batch.Length == 0) return new(0, 0, false, true);
++        uint? accepted = null;
++        bool failed = false, cleanup = true;
++        try { accepted = rawSend(batch); }
++        catch (Exception) { failed = true; }
++        finally
++        {
++            if (failed || accepted != batch.Length)
++            {
++                var pressed = new List<ReturnKey>();
++                int count = accepted is { } prefix && prefix <= batch.Length ? (int)prefix : batch.Length;
++                foreach (ReturnKeyEvent item in batch.Take(count))
++                {
++                    if (!item.Up) pressed.Add(item.Key);
++                    else if (!failed && accepted <= batch.Length) pressed.Remove(item.Key);
++                }
++                foreach (ReturnKey key in pressed.Distinct().Reverse())
++                {
++                    bool released = false;
++                    for (int attempt = 0; attempt < 2 && !released; attempt++)
++                    {
++                        try { released = rawSend([new(key, true)]) == 1; }
++                        catch (Exception) { }
++                    }
++                    cleanup &= released;
++                }
++            }
++        }
++        return new(accepted, batch.Length, failed, cleanup);
++    }
++}
+diff --git a/src/KairosCapture/KairosCapture.csproj b/src/KairosCapture/KairosCapture.csproj
+index b6d26d0a5d9e1133a83a61e3eb4d72f15857d547..d1b13fa4abe833a7026c791a9e796055eab731cd 100644
+--- a/src/KairosCapture/KairosCapture.csproj
++++ b/src/KairosCapture/KairosCapture.csproj
+@@ -20,6 +20,7 @@
+   </PropertyGroup>
+   <ItemGroup>
+     <InternalsVisibleTo Include="ToolbarProbeFixture" />
++    <InternalsVisibleTo Include="CheckReturnFixture" />
+     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
+   </ItemGroup>
+ </Project>
+diff --git a/src/KairosCapture/MainWindow.xaml b/src/KairosCapture/MainWindow.xaml
+index 1e783dafce70368191198add7308c1221ba6b0d2..e3eac8f78ad00db9199bcc29d38d1d2e6e1a26b2 100644
+--- a/src/KairosCapture/MainWindow.xaml
++++ b/src/KairosCapture/MainWindow.xaml
+@@ -27,6 +27,13 @@
+   <Border Style="{StaticResource GlassPanel}" Padding="16" Margin="0,0,0,12"><StackPanel>
+    <StackPanel Orientation="Horizontal" Margin="0,0,0,12"><Path Data="{StaticResource Glyph.Capture}" Style="{StaticResource GlassIcon}" Stroke="{StaticResource LavenderBrush}"/><TextBlock Text="Aufnahme" FontSize="16" FontWeight="SemiBold" Margin="10,0,0,0"/></StackPanel>
+    <Grid Margin="0,0,0,10"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="190"/></Grid.ColumnDefinitions><TextBlock Text="Tastenkürzel" VerticalAlignment="Center"/><TextBox x:Name="HotkeyBox" Grid.Column="1" IsReadOnly="True" Padding="10,7" TextAlignment="Center" PreviewKeyDown="Hotkey_KeyDown" ToolTip="Anklicken und Kombination drücken · Strg, Alt oder Win + Buchstabe/Zahl/F-Taste"/></Grid>
++   <TextBlock Text="Rückkehr nach Fertig" Foreground="{StaticResource MutedBrush}" FontSize="12"/>
++   <Grid Margin="0,5,0,3"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
++    <TextBox x:Name="CheckReturnHotkeyBox" Padding="10,7" ToolTip="Kombination als Text eingeben, z. B. LeftAlt+Tab. Leer deaktiviert die Rückkehr."/>
++    <Button x:Name="CheckReturnApply" Grid.Column="1" Content="Übernehmen" Click="CheckReturnApply_Click" Style="{StaticResource SmallButton}" Margin="8,0,0,0"/>
++   </Grid>
++   <TextBlock x:Name="CheckReturnError" Foreground="#FFB0AA" TextWrapping="Wrap" FontSize="12" Visibility="Collapsed" Margin="0,0,0,3"/>
++   <TextBlock Text="Nur wenn die vorherige Anwendung noch nicht vorn ist. Leer lassen zum Deaktivieren." Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" FontSize="12" Margin="0,0,0,10"/>
+    <TextBlock Text="Speicherordner" Foreground="{StaticResource MutedBrush}" FontSize="12"/>
+    <Grid Margin="0,5,0,9"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+     <TextBlock x:Name="FolderText" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" FontSize="12" ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}"/>
+diff --git a/src/KairosCapture/MainWindow.xaml.cs b/src/KairosCapture/MainWindow.xaml.cs
+index c62d46f1a17cef6dfccc644cb22044d8097cb91e..21e4edabf3fcbc64573f63a43e736342f792891d 100644
+--- a/src/KairosCapture/MainWindow.xaml.cs
++++ b/src/KairosCapture/MainWindow.xaml.cs
+@@ -55,6 +55,7 @@ public partial class MainWindow : Window
+         _shutdown = shutdown ?? (() => ((App)Application.Current).ExitApplication());
+         InitializeComponent();
+         HotkeyBox.Text = Settings.Hotkey;
++        CheckReturnHotkeyBox.Text = Settings.CheckReturnHotkey;
+         FolderText.Text = Settings.SaveFolder;
+         AskSave.IsChecked = Settings.SaveWithoutDialog;
+         SaveCopy.IsChecked = Settings.SaveOnCopy;
+@@ -167,6 +168,19 @@ public partial class MainWindow : Window
+         SetStatus("Tastenkürzel ist sofort aktiv: " + Settings.Hotkey);
+     }
+ 
++    private void CheckReturnApply_Click(object sender, RoutedEventArgs e)
++    {
++        if (!ReturnChord.TryParse(CheckReturnHotkeyBox.Text, out ReturnChord chord))
++        {
++            CheckReturnError.Text = "Ungültige Kombination. Beispiel: LeftAlt+Tab oder Strg+Umschalt+F8.";
++            CheckReturnError.Visibility = Visibility.Visible;
++            return;
++        }
++        CheckReturnHotkeyBox.Text = Settings.CheckReturnHotkey = chord.ToString();
++        CheckReturnError.Visibility = Visibility.Collapsed;
++        SaveSettings();
++    }
++
+     private void Folder_Click(object sender, RoutedEventArgs e)
+     {
+         var dialog = new OpenFolderDialog { Title = "Speicherordner für Aufnahmen", InitialDirectory = Settings.SaveFolder };
+diff --git a/tests/CheckReturnFixture/CheckReturnFixture.csproj b/tests/CheckReturnFixture/CheckReturnFixture.csproj
+new file mode 100644
+index 0000000000000000000000000000000000000000..9934584b095222b5e72bdc1b264af2306005f886
+--- /dev/null
++++ b/tests/CheckReturnFixture/CheckReturnFixture.csproj
+@@ -0,0 +1,15 @@
++<Project Sdk="Microsoft.NET.Sdk">
++  <PropertyGroup>
++    <OutputType>Exe</OutputType>
++    <TargetFramework>net10.0-windows</TargetFramework>
++    <UseWPF>true</UseWPF>
++    <UseWindowsForms>true</UseWindowsForms>
++    <Nullable>enable</Nullable>
++    <ImplicitUsings>disable</ImplicitUsings>
++    <ApplicationManifest>../../src/KairosCapture/app.manifest</ApplicationManifest>
++    <NoWarn>$(NoWarn);WFO0003</NoWarn>
++  </PropertyGroup>
++  <ItemGroup>
++    <ProjectReference Include="../../src/KairosCapture/KairosCapture.csproj" />
++  </ItemGroup>
++</Project>
+diff --git a/tests/CheckReturnFixture/Program.cs b/tests/CheckReturnFixture/Program.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e131680d4bfd0f9d006f026071409183fb0ae04
+--- /dev/null
++++ b/tests/CheckReturnFixture/Program.cs
+@@ -0,0 +1,259 @@
++using System;
++using System.Collections.Generic;
++using System.Diagnostics;
++using System.IO;
++using System.Linq;
++using System.Runtime.InteropServices;
++using System.Text.Json;
++using System.Threading;
++using System.Threading.Tasks;
++using System.Windows;
++using System.Windows.Interop;
++using System.Windows.Media;
++using System.Windows.Media.Imaging;
++using System.Windows.Threading;
++using KairosCapture.Capture;
++
++namespace CheckReturnFixture;
++
++internal static class Program
++{
++    [STAThread]
++    private static int Main(string[] args)
++    {
++        if (args.Length == 2 && args[0] == "--owned-window") return OwnedWindow(args[1]);
++        if (args.Length != 2 || args[0] is not ("--native" or "--safe")) return 2;
++        string directory = Path.GetFullPath(args[1]);
++        Directory.CreateDirectory(directory);
++        if (args[0] == "--safe")
++        {
++            Write(directory, new { status = "pending (idle window)", nativeRun = false, reason = "Native mode was not requested. No HWND, input, settings, clipboard or foreground operation." });
++            return 0;
++        }
++        var app = new Application { ShutdownMode = ShutdownMode.OnExplicitShutdown };
++        int exit = 1;
++        app.Dispatcher.InvokeAsync(async () =>
++        {
++            try { exit = await NativeAsync(directory); }
++            catch (Exception ex) { Write(directory, new { status = "failed", error = ex.GetType().Name }); }
++            finally { app.Shutdown(exit); }
++        });
++        app.Run();
++        return exit;
++    }
++
++    private static async Task<int> NativeAsync(string directory)
++    {
++        using var abort = new CancellationTokenSource();
++        using var monitor = new UserInputMonitor(abort.Cancel);
++        var desktop = new NativeCheckReturnDesktop(Dispatcher.CurrentDispatcher);
++        var sender = new OwnedInput(desktop, abort.Token);
++        var platform = new FixtureDesktop(desktop, sender);
++        IntPtr original = GetForegroundWindow();
++        var children = new List<Process>();
++        RegionOverlay? overlay = null;
++        bool effectsStarted = false;
++        bool released = true, restored = false, childrenClosed = true;
++        object evidence = new { status = "pending (idle window)", nativeRun = false };
++        int exit = 0;
++        try
++        {
++            // Hooks are installed before the immediate idle gate. No visible or focus effect precedes it.
++            if (!HasIdleWindow(out uint idle) || abort.IsCancellationRequested)
++            {
++                evidence = new { status = "pending (idle window)", nativeRun = false, idleMilliseconds = idle };
++                return 0;
++            }
++            effectsStarted = true;
++            (Process first, IntPtr a) = await StartWindowAsync("A", abort.Token); children.Add(first);
++            (Process second, IntPtr b) = await StartWindowAsync("B", abort.Token); children.Add(second);
++            RequireIdle(abort.Token);
++            if (!SetForegroundWindow(a)) throw new InvalidOperationException("Cannot activate fixture A.");
++            await desktop.SettleAsync();
++            if (GetForegroundWindow() != a) throw new InvalidOperationException("A did not become foreground.");
++            var session = new CheckReturnSession(ReturnChord.Default, platform);
++            RequireIdle(abort.Token);
++            if (!SetForegroundWindow(b)) throw new InvalidOperationException("Cannot activate fixture B.");
++            await desktop.SettleAsync();
++            if (GetForegroundWindow() != b) throw new InvalidOperationException("B did not become foreground.");
++            session.FreezeSource();
++            int copies = 0;
++            BitmapSource image = BitmapSource.Create(160, 100, 96, 96, PixelFormats.Bgra32, null, new byte[64000], 640);
++            overlay = new RegionOverlay(image, new System.Drawing.Rectangle(40, 40, 160, 100), copyImage: _ => copies++);
++            overlay.SetRegion(new Int32Rect(0, 0, 160, 100));
++            RequireIdle(abort.Token);
++            using CancellationTokenRegistration close = abort.Token.Register(() => overlay.Dispatcher.BeginInvoke(new Action(() => overlay.Cancel())));
++            overlay.Show();
++            await desktop.SettleAsync();
++            abort.Token.ThrowIfCancellationRequested();
++            if (!await overlay.CompleteAsync(CaptureCompletion.Copied, returnToPreviousForeground: true)) throw new InvalidOperationException("Synthetic Check failed.");
++            CheckReturnOutcome outcome = await session.CompleteAsync(overlay.Result, abort.Token);
++            bool passed = !abort.IsCancellationRequested && copies == 1 && overlay.IsClosed &&
++                outcome.Status is "AlreadyReturned" or "Submitted" && GetForegroundWindow() == a;
++            evidence = new { status = passed ? "passed" : "failed", nativeRun = true, copies, returnStatus = outcome.Status,
++                delivery = outcome.Delivery, observedKind = outcome.Observed?.Kind.ToString(), observed = outcome.Observed?.Window.Handle.ToInt64(),
++                source = a.ToInt64(), other = b.ToInt64(), actual = GetForegroundWindow().ToInt64(), batches = sender.Batches };
++            exit = passed ? 0 : 1;
++        }
++        catch (OperationCanceledException)
++        { evidence = new { status = "aborted (user input)", nativeRun = effectsStarted }; exit = 3; }
++        catch (Exception ex)
++        { evidence = new { status = "failed", nativeRun = effectsStarted, error = ex.GetType().Name }; exit = 1; }
++        finally
++        {
++            released = sender.ReleaseOwned();
++            overlay?.Cancel();
++            foreach (Process process in children)
++            {
++                try
++                {
++                    if (!process.HasExited) process.Kill();
++                    await process.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(5));
++                }
++                catch (InvalidOperationException) { childrenClosed = false; }
++                catch (System.ComponentModel.Win32Exception) { childrenClosed = false; }
++                catch (TimeoutException) { childrenClosed = false; }
++                finally { process.Dispose(); }
++            }
++            if (effectsStarted && original != IntPtr.Zero && IsWindow(original)) restored = SetForegroundWindow(original);
++            Write(directory, new { result = evidence, ownedKeysReleased = released, fixtureChildrenClosed = childrenClosed, originalForegroundRestored = restored,
++                limitation = "A rejected key-up or foreground restoration cannot be guaranteed by the fixture." });
++        }
++        return exit;
++    }
++
++    private static async Task<(Process Process, IntPtr Handle)> StartWindowAsync(string name, CancellationToken cancellationToken)
++    {
++        var start = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true };
++        if (string.Equals(Path.GetFileNameWithoutExtension(Environment.ProcessPath), "dotnet", StringComparison.OrdinalIgnoreCase))
++            start.ArgumentList.Add(typeof(Program).Assembly.Location);
++        start.ArgumentList.Add("--owned-window"); start.ArgumentList.Add(name);
++        Process process = Process.Start(start) ?? throw new InvalidOperationException("Fixture child start failed.");
++        try
++        {
++            string? line = await process.StandardOutput.ReadLineAsync(cancellationToken).AsTask().WaitAsync(TimeSpan.FromSeconds(10), cancellationToken);
++            if (!long.TryParse(line, out long handle) || handle == 0) throw new InvalidOperationException("Fixture child did not pass its idle gate.");
++            return (process, new IntPtr(handle));
++        }
++        catch { if (!process.HasExited) process.Kill(); process.Dispose(); throw; }
++    }
++
++    private static int OwnedWindow(string name)
++    {
++        var app = new Application { ShutdownMode = ShutdownMode.OnExplicitShutdown };
++        Window? window = null;
++        using var monitor = new UserInputMonitor(() => app.Dispatcher.BeginInvoke(new Action(() => { window?.Close(); app.Shutdown(3); })));
++        if (!HasIdleWindow(out _) || monitor.Aborted) { Console.WriteLine(0); return 0; }
++        window = new Window { Title = "CheckReturnFixture " + name, Width = 240, Height = 140, Left = name == "A" ? 40 : 300, Top = 40,
++            Content = new System.Windows.Controls.TextBlock { Text = "Isoliertes Testfenster " + name, Margin = new Thickness(20) } };
++        if (!HasIdleWindow(out _) || monitor.Aborted) { Console.WriteLine(0); window.Close(); return 0; }
++        window.Show();
++        Console.WriteLine(new WindowInteropHelper(window).Handle.ToInt64()); Console.Out.Flush();
++        app.Run();
++        return 0;
++    }
++
++    private static void RequireIdle(CancellationToken cancellationToken)
++    {
++        cancellationToken.ThrowIfCancellationRequested();
++        if (!HasIdleWindow(out _)) throw new OperationCanceledException("Idle window ended.");
++    }
++
++    private static bool HasIdleWindow(out uint milliseconds)
++    {
++        var info = new LastInputInfo { Size = (uint)Marshal.SizeOf<LastInputInfo>() };
++        bool valid = GetLastInputInfo(ref info);
++        milliseconds = valid ? unchecked((uint)Environment.TickCount - info.Time) : 0;
++        return valid && milliseconds >= 600_000;
++    }
++
++    private sealed class FixtureDesktop(NativeCheckReturnDesktop native, OwnedInput input) : ICheckReturnDesktop
++    {
++        public ReturnForeground ObserveForeground() => native.ObserveForeground();
++        public bool IsSourceValid(ReturnWindow window) => native.IsSourceValid(window);
++        public ReturnInput? ReadInput() => native.ReadInput();
++        public Task SettleAsync() => native.SettleAsync();
++        public Task DelayAsync(TimeSpan delay, CancellationToken token) => native.DelayAsync(delay, token);
++        public uint Send(ReturnKeyEvent[] events) => input.Send(events);
++    }
++
++    private sealed class OwnedInput(NativeCheckReturnDesktop native, CancellationToken token)
++    {
++        private readonly HashSet<ReturnKey> _possiblyHeld = new();
++        internal int Batches;
++        internal uint Send(ReturnKeyEvent[] events)
++        {
++            if (events.Any(item => !item.Up)) token.ThrowIfCancellationRequested();
++            foreach (ReturnKeyEvent item in events.Where(item => !item.Up)) _possiblyHeld.Add(item.Key);
++            uint accepted = native.Send(events); Batches++;
++            foreach (ReturnKeyEvent item in events.Take((int)Math.Min(accepted, (uint)events.Length)))
++            { if (item.Up) _possiblyHeld.Remove(item.Key); else _possiblyHeld.Add(item.Key); }
++            return accepted;
++        }
++        internal bool ReleaseOwned()
++        {
++            bool success = true;
++            foreach (ReturnKey key in _possiblyHeld.ToArray())
++            {
++                bool released = false;
++                for (int i = 0; i < 2 && !released; i++)
++                { try { released = native.Send([new(key, true)]) == 1; } catch (Exception) { } }
++                success &= released;
++            }
++            _possiblyHeld.Clear(); return success;
++        }
++    }
++
++    private sealed class UserInputMonitor : IDisposable
++    {
++        private readonly Hook _keyboardCallback, _mouseCallback;
++        private readonly Action _abort;
++        private IntPtr _keyboard, _mouse;
++        private bool _aborted;
++        internal bool Aborted => _aborted;
++        internal UserInputMonitor(Action abort)
++        {
++            _abort = abort;
++            _keyboardCallback = Keyboard; _mouseCallback = Mouse;
++            _keyboard = SetWindowsHookEx(13, _keyboardCallback, GetModuleHandle(null), 0);
++            _mouse = SetWindowsHookEx(14, _mouseCallback, GetModuleHandle(null), 0);
++            if (_keyboard == IntPtr.Zero || _mouse == IntPtr.Zero) { Dispose(); throw new InvalidOperationException("Input monitor unavailable."); }
++        }
++        private IntPtr Keyboard(int code, IntPtr message, IntPtr data)
++        {
++            if (code >= 0)
++            {
++                KeyboardHook input = Marshal.PtrToStructure<KeyboardHook>(data);
++                if ((input.Flags & 0x10) == 0 || input.ExtraInfo != NativeCheckReturnDesktop.InputTag) Abort();
++            }
++            return CallNextHookEx(IntPtr.Zero, code, message, data);
++        }
++        private IntPtr Mouse(int code, IntPtr message, IntPtr data)
++        {
++            if (code >= 0)
++            {
++                MouseHook input = Marshal.PtrToStructure<MouseHook>(data);
++                if ((input.Flags & 1) == 0 || input.ExtraInfo != NativeCheckReturnDesktop.InputTag) Abort();
++            }
++            return CallNextHookEx(IntPtr.Zero, code, message, data);
++        }
++        private void Abort() { if (!_aborted) { _aborted = true; _abort(); } }
++        public void Dispose()
++        { if (_keyboard != IntPtr.Zero) UnhookWindowsHookEx(_keyboard); if (_mouse != IntPtr.Zero) UnhookWindowsHookEx(_mouse); _keyboard = _mouse = IntPtr.Zero; }
++    }
++
++    private static void Write(string directory, object value) => File.WriteAllText(Path.Combine(directory, "checks.json"),
++        JsonSerializer.Serialize(value, new JsonSerializerOptions { WriteIndented = true }));
++    private delegate IntPtr Hook(int code, IntPtr message, IntPtr data);
++    [StructLayout(LayoutKind.Sequential)] private struct LastInputInfo { internal uint Size, Time; }
++    [StructLayout(LayoutKind.Sequential)] private struct KeyboardHook { internal uint Key, Scan, Flags, Time; internal UIntPtr ExtraInfo; }
++    [StructLayout(LayoutKind.Sequential)] private struct MouseHook { internal int X, Y; internal uint Data, Flags, Time; internal UIntPtr ExtraInfo; }
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool GetLastInputInfo(ref LastInputInfo info);
++    [DllImport("user32.dll")] private static extern IntPtr GetForegroundWindow();
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool SetForegroundWindow(IntPtr window);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool IsWindow(IntPtr window);
++    [DllImport("user32.dll")] private static extern IntPtr SetWindowsHookEx(int id, Hook callback, IntPtr module, uint thread);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool UnhookWindowsHookEx(IntPtr hook);
++    [DllImport("user32.dll")] private static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr message, IntPtr data);
++    [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] private static extern IntPtr GetModuleHandle(string? module);
++}
+diff --git a/tests/CheckReturnFixture/README.md b/tests/CheckReturnFixture/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..5ed6662d9a0c470e7d2e93f21979d6be8b5171ea
+--- /dev/null
++++ b/tests/CheckReturnFixture/README.md
+@@ -0,0 +1,13 @@
++# Isoliertes Check-Rückkehr-Fixture
++
++Das Fixture startet über einen eigenen Einstieg. Es lädt keine Nutzereinstellungen, registriert keinen Hotkey und nutzt keine echte Zwischenablage.
++
++`--safe <absoluter Ausgabeordner>` schreibt ausschließlich den ausstehenden nativen Prüfstatus. Es erzeugt keine Fenster und ruft keine native Eingabe oder Fokusänderung auf.
++
++`--native <absoluter Ausgabeordner>` ist ein ausdrücklich separater Modus. Er installiert ereignisbasierte Tastatur- und Mausbeobachter vor der einmaligen Prüfung mit `GetLastInputInfo`. Weniger als 600 Sekunden Inaktivität ergeben `pending (idle window)` ohne sichtbare Fenster oder Fokusänderung. Das Fixture wartet nicht auf Inaktivität und fragt sie nicht in einer Schleife ab.
++
++Vor späteren sichtbaren oder aktivierenden Aktionen prüft es die Inaktivität erneut. Eigene Eingaben tragen einen Marker und das native Injected-Flag. Jede andere Eingabe bricht den Test ab. Der Abschluss versucht jede möglicherweise gehaltene eigene Taste unabhängig freizugeben, schließt nur die eigenen Fenster und stellt den ursprünglichen Vordergrund bestmöglich wieder her. Abgewiesene Key-up-Ereignisse und Fokuswiederherstellung bleiben als Grenze im Ergebnis sichtbar.
++
++Der native Test besitzt zwei Fenster in getrennten Kindprozessen und ein synthetisches Produkt-Overlay. Er prüft den echten Check-Ausgang mit injiziertem Clipboard-Sink, den Rückkehrkern und den tatsächlich beobachteten Vordergrund. `checks.json` trennt angenommene Eingabezahl und beobachtetes Ziel. Ein erfolgreicher Build oder der sichere Modus beweist keine native Rückkehr.
++
++Baue `CheckReturnFixture.csproj` mit dem für das Produkt vorgesehenen .NET-10-SDK. Verwende für den späteren nativen Lauf dessen `dotnet.exe` mit `CheckReturnFixture.dll` oder setze `DOTNET_ROOT` für den Apphost auf diese Laufzeit. Der native Modus wurde während der Implementierung nicht ausgeführt.

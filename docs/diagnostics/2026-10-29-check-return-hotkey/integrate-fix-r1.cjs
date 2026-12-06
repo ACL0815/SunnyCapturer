@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+const root='C:/Users/Axel_desktop/.t3/projects/kapture';
+const worker='C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-f10717b4';
+const diag='docs/diagnostics/2026-10-29-check-return-hotkey';
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+fs.cpSync(path.join(worker,diag,'fix-r1'),path.join(root,diag,'fix-r1'),{recursive:true,errorOnExist:true,force:false});
+fs.copyFileSync(path.join(worker,diag+'.md'),path.join(root,diag+'.md'));
+fs.cpSync(path.join(worker,'artifacts/check-return-ready'),path.join(root,'artifacts/check-return-ready'),{recursive:true,force:true});
+const receipt={utc:new Date().toISOString(),worker,root,fixPatch:hash(path.join(root,diag,'fix-r1/fix-r1.patch')),totalPatch:hash(path.join(root,diag,'fix-r1/total-source.patch')),readyExe:hash(path.join(root,'artifacts/check-return-ready/KairosCapture.exe')),gitIndex:cp.execFileSync('git',['diff','--cached','--name-only'],{cwd:root,encoding:'utf8'})};
+fs.writeFileSync(path.join(root,diag,'fix-r1-integration.json'),JSON.stringify(receipt,null,2));
+fs.appendFileSync(path.join(root,diag,'decisions.tsv'),[receipt.utc,'fix','Integrate fixround1 and ready single-file release','All accepted product R1 findings addressed; independent main-checkout verification remains owed','fix-r1-integration.json','review fixdiff next; no commit'].join('\t')+'\n');
+console.log(JSON.stringify(receipt,null,2));

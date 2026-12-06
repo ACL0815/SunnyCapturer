@@ -1,0 +1,110 @@
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Release.Binding.cjs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Release.Binding.cjs"
+index 703555c..9ec2206 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Release.Binding.cjs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Release.Binding.cjs"
+@@ -21,7 +21,7 @@ function buildInputs(base) {
+     if (fs.lstatSync(directory).isSymbolicLink()) throw Error('Pending reparse build input directory');
+     for (const name of fs.readdirSync(directory).sort()) {
+       const file = path.join(directory, name), stat = fs.lstatSync(file);
+-      if (stat.isDirectory() && /^(bin|obj)$/i.test(name)) continue;
++      if (stat.isDirectory() && engine.equalPath(directory, product) && /^(bin|obj)$/i.test(name)) continue;
+       if (stat.isDirectory()) visit(file); else add(file);
+     }
+   }
+@@ -47,7 +47,7 @@ function buildInputs(base) {
+ }
+ function candidate(base, release) {
+   return { schema: 'check-return-release-candidate/v2', readyPath: path.resolve(release), files: engine.manifest(release),
+-    buildInputs: buildInputs(base), preparationOnly: true, packaging: 'framework-dependent single-file EXE plus PDB' };
++    buildInputs: buildInputs(base), preparationOnly: true, packaging: 'framework-dependent single-file EXE, embedded or optional external PDB' };
+ }
+ function deepFreeze(value) {
+   if (value && typeof value === 'object') { Object.values(value).forEach(deepFreeze); Object.freeze(value); }
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Test-ReleaseBinding.cjs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Test-ReleaseBinding.cjs"
+index 64189b9..194f897 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Test-ReleaseBinding.cjs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Test-ReleaseBinding.cjs"
+@@ -57,13 +57,21 @@ function runTests(output) {
+     }
+     assert.throws(() => validateBinding(f.file, f.base, f.ready), /^Error: Pending/);
+   });
+-  test('bin and obj directories are excluded but a resource file named bin is bound', () => {
++  test('project root bin and obj directories are excluded but a resource file named bin is bound', () => {
+     const f = fixture('generated'); f.put('src/KairosCapture/Capture/bin', 'resource');
+     assert.throws(() => validateBinding(f.file, f.base, f.ready), /complete build-input inventory/);
+     f.value.buildInputs = buildInputs(f.base); f.write();
+-    f.put('src/KairosCapture/bin/noise.cs'); f.put('src/KairosCapture/Capture/obj/noise.xaml');
++    f.put('src/KairosCapture/bin/noise.cs'); f.put('src/KairosCapture/obj/noise.xaml');
+     assert.ok(validateBinding(f.file, f.base, f.ready));
+   });
++  for (const directory of ['bin', 'obj']) for (const change of ['added', 'changed', 'removed'])
++    test('nested ' + directory + ' source ' + change + ' invalidates final binding', () => {
++      const f = fixture('nested-' + directory + '-' + change);
++      const relative = 'src/KairosCapture/Capture/' + directory + '/Extra.cs';
++      if (change !== 'added') { f.put(relative, 'initial'); f.value.buildInputs = buildInputs(f.base); f.write(); }
++      if (change === 'removed') fs.unlinkSync(path.join(f.base, relative)); else f.put(relative, 'changed');
++      assert.throws(() => validateBinding(f.file, f.base, f.ready), /complete build-input inventory/);
++    });
+   test('new independent final binding accepts a later release only as a new transaction', () => {
+     const f = fixture('new-explicit'); const frozen = freezeBinding(f.file, f.base, f.ready);
+     f.put('ready/KairosCapture.exe', 'later-release'); f.value.files = engine.manifest(f.ready); f.write();
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Deployment.Engine.cjs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Deployment.Engine.cjs"
+index de1a0f2..a773965 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Deployment.Engine.cjs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Deployment.Engine.cjs"
+@@ -155,6 +155,9 @@ function runTransaction({ root, target, ready, adapter, frozen, checkpoint = ()
+               JSON.stringify(effectsQuery.stoppedIdentity) === JSON.stringify(baseline.process)) {
+             stopped = true; stopStatus = 'confirmed-stopped'; stoppedIdentity = effectsQuery.stoppedIdentity;
+           } else if (effectsQuery.stopStatus === 'confirmed-running') { stopped = false; stopStatus = 'confirmed-running'; }
++          else if (effectsQuery.stopStatus === 'not-attempted' && effectsQuery.stopAttempted === false) {
++            stopped = false; stopStatus = 'not-attempted'; stopAttempted = false;
++          }
+         } catch (queryError) { effectsQuery = { status: 'unknown', error: queryError.message }; }
+       }
+       throw caught;
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Test-Deployment.cjs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Test-Deployment.cjs"
+index 625f506..0ad9bb2 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Test-Deployment.cjs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Test-Deployment.cjs"
+@@ -141,17 +141,18 @@ function runTests(output) {
+     assert.deepEqual(f.calls.map(c => c.operation), ['stop', 'start']);
+     assert.deepEqual(fs.readFileSync(f.settingsFile), f.raw);
+   });
+-  for (const status of ['confirmed-stopped', 'confirmed-running', 'unknown', 'unavailable']) test('uncertain stop queries Effects once and records ' + status, () => {
++  for (const status of ['confirmed-stopped', 'confirmed-running', 'not-attempted', 'unknown', 'unavailable']) test('uncertain stop queries Effects once and records ' + status, () => {
+     const f = fixture('uncertain-stop-' + status); let stops = 0, queries = 0;
+     f.adapter.stopExact = () => { stops++; throw Error('Live adapter response uncertain. No retry.'); };
+     f.adapter.effects = () => {
+       queries++; if (status === 'unavailable') throw Error('fixture unavailable');
+-      return { stopStatus: status, stoppedIdentity: status === 'confirmed-stopped' ? f.sample.process : null };
++      return { stopStatus: status, stopAttempted: status !== 'not-attempted', stoppedIdentity: status === 'confirmed-stopped' ? f.sample.process : null };
+     };
+     const result = runInjectedTransaction(f);
+     assert.equal(stops, 1); assert.equal(queries, 1);
+     assert.equal(result.stopStatus, status === 'unavailable' ? 'unknown' : status);
+-    assert.equal(result.stopped, status === 'confirmed-stopped' ? true : status === 'confirmed-running' ? false : null);
++    assert.equal(result.stopped, status === 'confirmed-stopped' ? true : ['confirmed-running', 'not-attempted'].includes(status) ? false : null);
++    assert.equal(result.stopAttempted, status !== 'not-attempted');
+     assert.equal(f.calls.filter(c => c.operation === 'start').length, status === 'confirmed-stopped' ? 1 : 0);
+     assert.equal(result.standardComplete, true);
+   });
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Prepare-CheckReturn.cjs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Prepare-CheckReturn.cjs"
+index 0be9a06..8d18728 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r3\\before\\Prepare-CheckReturn.cjs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Prepare-CheckReturn.cjs"
+@@ -79,12 +79,13 @@ function main() {
+   for (const source of sourceHashes) if (engine.sha(fs.readFileSync(path.join(root, source.path))) !== source.sha256) throw Error('MAIN source changed while snapshot was tested');
+   write('offline-settings.json', { ...settings, sourceHashes });
+   const release = engine.manifest(ready);
+-  if (release.length !== 2 || !release.some(f => f.path === 'KairosCapture.exe') || !release.some(f => f.path === 'KairosCapture.pdb')) throw Error('Expected complete single-file EXE plus PDB release');
++  if (!release.some(f => f.path === 'KairosCapture.exe') || release.some(f => f.kind === 'directory' || !['KairosCapture.exe', 'KairosCapture.pdb'].includes(f.path)))
++    throw Error('Expected single-file EXE with embedded or optional external PDB');
+   write('release-manifest.json', candidate(root, ready));
+   const code = ['Prepare-CheckReturn.cjs', 'Deployment.Engine.cjs', 'Test-Deployment.cjs', 'Observe.cs', 'Settings.Offline.cs', 'Deployment.Native.cs', 'README.md', 'REPORT.md', 'Deploy-CheckReturn.ps1'];
+   write('code-manifest.json', code.map(file => ({ path: file, sha256: engine.sha(fs.readFileSync(path.join(__dirname, file))) })));
+   const result = { state: 'Prepared', preparationChecks: 'pass', injectedTests: tests.assertions, offlineSettingsCases: settings.cases,
+-    releaseReady: ready, releaseFormat: 'framework-dependent single-file EXE plus PDB', evidence: verification,
++    releaseReady: ready, releaseFormat: 'framework-dependent single-file EXE, embedded or optional external PDB', evidence: verification,
+     liveDeploymentPerformed: false, livePreflightPerformed: false, userSettingsReadOrWritten: false,
+     reason: 'Preparation passed. Deploy-CheckReturn.cjs --deploy --manifest PATH is the live deployment command. The independent verifier binds the final ready release. This preparation command never deploys.',
+     nativeAcceptance: 'pending (idle window), pending user acceptance' };

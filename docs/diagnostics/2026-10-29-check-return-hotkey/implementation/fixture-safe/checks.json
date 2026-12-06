@@ -1,0 +1,5 @@
+{
+  "status": "pending (idle window)",
+  "nativeRun": false,
+  "reason": "Native mode was not requested. No HWND, input, settings, clipboard or foreground operation."
+}

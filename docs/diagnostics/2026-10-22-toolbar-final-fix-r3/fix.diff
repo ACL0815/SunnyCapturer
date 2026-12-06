@@ -1,0 +1,415 @@
+diff --git a/docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1 b/docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1
+index f292547..c1b8fd1 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1
+@@ -39,10 +39,10 @@ function Invoke-Recorded {
+     $record = [ordered]@{ name = $Name; executable = $Executable; arguments = $Arguments; workdir = $checkout;
+         startedUtc = [DateTimeOffset]::UtcNow.ToString('O'); first = $env:KAIROS_FIX_FIRST;
+         stdout = Join-Path $Directory 'stdout.log'; stderr = Join-Path $Directory 'stderr.log' }
+-    $process = Start-Process -FilePath $Executable -ArgumentList $Arguments -WorkingDirectory $checkout -WindowStyle Hidden -RedirectStandardOutput $record.stdout -RedirectStandardError $record.stderr -PassThru
++    $process = Invoke-ToolbarProcess -Executable $Executable -Arguments $Arguments -WorkingDirectory $checkout -Stdout $record.stdout -Stderr $record.stderr -Timeout $Timeout
+     $record.pid = $process.Id
+-    $record.startTimeUtc = $process.StartTime.ToUniversalTime().ToString('O')
+-    if (-not $process.WaitForExit($Timeout)) { $process.Kill(); $process.WaitForExit(); $record.timedOut = $true }
++    $record.startTimeUtc = $process.StartTimeUtc
++    if ($process.TimedOut) { $record.timedOut = $true }
+     $record.exitCode = $process.ExitCode
+     $record.exited = $process.HasExited
+     $record.finishedUtc = [DateTimeOffset]::UtcNow.ToString('O')
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1 b/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
+index 5f9bb8a..e402bdf 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1
+@@ -33,12 +33,11 @@ foreach ($taskCommand in $taskCommands) {
+         stdout = Join-Path $taskProbe ($taskCommand.name + '.stdout.log')
+         stderr = Join-Path $taskProbe ($taskCommand.name + '.stderr.log')
+     }
+-    $taskProcess = Start-Process -FilePath $taskCommand.executable -ArgumentList $taskCommand.arguments -WorkingDirectory $taskWorktree -WindowStyle Hidden -RedirectStandardOutput $taskRecord.stdout -RedirectStandardError $taskRecord.stderr -PassThru
+-    if (-not $taskProcess.WaitForExit(120000)) {
+-        $taskProcess.Kill()
+-        $taskProcess.WaitForExit()
+-        $taskRecord.timedOut = $true
+-    }
++    $taskProcess = Invoke-ToolbarProcess -Executable $taskCommand.executable -Arguments $taskCommand.arguments -WorkingDirectory $taskWorktree -Stdout $taskRecord.stdout -Stderr $taskRecord.stderr -Timeout 120000
++    $taskRecord.pid = $taskProcess.Id
++    $taskRecord.startTimeUtc = $taskProcess.StartTimeUtc
++    $taskRecord.exited = $taskProcess.HasExited
++    if ($taskProcess.TimedOut) { $taskRecord.timedOut = $true }
+     $taskRecord.exitCode = $taskProcess.ExitCode
+     $taskRecord.finishedUtc = [DateTimeOffset]::UtcNow.ToString('O')
+     $taskRecords += $taskRecord
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 b/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
+index e3c8612..bcdad86 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1
+@@ -54,7 +54,10 @@ try {
+             stdout = $taskStdout
+             stderr = $taskStderr
+         }
+-        $taskProcess = Start-Process -FilePath $taskCommand.executable -ArgumentList $taskCommand.arguments -WorkingDirectory $taskWorktree -WindowStyle Hidden -RedirectStandardOutput $taskStdout -RedirectStandardError $taskStderr -Wait -PassThru
++        $taskProcess = Invoke-ToolbarProcess -Executable $taskCommand.executable -Arguments $taskCommand.arguments -WorkingDirectory $taskWorktree -Stdout $taskStdout -Stderr $taskStderr
++        $taskRecord.pid = $taskProcess.Id
++        $taskRecord.startTimeUtc = $taskProcess.StartTimeUtc
++        $taskRecord.exited = $taskProcess.HasExited
+         $taskRecord.exitCode = $taskProcess.ExitCode
+         $taskRecord.finishedUtc = [DateTimeOffset]::UtcNow.ToString('O')
+         $taskManifest.commands += $taskRecord
+diff --git a/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1 b/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1
+index b544a53..cd9a05d 100644
+--- a/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1
++++ b/docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1
+@@ -1,3 +1,40 @@
++function Invoke-ToolbarProcess {
++    param([string]$Executable, [string[]]$Arguments, [string]$WorkingDirectory,
++        [string]$Stdout, [string]$Stderr, [int]$Timeout = 0)
++    $start = [Diagnostics.ProcessStartInfo]::new()
++    $start.FileName = $Executable
++    $start.WorkingDirectory = $WorkingDirectory
++    $start.UseShellExecute = $false
++    $start.CreateNoWindow = $true
++    $start.RedirectStandardOutput = $true
++    $start.RedirectStandardError = $true
++    foreach ($argument in $Arguments) { $start.ArgumentList.Add($argument) }
++    $process = [Diagnostics.Process]::new()
++    $process.StartInfo = $start
++    $processStarted = $false
++    try {
++        [void]$process.Start()
++        $processStarted = $true
++        $id = $process.Id
++        $started = $process.StartTime.ToUniversalTime().ToString('O')
++        $stdoutRead = $process.StandardOutput.ReadToEndAsync()
++        $stderrRead = $process.StandardError.ReadToEndAsync()
++        $timedOut = $false
++        if ($Timeout -gt 0) {
++            if (-not $process.WaitForExit($Timeout)) { $process.Kill($true); $timedOut = $true }
++        }
++        $process.WaitForExit()
++        [IO.File]::WriteAllText($Stdout, $stdoutRead.GetAwaiter().GetResult())
++        [IO.File]::WriteAllText($Stderr, $stderrRead.GetAwaiter().GetResult())
++        return [pscustomobject]@{ Id = $id; StartTimeUtc = $started; ExitCode = $process.ExitCode;
++            HasExited = $process.HasExited; TimedOut = $timedOut }
++    }
++    finally {
++        if ($processStarted -and -not $process.HasExited) { $process.Kill($true); $process.WaitForExit() }
++        $process.Dispose()
++    }
++}
++
+ function Initialize-ToolbarVerification {
+     param([string]$Checkout, [string]$OutputDirectory, [string]$DotnetPath)
+     $sdkConfig = Get-Content -LiteralPath (Join-Path $Checkout 'global.json') -Raw | ConvertFrom-Json
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+index 36e46c2..494e373 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+@@ -42,7 +42,7 @@ internal sealed partial class RegionOverlay
+     private Func<Request, Task<Result>>? _runToolbarProbe;
+     private Func<long, Request>? _createToolbarReference;
+     private ToolbarProbePhase _toolbarProbePhase;
+-    private string? _toolbarProbeKey, _lastAutoProbeKey;
++    private string? _toolbarProbeKey, _lastAutoProbeKey, _pendingAutoProbeKey;
+     private TimeSpan? _lastCompositionTime;
+     private int _distinctProbeFrames;
+     private long _probeSequence, _probeGeneration, _probeDeadline;
+@@ -94,13 +94,18 @@ internal sealed partial class RegionOverlay
+         if (_toolbarSession is not { Closed: false } session) return;
+         if (snapshot.State.Chrome != FrameChromeState.Ready)
+         {
++            _pendingAutoProbeKey = null;
+             if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.LostReady);
+             _lastAutoProbeKey = null;
+             return;
+         }
+-        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking) return;
+-        string key = ToolbarValidityKey(snapshot);
+         string autoKey = ToolbarValidityKey(snapshot, false);
++        if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking)
++        {
++            _pendingAutoProbeKey = autoKey == _lastAutoProbeKey ? null : autoKey;
++            return;
++        }
++        string key = ToolbarValidityKey(snapshot);
+         if (_toolbarProbePhase == ToolbarProbePhase.WaitingFrames)
+         {
+             if (_toolbarProbeKey != key || (!_renderingSubscribed && _distinctProbeFrames < 3 && _handle != IntPtr.Zero))
+@@ -114,9 +119,19 @@ internal sealed partial class RegionOverlay
+         BeginToolbarWait(_liveTrace!.Sequence, key);
+     }
+ 
++    private void DrainPendingToolbarProbe()
++    {
++        string? pending = _pendingAutoProbeKey;
++        _pendingAutoProbeKey = null;
++        if (pending == null || _toolbarSession is not { Closed: false } ||
++            _toolbarProbePhase != ToolbarProbePhase.Idle || Dispatcher.HasShutdownStarted) return;
++        ScheduleToolbarProbe(ReadDiagnosticSnapshot());
++    }
++
+     private void MarkToolbarProbe()
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
++        _pendingAutoProbeKey = null;
+         long sequence = _liveTrace!.Sequence; DateTimeOffset utc = _liveTrace.LastUtc;
+         if (session.Marks.Count == 4) { session.Marks.RemoveAt(0); session.MarkOverflow++; }
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.Superseded);
+@@ -176,6 +191,7 @@ internal sealed partial class RegionOverlay
+     private void OnToolbarDeadline(object? sender, EventArgs args) => ExpireToolbarProbe();
+     private void OnToolbarDispatcherShutdown(object? sender, EventArgs args)
+     {
++        _pendingAutoProbeKey = null;
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle) InvalidateToolbarProbe(Reason.DispatcherShutdown);
+         DetachToolbarWait();
+     }
+@@ -266,6 +282,7 @@ internal sealed partial class RegionOverlay
+             DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+             _toolbarSession!.Completed++;
+             PublishToolbarResult(result);
++            DrainPendingToolbarProbe();
+         }
+         catch (OperationCanceledException)
+         {
+@@ -287,6 +304,7 @@ internal sealed partial class RegionOverlay
+         DetachToolbarWait(); _probeGeneration++;
+         _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+         PublishToolbarResult(Unknown(_probeSequence, reason, code));
++        DrainPendingToolbarProbe();
+     }
+ 
+     private void PublishToolbarResult(Result result)
+@@ -310,6 +328,7 @@ internal sealed partial class RegionOverlay
+     private void CloseToolbarDiagnostics()
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
++        _pendingAutoProbeKey = null;
+         if (session.Last == null && _toolbarProbePhase == ToolbarProbePhase.Idle)
+             PublishToolbarResult(Unknown(0, session.LastReady == null ? Reason.NeverReady : Reason.NotRequested));
+         if (_toolbarProbePhase is ToolbarProbePhase.Preparing or ToolbarProbePhase.Capturing or ToolbarProbePhase.Rechecking) session.AbandonedAtClose++;
+diff --git a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+index 251481e..a906862 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+@@ -23,7 +23,8 @@ internal static class ToolbarProbeRegressionChecks
+     internal static void Run()
+     {
+         var failures = new List<string>();
+-        foreach (Action test in new Action[] { ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart })
++        foreach (Action test in new Action[] { ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
++            PreparingLatestChange, PreparingClose, PreparingManualPriority, PendingRequestLimit, PendingDeadline, HoverAndFocusDoNotRetry })
+         {
+             try { test(); }
+             catch (Exception error) { failures.Add(test.Method.Name + ": " + error.Message); }
+@@ -37,6 +38,9 @@ internal static class ToolbarProbeRegressionChecks
+         internal readonly List<Request> Requests = new();
+         internal readonly List<string> Trace = new();
+         internal Verdict Next = Verdict.Drawn;
++        internal Action? BeforeReference;
++        internal Func<Request, Task<Result>>? Capture;
++        internal readonly List<KairosCapture.Editor.EditorTool> CapturedTools = new();
+         internal string? Summary;
+         internal Session()
+         {
+@@ -47,10 +51,12 @@ internal static class ToolbarProbeRegressionChecks
+                 appendTraceSnapshot: rows => { Trace.AddRange(rows); return new(LogWriteStatus.Written); },
+                 readNativeSnapshot: _ => ToolbarProbeSelfChecks.Facts().Geometry,
+                 appendSessionSummary: row => { Summary = row; return new(LogWriteStatus.Written); },
+-                createToolbarReference: sequence => ToolbarProbeSelfChecks.Fixture(sequence),
++                createToolbarReference: sequence => { BeforeReference?.Invoke(); return ToolbarProbeSelfChecks.Fixture(sequence); },
+                 runToolbarProbe: request =>
+                 {
+                     Requests.Add(request);
++                    CapturedTools.Add(Overlay!.Editor.Tool);
++                    if (Capture != null) return Capture(request);
+                     var observation = new Observation(Next == Verdict.Missing ? request.Absent : request.Present,
+                         request.Controls.Select(c => c.Expected).ToImmutableArray(), ToolbarProbeSelfChecks.Facts(), ToolbarProbeSelfChecks.Facts(), 0, 1);
+                     return Task.FromResult(Classify(request, observation));
+@@ -179,6 +185,124 @@ internal static class ToolbarProbeRegressionChecks
+         finally { Field("_handle").SetValue(s.Overlay, IntPtr.Zero); }
+     }
+ 
++    private static void DuringPreparation(Session s, Action change)
++    {
++        s.BeforeReference = () =>
++        {
++            s.BeforeReference = null;
++            var frame = new DispatcherFrame();
++            s.Overlay.Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
++            {
++                Require(Field("_toolbarProbePhase").GetValue(s.Overlay)!.ToString() == "Preparing",
++                    "The controlled Background change must occur after dispatch while Preparing.");
++                change(); frame.Continue = false;
++            }));
++            Dispatcher.PushFrame(frame);
++        };
++    }
++
++    private static void PreparingLatestChange()
++    {
++        foreach (Key[] changes in new[] { new[] { Key.R }, new[] { Key.R, Key.E, Key.A } })
++        {
++            using var s = new Session();
++            DuringPreparation(s, () => { foreach (Key key in changes) s.Overlay.HandleSessionKey(key); });
++            Frames(s.Overlay);
++            Require(s.Requests.Count == 0, "Stale preparation must not capture changed pixels.");
++            Frames(s.Overlay); Drain();
++            Require(s.Requests.Count == 1 && s.CapturedTools[0] == s.Overlay.Editor.Tool,
++                "The latest Ready tool change during Preparing must capture once without another external trace.");
++            Frames(s.Overlay); Drain();
++            Require(s.Requests.Count == 1, "Pending changes must coalesce and must not create a retry loop.");
++            using JsonDocument json = s.Close();
++            Require(json.RootElement.GetProperty("lastProbe").GetProperty("verdict").GetString() == "Drawn" &&
++                json.RootElement.GetProperty("verdictCounts").GetProperty("Unknown").GetInt32() == 1 &&
++                json.RootElement.GetProperty("completed").GetInt32() == 1 &&
++                s.Trace.Any(row => row.Contains("\"reason\":\"ReferenceInvalid\"")),
++                "Old preparation must remain Unknown while the fresh capture reaches the terminal summary.");
++        }
++    }
++
++    private static void PreparingClose()
++    {
++        using var s = new Session();
++        DuringPreparation(s, () => { s.Overlay.HandleSessionKey(Key.R); s.Overlay.Cancel(); });
++        Frames(s.Overlay); Frames(s.Overlay);
++        using JsonDocument json = s.Close();
++        Require(s.Requests.Count == 0 && !Timer(s.Overlay) && !s.Overlay.ToolbarFrameWaitAttached &&
++            json.RootElement.GetProperty("lastProbe").GetProperty("reason").GetString() == "Closed",
++            "Close must discard pending automatic work and ignore the late preparation completion.");
++    }
++
++    private static void PreparingManualPriority()
++    {
++        using var s = new Session(); s.Next = Verdict.Missing;
++        DuringPreparation(s, () => { s.Overlay.HandleSessionKey(Key.R); Mark(s.Overlay); });
++        Frames(s.Overlay); Frames(s.Overlay); Drain();
++        Require(s.Requests.Count == 1, "The manual mark must own the next request without an automatic duplicate.");
++        using JsonDocument json = s.Close();
++        JsonElement root = json.RootElement, mark = root.GetProperty("marks")[0];
++        Require(mark.GetProperty("seq").GetInt64() == s.Requests[0].Sequence &&
++            mark.GetProperty("result").GetProperty("verdict").GetString() == "Missing" &&
++            root.GetProperty("firstMarkedNonDrawn").GetProperty("verdict").GetString() == "Missing",
++            "Pending automatic work must not take the mark sequence or its first concrete failure.");
++    }
++
++    private static void PendingRequestLimit()
++    {
++        using var s = new Session(); Frames(s.Overlay);
++        foreach (Key key in new[] { Key.R, Key.E, Key.A, Key.P }) { s.Overlay.HandleSessionKey(key); Frames(s.Overlay); }
++        Require(s.Requests.Count == 5, "Request-limit setup must complete five automatic captures.");
++        s.Overlay.HandleSessionKey(Key.T);
++        DuringPreparation(s, () => s.Overlay.HandleSessionKey(Key.H));
++        Frames(s.Overlay); Frames(s.Overlay); Drain();
++        Require(s.Requests.Count == 5, "A stale sixth automatic request must not grant a seventh request.");
++        Mark(s.Overlay); Frames(s.Overlay); Drain();
++        Require(s.Requests.Count == 6, "Manual capture must remain available after the automatic limit.");
++        using JsonDocument json = s.Close();
++        Require(json.RootElement.GetProperty("autoSuppressed").GetInt32() == 1,
++            "The pending automatic request must observe the existing six-request cap exactly once.");
++    }
++
++    private static void PendingDeadline()
++    {
++        using var s = new Session();
++        var pending = new TaskCompletionSource<Result>(); s.Capture = _ => pending.Task;
++        Frames(s.Overlay); Require(s.Requests.Count == 1, "Deadline setup must enter capture.");
++        s.Overlay.HandleSessionKey(Key.R); s.Overlay.HandleSessionKey(Key.E);
++        s.Overlay.ExpireToolbarProbe(); s.Capture = null;
++        Frames(s.Overlay); Drain();
++        Require(s.Requests.Count == 2, "Deadline must drain a changed pending state once.");
++        pending.SetResult(new(s.Requests[0].Sequence, Verdict.Missing, Reason.None)); Drain();
++        using JsonDocument json = s.Close();
++        Require(json.RootElement.GetProperty("lastProbe").GetProperty("verdict").GetString() == "Drawn" &&
++            json.RootElement.GetProperty("verdictCounts").GetProperty("Missing").GetInt32() == 0,
++            "A late old capture must not overwrite the fresh terminal result.");
++    }
++
++    private static void HoverAndFocusDoNotRetry()
++    {
++        foreach (string flag in new[] { "IsKeyboardFocusWithinCache", "IsMouseOverCache" })
++        {
++            using var s = new Session();
++            MethodInfo writeFlag = typeof(UIElement).GetMethod("WriteFlag", BindingFlags.Instance | BindingFlags.NonPublic)!;
++            object value = Enum.Parse(writeFlag.GetParameters()[0].ParameterType, flag);
++            DuringPreparation(s, () =>
++            {
++                writeFlag.Invoke(s.Overlay.Toolbar, new[] { value, (object)true });
++                Trace(s.Overlay, "Activated");
++            });
++            Frames(s.Overlay); Frames(s.Overlay); Drain();
++            Require(flag == "IsMouseOverCache" ? s.Overlay.Toolbar.IsMouseOver : s.Overlay.Toolbar.IsKeyboardFocusWithin,
++                "The offscreen appearance simulation must change the observed WPF property.");
++            Require(s.Requests.Count == 0, "Hover/focus-only invalidation must not create an automatic retry.");
++            s.Overlay.HandleSessionKey(Key.R); Frames(s.Overlay); Drain();
++            Require(s.Requests.Count == 1, "A later real tool change must still capture.");
++            using JsonDocument json = s.Close();
++            Require(json.RootElement.GetProperty("completed").GetInt32() == 1, "The fresh appearance result must finish.");
++        }
++    }
++
+     private static void Mark(RegionOverlay overlay) => DiagnosticSnapshotCommand.Execute(null, overlay);
+     private static void Trace(RegionOverlay overlay, string reason) => Invoke(overlay, "TraceLiveOnly", Enum.Parse(typeof(RegionOverlay).GetNestedType("OverlayEvent", BindingFlags.NonPublic)!, reason), null, 0, false);
+     private static bool Timer(RegionOverlay overlay) => ((DispatcherTimer?)Field("_toolbarProbeTimer").GetValue(overlay))?.IsEnabled == true;
+diff --git a/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1 b/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1
+new file mode 100644
+--- /dev/null
++++ b/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1
+@@ -0,0 +1,6 @@
++$ErrorActionPreference = 'Stop'
++[IO.File]::WriteAllText($env:TOOLBAR_ARGV_RESULT, (ConvertTo-Json -InputObject @($args) -Compress))
++[Console]::Out.Write(('o' * 262144))
++[Console]::Error.Write(('e' * 262144))
++if ($env:TOOLBAR_ARGV_ENV -ne 'inherited environment with spaces') { exit 7 }
++exit 0
+diff --git a/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1 b/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1
+new file mode 100644
+--- /dev/null
++++ b/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1
+@@ -0,0 +1,49 @@
++param([ValidateSet('red','green')][string]$Phase)
++$ErrorActionPreference = 'Stop'
++$checkout = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
++$runner = Join-Path $checkout 'docs/diagnostics/2026-10-22-toolbar-implementation'
++. (Join-Path $runner 'verification-environment.ps1')
++$out = Join-Path $PSScriptRoot ("p2-$Phase argument paths")
++New-Item -ItemType Directory -Path $out -Force | Out-Null
++$expected = @('--owned-synthetic-only', (Join-Path $out 'fixture output'), '', 'literal"quote', 'trailing slash\', 'two slashes before quote\\"', 'Grüße 日本語', "line one`nline two", '$(literal);&|')
++$pwsh = (Get-Command pwsh).Source
++$echoArguments = @('-NoProfile', '-File', (Join-Path $PSScriptRoot 'argv-echo.ps1')) + $expected
++$env:TOOLBAR_ARGV_ENV = 'inherited environment with spaces'
++$results = @()
++foreach ($kind in @('verification','fixture','series')) {
++    $directory = Join-Path $out $kind
++    New-Item -ItemType Directory -Path $directory -Force | Out-Null
++    $env:TOOLBAR_ARGV_RESULT = Join-Path $directory 'argv.json'
++    $taskWorktree = $checkout; $taskRoot = $directory; $taskProbe = $directory
++    $taskManifest = @{ commands = @() }; $taskRecords = @(); $manifest = @{ commands = @() }
++    $taskCommand = [pscustomobject]@{ name = 'argv-roundtrip'; executable = $pwsh; arguments = $echoArguments }
++    $scriptPath = if ($kind -eq 'verification') { Join-Path $runner 'run-verification.ps1' }
++        elseif ($kind -eq 'fixture') { Join-Path $runner 'run-screen-fixture.ps1' }
++        else { Join-Path $checkout 'docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1' }
++    $ast = [Management.Automation.Language.Parser]::ParseFile($scriptPath, [ref]$null, [ref]$null)
++    if ($kind -eq 'series') {
++        $definition = $ast.Find({ param($node) $node -is [Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -eq 'Invoke-Recorded' }, $true)
++        . ([scriptblock]::Create($definition.Extent.Text))
++        Invoke-Recorded -Name 'argv-roundtrip' -Executable $pwsh -Arguments $echoArguments -Directory $directory
++        $record = $manifest.commands[0]
++    }
++    else {
++        $loop = $ast.Find({ param($node) $node -is [Management.Automation.Language.ForEachStatementAst] -and $node.Variable.VariablePath.UserPath -eq 'taskCommand' }, $true)
++        $body = $loop.Body.Extent.Text
++        . ([scriptblock]::Create($body.Substring(1, $body.Length - 2)))
++        $record = if ($kind -eq 'verification') { $taskManifest.commands[0] } else { $taskRecords[0] }
++    }
++    $actual = if (Test-Path -LiteralPath $env:TOOLBAR_ARGV_RESULT) { @(Get-Content -LiteralPath $env:TOOLBAR_ARGV_RESULT -Raw | ConvertFrom-Json) } else { @() }
++    $equal = $actual.Count -eq $expected.Count
++    for ($i = 0; $i -lt [Math]::Min($actual.Count, $expected.Count); $i++) { $equal = $equal -and $actual[$i] -ceq $expected[$i] }
++    $stdoutBytes = (Get-Item -LiteralPath $record.stdout).Length
++    $stderrBytes = (Get-Item -LiteralPath $record.stderr).Length
++    $results += [pscustomobject][ordered]@{ boundary = $kind; source = $scriptPath; sourceSha256 = (Get-FileHash -LiteralPath $scriptPath).Hash;
++        exitCode = $record.exitCode; expected = $expected; actual = $actual; exactArguments = $equal;
++        stdoutBytes = $stdoutBytes; stderrBytes = $stderrBytes; process = $record;
++        passed = $equal -and $record.exitCode -eq 0 -and $stdoutBytes -eq 262144 -and $stderrBytes -eq 262144 }
++}
++$results | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath (Join-Path $out 'results.json') -Encoding utf8
++$results | Select-Object boundary,exitCode,exactArguments,stdoutBytes,stderrBytes,passed | Format-Table
++if (@($results | Where-Object { -not $_.passed }).Count) { exit 1 }
++exit 0

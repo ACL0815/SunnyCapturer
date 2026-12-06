@@ -1,0 +1,11 @@
+  Wiederherzustellende Projekte werden ermittelt...
+  "C:\Users\Axel_desktop\.t3\projects\kapture\tests\CheckReturnFixture\CheckReturnFixture.csproj" wiederhergestellt (in 1,59 Sek.).
+  "C:\Users\Axel_desktop\.t3\projects\kapture\src\KairosCapture\KairosCapture.csproj" wiederhergestellt (in 1,59 Sek.).
+  KairosCapture -> C:\Users\Axel_desktop\.t3\projects\kapture\src\KairosCapture\bin\Release\net10.0-windows\win-x64\KairosCapture.dll
+  CheckReturnFixture -> C:\Users\Axel_desktop\.t3\projects\kapture\tests\CheckReturnFixture\bin\Release\net10.0-windows\win-x64\CheckReturnFixture.dll
+
+Der Buildvorgang wurde erfolgreich ausgeführt.
+    0 Warnung(en)
+    0 Fehler
+
+Verstrichene Zeit 00:00:05.95

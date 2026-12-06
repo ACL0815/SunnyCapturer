@@ -1,0 +1,34 @@
+{
+  "schema": "check-return-independent-final-verifier-result/v1",
+  "status": "FAIL",
+  "productSafeScope": "PASS",
+  "operationalReleaseScope": "FAIL",
+  "verifier": "codex/gpt-6.1-sol xhigh; fresh independent final verifier",
+  "verifiedUtc": "2026-10-29T17:49:32.275Z",
+  "matrixPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\final-verifier\\MATRIX.md",
+  "matrixSha256": "4497f751df44f1c595d2b8d86227661dbee1a8f5c0e7d88a5d311374d7f41c27",
+  "auditPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-verifier-20261029\\audit.json",
+  "auditSha256": "731a8a86c9caf6aadc038f04a942881f4d29f1aca184febb3155d726ef349465",
+  "readyExe": {
+    "path": "KairosCapture.exe",
+    "bytes": 2408847,
+    "sha256": "aeda1ea4cd6258856ea82f12f97d0607571f25befdd9ed28c299ca2e25d964a3"
+  },
+  "completeInputInventoryPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-verifier-20261029\\complete-current-build-inputs.json",
+  "completeInputInventorySha256": "dccf8619af5af0dedb4c020b5a6a64a9edf89ebc3e0a4f3ea573e85f6a162475",
+  "operationalSnapshotPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-verifier-20261029\\operational-current-inputs.json",
+  "operationalSnapshotSha256": "6ed86b8aa5b5ff347c73bdd768d19eeb13eb2da958e55a9fa4ca257627cae5df",
+  "openFindings": [
+    "Compiled nested bin/obj source omitted from release buildInputs",
+    "Prepare rejects mandated embedded-debug EXE because it requires an external PDB"
+  ],
+  "pending": [
+    "native return and Pin bounds: idle window",
+    "user acceptance",
+    "deployment",
+    "independent review family gate owned by runner"
+  ],
+  "finalDeploymentBindingCreated": false,
+  "sourceAndOperationsUnchanged": true,
+  "allLaunchedProcessesExited": true
+}

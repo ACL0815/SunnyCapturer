@@ -1,0 +1,14 @@
+{
+  "receiptState": "FAILED",
+  "failedState": "Preflight",
+  "failure": "Held process identity differs.",
+  "receiptTicks": 639288186527014740,
+  "nativeTicks": 639288186527014749,
+  "nativeUtc": "2026-10-28T21:10:52.7014749Z",
+  "cimTicks": 639288186527014740,
+  "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+  "cimPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+  "backup": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816",
+  "settingsBackup": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-settings-before-r3-20261029-131342-2028816",
+  "startAttempts": 0
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "name": "identity",
+    "ms": 140.5852,
+    "utc": "2026-10-29T14:26:25.4553291Z",
+    "value": {
+      "pid": 25976,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "alt-already-A"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 398.6197,
+    "utc": "2026-10-29T14:26:25.7132144Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "before": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 512.7919,
+    "utc": "2026-10-29T14:26:25.8273869Z",
+    "value": {
+      "hwnd": 795442,
+      "x": 900,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 720.3707,
+    "utc": "2026-10-29T14:26:26.0349661Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "after": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 873.8823,
+    "utc": "2026-10-29T14:26:26.1884776Z",
+    "value": {
+      "target": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "tid": 8124,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 7544252
+      },
+      "before": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "already-A-before-alt-tab",
+    "ms": 875.9532,
+    "utc": "2026-10-29T14:26:26.1905482Z",
+    "value": {
+      "foreground": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 892.7775,
+    "utc": "2026-10-29T14:26:26.2073726Z",
+    "value": {
+      "error": "System.Exception: Input refused because a modifier or Tab is already down.\r\n   at Harness.AltTab() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 157\r\n   at Harness.RunAlt() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 132\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 65"
+    }
+  }
+]

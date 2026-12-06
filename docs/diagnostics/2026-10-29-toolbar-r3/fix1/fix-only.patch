@@ -1,0 +1,1169 @@
+diff --git a/src/KairosCapture/App.OverlayDiagnostics.cs b/src/KairosCapture/App.OverlayDiagnostics.cs
+index dd317b2..d70837a 100644
+--- a/src/KairosCapture/App.OverlayDiagnostics.cs
++++ b/src/KairosCapture/App.OverlayDiagnostics.cs
+@@ -12,7 +12,7 @@ namespace KairosCapture;
+ public partial class App
+ {
+     internal const int OverlayLogLimit = 8 * 1024 * 1024;
+-    internal const int OverlaySessionLogLimit = 1024 * 1024;
++    internal const int OverlaySessionLogLimit = 4 * 1024 * 1024;
+     private static readonly object SessionQueueGate = new();
+     private static Task _sessionWrites = Task.CompletedTask;
+     private static int _pendingSessionWrites;
+diff --git a/src/KairosCapture/App.xaml.cs b/src/KairosCapture/App.xaml.cs
+index 7c940e2..4377fb6 100644
+--- a/src/KairosCapture/App.xaml.cs
++++ b/src/KairosCapture/App.xaml.cs
+@@ -133,6 +133,11 @@ public partial class App : Application
+             string text = path != null ? "Gespeichert – klicken öffnet den Ordner." : "Aufnahme in die Zwischenablage kopiert.";
+             _tray.ShowBalloonTip(2000, completion == Capture.CaptureCompletion.Copied ? "Kopiert" : "Gespeichert", text, Forms.ToolTipIcon.None);
+         };
++        window.RestartFailed += message =>
++        {
++            _balloonFolder = null;
++            _tray.ShowBalloonTip(5000, "Neustart fehlgeschlagen", message, Forms.ToolTipIcon.Error);
++        };
+         Capture.CaptureService.CaptureStateChanged += (_, _) =>
+         {
+             if (Capture.CaptureService.IsCapturing) CancelCountdown(window);
+@@ -239,6 +244,7 @@ public partial class App : Application
+         => AppendLog($"{action}: {OpenAiDiagnostics.Describe(exception)}{Environment.NewLine}{new StackTrace(exception, false)}");
+ 
+     internal static void LogOpenAiDiagnostic(string diagnostic) => AppendLog("OpenAI: " + diagnostic);
++    internal static void LogRestartGate(string diagnostic) => AppendLog("Restart startup " + diagnostic);
+ 
+     internal static void LogOverlayDiagnostic(string diagnostic)
+     {
+diff --git a/src/KairosCapture/AppRestart.cs b/src/KairosCapture/AppRestart.cs
+index ab8f95d..11bf93e 100644
+--- a/src/KairosCapture/AppRestart.cs
++++ b/src/KairosCapture/AppRestart.cs
+@@ -20,16 +20,25 @@ internal static class AppRestart
+     }
+ 
+     internal static Gate PrepareStartup(string[] args, out string[] remaining, int timeout = WaitMilliseconds,
+-        Func<int, IParent?>? open = null)
++        Func<int, IParent?>? open = null, Action<string>? log = null)
+     {
+         remaining = args;
+         if (!args.Any(a => a.StartsWith("--restart", StringComparison.Ordinal))) return Gate.Normal;
+         remaining = Array.Empty<string>();
++        long started = Stopwatch.GetTimestamp();
++        int pid = 0; long ticks = 0;
+         if (args.Length != 3 || args[0] != Argument ||
+-            !int.TryParse(args[1], NumberStyles.None, CultureInfo.InvariantCulture, out int pid) || pid <= 0 || pid == Environment.ProcessId ||
+-            !long.TryParse(args[2], NumberStyles.None, CultureInfo.InvariantCulture, out long ticks) || ticks <= 0 || ticks > DateTime.MaxValue.Ticks)
+-            return Gate.InvalidArguments;
+-        return WaitForParent(new(pid, ticks), timeout, open);
++            !int.TryParse(args[1], NumberStyles.None, CultureInfo.InvariantCulture, out pid) || pid <= 0 || pid == Environment.ProcessId ||
++            !long.TryParse(args[2], NumberStyles.None, CultureInfo.InvariantCulture, out ticks) || ticks <= 0 || ticks > DateTime.MaxValue.Ticks)
++            return Finish(Gate.InvalidArguments);
++        return Finish(WaitForParent(new(pid, ticks), timeout, open));
++
++        Gate Finish(Gate gate)
++        {
++            if (gate is not (Gate.Normal or Gate.Ready))
++                (log ?? App.LogRestartGate)(FormattableString.Invariant($"gate={gate} parentPid={Math.Max(0, pid)} creationUtcTicks={(ticks > 0 && ticks <= DateTime.MaxValue.Ticks ? ticks : 0)} waitLimitMs={Math.Clamp(timeout, 0, WaitMilliseconds)} elapsedMs={Math.Clamp((long)Stopwatch.GetElapsedTime(started).TotalMilliseconds, 0, int.MaxValue)}"));
++            return gate;
++        }
+     }
+ 
+     internal static Gate WaitForParent(ParentIdentity identity, int timeout, Func<int, IParent?>? open = null)
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs b/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
+index 9f41fa1..a731049 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs
+@@ -1,7 +1,10 @@
+ using System;
++using System.Collections.Generic;
+ using System.Collections.Immutable;
+ using System.Diagnostics;
++using System.Linq;
+ using System.Runtime.InteropServices;
++using System.Text.Json;
+ using System.Text.Json.Serialization;
+ using System.Windows;
+ using System.Windows.Interop;
+@@ -22,14 +25,93 @@ internal sealed partial class RegionOverlay
+         DiagnosticRect Crop, string? CropSourceType, DiagnosticNumber CropSourceWidth, DiagnosticNumber CropSourceHeight,
+         bool Frozen, string? CacheType, DiagnosticNumber CacheScale, string? EffectType, DiagnosticNumber BlurRadius,
+         DiagnosticNumber Width, DiagnosticNumber Height, DiagnosticRect RenderSize);
++    private sealed record SurfaceObservation(string? EffectType, DiagnosticNumber ShadowRadius, DiagnosticNumber ShadowDepth,
++        DiagnosticNumber ShadowOpacity, string? CacheType, DiagnosticNumber CacheScale);
+     private sealed record RenderObservation(DiagnosticNumber Tier, DiagnosticNumber ProcessRenderMode, DiagnosticNumber HwndRenderMode,
+-        DiagnosticNumber Style, DiagnosticNumber ExStyle, DiagnosticNumber Layered);
+-    private sealed record ProbeContext(long Ticks, DateTimeOffset Utc, OverlaySnapshot Snapshot,
+-        ChildClipObservation ChildClip, GlassObservation Glass, RenderObservation Rendering);
++        DiagnosticNumber Style, DiagnosticNumber ExStyle, DiagnosticNumber Layered, DiagnosticNumber UsesPerPixelOpacity,
++        DiagnosticNumber MaxHardwareTextureWidth, DiagnosticNumber MaxHardwareTextureHeight);
++    private sealed record ProbeLayout(Visibility Visibility, bool IsVisible, double Opacity, bool MeasureValid, bool ArrangeValid,
++        double Width, double Height, DiagnosticRect Calculated, DiagnosticRect MeasuredScreen, DiagnosticRect ClippedScene,
++        DiagnosticMatrix ToClient, ImmutableArray<ClipObservation> Clips);
++    private sealed record ProbeChrome(long Number, long Ticks, long Revision, FrameChromeState Chrome, DiagnosticRect Selection, int SubmittedHandles);
++    private sealed record ProbeSnapshot(SessionObservation State, DiagnosticRect Selection, DiagnosticRect Desktop,
++        DpiObservation Dpi, ProbeChrome Render, ProbeLayout Toolbar, ProbeLayout Scene);
++    private sealed record ProbeContext(long Ticks, DateTimeOffset Utc, ProbeSnapshot Snapshot,
++        ChildClipObservation ChildClip, GlassObservation Glass, RenderObservation Rendering, SurfaceObservation Surface);
+     private sealed record ProbeEvidence(long Sequence, long Generation, long Revision, ProbeTiming Timing,
+         ImmutableArray<CompositionObservation> Frames, ProbeContext? BeforeReference = null, ProbeContext? BeforeRecheck = null,
+         [property: JsonIgnore] Result? Result = null);
+     private ProbeEvidence? _activeProbeEvidence;
++    private static readonly JsonSerializerOptions EvidenceJson = new()
++    {
++        Converters = { new JsonStringEnumConverter(), new CompactNumber(), new CompactRect(), new CompactMatrix() }
++    };
++    private sealed class CompactEvidence(List<string> contexts) : JsonConverter<ProbeEvidence>
++    {
++        public override ProbeEvidence Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => throw new NotSupportedException();
++        public override void Write(Utf8JsonWriter json, ProbeEvidence evidence, JsonSerializerOptions options)
++        {
++            string? before = Data(evidence.BeforeReference), after = Data(evidence.BeforeRecheck);
++            json.WriteStartObject();
++            json.WriteNumber("Sequence", evidence.Sequence); json.WriteNumber("Generation", evidence.Generation); json.WriteNumber("Revision", evidence.Revision);
++            json.WritePropertyName("Timing"); JsonSerializer.Serialize(json, evidence.Timing, options);
++            json.WritePropertyName("Frames"); JsonSerializer.Serialize(json, evidence.Frames, options);
++            WriteContext("BeforeReference", evidence.BeforeReference, before);
++            WriteContext("BeforeRecheck", evidence.BeforeRecheck, after);
++            json.WriteEndObject();
++
++            string? Data(ProbeContext? context) => context == null ? null : JsonSerializer.Serialize(new
++                { context.Snapshot, context.ChildClip, context.Glass, context.Rendering, context.Surface }, options);
++            void WriteContext(string name, ProbeContext? context, string? data)
++            {
++                json.WritePropertyName(name);
++                if (context == null) { json.WriteNullValue(); return; }
++                int id = contexts.IndexOf(data!);
++                if (id < 0) { id = contexts.Count; contexts.Add(data!); }
++                json.WriteStartObject(); json.WriteNumber("Ticks", context.Ticks); json.WriteString("Utc", context.Utc);
++                json.WriteNumber("ContextId", id); json.WriteEndObject();
++            }
++        }
++    }
++    private sealed class CompactNumber : JsonConverter<DiagnosticNumber>
++    {
++        public override DiagnosticNumber Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => throw new NotSupportedException();
++        public override void Write(Utf8JsonWriter json, DiagnosticNumber value, JsonSerializerOptions options)
++        {
++            json.WriteStartArray(); json.WriteStringValue(value.Status.ToString());
++            if (value.Status == ObservationStatus.Known) json.WriteNumberValue(value.Value);
++            else if (value.Code != 0) json.WriteNumberValue(value.Code);
++            json.WriteEndArray();
++        }
++    }
++    private sealed class CompactRect : JsonConverter<DiagnosticRect>
++    {
++        public override DiagnosticRect Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => throw new NotSupportedException();
++        public override void Write(Utf8JsonWriter json, DiagnosticRect value, JsonSerializerOptions options)
++        {
++            json.WriteStartArray(); json.WriteStringValue(value.Status.ToString());
++            if (value.Status == ObservationStatus.Known)
++            {
++                json.WriteNumberValue(value.X); json.WriteNumberValue(value.Y); json.WriteNumberValue(value.Width); json.WriteNumberValue(value.Height);
++            }
++            else if (value.Code != 0) json.WriteNumberValue(value.Code);
++            json.WriteEndArray();
++        }
++    }
++    private sealed class CompactMatrix : JsonConverter<DiagnosticMatrix>
++    {
++        public override DiagnosticMatrix Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => throw new NotSupportedException();
++        public override void Write(Utf8JsonWriter json, DiagnosticMatrix value, JsonSerializerOptions options)
++        {
++            json.WriteStartArray(); json.WriteStringValue(value.Status.ToString());
++            if (value.Status == ObservationStatus.Known)
++            {
++                json.WriteNumberValue(value.M11); json.WriteNumberValue(value.M12); json.WriteNumberValue(value.M21);
++                json.WriteNumberValue(value.M22); json.WriteNumberValue(value.OffsetX); json.WriteNumberValue(value.OffsetY);
++            }
++            json.WriteEndArray();
++        }
++    }
+ 
+     private ProbeEvidence NewProbeEvidence(long sequence, long generation) => new(sequence, generation, _visualRevision,
+         new(_toolbarSession!.ReadyTicks, _revisionObservedTicks, _gestureEndObservedTicks, _lastGestureEnd), ImmutableArray<CompositionObservation>.Empty);
+@@ -60,12 +142,33 @@ internal sealed partial class RegionOverlay
+             _glassImage.Effect?.GetType().Name,
+             _glassImage.Effect is BlurEffect blur ? ReadNumber(blur.Radius) : new(ObservationStatus.NotObserved),
+             ReadNumber(_glassImage.Width), ReadNumber(_glassImage.Height), DiagnosticRect.Known(new Rect(_glassImage.RenderSize)));
+-        DiagnosticNumber hwndMode = PresentationSource.FromVisual(this) is HwndSource { CompositionTarget: { } target }
+-            ? ReadNumber((int)target.RenderMode) : new(ObservationStatus.NoPresentationSource);
++        HwndTarget? target = (PresentationSource.FromVisual(this) as HwndSource)?.CompositionTarget;
++        DiagnosticNumber hwndMode = target == null ? new(ObservationStatus.NoPresentationSource) : ReadNumber((int)target.RenderMode);
++        Size texture = RenderCapability.MaxHardwareTextureSize;
+         DiagnosticNumber style = ReadWindowStyle(_handle, -16), exStyle = ReadWindowStyle(_handle, -20);
+-        return new(ticks, utc, snapshot, childClip, glass,
++        var compact = new ProbeSnapshot(snapshot.State, snapshot.Selection, snapshot.Desktop, snapshot.Dpi,
++            new(snapshot.Render.Number, snapshot.Render.Ticks, snapshot.Render.Revision, snapshot.Render.Chrome,
++                snapshot.Render.Selection, snapshot.Render.Handles.Length),
++            Layout(ElementRole.Toolbar), Layout(ElementRole.Scene));
++        return new(ticks, utc, compact, childClip, glass,
+             new(ReadNumber(RenderCapability.Tier >> 16), ReadNumber((int)RenderOptions.ProcessRenderMode), hwndMode, style, exStyle,
+-                exStyle.Status == ObservationStatus.Known ? ReadNumber(((long)exStyle.Value & 0x80000) != 0 ? 1 : 0) : exStyle));
++                exStyle.Status == ObservationStatus.Known ? ReadNumber(((long)exStyle.Value & 0x80000) != 0 ? 1 : 0) : exStyle,
++                target == null ? new(ObservationStatus.NoPresentationSource) : ReadNumber(target.UsesPerPixelOpacity ? 1 : 0),
++                ReadNumber(texture.Width), ReadNumber(texture.Height)),
++            new(_toolbarSurface.Effect?.GetType().Name,
++                _toolbarSurface.Effect is DropShadowEffect shadow ? ReadNumber(shadow.BlurRadius) : new(ObservationStatus.NotObserved),
++                _toolbarSurface.Effect is DropShadowEffect depth ? ReadNumber(depth.ShadowDepth) : new(ObservationStatus.NotObserved),
++                _toolbarSurface.Effect is DropShadowEffect opacity ? ReadNumber(opacity.Opacity) : new(ObservationStatus.NotObserved),
++                _toolbarSurface.CacheMode?.GetType().Name,
++                _toolbarSurface.CacheMode is BitmapCache surfaceCache ? ReadNumber(surfaceCache.RenderAtScale) : new(ObservationStatus.NotObserved)));
++
++        ProbeLayout Layout(ElementRole role)
++        {
++            ElementObservation e = snapshot.Elements.Single(e => e.Role == role);
++            return new(e.Visibility, e.IsVisible, e.EffectiveOpacity, e.MeasureValid, e.ArrangeValid, e.RenderWidth, e.RenderHeight,
++                e.Calculated, e.MeasuredScreen, e.ClippedScene, e.ToClient,
++                e.Clips.Where(c => c.Depth >= 0 && (c.ClipToBounds || c.ExplicitClip.Status == ObservationStatus.Known || !c.Visible || c.Opacity != 1)).ToImmutableArray());
++        }
+     }
+ 
+     private static DiagnosticNumber ReadWindowStyle(IntPtr hwnd, int index)
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+index d4b9f07..da7a975 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+@@ -36,8 +36,16 @@ internal sealed partial class RegionOverlay
+         internal readonly int[] VerdictCounts = new int[4];
+         internal readonly List<ToolbarProbeReference.CallbackCost> ReferenceCallbacks = new();
+         internal readonly List<ManualMark> Marks = new(4);
++        internal MissingRepeat? MissingRepeat;
+     }
+-    private enum ToolbarProbePhase { Idle, WaitingFrames, Preparing, Capturing, Rechecking }
++    private enum RepeatStatus { Delayed, Running, Completed, Aborted }
++    private enum RepeatAbort { None, Changed, Unavailable, Busy, LostReady, Close, Shutdown, Superseded, Deadline, AutoLimit }
++    private enum ReferenceRelation { Unavailable, Same, Changed }
++    private sealed record MissingRepeat(long OriginalSequence, long OriginalGeneration, long Revision, long OriginalCaptureTicks,
++        long PlannedTicks, long Sequence, long Generation, RepeatStatus Status = RepeatStatus.Delayed,
++        RepeatAbort Abort = RepeatAbort.None, ReferenceRelation Relation = ReferenceRelation.Unavailable,
++        long? CaptureIntervalTicks = null, long FinishedTicks = 0, [property: JsonIgnore] ProbeEvidence? Result = null);
++    private enum ToolbarProbePhase { Idle, RepeatDelay, WaitingFrames, Preparing, Capturing, Rechecking }
+     private ToolbarSession? _toolbarSession;
+     private Func<string, LogWriteResult>? _appendSessionSummary;
+     private Func<Request, Task<Result>>? _runToolbarProbe;
+@@ -50,6 +58,9 @@ internal sealed partial class RegionOverlay
+     private bool _renderingSubscribed;
+     private DispatcherTimer? _toolbarProbeTimer;
+     private Request? _pendingToolbarRequest;
++    private Request? _missingRepeatOriginalRequest;
++    private string? _missingRepeatKey;
++    private bool MissingRepeatActive => _toolbarSession?.MissingRepeat is { Status: RepeatStatus.Delayed or RepeatStatus.Running };
+     internal Task<LogWriteResult>? SummaryWrite { get; private set; }
+     internal bool ToolbarFrameWaitAttached => _renderingSubscribed;
+     private static readonly JsonSerializerOptions SummaryJson = new() { Converters = { new JsonStringEnumConverter() } };
+@@ -97,6 +108,12 @@ internal sealed partial class RegionOverlay
+     private void ScheduleToolbarProbe(OverlaySnapshot snapshot)
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
++        if (MissingRepeatActive)
++        {
++            if (snapshot.State.Chrome != FrameChromeState.Ready) InvalidateToolbarProbe(Reason.LostReady);
++            else if (_missingRepeatKey != ToolbarValidityKey(snapshot)) InvalidateChangedToolbarProbe();
++            return;
++        }
+         if (snapshot.State.Chrome != FrameChromeState.Ready)
+         {
+             _pendingAutoProbeKey = null;
+@@ -176,7 +193,11 @@ internal sealed partial class RegionOverlay
+         session.CompositionCallbacks++;
+         if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }
+         string key = ToolbarValidityKey(ReadDiagnosticSnapshot());
+-        if (key != _toolbarProbeKey) BeginToolbarWait(_probeSequence, key);
++        if (key != _toolbarProbeKey)
++        {
++            if (MissingRepeatActive) { InvalidateChangedToolbarProbe(); return; }
++            BeginToolbarWait(_probeSequence, key);
++        }
+         if (_lastCompositionTime == timestamp) return;
+         _lastCompositionTime = timestamp; session.DistinctCompositionTimestamps++;
+         _activeProbeEvidence = _activeProbeEvidence! with
+@@ -210,6 +231,8 @@ internal sealed partial class RegionOverlay
+     }
+     internal void ExpireToolbarProbe()
+     {
++        if (_toolbarSession == null) return;
++        if (_toolbarProbePhase == ToolbarProbePhase.RepeatDelay) { StartMissingRepeat(); return; }
+         if (_toolbarProbePhase != ToolbarProbePhase.Idle)
+             InvalidateToolbarProbe(_toolbarProbePhase == ToolbarProbePhase.WaitingFrames ? Reason.NoFrames : Reason.Deadline);
+     }
+@@ -281,6 +304,7 @@ internal sealed partial class RegionOverlay
+             Request request = await CreateToolbarReferenceAsync(sequence, generation, false);
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+             if (request.Sequence != sequence || request.Revision != _activeProbeEvidence!.Revision) throw new OperationCanceledException();
++            if (MissingRepeatActive && !CheckRepeatReference(request)) { InvalidateToolbarProbe(Reason.ReferenceInvalid); return; }
+             _pendingToolbarRequest = request with { DeadlineTicks = _probeDeadline };
+             _toolbarProbePhase = ToolbarProbePhase.Capturing;
+             _toolbarSession!.Started++;
+@@ -288,6 +312,8 @@ internal sealed partial class RegionOverlay
+             try { result = await _runToolbarProbe!(_pendingToolbarRequest); }
+             catch (Exception error) { result = Unknown(sequence, Reason.WorkerFailure, error.HResult); }
+             await Dispatcher.InvokeAsync(() => { }, DispatcherPriority.Background);
++            if (_toolbarSession is { Closed: false } && generation == _probeGeneration)
++                _activeProbeEvidence = _activeProbeEvidence! with { Result = result };
+             if (!ToolbarRequestCurrent(generation)) throw new OperationCanceledException();
+             _toolbarProbePhase = ToolbarProbePhase.Rechecking;
+             Request rechecked = await CreateToolbarReferenceAsync(sequence, generation, true);
+@@ -299,9 +325,26 @@ internal sealed partial class RegionOverlay
+                 _toolbarSession!.Stale++;
+                 result = result with { Verdict = Verdict.Unknown, Reason = Reason.ReferenceInvalid };
+             }
++            if (MissingRepeatActive && !CheckRepeatReference(rechecked)) { InvalidateToolbarProbe(Reason.ReferenceInvalid); return; }
+             DetachToolbarWait(); _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
+             _toolbarSession!.Completed++;
++            if (MissingRepeatActive)
++            {
++                if (result.Reason is Reason.Deadline or Reason.Superseded or Reason.Closed or Reason.LostReady or Reason.DispatcherShutdown)
++                    AbortMissingRepeat(result.Reason switch
++                    {
++                        Reason.Deadline => RepeatAbort.Deadline, Reason.Superseded => RepeatAbort.Superseded,
++                        Reason.Closed => RepeatAbort.Close, Reason.LostReady => RepeatAbort.LostReady, _ => RepeatAbort.Shutdown
++                    }, _activeProbeEvidence);
++                else CompleteMissingRepeat(result, _activeProbeEvidence!);
++                _activeProbeEvidence = null;
++                return;
++            }
+             PublishToolbarResult(result, _activeProbeEvidence);
++            ProbeEvidence original = _activeProbeEvidence!;
++            _activeProbeEvidence = null;
++            if (result.Verdict == Verdict.Missing && _toolbarSession.MissingRepeat == null)
++                ScheduleMissingRepeat(original, request, result);
+             DrainPendingToolbarProbe();
+         }
+         catch (OperationCanceledException)
+@@ -324,11 +367,113 @@ internal sealed partial class RegionOverlay
+         ProbeEvidence? evidence = _activeProbeEvidence;
+         DetachToolbarWait(); _probeGeneration++;
+         _pendingToolbarRequest = null; _toolbarProbePhase = ToolbarProbePhase.Idle;
++        if (MissingRepeatActive)
++        {
++            if (evidence != null && code != 0)
++                evidence = evidence with { Result = (evidence.Result ?? Unknown(evidence.Sequence, reason)) with { Code = code } };
++            AbortMissingRepeat(reason switch
++            {
++                Reason.LostReady => RepeatAbort.LostReady, Reason.Closed => RepeatAbort.Close,
++                Reason.DispatcherShutdown => RepeatAbort.Shutdown, Reason.Superseded => RepeatAbort.Superseded,
++                Reason.Deadline or Reason.NoFrames => RepeatAbort.Deadline,
++                _ => _toolbarSession!.MissingRepeat!.Relation == ReferenceRelation.Changed ? RepeatAbort.Changed : RepeatAbort.Unavailable
++            }, evidence);
++            _activeProbeEvidence = null;
++            _pendingAutoProbeKey = null;
++            return;
++        }
+         PublishToolbarResult(Unknown(_probeSequence, reason, code), evidence);
+         _activeProbeEvidence = null;
+         DrainPendingToolbarProbe();
+     }
+ 
++    private void ScheduleMissingRepeat(ProbeEvidence original, Request request, Result result)
++    {
++        if (_toolbarSession is not { Closed: false, MissingRepeat: null } session) return;
++        long due = DeadlineAfter(1000);
++        session.MissingRepeat = new(original.Sequence, original.Generation, original.Revision, result.StartedTicks,
++            due, -original.Sequence, _probeGeneration + 1);
++        if (session.AutoRequests >= 6) { AbortMissingRepeat(RepeatAbort.AutoLimit); return; }
++        session.AutoRequests++;
++        if (_pendingAutoProbeKey != null || _toolbarProbePhase != ToolbarProbePhase.Idle) { AbortMissingRepeat(RepeatAbort.Busy); return; }
++        _missingRepeatOriginalRequest = request;
++        _missingRepeatKey = _toolbarProbeKey;
++        _toolbarProbePhase = ToolbarProbePhase.RepeatDelay;
++        _activeProbeEvidence = null;
++        ArmToolbarDeadline(1000);
++    }
++
++    private void StartMissingRepeat()
++    {
++        if (_toolbarSession is not { Closed: false, MissingRepeat: { Status: RepeatStatus.Delayed } repeat }) return;
++        if (_toolbarProbePhase != ToolbarProbePhase.RepeatDelay) { AbortMissingRepeat(RepeatAbort.Busy); return; }
++        if (Dispatcher.HasShutdownStarted) { InvalidateToolbarProbe(Reason.DispatcherShutdown); return; }
++        if (ChromeState != FrameChromeState.Ready) { InvalidateToolbarProbe(Reason.LostReady); return; }
++        if (_missingRepeatKey != ToolbarValidityKey(ReadDiagnosticSnapshot())) { InvalidateChangedToolbarProbe(); return; }
++        long remaining = repeat.PlannedTicks - Stopwatch.GetTimestamp();
++        if (remaining > 0) { ArmToolbarDeadline(Math.Max(1, (int)Math.Ceiling(1000d * remaining / Stopwatch.Frequency))); return; }
++        BeginToolbarWait(repeat.Sequence, _missingRepeatKey!);
++        _toolbarSession.MissingRepeat = repeat with { Status = RepeatStatus.Running, Generation = _probeGeneration };
++    }
++
++    private bool CheckRepeatReference(Request request)
++    {
++        if (_missingRepeatOriginalRequest is not { } original)
++        {
++            _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = ReferenceRelation.Unavailable };
++            return false;
++        }
++        bool same = original.Revision == request.Revision && ToolbarProbeReference.SameReference(original, request);
++        _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = same ? ReferenceRelation.Same : ReferenceRelation.Changed };
++        return same;
++    }
++
++    private void InvalidateChangedToolbarProbe()
++    {
++        if (MissingRepeatActive)
++            _toolbarSession!.MissingRepeat = _toolbarSession.MissingRepeat! with { Relation = ReferenceRelation.Changed };
++        InvalidateToolbarProbe(Reason.ReferenceInvalid);
++    }
++
++    private void CompleteMissingRepeat(Result result, ProbeEvidence evidence)
++    {
++        if (result.Verdict == Verdict.Unknown) result = result with { Revision = evidence.Revision };
++        MissingRepeat repeat = _toolbarSession!.MissingRepeat!;
++        _toolbarSession.MissingRepeat = repeat with
++        {
++            Generation = evidence.Generation, Status = RepeatStatus.Completed, FinishedTicks = Stopwatch.GetTimestamp(),
++            CaptureIntervalTicks = repeat.OriginalCaptureTicks > 0 && result.StartedTicks >= repeat.OriginalCaptureTicks
++                ? result.StartedTicks - repeat.OriginalCaptureTicks : null,
++            Result = evidence with { Result = result }
++        };
++        _toolbarSession.VerdictCounts[(int)result.Verdict]++;
++        TraceToolbarResult(result);
++        _missingRepeatOriginalRequest = null; _missingRepeatKey = null;
++    }
++
++    private void AbortMissingRepeat(RepeatAbort reason, ProbeEvidence? evidence = null)
++    {
++        if (_toolbarSession?.MissingRepeat is not { } repeat) return;
++        _toolbarSession.MissingRepeat = repeat with
++        {
++            Status = RepeatStatus.Aborted, Abort = reason, FinishedTicks = Stopwatch.GetTimestamp(),
++            Generation = evidence?.Generation ?? repeat.Generation,
++            Relation = reason == RepeatAbort.Unavailable ? ReferenceRelation.Unavailable : repeat.Relation,
++            CaptureIntervalTicks = repeat.OriginalCaptureTicks > 0 && evidence?.Result is { StartedTicks: > 0 } captured && captured.StartedTicks >= repeat.OriginalCaptureTicks
++                ? captured.StartedTicks - repeat.OriginalCaptureTicks : null,
++            Result = evidence == null ? null : evidence with { Result = (evidence.Result ?? Unknown(repeat.Sequence, Reason.ReferenceInvalid)) with
++            { Sequence = repeat.Sequence, Verdict = Verdict.Unknown, Reason = reason switch
++            {
++                RepeatAbort.Close => Reason.Closed, RepeatAbort.Shutdown => Reason.DispatcherShutdown,
++                RepeatAbort.LostReady => Reason.LostReady, RepeatAbort.Superseded => Reason.Superseded,
++                RepeatAbort.Deadline => Reason.Deadline, _ => Reason.ReferenceInvalid
++            }, Revision = evidence.Revision } }
++        };
++        _missingRepeatOriginalRequest = null; _missingRepeatKey = null;
++        _pendingAutoProbeKey = null;
++        DetachToolbarWait(); _toolbarProbePhase = ToolbarProbePhase.Idle;
++    }
++
+     private void PublishToolbarResult(Result result, ProbeEvidence? evidence = null)
+     {
+         if (_toolbarSession is not { Closed: false } session) return;
+@@ -372,6 +517,9 @@ internal sealed partial class RegionOverlay
+     {
+         if (_toolbarSession is not { Queued: false } session) return;
+         session.Queued = true;
++        var contexts = new List<string>();
++        var evidenceOptions = new JsonSerializerOptions(EvidenceJson);
++        evidenceOptions.Converters.Add(new CompactEvidence(contexts));
+         string row = Row("OverlaySession", json =>
+         {
+             json.WriteNumber("schema", 1); _liveTrace!.WriteIdentity(json);
+@@ -399,6 +547,30 @@ internal sealed partial class RegionOverlay
+             json.WriteNumber("stale", session.Stale); json.WriteNumber("abandonedAtClose", session.AbandonedAtClose);
+             json.WriteNumber("autoSuppressed", session.AutoSuppressed); json.WriteNumber("markOverflow", session.MarkOverflow);
+             json.WriteNumber("referenceBuildMs", session.ReferenceBuildMs); json.WriteNumber("referenceRecheckMs", session.ReferenceRecheckMs);
++            json.WritePropertyName("evidence");
++            JsonSerializer.Serialize(json, new[] { session.Last, session.FirstDrawn, session.FirstNonDrawn, session.FirstMissing,
++                session.FirstMarkedNonDrawn, session.FirstMarkedMissing, session.MissingRepeat?.Result }
++                .Concat(session.Marks.Select(m => m.Result)).OfType<ProbeEvidence>().DistinctBy(e => e.Generation), evidenceOptions);
++            json.WritePropertyName("probeContexts"); json.WriteStartArray();
++            foreach (string context in contexts) json.WriteRawValue(context);
++            json.WriteEndArray();
++            json.WritePropertyName("probeContextProjection");
++            JsonSerializer.Serialize(json, new
++            {
++                kind = "TargetedFields",
++                omitted = new[] { "HistoricalFullNativeSnapshot", "ChipAndFrameChromeElements", "SubmittedHandleRectangles",
++                    "LayoutWantedLoadedHitTestVisible", "LayoutActualDesiredSize", "LayoutCanvasCoordinates",
++                    "LayoutCalculatedRevisionAndCurrent", "LayoutObservedSceneAndExpectedScreen", "NeutralAncestorClips", "ChildClipDuplicate" },
++                native = "Result before/after retain selected native facts; nativeAtEnd is not historical probe geometry",
++                pixels = "NotCollected"
++            }, SummaryJson);
++            json.WritePropertyName("missingRepeat");
++            if (session.MissingRepeat is not { } repeat) json.WriteNullValue();
++            else
++            {
++                json.WriteStartObject(); json.WritePropertyName("observation"); JsonSerializer.Serialize(json, repeat, SummaryJson);
++                json.WritePropertyName("result"); WriteProbeResult(json, repeat.Result); json.WriteEndObject();
++            }
+             json.WritePropertyName("lastProbe"); WriteProbeResult(json, session.Last);
+             json.WritePropertyName("firstDrawn"); WriteProbeResult(json, session.FirstDrawn);
+             json.WritePropertyName("firstNonDrawn"); WriteProbeResult(json, session.FirstNonDrawn);
+@@ -436,7 +608,7 @@ internal sealed partial class RegionOverlay
+         json.WriteNumber("discriminative", result.Discriminative); json.WriteNumber("present", result.Present); json.WriteNumber("absent", result.Absent);
+         json.WriteNumber("controlsMatched", result.ControlsMatched); json.WriteNumber("code", result.Code); json.WriteNumber("captureMs", result.CaptureMs);
+         json.WriteNumber("revision", result.Revision); json.WriteNumber("captureStartedTicks", result.StartedTicks); json.WriteNumber("captureEndedTicks", result.EndedTicks);
+-        json.WritePropertyName("evidence"); JsonSerializer.Serialize(json, evidence, SummaryJson);
++        json.WriteNumber("evidenceId", evidence.Generation);
+         if (result.CaptureUtc.HasValue) json.WriteString("captureUtc", result.CaptureUtc.Value);
+         if (result.SampleArea is { } area) WriteRect(json, "sample", new(ObservationStatus.Known, area.X, area.Y, area.Width, area.Height));
+         foreach (var pair in new[] { ("before", result.Before), ("after", result.After) })
+diff --git a/src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs b/src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs
+new file mode 100644
+index 0000000..8eb527a
+--- /dev/null
++++ b/src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs
+@@ -0,0 +1,211 @@
++using System;
++using System.Collections.Generic;
++using System.Collections.Immutable;
++using System.Diagnostics;
++using System.IO;
++using System.Linq;
++using System.Text;
++using System.Text.Json;
++using System.Text.Json.Nodes;
++using System.Windows;
++using System.Windows.Media;
++using System.Windows.Media.Imaging;
++using static KairosCapture.Capture.ToolbarScreenProbe;
++
++namespace KairosCapture.Capture;
++
++internal static class ToolbarProbeMaximumChecks
++{
++    internal static void Run()
++    {
++        string summary = RegionOverlay.MaximumToolbarSummaryForCheck();
++        using JsonDocument json = JsonDocument.Parse(summary);
++        JsonElement root = json.RootElement;
++        Require(root.GetProperty("evidence").GetArrayLength() == 11 && root.GetProperty("probeContexts").GetArrayLength() == 22,
++            "The full fixture must retain eleven different evidence and twenty-two different context bodies.");
++        Require(root.GetProperty("probeContexts").EnumerateArray().Select(c => c.GetRawText()).Distinct().Count() == 22,
++            "Different observed context bodies must never be merged.");
++        JsonElement[] slots = new[] { "lastProbe", "firstDrawn", "firstNonDrawn", "firstMissing", "firstMarkedNonDrawn", "firstMarkedMissing" }
++            .Select(root.GetProperty).Concat(root.GetProperty("marks").EnumerateArray().Select(m => m.GetProperty("result")))
++            .Append(root.GetProperty("missingRepeat").GetProperty("result")).ToArray();
++        Require(slots.Select(s => s.GetProperty("evidenceId").GetInt64()).Distinct().Count() == 11 &&
++            root.GetProperty("referenceCallbacks").GetArrayLength() == 24 && root.GetProperty("marks").GetArrayLength() == 4,
++            "Every retained slot and finite callback/mark list must be full and distinct.");
++        foreach (JsonElement slot in slots)
++        {
++            JsonElement evidence = root.GetProperty("evidence").EnumerateArray().Single(e =>
++                e.GetProperty("Generation").GetInt64() == slot.GetProperty("evidenceId").GetInt64());
++            Require(evidence.GetProperty("Sequence").GetInt64() == slot.GetProperty("seq").GetInt64() &&
++                evidence.GetProperty("Revision").GetInt64() == slot.GetProperty("revision").GetInt64() && !slot.TryGetProperty("evidence", out _),
++                "Every result must resolve exactly one matching evidence without repeating its body.");
++            long before = evidence.GetProperty("BeforeReference").GetProperty("Ticks").GetInt64();
++            long after = evidence.GetProperty("BeforeRecheck").GetProperty("Ticks").GetInt64();
++            Require(evidence.GetProperty("Frames").GetArrayLength() == 3 &&
++                evidence.GetProperty("Frames")[2].GetProperty("CallbackTicks").GetInt64() <= before &&
++                before <= slot.GetProperty("captureStartedTicks").GetInt64() &&
++                slot.GetProperty("captureEndedTicks").GetInt64() <= after && after <= root.GetProperty("endTicks").GetInt64() &&
++                evidence.GetProperty("BeforeReference").GetProperty("Utc").GetDateTimeOffset() <
++                evidence.GetProperty("BeforeRecheck").GetProperty("Utc").GetDateTimeOffset(),
++                "Frames, reference, capture and recheck must retain ordered monotonic and UTC observations.");
++        }
++        foreach (JsonElement context in root.GetProperty("probeContexts").EnumerateArray())
++        {
++            Require(context.GetProperty("Snapshot").GetProperty("Dpi").GetProperty("ToDevice")[0].GetString() == "Known" &&
++                context.GetProperty("Snapshot").GetProperty("Dpi").GetProperty("SceneToClient")[0].GetString() == "Known" &&
++                context.GetProperty("Rendering").EnumerateObject().All(p => p.Value[0].GetString() == "Known") &&
++                context.GetProperty("Snapshot").GetProperty("Toolbar").GetProperty("Clips").GetArrayLength() == 3 &&
++                context.GetProperty("Snapshot").GetProperty("Scene").GetProperty("Clips").GetArrayLength() == 2 &&
++                context.GetProperty("Surface").GetProperty("CacheType").GetString() == "BitmapCache" &&
++                context.GetProperty("Glass").GetProperty("CacheType").GetString() == "BitmapCache",
++                "The full fixture must contain known DPI/rendering, all ancestor clips and populated effect/cache observations.");
++        }
++        Require(root.GetProperty("nativeAtEnd").GetProperty("Monitors").GetArrayLength() == 4 &&
++            root.GetProperty("nativeAtEnd").GetProperty("WindowDpi").GetProperty("Status").GetString() == "Known" &&
++            root.GetProperty("dpiAtEnd").GetProperty("ToDevice").GetProperty("Status").GetString() == "Known" &&
++            !summary.Contains("\"Bgra\"") && !summary.Contains("secret", StringComparison.OrdinalIgnoreCase),
++            "Known native/DPI observations must be populated without raw pixels or private content.");
++        using (JsonDocument shared = JsonDocument.Parse(RegionOverlay.MaximumToolbarSummaryForCheck(equalBodies: true)))
++        {
++            Require(shared.RootElement.GetProperty("probeContexts").GetArrayLength() == 1 &&
++                shared.RootElement.GetProperty("evidence").EnumerateArray()
++                    .SelectMany(e => new[] { e.GetProperty("BeforeReference"), e.GetProperty("BeforeRecheck") })
++                    .Select(c => c.GetProperty("Ticks").GetInt64()).Distinct().Count() == 22,
++                "Equal context data may share a body while all twenty-two observation times remain separate.");
++        }
++
++        string directory = Path.Combine(App.DiagnosticLogDirectory, "maximum-retention-" + Guid.NewGuid().ToString("N"));
++        Directory.CreateDirectory(directory);
++        File.WriteAllText(Path.Combine(directory, "maximum-toolbar-summary.json"), summary);
++        var expected = new Dictionary<int, string>();
++        var rows = new List<object>();
++        var violations = new List<string>();
++        int bytes = Encoding.UTF8.GetByteCount(summary), lineBytes = bytes + Encoding.UTF8.GetByteCount(Environment.NewLine), maximumLineBytes = lineBytes;
++        int perSegment = App.OverlaySessionLogLimit / lineBytes;
++        int appends = 4 * (perSegment + 1) + 1, rotations = 0, minimum = int.MaxValue;
++        string log = Path.Combine(directory, "overlay-sessions.log");
++        for (int id = 1; id <= appends; id++)
++        {
++            JsonObject capture = JsonNode.Parse(summary)!.AsObject();
++            capture["capture"] = id;
++            string row = capture.ToJsonString();
++            maximumLineBytes = Math.Max(maximumLineBytes, Encoding.UTF8.GetByteCount(row) + Encoding.UTF8.GetByteCount(Environment.NewLine));
++            expected.Add(id, row);
++            long beforeBytes = File.Exists(log) ? new FileInfo(log).Length : 0;
++            Require(App.AppendOverlaySession(directory, row).Status == RegionOverlay.LogWriteStatus.Written, "Actual summary writer must accept the full fixture.");
++            long currentBytes = new FileInfo(log).Length;
++            if (currentBytes < beforeBytes) rotations++;
++            string[] retained = (File.Exists(log + ".previous") ? File.ReadAllLines(log + ".previous") : Array.Empty<string>())
++                .Concat(File.ReadAllLines(log)).ToArray();
++            int[] ids = retained.Select(r => { using var doc = JsonDocument.Parse(r); return doc.RootElement.GetProperty("capture").GetInt32(); }).ToArray();
++            int[] missing = Enumerable.Range(Math.Max(1, id - 23), Math.Min(id, 24)).Except(ids).ToArray();
++            Require(ids.Distinct().Count() == ids.Length && retained.All(r =>
++            {
++                using var doc = JsonDocument.Parse(r);
++                return expected[doc.RootElement.GetProperty("capture").GetInt32()] == r;
++            }), "Every retained capture must be unique and byte-for-byte complete after each append.");
++            long previousBytes = File.Exists(log + ".previous") ? new FileInfo(log + ".previous").Length : 0;
++            Require(currentBytes <= App.OverlaySessionLogLimit && previousBytes <= App.OverlaySessionLogLimit, "Both segments must respect their byte bound.");
++            if (missing.Length != 0) violations.Add($"append={id} missing={string.Join(',', missing)} retained={ids.Length}");
++            if (id >= 24) minimum = Math.Min(minimum, ids.Length);
++            rows.Add(new { append = id, rotations, currentBytes, previousBytes, ids, missing });
++        }
++        File.WriteAllText(Path.Combine(directory, "rotation-observations.json"), JsonSerializer.Serialize(new
++        {
++            bytes, lineBytes, maximumLineBytes, segmentBytes = App.OverlaySessionLogLimit, appends, rotations, minimumRetained = minimum,
++            reservePerSegmentBytes = App.OverlaySessionLogLimit - 24L * maximumLineBytes, rows, violations
++        }));
++        Console.WriteLine($"Maximum toolbar retention bytes={bytes} evidence=11 contexts=22 appends={appends} rotations={rotations} minimumRetained={minimum} evidencePath={directory}");
++        Require(rotations >= 4, "The writer check must replace previous multiple times.");
++        Require(violations.Count == 0, "Last twenty-four full capture identities must survive EVERY append. " + string.Join("; ", violations.Take(4)));
++        Require(26L * maximumLineBytes <= App.OverlaySessionLogLimit,
++            "One segment must hold twenty-four full summaries plus two complete summaries of reserve.");
++    }
++
++    private static void Require(bool value, string message) { if (!value) throw new SelfCheckFailure(message); }
++}
++
++internal sealed partial class RegionOverlay
++{
++    internal static string MaximumToolbarSummaryForCheck(bool equalBodies = false)
++    {
++        string? summary = null;
++        var bitmap = BitmapSource.Create(1024, 768, 96, 96, PixelFormats.Bgra32, null, new byte[1024 * 768 * 4], 4096);
++        bitmap.Freeze();
++        var native = ToolbarProbeSelfChecks.Facts().Geometry;
++        native = native with { Monitors = Enumerable.Range(0, 4).Select(i => native.Monitors[0] with { Index = i,
++            Bounds = new(ObservationStatus.Known, -3840 + 1920 * i, -1080, 1920, 1080),
++            Workarea = new(ObservationStatus.Known, -3840 + 1920 * i, -1080, 1920, 1040) }).ToImmutableArray() };
++        var overlay = new RegionOverlay(bitmap, new(-1600, -900, 1024, 768), settings: new() { OverlayDiagnosticsEnabled = true },
++            logState: _ => { }, readNativeSnapshot: _ => native,
++            appendTraceSnapshot: _ => new(LogWriteStatus.Written), appendSessionSummary: row => { summary = row; return new(LogWriteStatus.Written); });
++        try
++        {
++            overlay.SetRegion(new(100, 100, 300, 200));
++            overlay.PreviewRoot.Measure(new(1024, 768)); overlay.PreviewRoot.Arrange(new Rect(0, 0, 1024, 768)); overlay.PreviewRoot.UpdateLayout();
++            overlay.DetachToolbarWait(); overlay._toolbarProbePhase = ToolbarProbePhase.Idle;
++            OverlaySnapshot snapshot = overlay.ReadDiagnosticSnapshot();
++            ProbeContext context = overlay.ReadProbeContext(snapshot);
++            long end = Stopwatch.GetTimestamp(), start = end - 20 * Stopwatch.Frequency;
++            DateTimeOffset utc = DateTimeOffset.UtcNow.AddSeconds(-20);
++            DiagnosticRect rect = new(ObservationStatus.Known, -1234.1234567890123, -567.1234567890123, 999.1234567890123, 255.1234567890123);
++            DiagnosticMatrix matrix = new(ObservationStatus.Known, 1.123456789012345, 0.123456789012345, 0.234567890123456, 1.234567890123456, -1234.1234567890123, -567.1234567890123);
++            DpiObservation dpi = new(1.25, 1.5, 1.25, 1.5, matrix, matrix, rect, rect);
++            var evidence = Enumerable.Range(0, 11).Select(i =>
++            {
++                long ticks = start + (i + 1) * 3 * Stopwatch.Frequency / 2;
++                long sequence = 1000000000L + i, generation = 2000000000L + i, revision = 3000000000L;
++                ProbeContext Body(int phase)
++                {
++                    int index = equalBodies ? 0 : 2 * i + phase;
++                    long observed = ticks + phase * 3000;
++                    ProbeLayout Layout(int count) => context.Snapshot.Toolbar with
++                    {
++                        Visibility = Visibility.Visible, IsVisible = true, Opacity = 0.9876543210123456,
++                        Width = 999.1234567890123, Height = 255.1234567890123, Calculated = rect, MeasuredScreen = rect,
++                        ClippedScene = rect, ToClient = matrix,
++                        Clips = Enumerable.Range(0, count).Select(d => new ClipObservation(d, true, true, 0.9876543210123456, rect, rect, ClipAccuracy.BoundsOnly)).ToImmutableArray()
++                    };
++                    return context with
++                    {
++                        Ticks = observed, Utc = utc.AddSeconds((observed - start) / (double)Stopwatch.Frequency),
++                        Snapshot = context.Snapshot with { Selection = rect, Desktop = rect, Dpi = dpi,
++                            State = context.Snapshot.State with { Revision = revision, PointX = 123.12345678901234, PointY = 234.12345678901234 },
++                            Render = new(4000000000L + index, start + index, revision, FrameChromeState.Ready, rect, 8),
++                            Toolbar = Layout(3), Scene = Layout(2) },
++                        ChildClip = new(ObservationStatus.Known, "RectangleGeometry", rect, ReadNumber(24), ReadNumber(24), matrix, matrix, true),
++                        Glass = new("CroppedBitmap", ReadNumber(1024), ReadNumber(768), rect, "CachedBitmap", ReadNumber(1024), ReadNumber(768), true,
++                            "BitmapCache", ReadNumber(1.23456789012345), "BlurEffect", ReadNumber(18.1234567890123), ReadNumber(999.1234567890123), ReadNumber(255.1234567890123), rect),
++                        Rendering = new(ReadNumber(2), ReadNumber(0), ReadNumber(0), ReadNumber(0x96000000), ReadNumber(0x08080088), ReadNumber(1), ReadNumber(1), ReadNumber(16384), ReadNumber(16384)),
++                        Surface = new("DropShadowEffect", ReadNumber(24.1234567890123), ReadNumber(6.12345678901234), ReadNumber(.9876543210123456), "BitmapCache", ReadNumber(1.23456789012345))
++                    };
++                }
++                Verdict verdict = i is 0 or 4 ? Verdict.Ambiguous : i is 2 or 5 ? Verdict.Missing : Verdict.Drawn;
++                var facts = ToolbarProbeSelfChecks.Facts() with { Geometry = native };
++                return new ProbeEvidence(sequence, generation, revision, new(start, start, start, GestureEnd.Released),
++                    Enumerable.Range(0, 3).Select(f => new CompositionObservation((3 * i + f + 1) * 160000L, ticks - 3 + f)).ToImmutableArray(), Body(0), Body(1),
++                    new(sequence, verdict, verdict == Verdict.Ambiguous ? Reason.MixedPixels : Reason.None, 281600, 281600, 281600, 2,
++                        facts, facts, CaptureMs: 12.12345678901234, Revision: revision, SampleArea: new(-1600, -900, 1100, 256),
++                        StartedTicks: ticks + 1000, EndedTicks: ticks + 2000, CaptureUtc: utc.AddSeconds((ticks + 1000 - start) / (double)Stopwatch.Frequency)));
++            }).ToArray();
++            ToolbarSession session = overlay._toolbarSession!;
++            session.StartTicks = start; session.StartUtc = utc; session.CloseStartedUtc = utc.AddSeconds(9);
++            session.PreClose = snapshot; session.Latest = snapshot with { Native = native, Dpi = dpi };
++            session.Last = evidence[10]; session.FirstDrawn = evidence[1]; session.FirstNonDrawn = evidence[0]; session.FirstMissing = evidence[2];
++            session.FirstMarkedNonDrawn = evidence[4]; session.FirstMarkedMissing = evidence[5]; session.Marks.Clear();
++            foreach (ProbeEvidence e in evidence.Skip(6).Take(4)) session.Marks.Add(new(e.Sequence, e.BeforeReference!.Utc, e));
++            session.MissingRepeat = new(evidence[2].Sequence, evidence[2].Generation, evidence[2].Revision, evidence[2].Result!.StartedTicks,
++                evidence[2].Result!.EndedTicks + Stopwatch.Frequency, evidence[3].Sequence, evidence[3].Generation, RepeatStatus.Completed,
++                Relation: ReferenceRelation.Same, CaptureIntervalTicks: evidence[3].Result!.StartedTicks - evidence[2].Result!.StartedTicks,
++                FinishedTicks: evidence[3].BeforeRecheck!.Ticks, Result: evidence[3]);
++            session.ReferenceCallbacks.Clear();
++            foreach (int i in Enumerable.Range(0, 24)) session.ReferenceCallbacks.Add(new("recheck-present-controls", 12.123456789012345, 281600, 563200));
++            session.MarkOverflow = 2; session.ReferenceCallbackOverflow = 100; session.Closed = true;
++            session.Started = 11; session.Completed = 11; session.AutoRequests = 5;
++            foreach (ProbeEvidence e in evidence) session.VerdictCounts[(int)e.Result!.Verdict]++;
++            overlay.QueueToolbarSummary();
++            if (!overlay.SummaryWrite!.Wait(3000) || summary == null) throw new SelfCheckFailure("Maximum summary was not delivered.");
++            return summary;
++        }
++        finally { overlay.Cancel(); overlay.SummaryWrite?.Wait(3000); }
++    }
++}
+diff --git a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+index 5e1ea86..896e5bb 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+@@ -1,6 +1,9 @@
+ using System;
+ using System.Collections.Generic;
+ using System.Collections.Immutable;
++using System.Diagnostics;
++using System.IO;
++using System.Text;
+ using System.Linq;
+ using System.Reflection;
+ using System.Text.Json;
+@@ -23,7 +26,7 @@ internal static class ToolbarProbeRegressionChecks
+     internal static void Run()
+     {
+         var failures = new List<string>();
+-        foreach (Action test in new Action[] { EvidenceRetention, EvidenceIdentity, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
++        foreach (Action test in new Action[] { ToolbarProbeMaximumChecks.Run, EvidenceRetention, EvidenceIdentity, MissingRepeatCases, MissingRepeatUnavailable, EvidenceSerialization, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
+             PreparingLatestChange, PreparingClose, PreparingManualPriority, PendingRequestLimit, PendingDeadline, HoverAndFocusDoNotRetry })
+         {
+             try { test(); }
+@@ -39,6 +42,7 @@ internal static class ToolbarProbeRegressionChecks
+         internal readonly List<string> Trace = new();
+         internal Verdict Next = Verdict.Drawn;
+         internal Action? BeforeReference;
++        internal Func<Request, Request>? ReferenceChange;
+         internal Func<Request, Task<Result>>? Capture;
+         internal readonly List<KairosCapture.Editor.EditorTool> CapturedTools = new();
+         internal string? Summary;
+@@ -51,8 +55,8 @@ internal static class ToolbarProbeRegressionChecks
+                 appendTraceSnapshot: rows => { Trace.AddRange(rows); return new(LogWriteStatus.Written); },
+                 readNativeSnapshot: _ => ToolbarProbeSelfChecks.Facts().Geometry,
+                 appendSessionSummary: row => { Summary = row; return new(LogWriteStatus.Written); },
+-                createToolbarReference: sequence => { BeforeReference?.Invoke(); return ToolbarProbeSelfChecks.Fixture(sequence) with
+-                    { Revision = (long)Field("_visualRevision").GetValue(Overlay!)! }; },
++                createToolbarReference: sequence => { BeforeReference?.Invoke(); Request request = ToolbarProbeSelfChecks.Fixture(sequence) with
++                    { Revision = (long)Field("_visualRevision").GetValue(Overlay!)! }; return ReferenceChange?.Invoke(request) ?? request; },
+                 runToolbarProbe: request =>
+                 {
+                     Requests.Add(request);
+@@ -60,7 +64,9 @@ internal static class ToolbarProbeRegressionChecks
+                     if (Capture != null) return Capture(request);
+                     var observation = new Observation(Next == Verdict.Missing ? request.Absent : request.Present,
+                         request.Controls.Select(c => c.Expected).ToImmutableArray(), ToolbarProbeSelfChecks.Facts(), ToolbarProbeSelfChecks.Facts(), 0, 1);
+-                    return Task.FromResult(Classify(request, observation));
++                    long ticks = Stopwatch.GetTimestamp();
++                    Result result = Classify(request, observation with { StartedTicks = ticks, EndedTicks = ticks + 1, CaptureUtc = DateTimeOffset.UtcNow });
++                    return Task.FromResult(Next == Verdict.Ambiguous ? result with { Verdict = Verdict.Ambiguous, Reason = Reason.MixedPixels } : result);
+                 });
+             Ready();
+         }
+@@ -93,35 +99,233 @@ internal static class ToolbarProbeRegressionChecks
+         JsonElement root = json.RootElement;
+         Require(root.TryGetProperty("firstDrawn", out JsonElement firstDrawn) && firstDrawn.ValueKind == JsonValueKind.Object,
+             "First Drawn must survive later revisions and Closed with its original evidence.");
+-        Check(firstDrawn, drawn, 100);
+-        Check(root.GetProperty("firstMissing"), missing, 110);
+-        Check(root.GetProperty("firstMarkedMissing"), marked, 110);
++        Check(root, firstDrawn, drawn, 100);
++        Check(root, root.GetProperty("firstMissing"), missing, 110);
++        Check(root, root.GetProperty("firstMarkedMissing"), marked, 110);
+         foreach (JsonElement mark in root.GetProperty("marks").EnumerateArray())
+-            Require(mark.GetProperty("result").GetProperty("evidence").GetProperty("Sequence").GetInt64() == mark.GetProperty("seq").GetInt64(),
++            Require(Evidence(root, mark.GetProperty("result")).GetProperty("Sequence").GetInt64() == mark.GetProperty("seq").GetInt64(),
+                 "Each retained mark must keep its own evidence identity.");
+         Require(root.GetProperty("marks").GetArrayLength() == 4 && root.GetProperty("markOverflow").GetInt32() == 2,
+             "Evidence must retain the existing finite mark budget.");
+ 
+-        static void Check(JsonElement probe, long sequence, int selectionX)
++        static void Check(JsonElement root, JsonElement probe, long sequence, int selectionX)
+         {
+-            JsonElement evidence = probe.GetProperty("evidence"), before = evidence.GetProperty("BeforeReference"), recheck = evidence.GetProperty("BeforeRecheck");
++            JsonElement evidence = Evidence(root, probe), before = evidence.GetProperty("BeforeReference"), recheck = evidence.GetProperty("BeforeRecheck");
+             Require(probe.GetProperty("seq").GetInt64() == sequence && evidence.GetProperty("Sequence").GetInt64() == sequence &&
+                 evidence.GetProperty("Generation").GetInt64() > 0 && evidence.GetProperty("Revision").GetInt64() == probe.GetProperty("revision").GetInt64(),
+                 "Probe identity must bind sequence, generation and revision.");
+-            Require(before.GetProperty("Snapshot").GetProperty("Selection").GetProperty("X").GetInt32() == selectionX &&
+-                recheck.GetProperty("Snapshot").GetProperty("Selection").GetProperty("X").GetInt32() == selectionX &&
++            Require(Context(root, evidence, "BeforeReference").GetProperty("Snapshot").GetProperty("Selection")[1].GetInt32() == selectionX &&
++                Context(root, evidence, "BeforeRecheck").GetProperty("Snapshot").GetProperty("Selection")[1].GetInt32() == selectionX &&
+                 before.GetProperty("Ticks").GetInt64() <= recheck.GetProperty("Ticks").GetInt64(),
+                 "Retained evidence must keep time-correct reference and recheck geometry.");
+             JsonElement frames = evidence.GetProperty("Frames");
+             Require(frames.GetArrayLength() == 3 && frames[0].GetProperty("RenderingTicks").GetInt64() == TimeSpan.FromMilliseconds(16).Ticks &&
+                 frames[0].GetProperty("CallbackTicks").GetInt64() <= before.GetProperty("Ticks").GetInt64(),
+                 "Evidence must retain the three observed composition times and monotonic callback times.");
+-            Require(before.GetProperty("ChildClip").GetProperty("RadiusX").GetProperty("Value").GetInt32() == 24 &&
+-                before.GetProperty("Glass").GetProperty("SourceType").GetString() == "CroppedBitmap",
++            Require(Context(root, evidence, "BeforeReference").GetProperty("ChildClip").GetProperty("RadiusX")[1].GetInt32() == 24 &&
++                Context(root, evidence, "BeforeReference").GetProperty("Glass").GetProperty("SourceType").GetString() == "CroppedBitmap",
+                 "Evidence must include the child clip and actual glass bitmap.");
+         }
+     }
+ 
++    private static JsonElement Evidence(JsonElement root, JsonElement probe) => root.GetProperty("evidence").EnumerateArray()
++        .Single(e => e.GetProperty("Generation").GetInt64() == probe.GetProperty("evidenceId").GetInt64());
++    private static JsonElement Context(JsonElement root, JsonElement evidence, string phase) =>
++        root.GetProperty("probeContexts")[evidence.GetProperty(phase).GetProperty("ContextId").GetInt32()];
++
++    private static void Repeat(Session s, bool realDelay = false)
++    {
++        object session = Field("_toolbarSession").GetValue(s.Overlay)!;
++        object repeat = session.GetType().GetField("MissingRepeat", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(session)!;
++        if (realDelay)
++        {
++            long due = (long)repeat.GetType().GetProperty("PlannedTicks")!.GetValue(repeat)!;
++            while (Stopwatch.GetTimestamp() <= due) { Drain(); Thread.Sleep(5); }
++            Drain();
++        }
++        else
++        {
++            repeat.GetType().GetProperty("PlannedTicks")!.SetValue(repeat, 0L);
++            s.Overlay.ExpireToolbarProbe();
++        }
++        Frames(s.Overlay); Drain();
++    }
++
++    private static void MissingRepeatCases()
++    {
++        foreach (Verdict next in new[] { Verdict.Missing, Verdict.Drawn })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing;
++            Mark(s.Overlay); Frames(s.Overlay); Drain();
++            long original = s.Requests.Single().Sequence;
++            Require(Timer(s.Overlay) && !s.Overlay.ToolbarFrameWaitAttached, "Missing must wait passively on the existing timer.");
++            s.Overlay.ExpireToolbarProbe(); Frames(s.Overlay);
++            Require(s.Requests.Count == 1, "Early timer notification must not bypass the nominal delay.");
++            s.Next = next; Repeat(s, realDelay: next == Verdict.Drawn);
++            Require(s.Requests.Count == 2 && s.Requests[1].Sequence != original, "The single repeat needs its own sequence.");
++            Frames(s.Overlay); Drain();
++            using JsonDocument json = s.Close();
++            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat"), observation = repeat.GetProperty("observation");
++            Require(observation.GetProperty("Status").GetString() == "Completed" && observation.GetProperty("Relation").GetString() == "Same" &&
++                observation.GetProperty("OriginalSequence").GetInt64() == original &&
++                observation.GetProperty("Generation").GetInt64() != observation.GetProperty("OriginalGeneration").GetInt64() &&
++                repeat.GetProperty("result").GetProperty("verdict").GetString() == next.ToString() &&
++                root.GetProperty("firstMarkedMissing").GetProperty("seq").GetInt64() == original &&
++                root.GetProperty("marks")[0].GetProperty("result").GetProperty("seq").GetInt64() == original &&
++                root.GetProperty("lastProbe").GetProperty("seq").GetInt64() == original && s.Requests.Count == 2,
++                "Repeat must preserve the original Missing, Last and F12 mark with separate outcome and identity.");
++            if (next == Verdict.Drawn)
++                Require(observation.GetProperty("CaptureIntervalTicks").GetInt64() >= Stopwatch.Frequency,
++                    "Actual monotonic capture distance must include the nominal one-second passive wait.");
++            Require(Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null, "Terminal repeat must release original pixel arrays.");
++        }
++        foreach (string change in new[] { "geometry", "revision", "hover", "focus", "present", "absent", "mask", "controlArea", "controlPixels" })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
++            if (change == "geometry") Canvas.SetLeft(s.Overlay.Toolbar, Canvas.GetLeft(s.Overlay.Toolbar) + 1);
++            else if (change == "revision") Field("_visualRevision").SetValue(s.Overlay, (long)Field("_visualRevision").GetValue(s.Overlay)! + 1);
++            else if (change is "hover" or "focus")
++            {
++                MethodInfo write = typeof(UIElement).GetMethod("WriteFlag", BindingFlags.Instance | BindingFlags.NonPublic)!;
++                write.Invoke(s.Overlay.Toolbar, new[] { Enum.Parse(write.GetParameters()[0].ParameterType,
++                    change == "hover" ? "IsMouseOverCache" : "IsKeyboardFocusWithinCache"), (object)true });
++            }
++            else s.ReferenceChange = r => change switch
++            {
++                "present" => r with { Present = r.Present with { Bgra = r.Present.Bgra.SetItem(0, 1) } },
++                "absent" => r with { Absent = r.Absent with { Bgra = r.Absent.Bgra.SetItem(0, 1) } },
++                "mask" => r with { Included = r.Included.SetItem(0, 0) },
++                "controlArea" => r with { Controls = r.Controls.SetItem(0, r.Controls[0] with { Area = new(-1399, -700, 3, 3) }) },
++                _ => r with { Controls = r.Controls.SetItem(0, r.Controls[0] with { Expected = r.Controls[0].Expected with { Bgra = r.Controls[0].Expected.Bgra.SetItem(0, 1) } }) }
++            };
++            Repeat(s);
++            using JsonDocument json = s.Close();
++            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat").GetProperty("observation");
++            Require(s.Requests.Count == 1 && repeat.GetProperty("Abort").GetString() == "Changed" &&
++                repeat.GetProperty("Relation").GetString() == "Changed" && root.GetProperty("firstMissing").GetProperty("verdict").GetString() == "Missing",
++                "Repeat must terminate on the full original key or reference change without recapturing another geometry. " + change);
++        }
++        foreach (string stop in new[] { "busy", "close", "shutdown", "superseded", "lostReady", "deadline", "autoLimit" })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing;
++            if (stop == "autoLimit")
++            {
++                object session = Field("_toolbarSession").GetValue(s.Overlay)!;
++                session.GetType().GetField("AutoRequests", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(session, 6);
++            }
++            Frames(s.Overlay); Drain();
++            if (stop == "busy")
++            {
++                Field("_toolbarProbePhase").SetValue(s.Overlay, Enum.Parse(Field("_toolbarProbePhase").FieldType, "Preparing"));
++                Invoke(s.Overlay, "StartMissingRepeat");
++                Field("_toolbarProbePhase").SetValue(s.Overlay, Enum.Parse(Field("_toolbarProbePhase").FieldType, "Idle"));
++            }
++            else if (stop == "close") s.Overlay.Cancel();
++            else if (stop == "shutdown") Invoke(s.Overlay, "OnToolbarDispatcherShutdown", null, EventArgs.Empty);
++            else if (stop == "superseded") Mark(s.Overlay);
++            else if (stop == "lostReady") Invoke(s.Overlay, "InvalidateToolbarProbe", Reason.LostReady, 0);
++            else if (stop == "deadline")
++            {
++                object session = Field("_toolbarSession").GetValue(s.Overlay)!;
++                object repeat = session.GetType().GetField("MissingRepeat", BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(session)!;
++                repeat.GetType().GetProperty("PlannedTicks")!.SetValue(repeat, 0L);
++                s.Overlay.ExpireToolbarProbe(); s.Overlay.ExpireToolbarProbe();
++            }
++            using JsonDocument json = s.Close();
++            string expected = stop switch { "autoLimit" => "AutoLimit", "lostReady" => "LostReady", _ => char.ToUpperInvariant(stop[0]) + stop[1..] };
++            Require(json.RootElement.GetProperty("missingRepeat").GetProperty("observation").GetProperty("Abort").GetString() == expected && s.Requests.Count == 1 &&
++                Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null && !Timer(s.Overlay),
++                "Repeat stop must be terminal and release owned data. " + stop);
++        }
++        foreach (bool timeout in new[] { false, true })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
++            var pending = new TaskCompletionSource<Result>(); s.Capture = _ => pending.Task;
++            Repeat(s); Require(s.Requests.Count == 2, "Late-worker case must start the repeat.");
++            if (timeout) s.Overlay.ExpireToolbarProbe();
++            using JsonDocument json = s.Close(); string frozen = s.Summary!;
++            pending.SetResult(new(s.Requests[1].Sequence, Verdict.Missing, Reason.None)); Drain(); Frames(s.Overlay);
++            Require(s.Summary == frozen && s.Requests.Count == 2 && !Timer(s.Overlay), "Late repeat worker must not publish or start follow-up work.");
++        }
++    }
++
++    private static void EvidenceSerialization()
++    {
++        using var s = new Session(); s.Next = Verdict.Ambiguous; Frames(s.Overlay); Drain();
++        s.Next = Verdict.Drawn;
++        long originalRender = -1;
++        s.Capture = request =>
++        {
++            object render = Field("_lastChromeRender").GetValue(s.Overlay)!;
++            originalRender = (long)render.GetType().GetProperty("Number")!.GetValue(render)!;
++            render.GetType().GetProperty("Number")!.SetValue(render, 77L);
++            long ticks = Stopwatch.GetTimestamp();
++            return Task.FromResult(Classify(request, new(request.Present, request.Controls.Select(c => c.Expected).ToImmutableArray(),
++                ToolbarProbeSelfChecks.Facts(), ToolbarProbeSelfChecks.Facts(), 0, 1, ticks, ticks + 1, DateTimeOffset.UtcNow)));
++        };
++        s.Ready(110); Frames(s.Overlay); Drain(); s.Capture = null;
++        s.Next = Verdict.Missing; s.Ready(120); Frames(s.Overlay); Drain();
++        s.Next = Verdict.Drawn; Repeat(s);
++        s.Next = Verdict.Ambiguous; Mark(s.Overlay); Frames(s.Overlay); Drain();
++        s.Next = Verdict.Missing; Mark(s.Overlay); Frames(s.Overlay); Drain();
++        s.Next = Verdict.Drawn;
++        for (int i = 0; i < 4; i++) { Mark(s.Overlay); Frames(s.Overlay); Drain(); }
++        s.Ready(130);
++        using JsonDocument json = s.Close(); JsonElement root = json.RootElement;
++        string? output = Environment.GetEnvironmentVariable("KAIROS_DIAGNOSTIC_LOG_DIRECTORY");
++        if (output != null) File.WriteAllText(Path.Combine(output, "maximum-toolbar-summary.json"), s.Summary);
++        JsonElement[] slots = new[] { "lastProbe", "firstDrawn", "firstNonDrawn", "firstMissing", "firstMarkedNonDrawn", "firstMarkedMissing" }
++            .Select(root.GetProperty).Concat(root.GetProperty("marks").EnumerateArray().Select(m => m.GetProperty("result")))
++            .Append(root.GetProperty("missingRepeat").GetProperty("result")).ToArray();
++        Require(slots.Length == 11 && slots.Select(p => p.GetProperty("evidenceId").GetInt64()).Distinct().Count() == 11 &&
++            root.GetProperty("evidence").GetArrayLength() == 11, "Maximal retention must exercise eleven distinct retained results including four marks and the repeat.");
++        foreach (JsonElement slot in slots)
++        {
++            JsonElement evidence = Evidence(root, slot);
++            Require(evidence.GetProperty("Sequence").GetInt64() == slot.GetProperty("seq").GetInt64() &&
++                evidence.GetProperty("Revision").GetInt64() == slot.GetProperty("revision").GetInt64() && !slot.TryGetProperty("evidence", out _),
++                "Every retained result must resolve exactly one time-correct evidence ID without embedding it again.");
++        }
++        JsonElement drawn = Evidence(root, root.GetProperty("firstDrawn"));
++        Require(drawn.GetProperty("BeforeReference").GetProperty("ContextId").GetInt32() != drawn.GetProperty("BeforeRecheck").GetProperty("ContextId").GetInt32() &&
++            Context(root, drawn, "BeforeReference").GetProperty("Snapshot").GetProperty("Render").GetProperty("Number").GetInt64() == originalRender &&
++            Context(root, drawn, "BeforeRecheck").GetProperty("Snapshot").GetProperty("Render").GetProperty("Number").GetInt64() == 77,
++            "Different before/after contexts must retain their own identities while equal contexts share one finite entry.");
++        JsonElement rendering = Context(root, drawn, "BeforeReference").GetProperty("Rendering");
++        Require(rendering.GetProperty("UsesPerPixelOpacity")[0].GetString() == "NoPresentationSource" &&
++            rendering.GetProperty("MaxHardwareTextureWidth")[0].GetString() == "Known" &&
++            rendering.GetProperty("MaxHardwareTextureHeight")[0].GetString() == "Known" &&
++            Context(root, drawn, "BeforeReference").GetProperty("Surface").GetProperty("EffectType").GetString() == "DropShadowEffect",
++            "Sparse rendering additions must include per-pixel opacity status, both hardware dimensions and the surface effect.");
++        Require(!s.Summary!.Contains("\"Bgra\""), "Probe evidence must not contain raw pixels.");
++    }
++
++    private static void MissingRepeatUnavailable()
++    {
++        foreach (bool recheck in new[] { false, true })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
++            long original = s.Requests.Single().Sequence;
++            int calls = 0;
++            s.BeforeReference = () =>
++            {
++                if (++calls == (recheck ? 2 : 1)) throw new InvalidOperationException("controlled reference failure");
++            };
++            Repeat(s);
++            using JsonDocument json = s.Close();
++            JsonElement root = json.RootElement, observation = root.GetProperty("missingRepeat").GetProperty("observation");
++            File.WriteAllText(Path.Combine(App.DiagnosticLogDirectory, "repeat-unavailable-" + (recheck ? "recheck" : "build") + ".json"), s.Summary);
++            Require(observation.GetProperty("Status").GetString() == "Aborted" &&
++                observation.GetProperty("Relation").GetString() == "Unavailable" &&
++                observation.GetProperty("Abort").GetString() == "Unavailable" &&
++                root.GetProperty("firstMissing").GetProperty("seq").GetInt64() == original &&
++                s.Requests.Count == (recheck ? 2 : 1) && !Timer(s.Overlay) &&
++                root.GetProperty("missingRepeat").GetProperty("result").GetProperty("code").GetInt32() != 0 &&
++                Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null,
++                "A reference exception must remain Unavailable without claiming a successful Changed comparison or retry. recheck=" + recheck);
++        }
++    }
++
+     private static void EvidenceIdentity()
+     {
+         foreach (bool wrongSequence in new[] { false, true })
+@@ -133,18 +337,18 @@ internal static class ToolbarProbeRegressionChecks
+                 Revision: request.Revision + (wrongSequence ? 0 : 1)));
+             Frames(s.Overlay); Drain();
+             using JsonDocument json = s.Close();
+-            JsonElement root = json.RootElement, last = root.GetProperty("lastProbe"), evidence = last.GetProperty("evidence");
++            JsonElement root = json.RootElement, last = root.GetProperty("lastProbe"), evidence = Evidence(root, last);
+             Require(last.GetProperty("reason").GetString() == "ReferenceInvalid" && root.GetProperty("firstDrawn").ValueKind == JsonValueKind.Null &&
+                 last.GetProperty("seq").GetInt64() == evidence.GetProperty("Sequence").GetInt64(),
+                 "A mismatched worker identity must not publish a concrete verdict or steal another probe context.");
+-            JsonElement timing = evidence.GetProperty("Timing"), rendering = evidence.GetProperty("BeforeReference").GetProperty("Rendering");
++            JsonElement timing = evidence.GetProperty("Timing"), rendering = Context(root, evidence, "BeforeReference").GetProperty("Rendering");
+             Require(timing.GetProperty("ReadyTicks").GetInt64() > 0 && timing.GetProperty("RevisionTicks").GetInt64() > 0 &&
+                 timing.GetProperty("GestureEndTicks").GetInt64() > 0 &&
+                 timing.GetProperty("GestureEndTicks").GetInt64() <= evidence.GetProperty("BeforeReference").GetProperty("Ticks").GetInt64(),
+                 "Evidence must retain observed Ready, revision and gesture-end timing before reference work.");
+-            Require(rendering.GetProperty("Style").GetProperty("Status").GetString() == "NoPresentationSource" &&
+-                rendering.GetProperty("ExStyle").GetProperty("Code").GetInt32() == 0 &&
+-                rendering.GetProperty("HwndRenderMode").GetProperty("Status").GetString() == "NoPresentationSource",
++            Require(rendering.GetProperty("Style")[0].GetString() == "NoPresentationSource" &&
++                rendering.GetProperty("ExStyle")[0].GetString() == "NoPresentationSource" &&
++                rendering.GetProperty("HwndRenderMode")[0].GetString() == "NoPresentationSource",
+                 "Unavailable render mode, style and exstyle must retain separate statuses and codes.");
+         }
+     }
+diff --git a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+index f01d2e6..0181d11 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs
+@@ -168,8 +168,10 @@ internal static class ToolbarProbeSelfChecks
+             Pump();
+             if (!enabled)
+             {
+-                overlay.Cancel(); Require(!overlay.ToolbarFrameWaitAttached && overlay.SummaryWrite == null && lines.Count == 0,
+-                    "Diagnostics off must add no capture, subscription, or summary writer work."); continue;
++                overlay.Cancel(); Require(!overlay.ToolbarFrameWaitAttached && overlay.SummaryWrite == null && lines.Count == 0 &&
++                    new[] { "_toolbarSession", "_toolbarProbeTimer", "_activeProbeEvidence", "_missingRepeatOriginalRequest", "_missingRepeatKey" }
++                        .All(name => typeof(RegionOverlay).GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(overlay) == null),
++                    "Diagnostics off must add no capture, timer, evidence, retained repeat reference, subscription, or summary writer work."); continue;
+             }
+             Require(requests.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Three distinct frames must dispatch once and detach Rendering.");
+             overlay.Toolbar.Opacity = .75;
+@@ -202,7 +204,7 @@ internal static class ToolbarProbeSelfChecks
+                 root.GetProperty("marks").EnumerateArray().Any(m => m.GetProperty("result").GetProperty("verdict").GetString() == "Missing"),
+                 "Marked failure must survive later automatic success with its sequence and UTC.");
+             Console.WriteLine("Toolbar summary characters=" + line.Length);
+-            Require(line.Length < App.OverlaySessionLogLimit / 2 && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
++            Require(System.Text.Encoding.UTF8.GetByteCount(line) <= 64 * 1024 && !line.Contains("\"Bgra\"") && !line.Contains("HWND"), "Summary must remain bounded and pixel-free.");
+             pending[3].SetResult(Classify(requests[3], Observation(requests[3])));
+             for (int i = 0; i < 10; i++) { Pump(); Thread.Sleep(1); }
+             Require(lines.Count == 1 && !overlay.ToolbarFrameWaitAttached, "Late capture completion cannot republish after close.");
+@@ -273,7 +275,8 @@ internal static class ToolbarProbeSelfChecks
+             for (int i = 0; i < 20; i++) Require(App.AppendOverlayTraceSnapshot(directory, ImmutableArray.Create(verbose)).Status == LogWriteStatus.Written, "Verbose rotation failed.");
+             Require(File.ReadAllText(path) == before, "Verbose rotation must never evict summary evidence.");
+             string row = "{\"padding\":\"" + new string('s', 10000) + "\"}";
+-            for (int i = 0; i < 120; i++) Require(App.AppendOverlaySession(directory, row).Status == LogWriteStatus.Written, "Independent summary rotation failed.");
++            for (int i = 0; i <= App.OverlaySessionLogLimit / System.Text.Encoding.UTF8.GetByteCount(row); i++)
++                Require(App.AppendOverlaySession(directory, row).Status == LogWriteStatus.Written, "Independent summary rotation failed.");
+             Require(File.Exists(path + ".previous"), "Summary must have independent rotation.");
+             foreach (string segment in new[] { path, path + ".previous" })
+             {
+diff --git a/src/KairosCapture/MainWindow.xaml.cs b/src/KairosCapture/MainWindow.xaml.cs
+index 223ee5e..c62d46f 100644
+--- a/src/KairosCapture/MainWindow.xaml.cs
++++ b/src/KairosCapture/MainWindow.xaml.cs
+@@ -35,6 +35,7 @@ public partial class MainWindow : Window
+     internal Task OpenAiInitialization { get; }
+     internal event Action? SettingsChanged;
+     internal event Action<CaptureCompletion, string?>? CaptureCompleted;
++    internal event Action<string>? RestartFailed;
+     internal string OcrStatus => OpenAi.StoredSessionUnreadable ? "OCR: gespeicherte Anmeldung nicht lesbar · Einstellungen öffnen" :
+         !OpenAi.IsLoaded ? (_loadingAccounts > 0 ? "OCR: OpenAI-Konto wird geladen…" : "OCR: Konto nicht geladen · erneut versuchen") : OpenAi.ActiveAccount is { IsSignedIn: true } account
+         ? $"OCR: {(account.Email.Length > 0 ? account.Email : account.Label)} · {(!OpenAi.CanUsePlan ? "Planfreigabe fehlt" : Settings.Model.Length > 0 ? Settings.Model : "Modell fehlt")}" : "OCR: nicht verbunden";
+@@ -396,6 +397,7 @@ public partial class MainWindow : Window
+         {
+             _exiting = false;
+             ReportError("Neustart fehlgeschlagen", ex);
++            RestartFailed?.Invoke("Die Anwendung läuft weiter. Details stehen im Protokoll.");
+             return Task.CompletedTask;
+         }
+         FinishExit();
+diff --git a/src/KairosCapture/RestartSelfChecks.cs b/src/KairosCapture/RestartSelfChecks.cs
+index 0e8bd6e..2d58642 100644
+--- a/src/KairosCapture/RestartSelfChecks.cs
++++ b/src/KairosCapture/RestartSelfChecks.cs
+@@ -57,6 +57,14 @@ internal static class RestartSelfChecks
+                 AppRestart.Gate.InvalidArguments && rest.Length == 0, "Invalid private arguments must not fall through to normal startup.");
+         Require(AppRestart.PrepareStartup(new[] { "--self-test", "isolated" }, out string[] normal) == AppRestart.Gate.Normal && normal.Length == 2,
+             "Normal diagnostic arguments must remain available.");
++        var logs = new List<string>();
++        Require(AppRestart.PrepareStartup(new[] { AppRestart.Argument, "private-raw-secret", "1" }, out _, log: logs.Add) == AppRestart.Gate.InvalidArguments &&
++            logs.Single().Contains("gate=InvalidArguments parentPid=0") && !logs[0].Contains("private-raw-secret"),
++            "Malformed startup must log only bounded gate identity without raw private arguments.");
++        logs.Clear();
++        Require(AppRestart.PrepareStartup(new[] { AppRestart.Argument, "123", "1" }, out _, 1, _ => new Parent(1, false), logs.Add) == AppRestart.Gate.TimedOut &&
++            logs.Single().Contains("gate=TimedOut parentPid=123 creationUtcTicks=1 waitLimitMs=1 elapsedMs="),
++            "Timeout must leave a gate, numeric identity and wait duration before the child exits.");
+         using Process current = Process.GetCurrentProcess();
+         Require(AppRestart.WaitForParent(new(Environment.ProcessId, current.StartTime.ToUniversalTime().Ticks), 1) == AppRestart.Gate.TimedOut,
+             "A live real parent handle must time out without allowing startup.");
+@@ -66,6 +74,7 @@ internal static class RestartSelfChecks
+         foreach (string failure in new[] { "none", "save", "launch", "cleanup" })
+         {
+             var effects = new List<string>();
++            var notices = new List<string>();
+             MainWindow? window = null;
+             window = new MainWindow(true, null, saveForRestart: () =>
+             {
+@@ -77,6 +86,8 @@ internal static class RestartSelfChecks
+                 effects.Add("launch");
+                 if (failure == "launch") throw new Win32Exception(2);
+             }, shutdown: () => effects.Add("shutdown"));
++            window.RestartFailed += notices.Add;
++            using var tray = new TrayMenu(window, _ => { });
+             try
+             {
+                 if (failure == "cleanup")
+@@ -85,17 +96,17 @@ internal static class RestartSelfChecks
+                     lifetime.Token.Register(() => throw new InvalidOperationException("cleanup"));
+                     window.Closed += (_, _) => throw new InvalidOperationException("closed");
+                 }
+-                window.RequestRestartAsync().GetAwaiter().GetResult();
++                tray.Menu.Items.OfType<System.Windows.Forms.ToolStripMenuItem>().Single(item => item.Text == "Neu starten").PerformClick();
+                 if (failure is "save" or "launch")
+                 {
+-                    Require(!window.IsExiting && !effects.Contains("shutdown") &&
++                    Require(!window.IsExiting && !effects.Contains("shutdown") && notices.Count == 1 && notices[0].Contains("läuft weiter") &&
+                         effects.SequenceEqual(failure == "save" ? new[] { "save" } : new[] { "save", "launch" }),
+                         "Save/start failure must leave the parent active without shutdown or a duplicate launch.");
+                 }
+                 else
+                 {
+                     window.RequestRestartAsync().GetAwaiter().GetResult(); window.RequestExitAsync().GetAwaiter().GetResult();
+-                    Require(window.IsExiting && effects.SequenceEqual(new[] { "save", "launch", "shutdown" }),
++                    Require(window.IsExiting && notices.Count == 0 && effects.SequenceEqual(new[] { "save", "launch", "shutdown" }),
+                         "Repeated and reentrant clicks must launch once, after save, and still shut down after cleanup errors.");
+                 }
+             }
+diff --git a/tests/RestartProcessFixture/Program.cs b/tests/RestartProcessFixture/Program.cs
+index 554aa97..8bdece7 100644
+--- a/tests/RestartProcessFixture/Program.cs
++++ b/tests/RestartProcessFixture/Program.cs
+@@ -27,7 +27,8 @@ internal static class Program
+                 JsonSerializer.Serialize(new { gate = gate.ToString(), initialized = gate == AppRestart.Gate.Ready, path = Environment.ProcessPath }));
+             return gate == AppRestart.Gate.Ready ? 0 : 2;
+         }
+-        string root = Path.GetFullPath(args.Single()); Directory.CreateDirectory(root);
++        string root = Path.Combine(Path.GetFullPath(args.Single()), "run-" + Guid.NewGuid().ToString("N")); Directory.CreateDirectory(root);
++        Console.WriteLine(root);
+         var results = new List<object>();
+         try
+         {
+@@ -93,5 +94,6 @@ namespace KairosCapture
+     internal static class App
+     {
+         internal static void LogException(string action, Exception error) => Console.Error.WriteLine(action + " " + error.GetType().Name);
++        internal static void LogRestartGate(string diagnostic) => Console.Error.WriteLine("Restart startup " + diagnostic);
+     }
+ }

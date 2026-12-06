@@ -1,0 +1,20 @@
+{
+  "work": {
+    "Left": 0,
+    "Top": 0,
+    "Right": 3840,
+    "Bottom": 2088
+  },
+  "primary": true,
+  "width": 1280,
+  "height": 640,
+  "hostLeft": 24,
+  "hostTop": 24,
+  "hostRight": 1304,
+  "hostBottom": 664,
+  "priorOutwardToolbarWidth": 1001,
+  "minimumHorizontalRoomBeyondPriorToolbar": 255,
+  "foreground": 62593108,
+  "observation": "Read-only monitor geometry under temporary PerMonitorV2 thread context. No HWND created.",
+  "passed": true
+}

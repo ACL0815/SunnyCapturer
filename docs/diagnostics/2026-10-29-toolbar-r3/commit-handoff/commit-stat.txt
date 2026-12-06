@@ -1,0 +1,24 @@
+627f9e6165c589c5c49996d816806c66a35fddee Tray-Neustart und rechtsbündige Toolbar mit R3-Diagnose ergänzen
+ docs/diagnostics/2026-10-29-toolbar-missing-r3.md  |  94 +++++++
+ .../user-acceptance/ANLEITUNG.md                   |  23 ++
+ .../user-acceptance/Show-OverlaySession.ps1        | 175 ++++++++++++
+ .../user-acceptance/Test-TrayRestart.ps1           |  38 +++
+ src/KairosCapture/App.OverlayDiagnostics.cs        |   2 +-
+ src/KairosCapture/App.xaml.cs                      |  40 ++-
+ src/KairosCapture/AppDiagnostics.cs                |   8 +-
+ src/KairosCapture/AppRestart.cs                    |  98 +++++++
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |  32 ++-
+ .../Capture/RegionOverlay.Diagnostics.cs           |   4 +-
+ .../Capture/RegionOverlay.ProbeEvidence.cs         | 183 ++++++++++++
+ .../Capture/RegionOverlay.ToolbarDiagnostics.cs    | 242 ++++++++++++++--
+ src/KairosCapture/Capture/RegionOverlay.cs         |   4 +-
+ .../Capture/ToolbarProbeMaximumChecks.cs           | 211 ++++++++++++++
+ .../Capture/ToolbarProbeRegressionChecks.cs        | 306 ++++++++++++++++++++-
+ .../Capture/ToolbarProbeSelfChecks.cs              |  26 +-
+ src/KairosCapture/MainWindow.xaml.cs               |  49 +++-
+ src/KairosCapture/RestartSelfChecks.cs             | 117 ++++++++
+ src/KairosCapture/TrayMenu.cs                      |   5 +-
+ tests/RestartProcessFixture/Program.cs             |  99 +++++++
+ .../RestartProcessFixture.csproj                   |  12 +
+ tests/ToolbarProbeFixture/Program.cs               |   2 +
+ 22 files changed, 1713 insertions(+), 57 deletions(-)

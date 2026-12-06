@@ -1,0 +1,67 @@
+[
+  {
+    "name": "build-fixture",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "args": [
+      "build",
+      "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "-warnaserror",
+      "--nologo"
+    ],
+    "start": "2026-10-29T17:19:12.483Z",
+    "end": "2026-10-29T17:19:18.799Z",
+    "exit": 0
+  },
+  {
+    "name": "publish",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "args": [
+      "publish",
+      "src/KairosCapture/KairosCapture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "-p:PublishSingleFile=true",
+      "-p:DebugType=embedded",
+      "-warnaserror",
+      "--nologo",
+      "-o",
+      "artifacts/check-return-ready"
+    ],
+    "start": "2026-10-29T17:19:18.801Z",
+    "end": "2026-10-29T17:19:31.901Z",
+    "exit": 0
+  },
+  {
+    "name": "fixture-safe",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "args": [
+      "tests/CheckReturnFixture/bin/Release/net10.0-windows/win-x64/CheckReturnFixture.dll",
+      "--safe",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-product\\fixture-safe"
+    ],
+    "start": "2026-10-29T17:19:31.902Z",
+    "end": "2026-10-29T17:19:34.066Z",
+    "exit": 0
+  },
+  {
+    "name": "product-safe",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-ready\\KairosCapture.exe",
+    "args": [
+      "--self-test",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-product\\product-safe"
+    ],
+    "start": "2026-10-29T17:19:34.067Z",
+    "end": "2026-10-29T17:20:45.978Z",
+    "exit": 0
+  }
+]

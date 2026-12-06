@@ -1,0 +1,13 @@
+diff --git "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\..\\verifier-final\\functional-fixture\\Program.cs" "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\functional-fixture\\Program.cs"
+index e0deea9..5667fdc 100644
+--- "a/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\..\\verifier-final\\functional-fixture\\Program.cs"
++++ "b/C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\functional-fixture\\Program.cs"
+@@ -64,7 +64,7 @@ internal static class Program
+             foreach (string resource in new[] { "Theme.xaml", "Icons.xaml", "Glass.xaml" })
+                 app.Resources.MergedDictionaries.Add(new ResourceDictionary { Source = new Uri("pack://application:,,,/KairosCapture;component/" + resource) });
+             Drawing.Rectangle work = System.Windows.Forms.Screen.PrimaryScreen!.WorkingArea;
+-            int width = Math.Min(1024, work.Width - 64), height = Math.Min(640, work.Height - 64);
++            int width = Math.Min(1280, work.Width - 64), height = Math.Min(640, work.Height - 64);
+             Require(width >= 800 && height >= 540, "Insufficient room for the baseline host.");
+             var bounds = new Drawing.Rectangle(work.Left + 24, work.Top + 24, width, height);
+             BitmapSource frozen = Pattern(width, height);

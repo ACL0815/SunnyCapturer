@@ -1,0 +1,77 @@
+[
+  {
+    "name": "product-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\KairosCapture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/obj/",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/obj/",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/bin/",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853",
+    "profile": "on",
+    "first": "original",
+    "startedUtc": "2026-10-22T17:24:43.2337760+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\product-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\product-build.stderr.log",
+    "pid": 36540,
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T17:24:45.1317650+00:00",
+    "exited": true
+  },
+  {
+    "name": "fixture-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\ToolbarDiagnosis\\ToolbarDiagnosis.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/bin/KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/fixture/obj/",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/fixture/obj/",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh/fixture/bin/",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853",
+    "profile": "on",
+    "first": "original",
+    "startedUtc": "2026-10-22T17:24:45.1473579+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\fixture-build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\fixture-build.stderr.log",
+    "pid": 80700,
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T17:24:49.5447748+00:00",
+    "exited": true
+  },
+  {
+    "name": "fixture-run",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\fixture\\bin\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "--owned-synthetic-only",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final"
+    ],
+    "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853",
+    "profile": "on",
+    "first": "original",
+    "startedUtc": "2026-10-22T17:24:49.5487232+00:00",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\fixture-run.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\docs\\diagnostics\\2026-10-22-toolbar-diagnosis-xhigh\\cause-final\\fixture-run.stderr.log",
+    "pid": 68860,
+    "exitCode": 0,
+    "finishedUtc": "2026-10-22T17:24:57.9831281+00:00",
+    "exited": true
+  }
+]

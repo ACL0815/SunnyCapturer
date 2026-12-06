@@ -1,0 +1,49 @@
+{
+  "scope": "This combined fix round only. Earlier completed rounds are unchanged.",
+  "command": {
+    "executable": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Test-LiveAdapter.cjs"
+    ],
+    "shell": "cmd.exe",
+    "login": false
+  },
+  "attempts": [
+    {
+      "exitCode": 1,
+      "result": "A pre-stop observation-count expectation included a nonexistent sixth observation. Corrected to the actual five observations."
+    },
+    {
+      "exitCode": 1,
+      "result": "Owned launch test wrongly assumed null standard-handle values. Preserved failure evidence and checked actual file types plus successful captured-pipe return while child alive."
+    },
+    {
+      "exitCode": 1,
+      "result": "The same raw-handle assumption persisted with explicit STARTF_USESTDHANDLES. Replaced it with observable no-file/no-pipe checks."
+    },
+    {
+      "exitCode": 0,
+      "result": "First integrated pass covered 67 transaction, 21 C# mock, 22 transport, 35 binding, and 3 owned-launch scenarios."
+    },
+    {
+      "exitCode": 1,
+      "result": "Managed symbolic-link creation lacked privilege. Node creates an owned junction fixture, and the same .NET verifier must reject it."
+    },
+    {
+      "exitCode": 0,
+      "result": "69 transaction, 22 C# mock, 22 transport, 35 binding, and 3 owned-launch scenarios passed after reserve and installation-proof checks."
+    },
+    {
+      "exitCode": 0,
+      "result": "Final consolidated audit passed, including Unicode environment and space-containing argument paths.",
+      "evidence": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\fix-r2-final-2026-10-29T17-29-49-102Z-26516"
+    }
+  ],
+  "initialShellQuoting": {
+    "failedCommands": 2,
+    "exitCode": 1,
+    "result": "Two Node -e read/snapshot commands failed at parsing before file operations. Replaced by retained script files."
+  },
+  "liveDeploymentAttempts": 0,
+  "productStopOrStartAttempts": 0
+}
