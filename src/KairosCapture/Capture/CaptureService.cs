@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Immutable;
 using System.Drawing;
 using System.Drawing.Imaging;
 using System.Runtime.InteropServices;
@@ -77,8 +78,9 @@ public static class CaptureService
                 Rectangle bounds = previous?.Bounds ?? testInputs?.Bounds ?? GetVirtualBounds();
                 BitmapSource screenshot = previous?.Screenshot ?? testInputs?.Screenshot ?? CaptureDesktop(bounds);
                 lifetime.Token.ThrowIfCancellationRequested();
+                ImmutableArray<Rectangle> monitors = testInputs?.Monitors ?? QueryMonitorBounds();
                 overlay = new RegionOverlay(screenshot, bounds, settings: settings, ocrMode: mode == CaptureMode.Ocr, editor: previous?.Editor,
-                    copyImage: testInputs?.CopyImage);
+                    copyImage: testInputs?.CopyImage, monitors: monitors);
                 if (previous != null) overlay.SetRegion(previous.Region);
                 else if (mode == CaptureMode.Fullscreen)
                 {
@@ -209,6 +211,31 @@ public static class CaptureService
     [return: MarshalAs(UnmanagedType.Bool)]
     private static extern bool AreDpiAwarenessContextsEqual(IntPtr first, IntPtr second);
 
+    internal static ImmutableArray<Rectangle> QueryMonitorBounds()
+    {
+        var monitors = ImmutableArray.CreateBuilder<Rectangle>();
+        EnumDisplayMonitors(IntPtr.Zero, IntPtr.Zero, (IntPtr monitor, IntPtr _, ref NativeRect _, IntPtr _) =>
+        {
+            var info = new MonitorInfo { Size = Marshal.SizeOf<MonitorInfo>() };
+            if (GetMonitorInfo(monitor, ref info))
+                monitors.Add(Rectangle.FromLTRB(info.Monitor.Left, info.Monitor.Top, info.Monitor.Right, info.Monitor.Bottom));
+            return true;
+        }, IntPtr.Zero);
+        return monitors.ToImmutable();
+    }
+
+    [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
+    [StructLayout(LayoutKind.Sequential)] private struct MonitorInfo { public int Size; public NativeRect Monitor, Work; public uint Flags; }
+    private delegate bool MonitorEnumProc(IntPtr monitor, IntPtr dc, ref NativeRect rect, IntPtr data);
+
+    [DllImport("user32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool EnumDisplayMonitors(IntPtr dc, IntPtr clip, MonitorEnumProc callback, IntPtr data);
+
+    [DllImport("user32.dll", EntryPoint = "GetMonitorInfoW", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool GetMonitorInfo(IntPtr monitor, ref MonitorInfo info);
+
     [DllImport("dwmapi.dll")]
     private static extern int DwmFlush();
 }
@@ -218,6 +245,7 @@ internal sealed record CaptureTestInputs(Rectangle Bounds, BitmapSource Screensh
     // An unshown WPF owner cannot own a modal HWND. Safe checks replace only this boundary.
     internal Action<Window, RegionOverlay>? ShowOverlay { get; init; }
     internal Action<IntPtr> RestorePin { get; init; } = _ => { };
+    internal ImmutableArray<Rectangle>? Monitors { get; init; }
     internal CheckReturnOutcome? ReturnOutcome { get; set; }
 }
 

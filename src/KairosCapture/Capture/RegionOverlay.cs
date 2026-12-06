@@ -62,8 +62,14 @@ internal sealed partial class RegionOverlay : Window
     private readonly Border _toolbarSurface;
     private readonly TextBlock _label, _error;
     private readonly Button _undo, _redo;
+    private ImmutableArray<DrawingRectangle> _monitors;
+    private readonly Func<string, LogWriteResult>? _appendTelemetry;
+    private readonly DateTimeOffset _sessionStartUtc = DateTimeOffset.UtcNow;
+    private readonly long _sessionStartTicks = Stopwatch.GetTimestamp();
     private IntPtr _handle;
-    private bool _closed, _rawAccepted, _outputPending;
+    private HwndSource? _hwndSource;
+    private string? _closeIntent, _lastOutputError;
+    private bool _closed, _rawAccepted, _outputPending, _telemetryQueued;
     private FrameGesture _gesture;
     private FrameHandle _frameHandle;
     private Point _start, _lastPoint;
@@ -80,6 +86,7 @@ internal sealed partial class RegionOverlay : Window
     internal bool ToolbarVisible => _toolbar.Visibility == Visibility.Visible;
     internal FrameworkElement PreviewRoot => _scene;
     internal FrameworkElement Toolbar => _toolbar;
+    internal Task<LogWriteResult>? TelemetryWrite { get; private set; }
     private FrameChromeState ChromeState => _closed ? FrameChromeState.Closed : !_editing ? FrameChromeState.Raw :
         _gesture != FrameGesture.None ? FrameChromeState.Dragging :
         Selection.Width < 2 || Selection.Height < 2 ? FrameChromeState.Empty : FrameChromeState.Ready;
@@ -92,13 +99,16 @@ internal sealed partial class RegionOverlay : Window
         Func<ImmutableArray<string>, LogWriteResult>? appendTraceSnapshot = null, Func<IntPtr, NativeOverlaySnapshot>? readNativeSnapshot = null,
         Func<ModifierKeys>? readDiagnosticModifiers = null, Func<string, LogWriteResult>? appendSessionSummary = null,
         Func<ToolbarScreenProbe.Request, Task<ToolbarScreenProbe.Result>>? runToolbarProbe = null,
-        Func<long, ToolbarScreenProbe.Request>? createToolbarReference = null)
+        Func<long, ToolbarScreenProbe.Request>? createToolbarReference = null,
+        ImmutableArray<DrawingRectangle> monitors = default, Func<string, LogWriteResult>? appendTelemetry = null)
     {
         ArgumentNullException.ThrowIfNull(screenshot);
         CaptureGeometry.ValidateSize(bounds.Width, bounds.Height);
         if (screenshot.PixelWidth != bounds.Width || screenshot.PixelHeight != bounds.Height)
             throw new ArgumentException("Bildraster und Desktopgrenzen müssen übereinstimmen.", nameof(screenshot));
         _bounds = bounds;
+        _monitors = monitors;
+        _appendTelemetry = appendTelemetry;
         _editing = editing;
         _screenshot = screenshot;
         _settings = settings ?? new();
@@ -210,7 +220,7 @@ internal sealed partial class RegionOverlay : Window
         stack.Children.Add(toolbarRow); stack.Children.Add(_error);
         var grid = new Grid { ClipToBounds = true };
         _glassImage = new Image { Stretch = Stretch.Fill, IsHitTestVisible = false,
-            Effect = new BlurEffect { Radius = 18, RenderingBias = RenderingBias.Performance }, CacheMode = new BitmapCache(1) };
+            Effect = new BlurEffect { Radius = 18, RenderingBias = RenderingBias.Performance } };
         // The backdrop must never contribute its source size to the toolbar's automatic height.
         var backdrop = new Canvas { IsHitTestVisible = false };
         backdrop.Children.Add(_glassImage);
@@ -264,8 +274,36 @@ internal sealed partial class RegionOverlay : Window
     {
         base.OnSourceInitialized(e);
         _handle = new WindowInteropHelper(this).Handle;
+        _hwndSource = HwndSource.FromHwnd(_handle);
+        if (_hwndSource?.CompositionTarget is { } target) target.RenderMode = RenderMode.SoftwareOnly;
+        _hwndSource?.AddHook(WindowMessage);
+        IntPtr limits = Marshal.AllocHGlobal(Marshal.SizeOf<MinMaxInfo>());
+        try
+        {
+            Marshal.StructureToPtr(new MinMaxInfo(), limits, false);
+            SendMessage(_handle, 0x0024, IntPtr.Zero, limits);
+        }
+        finally { Marshal.FreeHGlobal(limits); }
+        if (_monitors.IsDefaultOrEmpty && _handle != IntPtr.Zero)
+        {
+            _monitors = CaptureService.QueryMonitorBounds();
+            if (ChromeState == FrameChromeState.Ready) PositionToolbar();
+        }
         TraceLiveOnly(OverlayEvent.SourceInitialized);
         PlaceOverDesktop();
+    }
+
+    private IntPtr WindowMessage(IntPtr hwnd, int message, IntPtr wParam, IntPtr lParam, ref bool handled)
+    {
+        if (message == 0x0024) // WM_GETMINMAXINFO, in physical pixels.
+        {
+            MinMaxInfo limits = Marshal.PtrToStructure<MinMaxInfo>(lParam);
+            limits.MaxTrackSize = limits.MaxSize = new NativePoint { X = 32768, Y = 32768 };
+            limits.MinTrackSize = new NativePoint { X = 1, Y = 1 };
+            Marshal.StructureToPtr(limits, lParam, false);
+            // Keep unhandled so Window's own hook receives and caches these updated limits.
+        }
+        return IntPtr.Zero;
     }
 
     protected override void OnContentRendered(EventArgs e)
@@ -294,14 +332,20 @@ internal sealed partial class RegionOverlay : Window
     {
         base.OnDpiChanged(oldDpi, newDpi);
         ObserveDpiChange(oldDpi, newDpi);
-        Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { if (!_closed) PlaceOverDesktop(); }));
+        Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() =>
+        {
+            if (_closed) return;
+            PlaceOverDesktop();
+            if (ChromeState == FrameChromeState.Ready) PositionToolbar();
+        }));
     }
 
     private void PlaceOverDesktop()
     {
         if (_handle == IntPtr.Zero || _closed) return;
         AdvanceDiagnosticRevision();
-        if (!SetWindowPos(_handle, new IntPtr(-1), _bounds.X, _bounds.Y, _bounds.Width, _bounds.Height, 0x0040))
+        uint flags = IsVisible ? 0x0040u : 0x0010u;
+        if (!SetWindowPos(_handle, new IntPtr(-1), _bounds.X, _bounds.Y, _bounds.Width, _bounds.Height, flags))
         {
             Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Das Overlay konnte nicht über dem Desktop platziert werden.");
             TraceLiveOnly(OverlayEvent.PlacementFailed, data: ((Win32Exception)Failure).NativeErrorCode);
@@ -312,7 +356,19 @@ internal sealed partial class RegionOverlay : Window
         if (!GetClientRect(_handle, out NativeRect client) || !ClientToScreen(_handle, ref origin))
             Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Die physischen Fenstergrenzen konnten nicht geprüft werden.");
         else if (origin.X != _bounds.X || origin.Y != _bounds.Y || client.Right - client.Left != _bounds.Width || client.Bottom - client.Top != _bounds.Height)
-            Failure = new InvalidOperationException("Das Overlay deckt das Desktopraster nicht pixelgenau ab.");
+        {
+            // A synchronous WM_DPICHANGED during the first SetWindowPos can shift or rescale the window.
+            if (!SetWindowPos(_handle, new IntPtr(-1), _bounds.X, _bounds.Y, _bounds.Width, _bounds.Height, flags))
+                Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Das Overlay konnte nicht über dem Desktop platziert werden.");
+            else
+            {
+                origin = new NativePoint();
+                if (!GetClientRect(_handle, out client) || !ClientToScreen(_handle, ref origin))
+                    Failure = new Win32Exception(Marshal.GetLastWin32Error(), "Die physischen Fenstergrenzen konnten nicht geprüft werden.");
+                else if (origin.X != _bounds.X || origin.Y != _bounds.Y || client.Right - client.Left != _bounds.Width || client.Bottom - client.Top != _bounds.Height)
+                    Failure = new InvalidOperationException("Das Overlay deckt das Desktopraster nicht pixelgenau ab.");
+            }
+        }
         TraceLiveOnly(Failure == null ? OverlayEvent.PlacementApplied : OverlayEvent.PlacementFailed,
             data: Failure is Win32Exception nativeFailure ? nativeFailure.NativeErrorCode : Failure?.HResult ?? 0);
         if (Failure != null) Cancel("PlacementFailed");
@@ -572,17 +628,62 @@ internal sealed partial class RegionOverlay : Window
     }
 
     internal Rect ToolbarBounds { get; private set; }
+
+    private Rect ResolveMonitorSceneRect(int anchorX, int anchorY)
+    {
+        var sceneDesktop = new DrawingRectangle(0, 0, _bounds.Width, _bounds.Height);
+        if (_monitors.IsDefaultOrEmpty) return new Rect(0, 0, _bounds.Width, _bounds.Height);
+        var candidates = new List<DrawingRectangle>(_monitors.Length);
+        foreach (DrawingRectangle m in _monitors)
+        {
+            var local = DrawingRectangle.Intersect(new DrawingRectangle(m.X - _bounds.X, m.Y - _bounds.Y, m.Width, m.Height), sceneDesktop);
+            if (local.Width > 0 && local.Height > 0) candidates.Add(local);
+        }
+        if (candidates.Count == 0) return new Rect(0, 0, _bounds.Width, _bounds.Height);
+        foreach (DrawingRectangle r in candidates)
+            if (anchorX >= r.Left && anchorX < r.Right && anchorY >= r.Top && anchorY < r.Bottom)
+                return new Rect(r.X, r.Y, r.Width, r.Height);
+        if (!Selection.IsEmpty)
+        {
+            var sel = new DrawingRectangle(Selection.X, Selection.Y, Selection.Width, Selection.Height);
+            long bestArea = 0;
+            DrawingRectangle bestOverlap = default;
+            foreach (DrawingRectangle r in candidates)
+            {
+                var inter = DrawingRectangle.Intersect(r, sel);
+                long area = (long)inter.Width * inter.Height;
+                if (area > bestArea) { bestArea = area; bestOverlap = r; }
+            }
+            if (bestArea > 0) return new Rect(bestOverlap.X, bestOverlap.Y, bestOverlap.Width, bestOverlap.Height);
+        }
+        DrawingRectangle nearest = candidates[0];
+        long bestDist = long.MaxValue;
+        foreach (DrawingRectangle r in candidates)
+        {
+            long cx = Math.Clamp(anchorX, r.Left, r.Right - 1);
+            long cy = Math.Clamp(anchorY, r.Top, r.Bottom - 1);
+            long dx = anchorX - cx, dy = anchorY - cy;
+            long dist = dx * dx + dy * dy;
+            if (dist < bestDist) { bestDist = dist; nearest = r; }
+        }
+        return new Rect(nearest.X, nearest.Y, nearest.Width, nearest.Height);
+    }
+
     private void PositionToolbar()
     {
         if (_toolbar.Visibility != Visibility.Visible) return;
+        Rect toolbarMonitor = ResolveMonitorSceneRect(Selection.X + Math.Max(0, Selection.Width - 1), Selection.Y + Math.Max(0, Selection.Height - 1));
+        _toolbar.Width = Math.Min(1020, Math.Max(1, toolbarMonitor.Width - 24));
+        _toolbar.MaxHeight = Math.Max(1, toolbarMonitor.Height - 16);
         _toolbar.Measure(new Size(_toolbar.Width, _toolbar.MaxHeight));
         Size size = _toolbar.DesiredSize;
         _glassImage.Width = size.Width;
         _glassImage.Height = size.Height;
-        double x = Math.Clamp((double)Selection.X + Selection.Width - size.Width, 0, Math.Max(0, _bounds.Width - size.Width));
+        double x = Math.Clamp((double)Selection.X + Selection.Width - size.Width,
+            toolbarMonitor.Left, Math.Max(toolbarMonitor.Left, toolbarMonitor.Right - size.Width));
         double y = Selection.Y + Selection.Height + 12;
-        if (y + size.Height > _bounds.Height) y = Selection.Y - size.Height - 12;
-        y = Math.Clamp(y, 0, Math.Max(0, _bounds.Height - size.Height));
+        if (y + size.Height > toolbarMonitor.Bottom) y = Selection.Y - size.Height - 12;
+        y = Math.Clamp(y, toolbarMonitor.Top, Math.Max(toolbarMonitor.Top, toolbarMonitor.Bottom - size.Height));
         Canvas.SetLeft(_toolbar, x);
         Canvas.SetTop(_toolbar, y);
         ToolbarBounds = new Rect(x, y, size.Width, size.Height);
@@ -595,9 +696,10 @@ internal sealed partial class RegionOverlay : Window
             var crop = new CroppedBitmap(_screenshot, new Int32Rect(left, top, width, height)); crop.Freeze();
             _glassImage.Source = crop;
         }
-        _chip.Measure(new Size(_bounds.Width, _bounds.Height));
-        Canvas.SetLeft(_chip, Math.Clamp(Selection.X + 10, 0, Math.Max(0, _bounds.Width - _chip.DesiredSize.Width)));
-        Canvas.SetTop(_chip, Math.Clamp(Selection.Y - _chip.DesiredSize.Height - 10, 0, Math.Max(0, _bounds.Height - _chip.DesiredSize.Height)));
+        Rect chipMonitor = ResolveMonitorSceneRect(Selection.X, Selection.Y);
+        _chip.Measure(new Size(chipMonitor.Width, chipMonitor.Height));
+        Canvas.SetLeft(_chip, Math.Clamp(Selection.X + 10, chipMonitor.Left, Math.Max(chipMonitor.Left, chipMonitor.Right - _chip.DesiredSize.Width)));
+        Canvas.SetTop(_chip, Math.Clamp(Selection.Y - _chip.DesiredSize.Height - 10, chipMonitor.Top, Math.Max(chipMonitor.Top, chipMonitor.Bottom - _chip.DesiredSize.Height)));
         ObserveCalculatedChrome();
     }
 
@@ -669,6 +771,7 @@ internal sealed partial class RegionOverlay : Window
     private void ShowOutputError(Exception exception)
     {
         if (_closed) return;
+        _lastOutputError = DescribeTelemetryError(exception);
         _error.Text = "Ausgabe fehlgeschlagen: " + exception.Message;
         _error.Visibility = Visibility.Visible;
         PositionToolbar();
@@ -694,6 +797,7 @@ internal sealed partial class RegionOverlay : Window
     private void PrepareClose()
     {
         if (_closed) return;
+        CapturePreCloseTelemetry();
         _traceAnomaly |= _gesture != FrameGesture.None ||
             (ChromeState == FrameChromeState.Ready && (!ToolbarVisible || _chip.Visibility != Visibility.Visible));
         TraceState(OverlayEvent.Closing);
@@ -718,11 +822,14 @@ internal sealed partial class RegionOverlay : Window
         _scene.Children.Remove(Editor);
         Editor.Clip = null;
         if (_hasCapture()) _releaseCapture();
+        _hwndSource?.RemoveHook(WindowMessage);
+        if (_handle != IntPtr.Zero) _glassImage.Source = null;
         if (_liveTrace == null && _traceAnomaly) _logState(string.Join(Environment.NewLine, _trace));
         _trace.Clear();
         base.OnClosed(e);
         TraceLiveOnly(OverlayEvent.WindowClosed);
         QueueToolbarSummary();
+        QueueSessionTelemetry();
         DetachDiagnostics();
     }
 
@@ -766,8 +873,11 @@ internal sealed partial class RegionOverlay : Window
 
     [StructLayout(LayoutKind.Sequential)] private struct NativePoint { public int X, Y; }
     [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
+    [StructLayout(LayoutKind.Sequential)] private struct MinMaxInfo
+    { public NativePoint Reserved, MaxSize, MaxPosition, MinTrackSize, MaxTrackSize; }
     [DllImport("user32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)]
     private static extern bool SetWindowPos(IntPtr window, IntPtr insertAfter, int x, int y, int width, int height, uint flags);
+    [DllImport("user32.dll")] private static extern IntPtr SendMessage(IntPtr window, uint message, IntPtr wParam, IntPtr lParam);
     [DllImport("user32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)]
     private static extern bool GetPhysicalCursorPos(out NativePoint point);
     [DllImport("user32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)]

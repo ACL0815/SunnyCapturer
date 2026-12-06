@@ -78,7 +78,7 @@ internal static class ToolbarProbeReference
             if (!desktop.Contains(area) || toolbar.ActualWidth <= 0 || toolbar.ActualHeight <= 0 ||
                 !toolbar.IsMeasureValid || !toolbar.IsArrangeValid)
                 throw new InvalidOperationException("Reference layout is not valid.");
-            _converted = frozen.Format == PixelFormats.Bgra32 ? frozen : new FormatConvertedBitmap(frozen, PixelFormats.Bgra32, null, 0);
+            _converted = EnsureBgraCompatible(frozen);
             Absent = new byte[area.Width * area.Height * 4];
             _converted.CopyPixels(new(area.X - desktop.X, area.Y - desktop.Y, area.Width, area.Height), Absent, area.Width * 4, 0);
             for (int i = 0; i < Absent.Length; i += 4)
@@ -168,6 +168,10 @@ internal static class ToolbarProbeReference
             foreach (DependencyObject descendant in Descendants(child)) yield return descendant;
         }
     }
+
+    internal static BitmapSource EnsureBgraCompatible(BitmapSource frozen) =>
+        frozen.Format == PixelFormats.Bgra32 || frozen.Format == PixelFormats.Bgr32
+            ? frozen : new FormatConvertedBitmap(frozen, PixelFormats.Bgra32, null, 0);
 
     internal static byte Dim(byte channel, int mask) => (byte)((channel * 105 + mask * 150 + 127) / 255);
     internal static bool SameReference(Request a, Request b) => a.Area == b.Area && a.Client == b.Client &&

@@ -514,6 +514,7 @@ internal sealed partial class RegionOverlay
 
     private void ObserveCloseIntent(string reason)
     {
+        _closeIntent ??= reason;
         if (_toolbarSession is { Closed: false } session) session.CloseIntent ??= reason;
     }
 

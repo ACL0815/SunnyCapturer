@@ -138,21 +138,27 @@ internal static class AppDiagnostics
     private static IReadOnlyList<string> CheckShell()
     {
         Require(Thread.CurrentThread.GetApartmentState() == ApartmentState.STA, "Shell checks require STA.");
-        Require(App.IsStableInstall(@"C:\x\artifacts\KairosCapture-win-x64\KairosCapture.exe") &&
+        string localPrograms = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "KairosCapture", "KairosCapture.exe");
+        Require(App.IsStableInstall(localPrograms) &&
+            App.IsStableInstall(@"C:\x\Programs\KairosCapture\KairosCapture.exe") &&
+            App.IsStableInstall(@"C:\x\artifacts\KairosCapture-win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\x\artifacts\KairosCapture-0.4.0-win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\x\bin\Release\net10.0-windows\win-x64\KairosCapture.exe") &&
             !App.IsStableInstall(@"C:\Program Files\dotnet\dotnet.exe") && !App.IsStableInstall(null),
-            "Only the stable publish folder may take over autostart.");
+            "Only Programs\\KairosCapture or a non-repo KairosCapture-win-x64 install may take over autostart.");
         string worktree = Path.Combine(Path.GetTempPath(), "kairos-worktree-check-" + Guid.NewGuid().ToString("N"));
         try
         {
             Directory.CreateDirectory(worktree);
             string exe = Path.Combine(worktree, "artifacts", "KairosCapture-win-x64", "KairosCapture.exe");
+            string programsInRepo = Path.Combine(worktree, "Programs", "KairosCapture", "KairosCapture.exe");
             Directory.CreateDirectory(Path.Combine(worktree, ".git"));
-            Require(App.IsStableInstall(exe), "The main checkout, whose .git is a folder, must keep autostart in sync.");
+            Require(!App.IsStableInstall(exe) && !App.IsStableInstall(programsInRepo),
+                "A git main checkout (.git directory) must never take over production autostart.");
             Directory.Delete(Path.Combine(worktree, ".git"));
             File.WriteAllText(Path.Combine(worktree, ".git"), "gitdir: elsewhere");
-            Require(!App.IsStableInstall(exe), "A publish folder inside a linked git worktree must not take over autostart.");
+            Require(!App.IsStableInstall(exe) && !App.IsStableInstall(programsInRepo),
+                "A linked git worktree (.git file) must never take over production autostart.");
         }
         finally { Directory.Delete(worktree, true); }
         var window = new MainWindow(diagnosticsMode: true);

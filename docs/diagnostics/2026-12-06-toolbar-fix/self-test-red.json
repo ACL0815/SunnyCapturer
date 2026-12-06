@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-12-06T12:16:50.4249672+00:00",
+  "passed": false,
+  "mode": "safe-offscreen",
+  "nativeChecks": [
+    {
+      "name": "native-pin-z-order",
+      "status": "pending (idle window)",
+      "reason": "Requires a separate idle-gated native run and user acceptance."
+    },
+    {
+      "name": "check-return-foreground",
+      "status": "pending (idle window)",
+      "reason": "Injected checks do not prove native foreground behavior."
+    }
+  ],
+  "exitCode": 1,
+  "checks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 63,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 598,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "failed",
+      "durationMs": 18084,
+      "errors": [
+        "Multi-monitor DISPLAY1 fullscreen toolbar escaped into dead zone: screen=(2820,1612,1020,54).\r\nRegionOverlay _glassImage must not use BitmapCache (D3D9 surface risk).\r\nPinWindow.PlaceWindow did not retry SetWindowPos after synchronous WM_DPICHANGED mismatch: Die physische Bildfl\u00E4che des Pins konnte nicht pixelgenau platziert werden.\r\nTelemetryWrite must complete asynchronously with Written status when appendTelemetry is provided.\r\nEmpty-selection Activated/Deactivated verbose trace must be capped at \u003C= 32 events, actual=60."
+      ]
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "passed",
+      "durationMs": 24890,
+      "errors": []
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 23995,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Only Programs\\KairosCapture or a non-repo KairosCapture-win-x64 install may take over autostart."
+      ]
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 96,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 1,
+      "errors": []
+    },
+    {
+      "name": "check-return",
+      "status": "passed",
+      "durationMs": 2592,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 38,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 393,
+      "errors": []
+    },
+    {
+      "name": "restart",
+      "status": "passed",
+      "durationMs": 174,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+    "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+  ]
+}

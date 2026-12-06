@@ -94,16 +94,31 @@ public partial class App : Application
         catch (Exception ex) { LogException("Autostart path update", ex); }
     }
 
-    // Debug builds, worktrees and old versioned folders must not take over autostart.
+    // Debug builds, git checkouts/worktrees and old versioned folders must not take over autostart.
     internal static bool IsStableInstall(string? processPath)
     {
         if (processPath is null ||
             !string.Equals(Path.GetFileName(processPath), "KairosCapture.exe", StringComparison.OrdinalIgnoreCase)) return false;
         string? folder = Path.GetDirectoryName(processPath);
-        if (!string.Equals(Path.GetFileName(folder), "KairosCapture-win-x64", StringComparison.OrdinalIgnoreCase)) return false;
-        // A linked git worktree has a .git file at its root; its publish folder is temporary.
-        string? root = Path.GetDirectoryName(Path.GetDirectoryName(folder));
-        return root is null || !File.Exists(Path.Combine(root, ".git"));
+        if (string.IsNullOrEmpty(folder)) return false;
+        string folderName = Path.GetFileName(folder);
+        bool isProgramsInstall = string.Equals(folderName, "KairosCapture", StringComparison.OrdinalIgnoreCase) &&
+            string.Equals(Path.GetFileName(Path.GetDirectoryName(folder)), "Programs", StringComparison.OrdinalIgnoreCase);
+        bool isPublishFolder = string.Equals(folderName, "KairosCapture-win-x64", StringComparison.OrdinalIgnoreCase);
+        if (!isProgramsInstall && !isPublishFolder) return false;
+        return !PathHasGitRoot(folder);
+    }
+
+    private static bool PathHasGitRoot(string folder)
+    {
+        string? current = folder;
+        for (int depth = 0; depth <= 4 && !string.IsNullOrEmpty(current); depth++)
+        {
+            string gitPath = Path.Combine(current, ".git");
+            if (Directory.Exists(gitPath) || File.Exists(gitPath)) return true;
+            current = Path.GetDirectoryName(current);
+        }
+        return false;
     }
 
     private void InitializeTray(MainWindow window)
@@ -228,7 +243,7 @@ public partial class App : Application
         IsExiting = true;
         try
         {
-            Cleanup(() => { if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250)); });
+            Cleanup(() => { if (!_sessionWrites.IsCompleted || !_telemetryWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250)); });
             Cleanup(ClosePins); Cleanup(() => _countdown?.Stop());
             Cleanup(() => { if (_tray != null) _tray.Visible = false; });
             Cleanup(() => _trayMenu?.Dispose()); Cleanup(() => _tray?.Dispose()); Cleanup(() => _trayIcon?.Dispose());

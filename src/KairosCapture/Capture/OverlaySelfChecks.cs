@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
+using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Text;
@@ -11,7 +13,9 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Input;
+using System.Windows.Interop;
 using System.Windows.Media;
+using System.Windows.Media.Effects;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using KairosCapture.Editor;
@@ -52,7 +56,9 @@ public static class OverlaySelfChecks
             () => CheckOverlayTrace(background), () => CheckDiagnosticLogGuard(background), () => CheckClosingFrameInput(background),
             () => CheckLiveOverlayTrace(background), () => CheckDiagnosticRoutes(background), () => CheckDiagnosticMeasurements(background),
             CheckDiagnosticTransforms, () => CheckDiagnosticFileStream(background), CheckDiagnosticRotation,
-            () => CheckDiagnosticActivePointer(background), () => CheckDiagnosticKeyAdapter(background), () => CheckDiagnosticRetention(background) })
+            () => CheckDiagnosticActivePointer(background), () => CheckDiagnosticKeyAdapter(background), () => CheckDiagnosticRetention(background),
+            CheckMultiMonitorToolbarPlacement, CheckOverlayRenderModeAndLimits, CheckPinMixedDpiPlacement,
+            () => CheckSessionTelemetry(background), () => CheckVerboseFocusFloodAndBgr32(background) })
         {
             try { check(); }
             catch (SelfCheckFailure error) { failures.Add(error.Message); }
@@ -2164,4 +2170,340 @@ public static class OverlaySelfChecks
     {
         if (!condition) throw new SelfCheckFailure(message);
     }
+
+    private static BitmapSource BlankBgr32(int width, int height)
+    {
+        var source = BitmapSource.Create(width, height, 96, 96, PixelFormats.Bgr32, null, new byte[width * height * 4], width * 4);
+        source.Freeze();
+        return source;
+    }
+
+    private static RegionOverlay.MonitorObservation MakeMonitorObs(int index, bool primary, DrawingRectangle r, int dpi) =>
+        new(index, primary, new(RegionOverlay.ObservationStatus.Known, r.X, r.Y, r.Width, r.Height),
+            new(RegionOverlay.ObservationStatus.Known, r.X, r.Y, r.Width, r.Height),
+            new(RegionOverlay.ObservationStatus.Known, dpi), new(RegionOverlay.ObservationStatus.Known, dpi));
+
+    private static void CheckMultiMonitorToolbarPlacement()
+    {
+        // Real topology: DISPLAY2 = (-3840, 0, 3840, 2160) @ 144 DPI, DISPLAY1 = (0, 0, 3840, 1600) @ 96 DPI.
+        var display2 = new DrawingRectangle(-3840, 0, 3840, 2160);
+        var display1 = new DrawingRectangle(0, 0, 3840, 1600);
+        var desktop = new DrawingRectangle(-3840, 0, 7680, 2160);
+        var monitors = ImmutableArray.Create(display2, display1);
+        var monitorObs = ImmutableArray.Create(MakeMonitorObs(0, false, display2, 144), MakeMonitorObs(1, true, display1, 96));
+        BitmapSource bg = BlankBgr32(desktop.Width, desktop.Height);
+        var overlay = new RegionOverlay(bg, desktop, monitors: monitors);
+        try
+        {
+            // 1a. Fullscreen on DISPLAY1: Selection = (3840, 0, 3840, 1600)
+            overlay.SetRegion(new Int32Rect(3840, 0, 3840, 1600));
+            Rect bar = overlay.ToolbarBounds;
+            var screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            DrawingRectangle screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            Require(ToolbarScreenProbe.Covered(screenRect, monitorObs) &&
+                screenBar.X >= display1.Left && screenBar.X + screenBar.Width <= display1.Right &&
+                screenBar.Y >= display1.Top && screenBar.Y + screenBar.Height <= display1.Bottom,
+                $"Multi-monitor DISPLAY1 fullscreen toolbar escaped into dead zone: screen=({screenBar.X},{screenBar.Y},{screenBar.Width},{screenBar.Height}).");
+
+            // 1b. Selection near bottom edge of DISPLAY1: Selection = (4300, 1000, 1000, 590) -> must flip above!
+            overlay.SetRegion(new Int32Rect(4300, 1000, 1000, 590));
+            bar = overlay.ToolbarBounds;
+            screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            double expectedFlipY = 1000 - bar.Height - 12;
+            Require(Math.Abs(bar.Y - expectedFlipY) < .001 && ToolbarScreenProbe.Covered(screenRect, monitorObs) &&
+                screenBar.X >= display1.Left && screenBar.X + screenBar.Width <= display1.Right &&
+                screenBar.Y >= display1.Top && screenBar.Y + screenBar.Height <= display1.Bottom,
+                $"Multi-monitor DISPLAY1 bottom-edge selection did not flip above inside DISPLAY1: barY={bar.Y}, expected={expectedFlipY}, screen=({screenBar.X},{screenBar.Y},{screenBar.Width},{screenBar.Height}).");
+
+            // 1c. Selection near X = 0 on DISPLAY1: Selection = (3900, 500, 400, 300) -> must stay on DISPLAY1 (ScreenX >= 0), NOT cross X = 0 onto 144-DPI DISPLAY2!
+            overlay.SetRegion(new Int32Rect(3900, 500, 400, 300));
+            bar = overlay.ToolbarBounds;
+            screenBar = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                desktop.X + bar.X, desktop.Y + bar.Y, bar.Width, bar.Height);
+            screenRect = ToolbarScreenProbe.RoundOut(screenBar);
+            Require(screenBar.X >= 0 && screenBar.X + screenBar.Width <= display1.Right &&
+                ToolbarScreenProbe.Covered(screenRect, monitorObs),
+                $"Multi-monitor DISPLAY1 near-X=0 selection crossed monitor boundary onto 144-DPI DISPLAY2: screenX={screenBar.X}.");
+        }
+        finally { overlay.Cancel(); }
+
+        // 1d. 3-monitor top-left dead zone: Left = (-3840, 541, 3840, 2160), Right = (0, 0, 3840, 2160), desktop = (-3840, 0, 7680, 2701).
+        var leftMon = new DrawingRectangle(-3840, 541, 3840, 2160);
+        var rightMon = new DrawingRectangle(0, 0, 3840, 2160);
+        var gapDesktop = new DrawingRectangle(-3840, 0, 7680, 2701);
+        var gapMonitors = ImmutableArray.Create(leftMon, rightMon);
+        var gapObs = ImmutableArray.Create(MakeMonitorObs(0, false, leftMon, 144), MakeMonitorObs(1, true, rightMon, 96));
+        BitmapSource gapBg = BlankBgr32(gapDesktop.Width, gapDesktop.Height);
+        var gapOverlay = new RegionOverlay(gapBg, gapDesktop, monitors: gapMonitors);
+        try
+        {
+            var chip = ((Canvas)gapOverlay.PreviewRoot).Children.OfType<Border>().Single(b => b.Child is TextBlock);
+            gapOverlay.SetRegion(new Int32Rect(100, 541, 800, 200));
+            double chipTop = Canvas.GetTop(chip);
+            Rect bar = gapOverlay.ToolbarBounds;
+            var barScreen = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                gapDesktop.X + bar.X, gapDesktop.Y + bar.Y, bar.Width, bar.Height);
+            Require(chipTop >= 541 && barScreen.Y >= 541 && ToolbarScreenProbe.Covered(ToolbarScreenProbe.RoundOut(barScreen), gapObs),
+                $"Top-left dead zone violated for near-top selection: chipTop={chipTop}, barScreenY={barScreen.Y}.");
+
+            gapOverlay.SetRegion(new Int32Rect(100, 541, 800, 2150));
+            chipTop = Canvas.GetTop(chip);
+            bar = gapOverlay.ToolbarBounds;
+            barScreen = new RegionOverlay.DiagnosticRect(RegionOverlay.ObservationStatus.Known,
+                gapDesktop.X + bar.X, gapDesktop.Y + bar.Y, bar.Width, bar.Height);
+            Require(chipTop >= 541 && barScreen.Y >= 541 && ToolbarScreenProbe.Covered(ToolbarScreenProbe.RoundOut(barScreen), gapObs),
+                $"Top-left dead zone violated for tall selection flip: chipTop={chipTop}, barScreenY={barScreen.Y}.");
+        }
+        finally { gapOverlay.Cancel(); }
+    }
+
+    private static void CheckOverlayRenderModeAndLimits()
+    {
+        var desktop = new DrawingRectangle(-3840, 0, 7680, 3760);
+        BitmapSource bg = BlankBgr32(desktop.Width, desktop.Height);
+        var overlay = new RegionOverlay(bg, desktop);
+        var glassField = typeof(RegionOverlay).GetField("_glassImage", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        var surfaceField = typeof(RegionOverlay).GetField("_toolbarSurface", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        var glassImage = (Image)glassField.GetValue(overlay)!;
+        var toolbarSurface = (Border)surfaceField.GetValue(overlay)!;
+        try
+        {
+            Require(glassImage.CacheMode == null, "RegionOverlay _glassImage must not use BitmapCache (D3D9 surface risk).");
+            Require(glassImage.Effect is BlurEffect, "RegionOverlay _glassImage must keep its BlurEffect.");
+            Require(toolbarSurface.Effect is DropShadowEffect, "RegionOverlay _toolbarSurface must keep its DropShadowEffect.");
+
+            IntPtr handle = new WindowInteropHelper(overlay).EnsureHandle();
+            Require(handle != IntPtr.Zero, "Short-lived STA overlay HWND was not created.");
+            Require(!overlay.IsVisible && !IsWindowVisibleNative(handle), "STA HWND verification must keep the overlay hidden.");
+            HwndSource? source = HwndSource.FromHwnd(handle);
+            Require(source?.CompositionTarget?.RenderMode == RenderMode.SoftwareOnly,
+                $"RegionOverlay HwndTarget.RenderMode must be SoftwareOnly, actual={source?.CompositionTarget?.RenderMode}.");
+            Require(overlay.Failure == null,
+                $"RegionOverlay placement failed for 7680x3760 desktop (WM_GETMINMAXINFO missing?): {overlay.Failure?.GetType().Name}: {overlay.Failure?.Message}");
+
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            Require(glassImage.Source != null, "Ready overlay must populate _glassImage.Source.");
+        }
+        finally { overlay.Close(); }
+        Require(glassImage.Source == null, "Closed HWND overlay must release _glassImage.Source.");
+
+        // OnDpiChanged in Ready state must also invoke PositionToolbar().
+        BitmapSource smallBg = BlankBgr32(1920, 1080);
+        var dpiOverlay = new RegionOverlay(smallBg, new DrawingRectangle(0, 0, 1920, 1080));
+        try
+        {
+            dpiOverlay.SetRegion(new Int32Rect(700, 200, 1000, 200));
+            double expectedX = dpiOverlay.ToolbarBounds.X;
+            double expectedY = dpiOverlay.ToolbarBounds.Y;
+            Require(expectedX > 0 && expectedY > 0, "DPI test setup needs a non-origin toolbar position.");
+            Canvas.SetLeft(dpiOverlay.Toolbar, 0);
+            Canvas.SetTop(dpiOverlay.Toolbar, 0);
+            typeof(Window).GetMethod("OnDpiChanged", BindingFlags.Instance | BindingFlags.NonPublic)!
+                .Invoke(dpiOverlay, new object[] { new DpiScale(1, 1), new DpiScale(1.5, 1.5) });
+            var frame = new DispatcherFrame();
+            Dispatcher.CurrentDispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() => frame.Continue = false));
+            Dispatcher.PushFrame(frame);
+            Require(Math.Abs(Canvas.GetLeft(dpiOverlay.Toolbar) - expectedX) < .001 &&
+                Math.Abs(Canvas.GetTop(dpiOverlay.Toolbar) - expectedY) < .001,
+                $"OnDpiChanged in Ready state did not call PositionToolbar(): left={Canvas.GetLeft(dpiOverlay.Toolbar)}, expected={expectedX}.");
+        }
+        finally { dpiOverlay.Cancel(); }
+    }
+
+    private static void CheckPinMixedDpiPlacement()
+    {
+        BitmapSource img = BlankBgr32(200, 120);
+        // 3a. Deterministic test of synchronous WM_DPICHANGED retry in PinWindow.PlaceWindow().
+        int calls = 0;
+        var requested = new List<(int X, int Y, int W, int H)>();
+        var retryPin = new PinWindow(img, new DrawingRectangle(-3840, 0, 3840, 2160), new Int32Rect(100, 100, 200, 120), new AppSettings(),
+            setWindowPos: (_, _, x, y, w, h, _) => { calls++; requested.Add((x, y, w, h)); return true; },
+            readClientBounds: _ =>
+            {
+                var last = requested[^1];
+                // First SetWindowPos simulates synchronous WM_DPICHANGED rescale; second settles to exact pixels.
+                return calls == 1 ? (true, last.X, last.Y, (int)(last.W * 1.5), (int)(last.H * 1.5)) : (true, last.X, last.Y, last.W, last.H);
+            });
+        try
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(retryPin, new IntPtr(1));
+            try { retryPin.ResetSize(); }
+            catch (InvalidOperationException ex)
+            {
+                throw new SelfCheckFailure("PinWindow.PlaceWindow did not retry SetWindowPos after synchronous WM_DPICHANGED mismatch: " + ex.Message);
+            }
+            Require(calls == 2 && requested[0] == requested[1],
+                $"PinWindow.PlaceWindow must retry once with identical physical bounds, calls={calls}.");
+        }
+        finally
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(retryPin, IntPtr.Zero);
+            retryPin.Close();
+        }
+
+        // Still fails if the second SetWindowPos also mismatches.
+        int failCalls = 0;
+        var persistentFail = new PinWindow(img, new DrawingRectangle(-3840, 0, 3840, 2160), new Int32Rect(100, 100, 200, 120), new AppSettings(),
+            setWindowPos: (_, _, _, _, _, _, _) => { failCalls++; return true; },
+            readClientBounds: _ => (true, 0, 0, 999, 999));
+        try
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(persistentFail, new IntPtr(1));
+            bool threw = false;
+            try { persistentFail.ResetSize(); }
+            catch (InvalidOperationException) { threw = true; }
+            Require(threw && failCalls == 2, $"PinWindow.PlaceWindow must throw after persistent mismatch on retry (threw={threw}, calls={failCalls}).");
+        }
+        finally
+        {
+            typeof(PinWindow).GetField("_handle", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(persistentFail, IntPtr.Zero);
+            persistentFail.Close();
+        }
+
+        // 3b. Real hidden HWND placement on negative-X / secondary monitor (DISPLAY2) if present.
+        var native = RegionOverlay.ReadNativeSnapshot(IntPtr.Zero);
+        RegionOverlay.MonitorObservation? targetMon = native.Monitors.FirstOrDefault(m => m.Bounds.Status == RegionOverlay.ObservationStatus.Known && m.Bounds.X < 0)
+            ?? native.Monitors.FirstOrDefault(m => m.Bounds.Status == RegionOverlay.ObservationStatus.Known);
+        if (targetMon != null)
+        {
+            int tx = (int)targetMon.Bounds.X + 80;
+            int ty = (int)targetMon.Bounds.Y + 80;
+            var realPin = new PinWindow(img, new DrawingRectangle(tx, ty, 200, 120), new Int32Rect(0, 0, 200, 120), new AppSettings());
+            try
+            {
+                IntPtr handle = new WindowInteropHelper(realPin).EnsureHandle();
+                Require(handle != IntPtr.Zero && !IsWindowVisibleNative(handle), "Real hidden PinWindow check must stay offscreen.");
+            }
+            catch (InvalidOperationException ex)
+            {
+                throw new SelfCheckFailure($"Real PinWindow placement on monitor ({targetMon.Bounds.X},{targetMon.Bounds.Y}) failed: {ex.Message}");
+            }
+            finally { realPin.Close(); }
+        }
+    }
+
+    private static void CheckSessionTelemetry(BitmapSource background)
+    {
+        // 4a. OFF mode with explicit appendTelemetry sink writes 1 compact JSON line with all 24 fields while preserving all OFF invariants.
+        var telemetryRows = new List<string>();
+        int nativeReads = 0;
+        var desktop = new DrawingRectangle(-3840, 0, background.PixelWidth, background.PixelHeight);
+        var overlay = new RegionOverlay(background, desktop,
+            settings: new AppSettings { OverlayDiagnosticsEnabled = false },
+            logState: _ => { },
+            readNativeSnapshot: _ => { nativeReads++; throw new SelfCheckFailure("Off mode with telemetry must never call readNativeSnapshot."); },
+            appendTelemetry: row => { telemetryRows.Add(row); return new(RegionOverlay.LogWriteStatus.Written); });
+        try
+        {
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            Layout(overlay.PreviewRoot, background.PixelWidth, background.PixelHeight);
+            Require(!overlay.ExecuteOutput(CaptureCompletion.Copied, _ => throw new InvalidOperationException("PRIVATE-TELEMETRY-SECRET")),
+                "Telemetry fixture must exercise output failure.");
+            overlay.Cancel("UserEscape");
+            Require(overlay.SummaryWrite == null, "OFF mode must keep SummaryWrite == null.");
+            Require(overlay.TelemetryWrite != null && overlay.TelemetryWrite.Wait(3000) &&
+                overlay.TelemetryWrite.Result.Status == RegionOverlay.LogWriteStatus.Written,
+                "TelemetryWrite must complete asynchronously with Written status when appendTelemetry is provided.");
+            Require(nativeReads == 0, "OFF mode telemetry must never invoke readNativeSnapshot.");
+            Require(telemetryRows.Count == 1, $"Expected exactly 1 session-telemetry JSON row, got {telemetryRows.Count}.");
+            string row = telemetryRows[0];
+            Require(!row.Contains('\n') && !row.Contains('\r') && !row.Contains("PRIVATE-TELEMETRY-SECRET", StringComparison.Ordinal),
+                "Session telemetry must be a single compact JSON line without raw exception messages.");
+            using JsonDocument doc = JsonDocument.Parse(row);
+            JsonElement root = doc.RootElement;
+            string[] requiredFields = {
+                "startUtc", "endUtc", "durationMs", "process", "uptimeSec", "capture",
+                "completion", "closeIntent", "chromeState", "selection",
+                "toolbarVisible", "toolbarIsVisible", "toolbarOpacity", "toolbarBoundsScreen",
+                "toolbarActualSize", "toolbarMonitorCovered", "hwndRenderMode", "windowDpi",
+                "desktopBounds", "monitors", "privateMemoryMb", "gdiObjects", "userObjects", "lastError"
+            };
+            foreach (string field in requiredFields)
+                Require(root.TryGetProperty(field, out _), "Session telemetry JSON missing required field: " + field);
+            Require(root.GetProperty("completion").GetString() == "Cancelled" &&
+                root.GetProperty("closeIntent").GetString() == "UserEscape" &&
+                root.GetProperty("chromeState").GetString() == "Ready" &&
+                root.GetProperty("toolbarVisible").GetBoolean() &&
+                root.GetProperty("process").GetInt32() == Environment.ProcessId &&
+                root.GetProperty("durationMs").GetDouble() >= 0 &&
+                root.GetProperty("uptimeSec").GetDouble() >= 0 &&
+                root.GetProperty("privateMemoryMb").GetDouble() > 0 &&
+                root.GetProperty("gdiObjects").GetInt64() >= 0 &&
+                root.GetProperty("userObjects").GetInt64() >= 0 &&
+                root.GetProperty("monitors").ValueKind == JsonValueKind.Array &&
+                root.GetProperty("lastError").ValueKind == JsonValueKind.String &&
+                root.GetProperty("lastError").GetString()!.Contains("InvalidOperationException", StringComparison.Ordinal),
+                "Session telemetry field values did not match expected session state.");
+        }
+        finally { overlay.Cancel(); }
+
+        // 4b. Pure offscreen overlay (_handle == IntPtr.Zero, no explicit appendTelemetry) must not queue telemetry.
+        var silent = new RegionOverlay(background, desktop, settings: new AppSettings { OverlayDiagnosticsEnabled = false });
+        silent.SetRegion(new Int32Rect(100, 100, 400, 300));
+        silent.Cancel();
+        Require(silent.TelemetryWrite == null && silent.SummaryWrite == null,
+            "Offscreen overlay without explicit telemetry sink must not queue telemetry or summary writes.");
+
+        // 4c. Production guard & 4 MiB rotation for session-telemetry.log.
+        Require(App.TryLogSessionTelemetry("{}").Status == RegionOverlay.LogWriteStatus.Suppressed,
+            "App diagnostics mode must suppress TryLogSessionTelemetry.");
+        string dir = DiagnosticDirectory("telemetry-rotation");
+        string telemetryPath = Path.Combine(dir, "session-telemetry.log");
+        string padding = "{\"pad\":\"" + new string('t', 16000) + "\"}";
+        int writes = App.SessionTelemetryLogLimit / Encoding.UTF8.GetByteCount(padding) + 2;
+        for (int i = 0; i < writes; i++)
+            Require(App.AppendSessionTelemetry(dir, padding).Status == RegionOverlay.LogWriteStatus.Written,
+                "AppendSessionTelemetry must write bounded rows.");
+        Require(File.Exists(telemetryPath) && File.Exists(telemetryPath + ".previous") &&
+            new FileInfo(telemetryPath).Length <= App.SessionTelemetryLogLimit &&
+            new FileInfo(telemetryPath + ".previous").Length <= App.SessionTelemetryLogLimit &&
+            !File.Exists(Path.Combine(dir, "overlay-diagnostics.log")) &&
+            !File.Exists(Path.Combine(dir, "overlay-sessions.log")),
+            "session-telemetry.log must rotate at 4 MiB into .previous without touching diagnostic logs.");
+        Require(App.DrainOverlaySessions(TimeSpan.FromSeconds(3)), "DrainOverlaySessions must drain telemetry writes.");
+    }
+
+    private static void CheckVerboseFocusFloodAndBgr32(BitmapSource background)
+    {
+        // Focus-transition cap when Selection.IsEmpty in verbose diagnostics.
+        var rows = new List<string>();
+        var overlay = DiagnosticOverlay(background, rows, enabled: true);
+        try
+        {
+            MethodInfo onActivated = typeof(Window).GetMethod("OnActivated", BindingFlags.Instance | BindingFlags.NonPublic)!;
+            MethodInfo onDeactivated = typeof(Window).GetMethod("OnDeactivated", BindingFlags.Instance | BindingFlags.NonPublic)!;
+            for (int i = 0; i < 30; i++)
+            {
+                onActivated.Invoke(overlay, new object[] { EventArgs.Empty });
+                onDeactivated.Invoke(overlay, new object[] { EventArgs.Empty });
+            }
+            int emptyFocusEvents = DiagnosticRows(rows, "State", "Activated").Length + DiagnosticRows(rows, "State", "Deactivated").Length;
+            Require(emptyFocusEvents <= 32,
+                $"Empty-selection Activated/Deactivated verbose trace must be capped at <= 32 events, actual={emptyFocusEvents}.");
+            overlay.SetRegion(new Int32Rect(100, 100, 400, 300));
+            int beforeWithSelection = DiagnosticRows(rows, "State", "Activated").Length;
+            onActivated.Invoke(overlay, new object[] { EventArgs.Empty });
+            Require(DiagnosticRows(rows, "State", "Activated").Length == beforeWithSelection + 1,
+                "Focus transitions with an active selection must still be traced.");
+        }
+        finally { overlay.Cancel(); }
+
+        // ToolbarProbeReference must reuse PixelFormats.Bgr32 and Bgra32 directly without FormatConvertedBitmap copy, while still converting other formats.
+        BitmapSource bgr32 = BlankBgr32(64, 64);
+        var bgra32 = BitmapSource.Create(64, 64, 96, 96, PixelFormats.Bgra32, null, new byte[64 * 64 * 4], 64 * 4);
+        bgra32.Freeze();
+        var rgb24 = BitmapSource.Create(64, 64, 96, 96, PixelFormats.Rgb24, null, new byte[64 * 64 * 3], 64 * 3);
+        rgb24.Freeze();
+        Require(ReferenceEquals(ToolbarProbeReference.EnsureBgraCompatible(bgr32), bgr32) &&
+            ReferenceEquals(ToolbarProbeReference.EnsureBgraCompatible(bgra32), bgra32) &&
+            ToolbarProbeReference.EnsureBgraCompatible(rgb24).Format == PixelFormats.Bgra32,
+            "ToolbarProbeReference must reuse PixelFormats.Bgr32 and Bgra32 without allocating FormatConvertedBitmap.");
+    }
+
+    [DllImport("user32.dll", EntryPoint = "IsWindowVisible")]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool IsWindowVisibleNative(IntPtr hwnd);
 }

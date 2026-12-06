@@ -13,9 +13,12 @@ public partial class App
 {
     internal const int OverlayLogLimit = 8 * 1024 * 1024;
     internal const int OverlaySessionLogLimit = 4 * 1024 * 1024;
+    internal const int SessionTelemetryLogLimit = 4 * 1024 * 1024;
     private static readonly object SessionQueueGate = new();
     private static Task _sessionWrites = Task.CompletedTask;
+    private static Task _telemetryWrites = Task.CompletedTask;
     private static int _pendingSessionWrites;
+    private static int _pendingTelemetryWrites;
     internal static RegionOverlay.LogWriteResult LastSessionWrite { get; private set; } = new(RegionOverlay.LogWriteStatus.Suppressed);
     internal static long SessionWriteFailures, SessionWriteSuppressions;
 
@@ -52,9 +55,9 @@ public partial class App
 
     internal static bool DrainOverlaySessions(TimeSpan timeout)
     {
-        Task pending;
-        lock (SessionQueueGate) pending = _sessionWrites;
-        return pending.Wait(timeout);
+        Task pendingSessions, pendingTelemetry;
+        lock (SessionQueueGate) { pendingSessions = _sessionWrites; pendingTelemetry = _telemetryWrites; }
+        return Task.WhenAll(pendingSessions, pendingTelemetry).Wait(timeout);
     }
 
     internal static RegionOverlay.LogWriteResult TryLogOverlaySession(string row) => Current is App { _diagnostics: true }
@@ -62,6 +65,33 @@ public partial class App
 
     internal static RegionOverlay.LogWriteResult AppendOverlaySession(string directory, string row) =>
         AppendOverlayRows(directory, ImmutableArray.Create(row), "overlay-sessions.log", OverlaySessionLogLimit, "Sessions");
+
+    internal static Task<RegionOverlay.LogWriteResult> QueueSessionTelemetry(string row,
+        Func<string, RegionOverlay.LogWriteResult>? sink = null)
+    {
+        lock (SessionQueueGate)
+        {
+            if (_pendingTelemetryWrites >= 64)
+                return Task.FromResult(new RegionOverlay.LogWriteResult(RegionOverlay.LogWriteStatus.Failed, 8));
+            _pendingTelemetryWrites++;
+            Task<RegionOverlay.LogWriteResult> next = _telemetryWrites.ContinueWith(_ =>
+            {
+                RegionOverlay.LogWriteResult result;
+                try { result = (sink ?? TryLogSessionTelemetry)(row); }
+                catch (Exception error) { result = new(RegionOverlay.LogWriteStatus.Failed, error.HResult); }
+                lock (SessionQueueGate) _pendingTelemetryWrites--;
+                return result;
+            }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);
+            _telemetryWrites = next;
+            return next;
+        }
+    }
+
+    internal static RegionOverlay.LogWriteResult TryLogSessionTelemetry(string row) => Current is App { _diagnostics: true }
+        ? new(RegionOverlay.LogWriteStatus.Suppressed) : AppendSessionTelemetry(DiagnosticLogDirectory, row);
+
+    internal static RegionOverlay.LogWriteResult AppendSessionTelemetry(string directory, string row) =>
+        AppendOverlayRows(directory, ImmutableArray.Create(row), "session-telemetry.log", SessionTelemetryLogLimit, "Telemetry");
     internal static string DiagnosticLogDirectory => Environment.GetEnvironmentVariable("KAIROS_DIAGNOSTIC_LOG_DIRECTORY") ??
         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KairosCapture", "logs");
 

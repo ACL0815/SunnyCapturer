@@ -21,6 +21,8 @@ internal sealed class PinWindow : Window
     private readonly Image _image;
     private readonly Border _surface;
     private readonly Canvas _scene;
+    private readonly Func<IntPtr, IntPtr, int, int, int, int, uint, bool> _setWindowPos;
+    private readonly Func<IntPtr, (bool Ok, int X, int Y, int Width, int Height)> _readClientBounds;
     private IntPtr _handle;
     private HwndSource? _hwndSource;
     private bool _closed, _dragging;
@@ -33,13 +35,17 @@ internal sealed class PinWindow : Window
     internal FrameworkElement PreviewRoot => _scene;
     internal event Action<string>? ImageSaved;
 
-    internal PinWindow(BitmapSource source, System.Drawing.Rectangle desktop, Int32Rect selection, AppSettings settings)
+    internal PinWindow(BitmapSource source, System.Drawing.Rectangle desktop, Int32Rect selection, AppSettings settings,
+        Func<IntPtr, IntPtr, int, int, int, int, uint, bool>? setWindowPos = null,
+        Func<IntPtr, (bool Ok, int X, int Y, int Width, int Height)>? readClientBounds = null)
     {
         ArgumentNullException.ThrowIfNull(source);
         if (selection.Width != source.PixelWidth || selection.Height != source.PixelHeight || selection.Width <= 0 || selection.Height <= 0)
             throw new ArgumentException("Auswahl und angepinntes Bild müssen dasselbe Pixelraster haben.", nameof(selection));
         _source = source;
         _settings = settings;
+        _setWindowPos = setWindowPos ?? SetWindowPos;
+        _readClientBounds = readClientBounds ?? ReadNativeClientBounds;
         ImageBounds = new Rect((double)desktop.X + selection.X, (double)desktop.Y + selection.Y, selection.Width, selection.Height);
         Title = "Kairos · Angepinntes Bild";
         WindowStyle = WindowStyle.None;
@@ -165,18 +171,37 @@ internal sealed class PinWindow : Window
         Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { if (!_closed) PlaceWindow(); }));
     }
 
+    private static (bool Ok, int X, int Y, int Width, int Height) ReadNativeClientBounds(IntPtr handle)
+    {
+        var origin = new NativePoint();
+        if (!GetClientRect(handle, out NativeRect client) || !ClientToScreen(handle, ref origin))
+            return (false, 0, 0, 0, 0);
+        return (true, origin.X, origin.Y, client.Right - client.Left, client.Bottom - client.Top);
+    }
+
     private void PlaceWindow()
     {
         if (_handle == IntPtr.Zero || _closed) return;
-        if (!SetWindowPos(_handle, new IntPtr(-1), (int)Math.Round(ImageBounds.X) - ShadowPixels,
-            (int)Math.Round(ImageBounds.Y) - ShadowPixels, (int)_scene.Width, (int)_scene.Height, 0x0010)) // SWP_NOACTIVATE
+        int x = (int)Math.Round(ImageBounds.X) - ShadowPixels;
+        int y = (int)Math.Round(ImageBounds.Y) - ShadowPixels;
+        int width = (int)_scene.Width;
+        int height = (int)_scene.Height;
+        if (!_setWindowPos(_handle, new IntPtr(-1), x, y, width, height, 0x0010)) // SWP_NOACTIVATE
             throw new Win32Exception(Marshal.GetLastWin32Error());
-        var origin = new NativePoint();
-        if (!GetClientRect(_handle, out NativeRect client) || !ClientToScreen(_handle, ref origin))
+        var measured = _readClientBounds(_handle);
+        if (!measured.Ok)
             throw new Win32Exception(Marshal.GetLastWin32Error());
-        if (client.Right - client.Left != (int)_scene.Width || client.Bottom - client.Top != (int)_scene.Height ||
-            origin.X != (int)Math.Round(ImageBounds.X) - ShadowPixels || origin.Y != (int)Math.Round(ImageBounds.Y) - ShadowPixels)
-            throw new InvalidOperationException("Die physische Bildfläche des Pins konnte nicht pixelgenau platziert werden.");
+        if (measured.Width != width || measured.Height != height || measured.X != x || measured.Y != y)
+        {
+            // A synchronous WM_DPICHANGED during cross-DPI SetWindowPos can shift or rescale the window.
+            if (!_setWindowPos(_handle, new IntPtr(-1), x, y, width, height, 0x0010))
+                throw new Win32Exception(Marshal.GetLastWin32Error());
+            measured = _readClientBounds(_handle);
+            if (!measured.Ok)
+                throw new Win32Exception(Marshal.GetLastWin32Error());
+            if (measured.Width != width || measured.Height != height || measured.X != x || measured.Y != y)
+                throw new InvalidOperationException("Die physische Bildfläche des Pins konnte nicht pixelgenau platziert werden.");
+        }
     }
 
     protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e)
