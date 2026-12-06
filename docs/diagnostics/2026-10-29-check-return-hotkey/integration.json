@@ -1,0 +1,11 @@
+{
+  "base": "627f9e6165c589c5c49996d816806c66a35fddee",
+  "root": "C:/Users/Axel_desktop/.t3/projects/kapture",
+  "worker": "C:/Users/Axel_desktop/.t3/worktrees/kapture/t3-34d52133",
+  "utc": "2026-10-29T16:01:04.168Z",
+  "patch": "7f00d9abd3d4ea8f8e57af5f2ca28292c14fb744bf50ed0393e72ad1416edc55",
+  "exe": "a387e23cdc03b00d7ff6cdc5785e084dae80dc345f23b8a71a5398b6c4e9bd1f",
+  "packaging": "self-contained single-file",
+  "trackedDiff": " src/KairosCapture/App.xaml.cs                  |   3 +-\n src/KairosCapture/AppDiagnostics.cs            |  11 +-\n src/KairosCapture/AppSettings.cs               |  15 +++\n src/KairosCapture/Capture/CaptureService.cs    | 134 ++++++++++++++-----------\n src/KairosCapture/Capture/OverlaySelfChecks.cs |  12 ++-\n src/KairosCapture/KairosCapture.csproj         |   1 +\n src/KairosCapture/MainWindow.xaml              |   7 ++\n src/KairosCapture/MainWindow.xaml.cs           |  14 +++\n 8 files changed, 128 insertions(+), 69 deletions(-)\n",
+  "status": " M src/KairosCapture/App.xaml.cs\n M src/KairosCapture/AppDiagnostics.cs\n M src/KairosCapture/AppSettings.cs\n M src/KairosCapture/Capture/CaptureService.cs\n M src/KairosCapture/Capture/OverlaySelfChecks.cs\n M src/KairosCapture/KairosCapture.csproj\n M src/KairosCapture/MainWindow.xaml\n M src/KairosCapture/MainWindow.xaml.cs\n?? src/KairosCapture/Capture/CheckReturnSelfChecks.cs\n?? src/KairosCapture/Capture/CheckReturnSession.cs\n?? src/KairosCapture/Capture/NativeCheckReturnDesktop.cs\n?? src/KairosCapture/Capture/ReturnChord.cs\n?? tests/CheckReturnFixture/\n"
+}

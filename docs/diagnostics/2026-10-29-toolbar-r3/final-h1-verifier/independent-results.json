@@ -1,0 +1,1729 @@
+{
+  "checks": [
+    {
+      "name": "producer-control",
+      "passed": true
+    },
+    {
+      "name": "producer-control-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "control-two-bound-mark-phases",
+      "passed": true
+    },
+    {
+      "name": "producer-independent-closed",
+      "passed": true
+    },
+    {
+      "name": "producer-independent-closed-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "independent-closed-two-bound-mark-phases",
+      "passed": true
+    },
+    {
+      "name": "fresh-H1-unavailable-both-phases",
+      "passed": true
+    },
+    {
+      "name": "producer-marked-missing-repeat-waiting",
+      "passed": true
+    },
+    {
+      "name": "producer-marked-missing-repeat-waiting-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "marked-missing-repeat-waiting-two-bound-mark-phases",
+      "passed": true
+    },
+    {
+      "name": "natural-repeat-distinct-id-and-unknown-close",
+      "passed": true
+    },
+    {
+      "name": "natural-repeat-unavailable-with-original-preserved",
+      "passed": true
+    },
+    {
+      "name": "producer-optional-one-phase",
+      "passed": true
+    },
+    {
+      "name": "producer-optional-one-phase-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-one-phase-two-bound-mark-phases",
+      "passed": true
+    },
+    {
+      "name": "actual-partial-phase-shown-and-missing-phase-named",
+      "passed": true
+    },
+    {
+      "name": "producer-optional-both-phases",
+      "passed": true
+    },
+    {
+      "name": "producer-optional-both-phases-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-both-phases-two-bound-mark-phases",
+      "passed": true
+    },
+    {
+      "name": "actual-unknown-both-contexts-stays-unknown-no-unavailable",
+      "passed": true
+    },
+    {
+      "name": "repeat-defective-original-BeforeReference",
+      "passed": true
+    },
+    {
+      "name": "repeat-defective-original-BeforeReference-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "repeat-defective-original-BeforeRecheck",
+      "passed": true
+    },
+    {
+      "name": "repeat-defective-original-BeforeRecheck-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-negative-id",
+      "passed": true
+    },
+    {
+      "name": "available-partial-negative-id-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-fractional-id",
+      "passed": true
+    },
+    {
+      "name": "available-partial-fractional-id-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-string-id",
+      "passed": true
+    },
+    {
+      "name": "available-partial-string-id-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-out-of-range-id",
+      "passed": true
+    },
+    {
+      "name": "available-partial-out-of-range-id-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-closed",
+      "passed": true
+    },
+    {
+      "name": "available-partial-closed-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-not-ready",
+      "passed": true
+    },
+    {
+      "name": "available-partial-not-ready-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-revision",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-revision-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-horizontal",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-horizontal-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-vertical",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-vertical-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-crop",
+      "passed": true
+    },
+    {
+      "name": "available-partial-wrong-crop-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-sequence",
+      "passed": true
+    },
+    {
+      "name": "optional-sequence-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-revision",
+      "passed": true
+    },
+    {
+      "name": "optional-revision-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-evidence",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-evidence-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-duplicate-evidence",
+      "passed": true
+    },
+    {
+      "name": "optional-duplicate-evidence-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-mark-alias",
+      "passed": true
+    },
+    {
+      "name": "optional-mark-alias-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-firstMarkedNonDrawn",
+      "passed": true
+    },
+    {
+      "name": "optional-firstMarkedNonDrawn-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-firstMarkedMissing",
+      "passed": true
+    },
+    {
+      "name": "optional-firstMarkedMissing-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-capture-start-only",
+      "passed": true
+    },
+    {
+      "name": "optional-capture-start-only-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-capture-end-only",
+      "passed": true
+    },
+    {
+      "name": "optional-capture-end-only-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-start",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-start-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-end",
+      "passed": true
+    },
+    {
+      "name": "optional-missing-end-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "optional-pixel-verdict",
+      "passed": true
+    },
+    {
+      "name": "optional-pixel-verdict-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "only-recheck-present",
+      "passed": true
+    },
+    {
+      "name": "only-recheck-present-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "only-recheck-still-shown",
+      "passed": true
+    },
+    {
+      "name": "repeat-optional-id",
+      "passed": true
+    },
+    {
+      "name": "repeat-optional-id-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "repeat-optional-revision",
+      "passed": true
+    },
+    {
+      "name": "repeat-optional-revision-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "repeat-original-mark-alias",
+      "passed": true
+    },
+    {
+      "name": "repeat-original-mark-alias-no-real-pass",
+      "passed": true
+    },
+    {
+      "name": "repeat-published-times",
+      "passed": true
+    },
+    {
+      "name": "repeat-published-times-no-real-pass",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "name": "producer-control",
+      "source": "ActualDeployedOffscreenProducer",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\producer-control.output.json",
+      "bytes": {
+        "jsonBytes": 13847,
+        "storedLineBytes": 13849,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "57E6EA14E8EC080378E2F554C8CC9AB44631EA0056B719D2E73703DE67B37DB9",
+        "storedLineSha256": "FD5A434C5BB8AB9E684C72534C88F987B492458E07465C61F71E12191C142325",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 13849,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "producer-independent-closed",
+      "source": "ActualDeployedOffscreenProducer",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 8
+          },
+          "evidenceId": 8,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\producer-independent-closed.output.json",
+      "bytes": {
+        "jsonBytes": 12705,
+        "storedLineBytes": 12707,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "CEC5E5C8C715D811EF5E7223EF49EAD68D469643CC62EF5A07758D0A907909A1",
+        "storedLineSha256": "35050C950A2B59A7FF147CFBD1E743FFC09D8EC252FC76A8D654B3022AFA4F66",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12707,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "producer-marked-missing-repeat-waiting",
+      "source": "ActualDeployedOffscreenProducer",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [
+        {
+          "slot": "missingRepeat.result",
+          "status": "Unavailable",
+          "result": {
+            "seq": -6,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 2,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 7
+          },
+          "evidenceId": 7,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\producer-marked-missing-repeat-waiting.output.json",
+      "bytes": {
+        "jsonBytes": 16071,
+        "storedLineBytes": 16073,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "8F5CBCE53A0B63BE94361622F8B89E88B0800B1C598DA14077701A5CB98C69B2",
+        "storedLineSha256": "07D7C27E3C336798C05D6E501F6F85E8DE7D49E63D9A3ED3419CA00C053E8370",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16073,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "producer-optional-one-phase",
+      "source": "ActualDeployedOffscreenProducer",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\producer-optional-one-phase.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "AA26FAEBABC2FCD0FEF162923E972EF83108B8D0F7A45279235A43781D74E77C",
+        "storedLineSha256": "3204041CF97856B00E0F72D6101B793C02713F8FFD62F7F18D59E255D5F76B7F",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "producer-optional-both-phases",
+      "source": "ActualDeployedOffscreenProducer",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\producer-optional-both-phases.output.json",
+      "bytes": {
+        "jsonBytes": 16452,
+        "storedLineBytes": 16454,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "6EA231399165A3AAFD3B5218E734478D5B5ED046CF02962F4A0A04B2540B4025",
+        "storedLineSha256": "1145F7382D27E60217409E4319701B8C48BE0875389690274D42EBB61C8900DA",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16454,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-defective-original-BeforeReference",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "firstNonDrawn.BeforeReference has no historical context.",
+        "firstMarkedNonDrawn.BeforeReference has no historical context.",
+        "firstMarkedMissing.BeforeReference has no historical context.",
+        "marks[0].result.BeforeReference has no historical context."
+      ],
+      "unavailable": [
+        {
+          "slot": "missingRepeat.result",
+          "status": "Unavailable",
+          "result": {
+            "seq": -6,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 2,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 7
+          },
+          "evidenceId": 7,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-defective-original-BeforeReference.output.json",
+      "bytes": {
+        "jsonBytes": 15997,
+        "storedLineBytes": 15999,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "1644021AFAE6843E37105E1817D8ADDD8EB02FF5E7B8EEBE8F2B4589CAED3AF8",
+        "storedLineSha256": "FF375298936C150164D1BD222787A24E77BEA8D04D05661575A43222E2E1D84E",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 15999,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-defective-original-BeforeRecheck",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeRecheck has no historical context.",
+        "firstNonDrawn.BeforeRecheck has no historical context.",
+        "firstMarkedNonDrawn.BeforeRecheck has no historical context.",
+        "firstMarkedMissing.BeforeRecheck has no historical context.",
+        "marks[0].result.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [
+        {
+          "slot": "missingRepeat.result",
+          "status": "Unavailable",
+          "result": {
+            "seq": -6,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 2,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 7
+          },
+          "evidenceId": 7,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-defective-original-BeforeRecheck.output.json",
+      "bytes": {
+        "jsonBytes": 15997,
+        "storedLineBytes": 15999,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "2F1DA90AE93275E4820BF0A4FEC0DA9633A675DE784C44BDC052ED9DF0FD42FD",
+        "storedLineSha256": "65818C510020110BD5A8F25506C7ABFBD13A0AA881E0B501E70AB4DD2EC5C168",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 15999,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-negative-id",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has invalid ContextId."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": -1
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-negative-id.output.json",
+      "bytes": {
+        "jsonBytes": 16274,
+        "storedLineBytes": 16276,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "C816030780F74B4ACFBC419A51E0EC8CE825356938AFE38155E16307D60C3A62",
+        "storedLineSha256": "EC2EFA2D4855D59C929B05303CD3F5CC34787D7958D52F54EE53B6A2A9A67874",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16276,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-fractional-id",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has invalid ContextId."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0.5
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-fractional-id.output.json",
+      "bytes": {
+        "jsonBytes": 16275,
+        "storedLineBytes": 16277,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "3F2D3C33527AEFCE4165ABA7D5B45DB74FB056FBD9001F86065B3DAF8D9B8D25",
+        "storedLineSha256": "C318095E21F69EDBE62DF4994B57FA4F17AD1A8F904EF6BACE65AD0503F74818",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16277,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-string-id",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has invalid ContextId."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": "0"
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-string-id.output.json",
+      "bytes": {
+        "jsonBytes": 16275,
+        "storedLineBytes": 16277,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "97EB94E6CB1E25C73BCE8E03D694C74411E742A575E3F30C785A420C6C3608AA",
+        "storedLineSha256": "D32197F59665E981B33A3EB22B0493CCD6E657117EC53BB6809EEDF7042F5AEF",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16277,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-out-of-range-id",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has invalid ContextId."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 2
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-out-of-range-id.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "E36C047F7D4EFBAB4D726F56966F668B43071EB723B73511613C8593ADF11D78",
+        "storedLineSha256": "8FCE269714E3ABC21251802B406BF54B28026D81119C94A88BB1E1763B01FE17",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-closed",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference unavailable: Context is not the matching Ready revision."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-closed.output.json",
+      "bytes": {
+        "jsonBytes": 16272,
+        "storedLineBytes": 16274,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "BBD1E0D672356F7D9F8466CAF9E104F188DB1E47C404C4981CC4B207D082322C",
+        "storedLineSha256": "2D4AB98EB7DC2ADBBEF4A7918B50CBC233B228A1E80F40EE8CD4207A25051F45",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16274,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-not-ready",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference unavailable: Context is not the matching Ready revision."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-not-ready.output.json",
+      "bytes": {
+        "jsonBytes": 16276,
+        "storedLineBytes": 16278,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "52E75198FC8F3C800014755F4A94CB15DB116CAF6E6A06C037C6787BE567051B",
+        "storedLineSha256": "447894EDDD65A5B83E6528A78D27DBA5716AE49C9E14229A0F0E27865B922ADE",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16278,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-wrong-revision",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference unavailable: Context is not the matching Ready revision."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-wrong-revision.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "63FB3C7AC14C8B473649026B37CC7CFA9E5C0F578981A9F6DB7564667F57474A",
+        "storedLineSha256": "BFEC693EBA232AE06EF73ACDEA57F5B382A672C2F4038E25B97A6B11618FCC0E",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-wrong-horizontal",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "lastProbe.BeforeReference glass crop differs from the same probe toolbar geometry."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-wrong-horizontal.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "67DC7993D0FC9809A41FADCFEE89839358FD8E90740B87F1BA03B8643C93F80E",
+        "storedLineSha256": "3AFB105F9AC2E7454981F0B49C8054E430ACFC65870929D8F2B4C2F1B674B3D3",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-wrong-vertical",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference geometry differs from right alignment/clamps/flip.",
+        "lastProbe.BeforeReference glass crop differs from the same probe toolbar geometry."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-wrong-vertical.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "B8C56EA70CBAC4FF467D142221047B10DC9FB8F97127BEDF03DBA6C38FC49692",
+        "storedLineSha256": "8B5524BEABBE4307919B978AA6491D3473F0A9F37A956E903456DD843E402DC8",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "available-partial-wrong-crop",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference glass crop differs from the same probe toolbar geometry."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "Ticks": 596192822597,
+            "Utc": "2026-10-29T13:35:48.783911+00:00",
+            "ContextId": 0
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\available-partial-wrong-crop.output.json",
+      "bytes": {
+        "jsonBytes": 16273,
+        "storedLineBytes": 16275,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "6B0636722A816A39D3AFB52662D9C562A056BDCB85D4DE73E8695982543D5E7B",
+        "storedLineSha256": "867BDEB715D43FC95EB7084A6599AB3802622CADE8C2795E242CCAE7123DD5F9",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16275,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-sequence",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe has mismatched Result/Evidence identity."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-sequence.output.json",
+      "bytes": {
+        "jsonBytes": 12706,
+        "storedLineBytes": 12708,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "CF5A1A0F95DAEA41EB553536E55E3AC017964BCE068C1039CF666E6C66F99516",
+        "storedLineSha256": "AFB276691EE2E143D53884FCFFD973D3D814AB58645E5D1A0A91AB54CF23CF51",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12708,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-revision",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe has mismatched Result/Evidence identity."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-revision.output.json",
+      "bytes": {
+        "jsonBytes": 12705,
+        "storedLineBytes": 12707,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "9C87ACA3E72487D616269979B6B697C1EBF1B3E25557015A1A493F6A33A5C76E",
+        "storedLineSha256": "210D06F4B6E8CF3A797EFD18DE4886387A908F8FC5F3CD683A824148F05AE132",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12707,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-missing-evidence",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe has mismatched Result/Evidence identity."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-missing-evidence.output.json",
+      "bytes": {
+        "jsonBytes": 12500,
+        "storedLineBytes": 12502,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "9CD5156D19964F123192BE3330003980051C63DD636D25EA5CAFFAAFFD610909",
+        "storedLineSha256": "09D43C2498C30C0F4AFA1F6C7331CDD95884D6817F216AE1164CDADB2F807076",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12502,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-duplicate-evidence",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "Null or duplicate Evidence generation."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 8
+          },
+          "evidenceId": 8,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-duplicate-evidence.output.json",
+      "bytes": {
+        "jsonBytes": 12910,
+        "storedLineBytes": 12912,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "47A0812B678321FCFE5AE89F694EEDBC250A9D8580F0B7BA81A6B4BC8B37EA4B",
+        "storedLineSha256": "E8732D3693BE35CEE0AB9943A864552084EB5487F336D1B4E123D02B9F02FCF8",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12912,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-mark-alias",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "lastProbe.BeforeRecheck has no historical context.",
+        "marks[0].result.BeforeReference has no historical context.",
+        "marks[0].result.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-mark-alias.output.json",
+      "bytes": {
+        "jsonBytes": 11368,
+        "storedLineBytes": 11370,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "0305CC8FE706A47B1DF4927D8A9973ECC36CF95EDB9CE0392CF5ED831F927286",
+        "storedLineSha256": "54C8743FE4397737609930AB9F73C915CF4D5376C618914BD70E0C89AFFC93A8",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 11370,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-firstMarkedNonDrawn",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "firstMarkedNonDrawn.BeforeReference has no historical context.",
+        "firstMarkedNonDrawn.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 8
+          },
+          "evidenceId": 8,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-firstMarkedNonDrawn.output.json",
+      "bytes": {
+        "jsonBytes": 11368,
+        "storedLineBytes": 11370,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "08CAC88D515625BA447ED4403CB481111596920907525670F327025AFAD53D1B",
+        "storedLineSha256": "57AC12437AE88D5E216977D6F6D92D770ACB4F125AE2C96D699F878DF40E9EEC",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 11370,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-firstMarkedMissing",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "firstMarkedMissing.BeforeReference has no historical context.",
+        "firstMarkedMissing.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 8
+          },
+          "evidenceId": 8,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-firstMarkedMissing.output.json",
+      "bytes": {
+        "jsonBytes": 12920,
+        "storedLineBytes": 12922,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "5BF04661F6A4CB8664127FD491F24896FDD4E1DDDFF241CA3E73E8F2F9F67FEB",
+        "storedLineSha256": "8625CC9F8186E7FDF0D4CA97D8578B9C5EA3EB8CC883E29B02B604AB442648FF",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12922,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-capture-start-only",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe context phases do not bracket this capture."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-capture-start-only.output.json",
+      "bytes": {
+        "jsonBytes": 12705,
+        "storedLineBytes": 12707,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "49E67B4EBC736FE1463718A63C69B2F3EAE9A451CF9B0F8DA9151C0D24FF0E18",
+        "storedLineSha256": "7E720C0ED12674065F1A0F6784615F27DCEDD6C190E45BCB2D01E15646E394F9",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12707,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-capture-end-only",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "lastProbe.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-capture-end-only.output.json",
+      "bytes": {
+        "jsonBytes": 12705,
+        "storedLineBytes": 12707,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "9E07D172FF47B3A5FEB464B02556AFE2E73AB6C92177EEA38D06319C486CF693",
+        "storedLineSha256": "93F267624A2DC82A49F789CADE49B0991A85734810CA26FD340ED74899059BB0",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12707,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-missing-start",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "lastProbe.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-missing-start.output.json",
+      "bytes": {
+        "jsonBytes": 12681,
+        "storedLineBytes": 12683,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "5AD835FCFFC8AC819A535DAFCA8830806A46CB66706B1F7DB8F20B10847F4201",
+        "storedLineSha256": "4F38BCFA43E5085183A76EDDE47360C7A0CA8829ED611B54EECFD6B4D88199DD",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12683,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-missing-end",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe context phases do not bracket this capture."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-missing-end.output.json",
+      "bytes": {
+        "jsonBytes": 12683,
+        "storedLineBytes": 12685,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "81F5FFBAE08A917CE17B62A21B49649A34A2F444334C2366170BBFC33103E909",
+        "storedLineSha256": "5975EAB0DF052416A6241E71F5B6A3CA15786BAC344BAE6E3F212A1422C6B1C8",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12685,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "optional-pixel-verdict",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "lastProbe.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\optional-pixel-verdict.output.json",
+      "bytes": {
+        "jsonBytes": 12705,
+        "storedLineBytes": 12707,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "461C9C332AA7E56F04562DD7829171C95E52E9B5950055696CC2F1B56182133F",
+        "storedLineSha256": "2B9B2F059B6030256B4BCE228F4BCA121593CF9FD315891E9D7099E1275B99FF",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 12707,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "only-recheck-present",
+      "source": "SyntheticBoundaryMutation",
+      "expected": true,
+      "actual": true,
+      "problems": [],
+      "unavailable": [
+        {
+          "slot": "lastProbe",
+          "status": "Unavailable",
+          "result": {
+            "seq": 9,
+            "verdict": "Unknown",
+            "reason": "ReferenceInvalid",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": -2146233079,
+            "captureMs": 0,
+            "revision": 4,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 9
+          },
+          "evidenceId": 9,
+          "missingPhases": [
+            "BeforeReference"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": {
+            "Ticks": 596194692178,
+            "Utc": "2026-10-29T13:35:48.9708688+00:00",
+            "ContextId": 0
+          },
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\only-recheck-present.output.json",
+      "bytes": {
+        "jsonBytes": 16378,
+        "storedLineBytes": 16380,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "B8CA7B5726320F38F4449181E70E7D2DD71887C20A97F84386E9B0CE3EF17608",
+        "storedLineSha256": "590AF5B764AB473397440E7B9FD98F3E440A97D4C6A9D68BE6103D4B07CDA784",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16380,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-optional-id",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "missingRepeat.result.BeforeReference has invalid ContextId."
+      ],
+      "unavailable": [
+        {
+          "slot": "missingRepeat.result",
+          "status": "Unavailable",
+          "result": {
+            "seq": -6,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 2,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 7
+          },
+          "evidenceId": 7,
+          "missingPhases": [
+            "BeforeRecheck"
+          ],
+          "beforeReference": {
+            "ContextId": 9999,
+            "Ticks": 0,
+            "Utc": "2026-10-29T13:35:48.6233316+00:00"
+          },
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-optional-id.output.json",
+      "bytes": {
+        "jsonBytes": 16137,
+        "storedLineBytes": 16139,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "D8323FF9B40F54C3A9897560D9676BF3300BDC6B1614F206DBD1A1C21056BFE0",
+        "storedLineSha256": "20D0EB6F1B42D593362E4F3B2FED1295900C21A116121330B385C81F1C54E034",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16139,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-optional-revision",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "missingRepeat.result has mismatched Result/Evidence identity."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-optional-revision.output.json",
+      "bytes": {
+        "jsonBytes": 16071,
+        "storedLineBytes": 16073,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "78D302448176DF6C2241F26BD0F8133F84FC7D47510934D2D7389C065C203AA4",
+        "storedLineSha256": "A00F18B69C0A324E5A4492AED16127E76BC2EF364D4206A5F050B7EBDE8092CB",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16073,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-original-mark-alias",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "lastProbe.BeforeReference has no historical context.",
+        "firstNonDrawn.BeforeReference has no historical context.",
+        "firstMarkedNonDrawn.BeforeReference has no historical context.",
+        "firstMarkedMissing.BeforeReference has no historical context.",
+        "marks[0].result.BeforeReference has no historical context."
+      ],
+      "unavailable": [
+        {
+          "slot": "missingRepeat.result",
+          "status": "Unavailable",
+          "result": {
+            "seq": -6,
+            "verdict": "Unknown",
+            "reason": "Closed",
+            "drawn": null,
+            "discriminative": 0,
+            "present": 0,
+            "absent": 0,
+            "controlsMatched": 0,
+            "code": 0,
+            "captureMs": 0,
+            "revision": 2,
+            "captureStartedTicks": 0,
+            "captureEndedTicks": 0,
+            "evidenceId": 7
+          },
+          "evidenceId": 7,
+          "missingPhases": [
+            "BeforeReference",
+            "BeforeRecheck"
+          ],
+          "beforeReference": null,
+          "beforeRecheck": null,
+          "reason": "Unmarked probe ended before capture and both historical phases completed"
+        }
+      ],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-original-mark-alias.output.json",
+      "bytes": {
+        "jsonBytes": 15975,
+        "storedLineBytes": 15977,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "78E42AFB94C1878DB072930FB3A5A90E29E1FD36CDC3B802958138C3ECFF5092",
+        "storedLineSha256": "E3FFDDF96060F556BC9CCAEE3A435804180D5D2E703DA604C6A8098B4A9E0062",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 15977,
+        "lineOffset": 0
+      }
+    },
+    {
+      "name": "repeat-published-times",
+      "source": "SyntheticBoundaryMutation",
+      "expected": false,
+      "actual": false,
+      "problems": [
+        "missingRepeat.result.BeforeReference has no historical context.",
+        "missingRepeat.result.BeforeRecheck has no historical context."
+      ],
+      "unavailable": [],
+      "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\independent-cases\\repeat-published-times.output.json",
+      "bytes": {
+        "jsonBytes": 16071,
+        "storedLineBytes": 16073,
+        "actualLineEnding": "CRLF",
+        "actualLineEndingBytes": 2,
+        "jsonSha256": "29CAB530A7B037C4052093853427E244091424BBB20FCC2B3097636E61D71765",
+        "storedLineSha256": "11C3563A641715850E8ACE903C872E255DE854611CD20EDA5207BBFED7181B23",
+        "fileReadCount": 1,
+        "fileBytesAtRead": 16073,
+        "lineOffset": 0
+      }
+    }
+  ]
+}

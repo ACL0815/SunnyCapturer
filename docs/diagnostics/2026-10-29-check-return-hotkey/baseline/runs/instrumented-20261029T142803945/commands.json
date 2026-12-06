@@ -1,0 +1,117 @@
+[
+  {
+    "name": "window-A",
+    "pid": 44236,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "window",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "A"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:04.1322766Z"
+  },
+  {
+    "name": "window-B",
+    "pid": 73632,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "window",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "B"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:04.1814197Z"
+  },
+  {
+    "name": "external-A",
+    "pid": 41088,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "external-A"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:04.9110784Z",
+    "exitCode": 0
+  },
+  {
+    "name": "owner-foreground",
+    "pid": 62088,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "owner-foreground"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:09.0364369Z",
+    "exitCode": 1
+  },
+  {
+    "name": "owner-visible-A",
+    "pid": 38916,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "owner-visible-A"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:12.6661941Z",
+    "exitCode": 1
+  },
+  {
+    "name": "focus-B-before-close",
+    "pid": 28420,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "focus-B-before-close"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:14.8298340Z",
+    "exitCode": 1
+  },
+  {
+    "name": "alt-already-A",
+    "pid": 54072,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "alt-already-A"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:15.9600987Z",
+    "exitCode": 0
+  },
+  {
+    "name": "alt-kairos-direct",
+    "pid": 23328,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "alt-kairos-direct"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:18.0671789Z",
+    "exitCode": 0
+  },
+  {
+    "name": "alt-kairos-hide",
+    "pid": 70292,
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+    "arguments": [
+      "run",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\instrumented-20261029T142803945",
+      "alt-kairos-hide"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "startUtc": "2026-10-29T14:28:21.0873041Z",
+    "exitCode": 0
+  }
+]

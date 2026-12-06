@@ -1,0 +1,25 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const Module = require('node:module');
+const engine = require('../deployment/Deployment.Engine.cjs');
+const output = path.resolve(__dirname, '../../../../artifacts/check-return-deployment-prep/fix-r2-baseline-' + Date.now());
+fs.mkdirSync(output, { recursive: true });
+const old = new Module(path.resolve(__dirname, '../deployment/Deploy-CheckReturn.cjs'), module);
+old.filename = path.resolve(__dirname, '../deployment/Deploy-CheckReturn.cjs');
+old.paths = module.paths;
+old._compile(fs.readFileSync(path.join(__dirname, 'before/Deploy-CheckReturn.cjs'), 'utf8'), old.filename);
+const ready = path.join(output, 'ready'); fs.mkdirSync(ready);
+fs.writeFileSync(path.join(ready, 'KairosCapture.exe'), 'old-synthetic-release');
+const productSources = ['AppSettings.cs', 'Capture/ReturnChord.cs', 'Capture/HotkeyGesture.cs'].map(name => {
+  const file = path.join(output, 'src/KairosCapture', name); fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, 'synthetic');
+  return { path: 'src/KairosCapture/' + name, bytes: 9, sha256: engine.sha('synthetic') };
+});
+fs.writeFileSync(path.join(output, 'src/KairosCapture/Unbound.xaml'), 'unbound input');
+const file = path.join(output, 'candidate.json');
+fs.writeFileSync(file, JSON.stringify({ schema: 'check-return-release/v1', readyPath: ready, files: engine.manifest(ready), productSources, verification: 'preparation candidate only' }));
+const accepted = Boolean(old.exports.validateBinding(file, output, ready));
+const result = { reproduced: accepted, failure: 'preparation candidate accepted with unbound XAML and no independent PASS receipt', expectedCandidateRejected: false, actualCandidateAccepted: accepted, nativeCalls: 0, productProcessEffects: 0 };
+fs.writeFileSync(path.join(output, 'result.json'), JSON.stringify(result, null, 2));
+console.log(JSON.stringify({ ...result, evidence: output }));
+process.exitCode = accepted ? 0 : 1;

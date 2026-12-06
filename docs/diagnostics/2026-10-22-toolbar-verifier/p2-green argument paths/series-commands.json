@@ -1,0 +1,32 @@
+{
+  "commands": [
+    {
+      "name": "argv-roundtrip",
+      "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "arguments": [
+        "-NoProfile",
+        "-File",
+        "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+        "--owned-synthetic-only",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\p2-green argument paths\\fixture output",
+        "",
+        "literal\"quote",
+        "trailing slash\\",
+        "two slashes before quote\\\\\"",
+        "Grüße 日本語",
+        "line one\nline two",
+        "$(literal);&|"
+      ],
+      "workdir": "C:/Users/Axel_desktop/.t3/projects/kapture",
+      "startedUtc": "2026-10-22T19:56:32.3073263+00:00",
+      "first": null,
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\p2-green argument paths\\series\\stdout.log",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\p2-green argument paths\\series\\stderr.log",
+      "pid": 55628,
+      "startTimeUtc": "2026-10-22T19:56:32.3101666Z",
+      "exitCode": 0,
+      "exited": true,
+      "finishedUtc": "2026-10-22T19:56:34.2941839+00:00"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-10-29T11:22:12.6447449+00:00",
+  "passed": false,
+  "exitCode": 1,
+  "checks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 123,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 2084,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "durationMs": 39856,
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "failed",
+      "durationMs": 34350,
+      "errors": [
+        "MissingRepeatInteractionDuringCapture: Interaction during repeat capture must remain Changed without replacing the original or retrying. IsMouseOverCache"
+      ]
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 23286,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "durationMs": 2009,
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 53,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 2,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 38,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 272,
+      "errors": []
+    },
+    {
+      "name": "restart",
+      "status": "passed",
+      "durationMs": 297,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+    "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+  ]
+}

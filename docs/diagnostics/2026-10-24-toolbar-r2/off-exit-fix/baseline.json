@@ -1,0 +1,3176 @@
+{
+  "capturedUtc": "2026-10-24T01:25:01.8713538+00:00",
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "gitStatus": [
+    "A  docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "A  docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "AM docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "M  src/KairosCapture/App.OverlayDiagnostics.cs",
+    "M  src/KairosCapture/App.xaml.cs",
+    "M  src/KairosCapture/AppDiagnostics.cs",
+    "M  src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "M  src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "A  src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "M  src/KairosCapture/Capture/RegionOverlay.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "A  src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "A  src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "M  src/KairosCapture/KairosCapture.csproj",
+    "A  tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+    "A  tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "A  tests/ToolbarProbeFixture/Program.cs",
+    "A  tests/ToolbarProbeFixture/Round1Reference.cs",
+    "A  tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "?? docs/diagnostics/2026-10-22-toolbar-baseline/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/copy-identity.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-safety.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/fix.diff",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/input-evidence.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-measurement.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red/",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/summary.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review-final-r3.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review-origin.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-comment-review.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-decisions.tsv",
+    "?? docs/diagnostics/2026-10-22-toolbar-design-decision.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-design-review.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/",
+    "?? docs/diagnostics/2026-10-22-toolbar-dispatch.tsv",
+    "?? docs/diagnostics/2026-10-22-toolbar-escalation.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/MATRIX.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/copy-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/final-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/final-safety.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/fix.diff",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/fixture-compile.json",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green product spaces/\"",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/green-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/n1-red-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/n1-red/",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-green argument paths/\"",
+    "?? \"docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red argument paths/\"",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/p2-red-public.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-fix-r3/write-final-manifest.ps1",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-handoff-identity.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-final-handoff.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-grounding.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt1-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/attempt2-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/final-verification.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/fixture/",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/predecessor-baseline-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-copy-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-extra-evidence-manifest.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-run.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/recovery-first-self-test.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-implementation/self-test/",
+    "?? docs/diagnostics/2026-10-22-toolbar-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-origin-integration/",
+    "?? docs/diagnostics/2026-10-22-toolbar-performance-diagnosis.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-fix-r1-integration.json",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-fix-r1/",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-opus-integrated-r2-blocked.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-opus-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-sol-integrated-r2.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-review-sol-r1.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-verification-input/",
+    "?? docs/diagnostics/2026-10-22-toolbar-verifier-matrix.md",
+    "?? docs/diagnostics/2026-10-22-toolbar-verifier/",
+    "?? docs/diagnostics/2026-10-24-toolbar-opus-review/",
+    "?? docs/diagnostics/2026-10-24-toolbar-r2/",
+    "?? docs/diagnostics/2026-10-24-toolbar-review-addendum.md"
+  ],
+  "indexPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\.git\\index",
+  "indexSha256": "1BF8A9CF04C95414086E8BB38B95F164E5DEB5626549C3EF0549752349ADB76D",
+  "files": [
+    {
+      "path": "_coverpage.md",
+      "sha256": "04EDC61784B8E8F2213AB1229BDEA923D3FD7A59FB8795F09C159D63513E3BC2"
+    },
+    {
+      "path": "_media/images/en_windows_protected_your_PC_and_run.jpg",
+      "sha256": "714BCD6EFB5DB37DECEB210648A040A2DBABBFB7E04BCB49D5413D73C6C50574"
+    },
+    {
+      "path": "_media/images/run_exhibition/ARM64_Deepin_V23.jpg",
+      "sha256": "47DAEE202FC948C5BA3A1D2349632A07BE450D2A43708BEF22EC761754960C0A"
+    },
+    {
+      "path": "_media/images/run_exhibition/Debian12_01.jpg",
+      "sha256": "304E02692529459F740CB2F031D74BBEA9F223F33F0B0D800E3CE51E3E450150"
+    },
+    {
+      "path": "_media/images/run_exhibition/Debian12_02.jpg",
+      "sha256": "6032CDF2084E649B8747DD21BD34B5EBA407914C6A6208100FC5B2A2648521E2"
+    },
+    {
+      "path": "_media/images/run_exhibition/Debian12_03.jpg",
+      "sha256": "5315968010FBF0AD93C9E427534BB498D5D16D32FB87F4645E126D748B61588B"
+    },
+    {
+      "path": "_media/images/run_exhibition/Deepin23_01.jpg",
+      "sha256": "8F9A603DDFF40014B307F2C7DB87FE0F847CF6F31B599B5114AB03FD4EF362F3"
+    },
+    {
+      "path": "_media/images/run_exhibition/Deepin23_02.jpg",
+      "sha256": "E2E82F4815958C20F05A2620134CE3B64A0BEE85A3E323F89A2E0137C887BD16"
+    },
+    {
+      "path": "_media/images/run_exhibition/Deepin23_03.jpg",
+      "sha256": "5CBE2A34834642782A7A2A73EE4383FC598A964EB130ADBCE16E5651913941C7"
+    },
+    {
+      "path": "_media/images/run_exhibition/Loongson_Deepin_V23.jpg",
+      "sha256": "38056657F942E480571099C138E04686F2862DDC20779F3651DB468DE4EE652C"
+    },
+    {
+      "path": "_media/images/run_exhibition/macOS13_01.jpg",
+      "sha256": "1FE70B639ED49FCDA9BD128E540CF73580A15C1C7E8149758013BB43FB385673"
+    },
+    {
+      "path": "_media/images/run_exhibition/macOS13_02.jpg",
+      "sha256": "A2A05E7C1ACF495895D8C6176D0F73C4D5D1B82F61C1C8B537C92F237C9ED795"
+    },
+    {
+      "path": "_media/images/run_exhibition/OpenKylin2.0_01.jpg",
+      "sha256": "8A9DFE7638D83C4A539A0854BA30EB1DCEE01885AC46D59BCC1C35DE8B716EF3"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu20.04_01.jpg",
+      "sha256": "78392495DB0A9490A4061DF644F868C2178D4B3B2F31426C6D65F714A7A8059E"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu20.04_02.jpg",
+      "sha256": "46FC3F23A902E855411587444A817E9EA85EA32F7FC5823D671D502769771DC6"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu20.04_03.jpg",
+      "sha256": "CA833E39AA93291644D26C9FD0B1831AC8347DADEB136C3DC92A8CA21F4946F8"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu24.04_01.jpg",
+      "sha256": "567AE00F50211419C8F4E5620E7F2F72D1BE756E9C587E99C282A46546451754"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu24.04_02.jpg",
+      "sha256": "5CAC2DB07B136D16C458477F085FDB62D143542E6C0524D483823B086B8F4039"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu24.04_03.jpg",
+      "sha256": "61158CAE8168DF0B172D4BC7E34814701DA6F99D208945D88F4934109ED3E27F"
+    },
+    {
+      "path": "_media/images/run_exhibition/Ubuntu24.04_04.jpg",
+      "sha256": "D3F01656F34908064963C5FBCBC7FF20DCE40CBD16E133923CDA49209978566E"
+    },
+    {
+      "path": "_media/images/run_exhibition/win11_01.jpg",
+      "sha256": "6BDADEF8487797B57787F74504E82151E6E575C15711575FA2598A917078064C"
+    },
+    {
+      "path": "_media/images/run_exhibition/win11_02.jpg",
+      "sha256": "00BCB8047BCBBB00DD03B38969C50665504520DE3C2C8F397093EE502B093DAE"
+    },
+    {
+      "path": "_media/images/run_exhibition/win11_03.jpg",
+      "sha256": "DC4AC5EC14218AB4FA5C462A3B3B81632D62461E27640BCC89DFC5B0143485F7"
+    },
+    {
+      "path": "_media/images/zh_windows_protected_your_PC_and_run.jpg",
+      "sha256": "1924B3E3A216CA88FCE5F07023EF66C5390E1215EBD4024BA078E6D59C33DBA5"
+    },
+    {
+      "path": "_media/img/copy_dark.svg",
+      "sha256": "15724C53516203D8C32C2E2BD63304F9D301010E8CC5AD294699DB7A2BFE8D3C"
+    },
+    {
+      "path": "_media/img/counter_dark.svg",
+      "sha256": "DDBE5EFBC328C848D3CB870B2595539B88A592929E07A4CC2D9094C85A1C9716"
+    },
+    {
+      "path": "_media/img/image_dark.svg",
+      "sha256": "C41A89E6471A996328D8CFC8772E8E2CB9E542661313FD4A4486A93B3679779E"
+    },
+    {
+      "path": "_media/img/pin_dark.svg",
+      "sha256": "DE06D9B140DDEFC4D98FDC03D995D990BD88E90724F8A0F08870CF4D537CD885"
+    },
+    {
+      "path": "_media/img/save_dark.svg",
+      "sha256": "0310DB7D2EF438C88EFCFA8FF4165AC0BC4DF029730666308CA24650A5DDEE55"
+    },
+    {
+      "path": "_media/img/save_file_dark.svg",
+      "sha256": "5F63ABB7F108B776BDB3A3790678A51673A82BFB34187ECF8B3AD8B2E6BAD90B"
+    },
+    {
+      "path": "_media/SunnyCapturer_01.png",
+      "sha256": "F95764AE88DFF79C4FCEED96F715F13074453772A5B9C9DBA71A7BA7C2524E19"
+    },
+    {
+      "path": "_sidebar.md",
+      "sha256": "34B0F5C080DE454EB50C3360ABDAC717C716B00D62D63EDA6BD99BB4EC01AD5C"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "sha256": "6D4C6F835DEEF29EC55174F79C7897D25DF64C0CD74C468D13393BBE2F8EF5A2"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5A291BDB37D1F01E0EE59ED377710ABAE08CBFBB10AD4671EB717C42E8DEC635"
+    },
+    {
+      "path": ".nojekyll",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "acknowledgement.md",
+      "sha256": "C4ACA2B198BDD81873166994CE84A75D5E4F54AB3D6707D059976089F8C377EE"
+    },
+    {
+      "path": "changelog.md",
+      "sha256": "548EA420E35B82C2CC01176E40C8AC3F7AEC0A3FFC782D872B4181B0A30264C3"
+    },
+    {
+      "path": "CNAME",
+      "sha256": "9179807E8938EEB1057DCB9D1B2F99F7748DEBCDEA2733179B764D908CBFFB37"
+    },
+    {
+      "path": "development_technology.md",
+      "sha256": "209809D0BD953A6908D322A8DAF9B821DE3F623C4AB111EEB6CC5B481D4C5967"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "sha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+      "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+      "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+      "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "sha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "sha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "sha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+      "sha256": "DEB8636867CE2D196B69C11486C5E2EFE5288D717945E44B6C2CE34AE4934156"
+    },
+    {
+      "path": "docs/kairos/ABNAHME.md",
+      "sha256": "825120DD8CAB2C40084F3E304BA9538F03EF07277217F33F71C8947BC9FB7BE9"
+    },
+    {
+      "path": "docs/kairos/ARCHITEKTUR.md",
+      "sha256": "659466AE2BA9821ACC9D763CD557476F1063DF873BBAA22AA30F27603827DF65"
+    },
+    {
+      "path": "docs/kairos/CLEANUP-REVIEW.md",
+      "sha256": "906375308CBE4D09A8B919355A278BE1A648B1CAEECC95760F0A05AADFBA0295"
+    },
+    {
+      "path": "docs/kairos/ICONS.md",
+      "sha256": "34DFBF63404D5FBF1025D110DC48246230B834128B4FDFBCDFDF3BD7A6B13D66"
+    },
+    {
+      "path": "docs/kairos/OAUTH.md",
+      "sha256": "E5C8DDCD203195F360751813F0787A5A8F869F0DEBB9F5B3E714F665A3AFC990"
+    },
+    {
+      "path": "docs/kairos/OVERLAY-ABNAHME.md",
+      "sha256": "4CBB509CB171CF7CE848F1B72A8470488CB21D61140769172FD004EE83C652BD"
+    },
+    {
+      "path": "docs/kairos/OVERLAY-DIAGNOSE.md",
+      "sha256": "816BB0174677A497EF94DF4BD2E9985A45700F4AC70EC0316660EE58881A4095"
+    },
+    {
+      "path": "docs/kairos/OVERLAY-URSACHEN-LEDGER.md",
+      "sha256": "268D091C885B8185ED8CC9FA0CE98413AED56A7915283EB8630FF532A120B1A6"
+    },
+    {
+      "path": "docs/kairos/reverse/architecture-extra-evidence.json",
+      "sha256": "7E2CB418E3D4C99E5D338529A1C7BB3E26D42F63D8738B658901930CBE6F9C71"
+    },
+    {
+      "path": "docs/kairos/reverse/ARCHITEKTUR-ABWAEGUNG.md",
+      "sha256": "2A109C2A7E15C0FA4A3DB307A01FBF5CCE423CA4BD983FB2C0AF71B9BDBE9512"
+    },
+    {
+      "path": "docs/kairos/reverse/befunde.html",
+      "sha256": "1A0C221AD9AD8263EE57D644E166839B21BFD70F870C0FAAA5804380955348B8"
+    },
+    {
+      "path": "docs/kairos/reverse/FLOTTE.json",
+      "sha256": "72F723D1A3D7706381906C4C328447C69E7B7D4879A75EBABD8332DA84C75C63"
+    },
+    {
+      "path": "docs/kairos/reverse/native/.gitattributes",
+      "sha256": "A129212D9E1EC8E51B0E0932658468FA5448E4CB434F6E688261DA5372255818"
+    },
+    {
+      "path": "docs/kairos/reverse/native/acquisition.json",
+      "sha256": "9C8EE9DF3BF7152421FCB23F8A4B180333F8FF77F033D1E3407382E20E6F00DD"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence-index.json",
+      "sha256": "8E878592DFE816E2B0F1A64F7693F483649BC9E3B114DE76BBF486D765BC7890"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/001-open.json",
+      "sha256": "125FEBF311DF81CBFE480A17D50C62FC8BF15F495F72D34429CBB759097583F9"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/002-session.json",
+      "sha256": "625A09567C5A79E422F86032AD204E280B1050EC27FADD715155FF678B07409B"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/003-screenshoter-metacall.json",
+      "sha256": "8C723A6E8CBE90032E84D144C6B3170BBA4CA33D2E11FBABB4E7B264B1322306"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/004-capturer-metacall.json",
+      "sha256": "E3E5093D0935879BDDEC1B5E8C2D8BF874AFAED434E67ADA14351B0DA9E26AE1"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/005-editingmenu-metacall.json",
+      "sha256": "4B3C3F55E5F8FC54D7DFCC4477725AE3F55DDEF2FDDD6915539D85B11D1F12F1"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/006-communication-metacall.json",
+      "sha256": "920B97CF6CE66EDB4E43F55DAF08EC40B15286D85FE8CE60B5FC2EDE9F23123B"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/007-undostack-push-xrefs.json",
+      "sha256": "5FB6C1DADDAE62ED276A1D850AB149916652F7FB7784E461D6AEF5AE6C4849C9"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/008-undostack-undo-xrefs.json",
+      "sha256": "A7656C596907F84B874AB39EE86F75D44A4ED3DF78EA456C3C4953B166F730AC"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/009-undostack-redo-xrefs.json",
+      "sha256": "E4284885A33D16762A5BDC04C0B70F7420CB747B4529CA587BC56AD67B652065"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/010-grabwindow-xrefs.json",
+      "sha256": "C14BE371DED775D00AC0E6200F725013290E45F0F762BBBEC3678CA5D430B51B"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/011-session-ready.json",
+      "sha256": "306D5E39FCEBBB0EF1CAACE6FA497F63C1DFA4557424C6522D64C64C6A66FD3D"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/012-createitem.json",
+      "sha256": "ADE3885D00385C250C0D601A187689F3B9A5D8918BA8C188A7D81C888348506C"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/013-finishitem.json",
+      "sha256": "39450A87AD843F3452C073139DF4B6FC50DB56FD7846CB8F605A32AA41621DB9"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/014-snip.json",
+      "sha256": "B8D39C4500D8B27999E9230DA24848BA71FE2AB9FD3F71472988A9DCB8BE430B"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/015-extracttext.json",
+      "sha256": "F96465392A426564F62C25020C478251A82E5A8FFC87D2F3F5A067DE690327AB"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/016-screenshot.json",
+      "sha256": "EABD2D876CBD678EC6C8E6D14154F0E6E5A67588F77B10CF250F8D724C1679AC"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/017-oncapture.json",
+      "sha256": "EC6E85389BC5624C2E8203B818BD2787CA89257124D5A70992B82CB8907A639C"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/018-onsave.json",
+      "sha256": "41CD052E1BE28B9DE37D16C70540F3DF615A4C0B23053FA907885699D0AB7B6E"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/019-copy.json",
+      "sha256": "0F73114E1EF880FA12A3B3D26797EF2A10D522E7AD59EF146E28A7993F9BD5F3"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/020-pin.json",
+      "sha256": "39AF82FE5984CA7D4EB5370AA2ED4AA430829241967DCCA771B753FE34607260"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/021-undo-handler.json",
+      "sha256": "7F7B3A68FC6C4FF9EDE9EB6DE6BFC68F20B9684DFBD50025EDFCB0E098B90CC6"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/022-redo-handler.json",
+      "sha256": "2740C8D5738198B2EE817A9D11283C89CA050B30B35EF34A31FFD965D7272B34"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/023-undo-connect.json",
+      "sha256": "1DF48F6006723A0F45A9473DD3B2DAE5A963F0F486F7E04C0AEA2B61D4B355DA"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/024-redo-connect.json",
+      "sha256": "91FD3CD88AE68ACE35BBA14CFBB85248046BFB20AE9F5A39EC3038680B2E9982"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/025-text-constructor.json",
+      "sha256": "227B21A47316A2947905EEFED40A70FCAB0E7E867BD6BEF0ECBA9E49BFEBC26C"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/026-shape-constructor.json",
+      "sha256": "EE4087B851A8922C833A5454412DF4C8B45DF654991B2F6418383D23BBC74876"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/027-add-command-constructor.json",
+      "sha256": "612D457E5B987BEACB2DCAD2F6B719B441B60CC125D785485B165D3AEA267073"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/028-scene-add-wrapper.json",
+      "sha256": "49372F0009FC334A7359F544F3FF5B37B28A70DE62B5D9CD84D442DD4F4C1E43"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/029-ocr-timer-callback.json",
+      "sha256": "348B912A3A8BE4CC4B7D623973DB612FC8FF4412F5CFE8D50EC985899281535A"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/030-communication-ocr.json",
+      "sha256": "1D38576D4F7A00A03287FCC25AA79DAB304D597D0E2BCB80C53C821AD2008187"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/031-start.json",
+      "sha256": "5CE88FE8128AC421C93E0A1F4AA62C07E0F75CA884708994C6E76508980063F5"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/032-screenshoter-constructor.json",
+      "sha256": "A08EF1DE99CAF925437B7B520EA5F0EEAB3B985FCD88293D8F3F187F0BC15EF3"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/033-ocr-dispatch.json",
+      "sha256": "5AE0112A056D0AFEEFB865D79B4A1502B653C7FAB6D6C7D3EDD0E2A4878B5349"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/034-created-command-references.json",
+      "sha256": "17B3B57E03513005D4CFBD1CF496C8EBC7F4D6972543618482A4ADE5793E238C"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/035-ocrui-metacall.json",
+      "sha256": "8705B9A001C0B4DA1C7CFFAC362E9BAA98071F5E2A48EF139513C50B3FF6514F"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/036-ocrui-load-pixmap.json",
+      "sha256": "8634EA0CDB0A8AD66CB352685E7A2224F744929DAC568F0EA6136B6E5A80A64B"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/037-created-command-vtable.json",
+      "sha256": "A52EA75E26CBC024D818E2DC213A571B46E7012DF25F48C0274A2F0A893C8FA2"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/038-imageview-metacall.json",
+      "sha256": "23A092C6599D137B367B1F198F30AC0BD8C0E9FCB7F6EB79FE23C262557B84B2"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/039-created-command-slot1.json",
+      "sha256": "8FB49644E10368F200FE8C502DB1CBCAC640240E02B5C4F819CE40B8E42668B7"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/040-created-command-slot2.json",
+      "sha256": "D6C50FE054F63D933E33CC1340BF40D054B3504DA8D8D827DBCABF57810E5D6E"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/041-imageview-ocr-input.json",
+      "sha256": "CD06CF0B8361F2E635F722EB2F3CC0B7CB822B4105C659F3A093F1DB45447743"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/042-ocr-engine-dispatch.json",
+      "sha256": "074B9FF5B085816DC57722C9C4A5442A37DBEAF78CDBBEF31D76ADA66DB5DE1D"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/043-ocr-backend-job.json",
+      "sha256": "7A8D98BC4342BA4B6A6CB3CAACDE0A0E72E9494CC20777EF98B604D55C7297CF"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/044-offline-availability.json",
+      "sha256": "D37FA6923B5C69210D2DE1E3D61D63099988BB6CA52CB212145371F9F5A6BFEA"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/045-paddleocr-initialize.json",
+      "sha256": "E014DD81AD792D06F148BFDC17ADECA6643FE35F60D00885F6EB8FAE564E0C74"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/046-paddleocr-call.json",
+      "sha256": "EEFB65809C7474499B5BD9318EB6C393F56287C140D7F4CF40F221DD2504B36A"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/047-paddleocr-library-bindings.json",
+      "sha256": "A25D5A1C18DE9A39BDA568AF4CD6FC63F20DE5348D7CBE6BBE00102936BC3DBB"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/048-export.json",
+      "sha256": "79F6794A7D10C3060201F179971C9780EF27920F5CDD2C79FDE67A35D764CD81"
+    },
+    {
+      "path": "docs/kairos/reverse/native/evidence/049-close.json",
+      "sha256": "6808826E0EACDE0A4F9B786913F274360A3358B7ACCC2C7C11590B08427C5549"
+    },
+    {
+      "path": "docs/kairos/reverse/native/rea-evidence-bundle.json",
+      "sha256": "D4470CA5E0E64F9B8C6D50569064EE26776B41C8A7B1F5442BCE8FFB72058DA9"
+    },
+    {
+      "path": "docs/kairos/reverse/native/README.md",
+      "sha256": "CBD2598AA9EE13FE227D961221B810C3C0C73B9F43565D27EB5625F74C6F1777"
+    },
+    {
+      "path": "docs/kairos/reverse/native/requests.jsonl",
+      "sha256": "829B5F40C74D74C81C46FD230C5981177205ADF1F6F4795398B6EB6E729ABA65"
+    },
+    {
+      "path": "docs/kairos/reverse/native/seeds.json",
+      "sha256": "79460F3EFED27C2EDEA904096C49ED2B04684AB6FEE09EEF25BA3B1F87E0090C"
+    },
+    {
+      "path": "docs/kairos/reverse/native/setup-plan.json",
+      "sha256": "2F3D23FAED600F568C6E0687DF7AC3E01542BCE343A45794354D60B4922E7435"
+    },
+    {
+      "path": "docs/kairos/reverse/native/verification.json",
+      "sha256": "7B8A79EEF962BE2F7184051DB6D96B668A112F813ABD181142E3107C3A4B70A2"
+    },
+    {
+      "path": "docs/kairos/reverse/OPENAI-OAUTH-VERTRAG.md",
+      "sha256": "9B4162CFBE4A6476EEF082694511D4CABFF046D2737427D2452CEF55DB20D324"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/.gitattributes",
+      "sha256": "25EC99B26FE658284B8F0F6BFDAB15A27DF1B9AD3BA9407FD8F470A39DFF798D"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/deferred-requests.json",
+      "sha256": "FFC122E1C9EBEC6B8F204D72E117357ECD47A5FDA7B817D6626C92868790A502"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/evidence/001-open.json",
+      "sha256": "F0D3D734E465520192CF4143EF867281F1447E9BC560DD39F67EE4347ECCDF3D"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/evidence/002-session.json",
+      "sha256": "45DC8681791442338DE6BC6C7449EA890FC0133E56B3BEFAD057A457B2421856"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/evidence/003-selector-metacall.json",
+      "sha256": "2409AD39D10BBB5E1E3E662C3339DB9FD1E13ACB55088B2BC44942B879100260"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/evidence/004-names.json",
+      "sha256": "DC064E008453520FBDDB954212AF1C75DF4A47787F1A4880F31CE8A6A03843B6"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/evidence/999-emergency-close.json",
+      "sha256": "4C65836D95BC6AC77E9BC3FC648B489B993CF578552B32A7A4E42F20A9043F2E"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/investigation.json",
+      "sha256": "38E5FF18960BEFD1895AA9814EA6DD69787D589ACF546E7E051243291F8DC533"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/manifest.json",
+      "sha256": "44CF31EDBE4293DF5DBC55C94A3585B19ABFA65156F43EB1F3EF6D0303D787BA"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/provider-ghidra-retry-checkpoint.log",
+      "sha256": "6981AF035EAE6AEBD9C0A962B3C14112F944944C22BB011066333900253DA064"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/provider-stderr-after-first-timeout.log",
+      "sha256": "F3B3C24975B661A7B7F7539A7A9422A8FA9EEDBE3F09BDA097F322FDC5780CD1"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/provider-stderr-final.log",
+      "sha256": "C30FECB7B8C507FE73EC24FB24A41AD004C5C4518799918521E01BEE55E8D7AA"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/README.md",
+      "sha256": "B0BFF3ACDDE2192D4E2A39BE4C4C31D8EDB073AD0383270F40230CDD9BF6BD82"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/requests.jsonl",
+      "sha256": "CFFF72AB4EF44FBE936EB9BFF3B4A799B576A83670B523571AE831921EC5821F"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/reuse.json",
+      "sha256": "4CAEAF101B3CE8B4BD8E606C7E00F299FB43D50A1DFA7198E9F13DEF95BADA60"
+    },
+    {
+      "path": "docs/kairos/reverse/overlay-native/verification.json",
+      "sha256": "C3C9219EE8E7DB52D6CCDBBBE4753614C561E1226CCBF2F739BF4545CCB5E0B4"
+    },
+    {
+      "path": "docs/kairos/reverse/OVERLAY-ROOT-PRUEFUNG.md",
+      "sha256": "E276B84E38C62D2FAA4129EAD60B61857EE99B5DAB949CAE1D6969ECFC8DC6D2"
+    },
+    {
+      "path": "docs/kairos/reverse/qt/BERICHT.md",
+      "sha256": "E48BE7342B2BA9C250A739A02C404BA21689ADEC7863CDDD4206C16BF897E200"
+    },
+    {
+      "path": "docs/kairos/reverse/qt/inventory.json",
+      "sha256": "9BE6FDEA29866103E3956A04067E5404060975666BB571A585C99A83691F6DF7"
+    },
+    {
+      "path": "docs/kairos/reverse/qt/selfcheck.json",
+      "sha256": "E99BC86C84D9D33F71DDEBEF164C144736E0C9C9412293FCCDB38E13FCC1CC03"
+    },
+    {
+      "path": "docs/kairos/reverse/rea-environment.json",
+      "sha256": "77EC23C7F6272DBDFD30A77184CC3B7F1A91445C1BD734FBDB02BFCC892E2157"
+    },
+    {
+      "path": "docs/kairos/reverse/rea-evidence.json",
+      "sha256": "D21FC49BBCA528DA2AEFB5281DE7D0E377829D128427541B0B2DDADA3FA8EA51"
+    },
+    {
+      "path": "docs/kairos/reverse/README.md",
+      "sha256": "B1CA9162A0127EE6B8936352E485CF2235E26997C9B65ABBE7F205C72E63C5DF"
+    },
+    {
+      "path": "docs/kairos/reverse/runtime-modules.json",
+      "sha256": "3B796F07DA5C4C94C7F86803F5DF83E6EA5D41DDF5EDD3EF4430215AA74C0552"
+    },
+    {
+      "path": "docs/kairos/reverse/static/inventory.json",
+      "sha256": "743D2BC59ABC6A4CAF9467D6428ED965AC88534FD85A52A46C3A88749E175095"
+    },
+    {
+      "path": "docs/kairos/reverse/static/REPORT.de.md",
+      "sha256": "1185C2F25B00529F59C8555EBB49C406CFF5412F2AA8FF19F24FBC5CAE2F243C"
+    },
+    {
+      "path": "docs/kairos/reverse/UI-BELEGE.md",
+      "sha256": "702588C519D8D135437192201C01DAB1A027CCE0F2F31A9DE89C56BD91A9E04A"
+    },
+    {
+      "path": "docs/kairos/reverse/ui-evidence.json",
+      "sha256": "F0E1BFB03A35E7B3E46DB226EA39D1A51968A82B8C3379D2FD6E3857CC5B00AC"
+    },
+    {
+      "path": "docs/plans/2026-10-18-kairos-architecture-review.md",
+      "sha256": "53B8DFD1971FD0E3BCE1DA93A70CBD7521BAF236A63D6A0E6D751E3C4950D5EB"
+    },
+    {
+      "path": "docs/plans/2026-10-18-kairos-capture-build.md",
+      "sha256": "98F587FE8740D23021676C544364044A34833E3DBCC7E3B6E44F709A69936312"
+    },
+    {
+      "path": "docs/plans/2026-10-18-live-overlay-correction.md",
+      "sha256": "6BACD80E07E966024E826EE8821BF20756893B6EEAE7CE2B8863BA903B269413"
+    },
+    {
+      "path": "docs/plans/2026-10-18-opus-overlay-review.md",
+      "sha256": "EB099D1036660F9BCCBB450F7165EDE9A976F5DD30CB4846B3E04C10FF46878D"
+    },
+    {
+      "path": "docs/plans/2026-10-18-overlay-review-fixes.md",
+      "sha256": "87A81C907E4F192A210E358416F8CCF7086A3ED3146ADA8B873BAC2922E99AB7"
+    },
+    {
+      "path": "docs/plans/2026-10-18-theme-foreground-diagnosis.md",
+      "sha256": "B0281A73192E299676F7C3D80D75531D83C28EEFB2FE2B46F872F4858E190DFB"
+    },
+    {
+      "path": "docs/plans/2026-10-22-overlay-copy-return-spec.md",
+      "sha256": "78EC992B495BA4D662F29C0018C2851B8C86DC4CC3D76D6245EDBB18FE4CB709"
+    },
+    {
+      "path": "extract_text_ocr.md",
+      "sha256": "5AF7AB5ECAC6D0C28BFECA26AF6116017E595B0DCD1B4FDEB7BB2A5E6167036A"
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "46787B27B891E123251FF7BA2A27ECB4E71B190686CD5401A8C0EEC91F4A9FE6"
+    },
+    {
+      "path": "getting_started.md",
+      "sha256": "F5A293A405C6583A8A590EAA5D6847EB8F275D96B298B3927A186342409A0105"
+    },
+    {
+      "path": "global.json",
+      "sha256": "6A8E9044030D136BD4C04FFF9684111A3478B27559BFB6D19E4D380F0DE91510"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/.gitignore",
+      "sha256": "B7B7FA0DAE8F926789D409761F0F0ABCF760751D4371138B8DCBEF727CAE8394"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/.gitmodules",
+      "sha256": "5FFEC5F380F3858338354DA104FDA3D9115E8B3390555388EF1082F1688D127E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/3rdparty/README.md",
+      "sha256": "ECDE2F2727365E2BBD563FA452695B29A92D62A7CEB0CD63E3EA75F8DED2D963"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/build_Package_x64 .bat",
+      "sha256": "5BB9F956C963E0856A7D87016A43D40988F9C6CC16F5DE55759D0CFC6853517B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/CMakeLists.txt",
+      "sha256": "46218C231399D97813E035FABC9C1E99039C8312ADC90A3FA56BFE6FF0B1D5C9"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian_portable/Flipped.sh",
+      "sha256": "67C4F339F85E6AB43CABAC0DAF10C19FBA3DA914DA51184BF9AEEAC69E4FB3E6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian_portable/ldd.sh",
+      "sha256": "4598FA7322C7EC9CE5EBB28874FD3F1389A9ACD3B35A54E70BEC28D875FB8665"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/changelog",
+      "sha256": "8BE6E03F7E80A23AC2179A9A08705BFD43F9C4BEEEA435C15E35E542572C6DF5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/compat",
+      "sha256": "412A8DA13330793D63A3A17BED32C76BE361EDAD27FE0F6A0CEB144D3F0AA50E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/control",
+      "sha256": "F3355E86D95F9A8EC9172168FD09ED68E6C549FC091B7A236C7C939F8975643B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/copyright",
+      "sha256": "491D1C9B195A7B3FC2E191003526081B7C52D2E894B7815DEC8DEA4A9AA95BD7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/files",
+      "sha256": "9C573BE98BE63F923122117AAFA9205B60FDB40505FA44F25C045D55A1864363"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/flipped.substvars",
+      "sha256": "4E65CDA00E883D45DCFEB1849C2E1284AE168B970B1FAEE8F5FD4AE308510167"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/rules",
+      "sha256": "F63BC0CF2FEC0A10D7318305A55EC39CFD424E7DBCAA86F785CC11EBFCB0489F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/debian/source/format",
+      "sha256": "41058583C1CEE899B0F86DD9400131FC69441FB475239515FF963785FBE362FE"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_config.yml",
+      "sha256": "B2188D0A624D867B3414DA33A815AF16A16465E6EDB2D15E8CF9DCD01C640E44"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_includes/head-custom-google-analytics.html",
+      "sha256": "C8AEEEBE9F0512CE9B021640318713DE8CB65F7FAF3076AD86662C3CAFCA0AD5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_includes/head-custom.html",
+      "sha256": "1C7E2786C0F4F71501C88DEF177ED95B992CC4F8B05AAA2CC811DEC2977EC12F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_layouts/default.html",
+      "sha256": "7219E4BF7483FE4B6B102527E9A8FBD213A37D9C8DE4E37352C7F63E57C2E905"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_sass/architect.scss",
+      "sha256": "309C4A9FE678AF7AC83716ACDE84D1DC229E5C4A8B43470F95D47DD6735CB8C7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_sass/jekyll-theme-architect.scss",
+      "sha256": "136AB07F2F60B5C799924FCF50E8B9B85D095CE55BB7311AF575A621E6635C6B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_sass/normalize.scss",
+      "sha256": "4C67F881EA63CE705A945ABF3A1E240A79B8E319036ECCE79EBE692AAAAD0951"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/_sass/rouge-github.scss",
+      "sha256": "3AAA862B011BCB2D538859CF6BD174B8E3658139F783772321123E9E253C3F03"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/.gitignore",
+      "sha256": "152702041DB5D76DD52FF5051EEB901A99956F275EEB8B014336A993F6DAF62C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/.rubocop.yml",
+      "sha256": "41E1711EDCE703B821825678BC14F5B37608D1D5213576FF64B9096D68721326"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/.travis.yml",
+      "sha256": "AF0409C2F1EB27F3F8A695D143F96B948FD6850B12C961960D1BEDB3C59709C3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/another-page.md",
+      "sha256": "699840CFAACB0D2514F2E9015AD37D724B62AA33CD03DA46DE17931AF0EAD9C9"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/css/print.scss",
+      "sha256": "832A79E38B05F7B6B381DCFE538DB5D89BDA8EF0715FAD38D8D55FFB24C4B296"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/css/style.scss",
+      "sha256": "33C61137D5AFEBBE8FD7D47F57105D06EC7AECBF19ACAEC233A2AE61A4A246B2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/body-bg.jpg",
+      "sha256": "1DF84ADB415F3D7EFD212642B9C1927A2C6CE49E6DED6A60F369B39B2ADFEC2B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/download-button.png",
+      "sha256": "D46D241826979BF10A9EF3B1A871DB58669B86A248179D13D723F135E748642F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/github-button.png",
+      "sha256": "1229DC7A1C62D0135082DCC46A4D415D97CD6CCB4A1F6AD33605420556EE7EE8"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/header-bg.jpg",
+      "sha256": "AEC7FB1A0B74DEEA73D969677EAAA7A8CCE314FE1AE27085A20F8E76BDC02678"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/highlight-bg.jpg",
+      "sha256": "6906D143F7338275143C91615256ABD2D6746C496608832190991FDC559AA74A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/assets/images/sidebar-bg.jpg",
+      "sha256": "E0A2E94ADB6F3F5C73FF5346EAF203E1836B654B1150AB61AD7B3C23CFC19556"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/CNAME",
+      "sha256": "5286F1C9FCC6B97A1CEAFFFD7B2049BC5A79F85CD731B68D62475650A6B325B9"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/docs/CODE_OF_CONDUCT.md",
+      "sha256": "698E84DAAAC8E055B9B4B9E325ACD2FDACEEDFF8860E4E7817AE085769FF338F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/docs/CONTRIBUTING.md",
+      "sha256": "6EA9F2A4BA978C0FF103BA9BF3BDBFB420ECBBF943F67BD5F9A8FA12E326DA01"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/docs/SUPPORT.md",
+      "sha256": "BF8E41417987AE74F434188FB75F39BF6161F825C3301B03EA527EE1C6B4B9B6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/favicon.ico",
+      "sha256": "60CEFBA113F4A6341177E1B4A73B600C8EC4C7C46E321D75EB06ECDEEAA9A7B2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/Gemfile",
+      "sha256": "17B821A6BEDD6D46E186DD08AEC8FDF72DCDE06B2D9D1B29518F5B4B98B5CD07"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/index.md",
+      "sha256": "409AE7E9A31C2B8E0C66CB2B2A996EA6FC2B591862354053B5CD0FF6DD786177"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/index.zh_CN.md",
+      "sha256": "6BCD12DBAEA58DF3D795978B4FA9390A28E45E954540673C60F3BDD254E97D0C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/jekyll-theme-architect.gemspec",
+      "sha256": "C2218BEB37D82A97BDC6FC54F29E7E272446316DD4D2335B9FB3B2C1100CEC8E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/logo.png",
+      "sha256": "4E1FD9AD4A04F99D1F1E61E7A388D92F895C01D61F0961D785DDA174A5AF02EF"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/README.md",
+      "sha256": "B93009662A086FF7B462ED7C0F8278E89BA2E9A496B0EC3111FDA77B5241354C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/script/bootstrap",
+      "sha256": "9DAE7CE614DD4075F5D22EB38E4CEBD69AD9504C15E1C293CCEFA18BA605E731"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/script/cibuild",
+      "sha256": "5D35A2021ABA4B8F3AC8371B024A14A673A52B223DCD64AF685DF31AE12EF6E4"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/script/release",
+      "sha256": "E6865E77FD2C3A71F8D3D9B726AD83C46E01D7871B1085A80576DC59AF52B3ED"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/script/validate-html",
+      "sha256": "AA0656813D980D4B8DC1F32986BF2013393CDCB83B0096543BE52963A0F61A6A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Flipped.svg",
+      "sha256": "EDC5296FC3BD2755661F62523BD7B2678E86C44CD762DD8E4223070D864871FB"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/FLIPPED2.jpg",
+      "sha256": "716386A3C8CB2E180A383F359C48F9651579FE2E9905EACC214EDD9914A31950"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover.jpg",
+      "sha256": "BEB0D7E3591648444238027F5A89666E9AFE2F05246121981A3455796DD2070D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover2.jpg",
+      "sha256": "9BB71656033C99AE58FF79C2825F177769963EC57AAF4569B33A55BC38207EE5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover23.jpg",
+      "sha256": "C392C917792E39C6B38186BABC15AC3621BF31C32E97A2B3B1016BEDE1D38B93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover3.jpg",
+      "sha256": "509735CC47E0657E8D5DDEDCA783BFC57E1609D4B97EE9732E2CFA032C9966A2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover4.jpg",
+      "sha256": "C392C917792E39C6B38186BABC15AC3621BF31C32E97A2B3B1016BEDE1D38B93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/MacOS13_Cover5.jpg",
+      "sha256": "4BB6136B1F99BEE34D654D3B11C6F783D8BE5D8A291A9C89C6E26B4188FE9D6A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Ubuntu20.04_Cover.jpg",
+      "sha256": "732BE2C3E4B4817B87D7CA6919044A916B0C7AC97D6B6C52656EC33EAD2A4509"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer.jpg",
+      "sha256": "0D554C36FEB31C0B608E125CC37AD13663E8038C7148A7EB8ECE4B1737EBBE93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer10.png",
+      "sha256": "BB133D472B1FE7EC779A45DBD407F3C5B38B909AC256ECBA5D5B9743E887BFA7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer11.png",
+      "sha256": "1E3D6FEFBA0BCC91EF4CEE8B058FFBE942417B616CAC47251CB2BA38DD00B302"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer12.jpg",
+      "sha256": "DAB95B35E0E2E3EBF78BB238EF0D699CA0FCE76AD0042F0D48FD866B2EB6A786"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer2.jpg",
+      "sha256": "87A6F44FCAFA8F6889C66225744499C670C1BA0FE6913EB0C423F8FE2476564D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer3.jpg",
+      "sha256": "4A3AC4A46575B715C88460D2F531C3902EFE6EDC4B126DE2BF4201AC28571A11"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer4.jpg",
+      "sha256": "506D00576FF404911DB120A105ED348355B73F10C1BBE7D0986806D1FBB928E1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer5.jpg",
+      "sha256": "379B2A0DFCF679F3720DDC96AA3485E51FAF82902BBFA16B15135FDD58346A68"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer6.png",
+      "sha256": "1F50B255DAAFBA0C614D30CEE2E6C4F391717F5BF750299D5EA83E4050E0CB31"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer7.png",
+      "sha256": "7C5991614AFB2962C622BCDF9AD5731DD2AD899A69BBCFCE314C36117360FA16"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer8.png",
+      "sha256": "9CD1525D6B353C3FE5CF351F170C944F11A0A8EB63615F708176649DB751336A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/snapshot/Windows10_Couer9.png",
+      "sha256": "3C6B011264F750F9367D8318D70C6C171B789EC603FB7ED6004A8E7882950F0F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/docs/thumbnail.png",
+      "sha256": "DCC88CB4C1BFA3066CE775824188594B1B953E90541BC5CA3733F777EBD85DEB"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/LICENSE",
+      "sha256": "503C1789C5976A12D74F9A08857E2104CACA66AD4DD37575FED671D7BAF031E1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/OnlyBuild_x64 .bat",
+      "sha256": "3129E2FDF85BCFA825CDD017DB2ACD9FADA651C202740550ABC8F5FA19553ED7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/PKGBUILD",
+      "sha256": "5A3DCF71C6B133BD13BC38A61E94AE557569708193F7953805B8749C53B205C9"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/CMakeLists.txt",
+      "sha256": "E8CECE17E692F3580BF9F907004B43A9BCBC398DC92B357F178E398DE59EA135"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/watemark.json",
+      "sha256": "8133B36DBE4893DE9EE68193E6ACCF5BF666A57C95B4E9555433527F43D1A343"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/watemarkitem.cpp",
+      "sha256": "035EA2B23B4ACF9E2143BE522E04899BAAC63CAEA808B275ADD4D5FA9259932B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/watemarkitem.h",
+      "sha256": "5F0D5A1E3D03E1AE79C2135E74FEA91D8486CFB0F2E960B958487AF39635D60B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/watemarkplugin.cpp",
+      "sha256": "A1D0201AF613BD981C59C925F4146ACE4244D8C87776A5FBCE209756C08C1520"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/pluginsimpl/watemark/watemarkplugin.h",
+      "sha256": "63FC158249EE51EF847BD1E33E9494AD15E86D1C7E01C6E3BCD05B85207EDC71"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/README.md",
+      "sha256": "6E795E6BAA28484291E64E856EC83CD1C4C139331F73E1B1A316C90613A95916"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/README.zh_CN.md",
+      "sha256": "67FE0C95C4B1B50737D79DEE498B0177F6F59DF81BD1040568101DCB9E3101B0"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/setup-user.iss",
+      "sha256": "55EF85929F3C25C196C22012FE99231B60548DBA7582D6DA0B70811506A8D70A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Flipped_archived.svg",
+      "sha256": "EDC5296FC3BD2755661F62523BD7B2678E86C44CD762DD8E4223070D864871FB"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Flipped.svg",
+      "sha256": "A6F5CA86287AC7316FA474237E4D8CD6D84A84268D4D5386A3C41077DEAC77B5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/FLIPPED2.jpg",
+      "sha256": "716386A3C8CB2E180A383F359C48F9651579FE2E9905EACC214EDD9914A31950"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover.jpg",
+      "sha256": "BEB0D7E3591648444238027F5A89666E9AFE2F05246121981A3455796DD2070D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover2.jpg",
+      "sha256": "9BB71656033C99AE58FF79C2825F177769963EC57AAF4569B33A55BC38207EE5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover23.jpg",
+      "sha256": "C392C917792E39C6B38186BABC15AC3621BF31C32E97A2B3B1016BEDE1D38B93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover3.jpg",
+      "sha256": "509735CC47E0657E8D5DDEDCA783BFC57E1609D4B97EE9732E2CFA032C9966A2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover4.jpg",
+      "sha256": "C392C917792E39C6B38186BABC15AC3621BF31C32E97A2B3B1016BEDE1D38B93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/MacOS13_Cover5.jpg",
+      "sha256": "4BB6136B1F99BEE34D654D3B11C6F783D8BE5D8A291A9C89C6E26B4188FE9D6A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Ubuntu20.04_Cover.jpg",
+      "sha256": "732BE2C3E4B4817B87D7CA6919044A916B0C7AC97D6B6C52656EC33EAD2A4509"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer.jpg",
+      "sha256": "0D554C36FEB31C0B608E125CC37AD13663E8038C7148A7EB8ECE4B1737EBBE93"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer10.png",
+      "sha256": "BB133D472B1FE7EC779A45DBD407F3C5B38B909AC256ECBA5D5B9743E887BFA7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer11.png",
+      "sha256": "1E3D6FEFBA0BCC91EF4CEE8B058FFBE942417B616CAC47251CB2BA38DD00B302"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer12.jpg",
+      "sha256": "DAB95B35E0E2E3EBF78BB238EF0D699CA0FCE76AD0042F0D48FD866B2EB6A786"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer2.jpg",
+      "sha256": "87A6F44FCAFA8F6889C66225744499C670C1BA0FE6913EB0C423F8FE2476564D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer3.jpg",
+      "sha256": "4A3AC4A46575B715C88460D2F531C3902EFE6EDC4B126DE2BF4201AC28571A11"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer4.jpg",
+      "sha256": "506D00576FF404911DB120A105ED348355B73F10C1BBE7D0986806D1FBB928E1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer5.jpg",
+      "sha256": "379B2A0DFCF679F3720DDC96AA3485E51FAF82902BBFA16B15135FDD58346A68"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer6.png",
+      "sha256": "1F50B255DAAFBA0C614D30CEE2E6C4F391717F5BF750299D5EA83E4050E0CB31"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer7.png",
+      "sha256": "7C5991614AFB2962C622BCDF9AD5731DD2AD899A69BBCFCE314C36117360FA16"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer8.png",
+      "sha256": "9CD1525D6B353C3FE5CF351F170C944F11A0A8EB63615F708176649DB751336A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/snapshot/Windows10_Couer9.png",
+      "sha256": "3C6B011264F750F9367D8318D70C6C171B789EC603FB7ED6004A8E7882950F0F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/CMakeLists.txt",
+      "sha256": "BDFD905F965D77EF61E6307D79853755A115E9836BAC4E549E0E533985DF7B43"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/arrowline.cpp",
+      "sha256": "1A685EAF63EDF6D96E9790D19CBDFCA27F2D7E12E56B2C2224FF9A972B71073F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/arrowline.h",
+      "sha256": "DD70827CB26FC75D998D80F6CEDFD3CB2D94A79FD5B2EF70146ACDC20AB12B0A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/isingleton.h",
+      "sha256": "E31B166C7DCD5A8C9AE3ED60EEF34DDCE74C11D10705853911CB83DE8AEBB003"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/xlog.h",
+      "sha256": "F60A54FD6573DEC8300FF421994C6745D9D6BA45895ACD9D976B7298F8937BEF"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/xqtlog.cpp",
+      "sha256": "E108F4A6E5CCB90741DE8A68B1D3F8655E993DC22C6E9B0B77E5D95996851FF3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/core/xqtlog.h",
+      "sha256": "9E21685C5156DD18864A551D9999C450BE77972F8EC669CD4FB63D84B1C93366"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/main.cpp",
+      "sha256": "DD0E4F650C57B0C83B1DD5E3446AA571EC996529CF16945154B5CDC8106B340F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/iwininfo.cpp",
+      "sha256": "80F272B3BFA4D6252E450A5AEA1A39704015CFF2F918B640E881845B4A028414"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/iwininfo.h",
+      "sha256": "05D993002E72C671E81A62EADCFCCF10C49869BB6DD8420AE8E11E8D348C58D9"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo_win.cpp",
+      "sha256": "6FCAD3CBCB6444BB893655AF39878491BC4D0CB37E64B0FBD6B9D95A1D3F51C6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo_win.h",
+      "sha256": "8CB627DE89A98740E49152F37AA2B4881060913C33148F5C59737809CA525F40"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo_x11.cpp",
+      "sha256": "930DFDFDEB0A57D81C007C04F548F1FC17064F4773E82B200BD3F50FFC7BAA1A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo_x11.h",
+      "sha256": "80C592192663310CFA843C96244A8A57DCA07636F07775C04F388E9D2BE04771"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo.cpp",
+      "sha256": "728E49C42DD4BC75566C0D4085C53D8CBAF65EAE144AB426F8A27EF054F2C0DF"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/platform/wininfo.h",
+      "sha256": "C9C4F0308CF69A55F05B1A1DC576DC2FBAF1434B1B4D565D3500C09CD8F94813"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/pluginsinterface/iplugininterface.cpp",
+      "sha256": "08B2B79B8CE874F637AC3CFBB944ECB9123EB431054D864A7AA1F8153536F576"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/pluginsinterface/iplugininterface.h",
+      "sha256": "09ECFB7AC8F11E2CAC7E5A39ECA3A1C1815F7D1FEB725C02D637F98EA6F39560"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/appellation.cpp",
+      "sha256": "66F5890DD986296866C7F58CA096ECA2FE9D2E7F211253058D90C3ED3929372B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/appellation.h",
+      "sha256": "3283227012E93A5E66F522CDF97084AEFFADDECEDCC1FB1BB5C455EA302B7493"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/hotkeyswidget.cpp",
+      "sha256": "D48C333DF065E5593556BE91196EE8A2F82704846B96A678E72DDBF8659D551C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/hotkeyswidget.h",
+      "sha256": "7A95D1E8197512D61228797DFB8D74DA7685A9F2A21B25B0775E34661CA859C8"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/prefmanage.cpp",
+      "sha256": "33C839133F96493DA0826F094BFCB0AACEC296C717F185B9E3F83165BAA169DC"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/prefmanage.h",
+      "sha256": "36391E30DBCCA82CC64E437832897F3F03E9565FC8F2135BF8C791B9B2960B88"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/preference/prefmanage.ui",
+      "sha256": "B9C86B0010429FC9BF8113C436C0E453F9B1897E40C3E1A016D621C4E0900977"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/Resources.qrc",
+      "sha256": "10D9D2FAED3670290D18872C31DE308AD4C631FE59E07B48A43DAE9135E977CA"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/border_style/light_blue/boardPoint.svg",
+      "sha256": "94E52386CC0900D2CAE12ABE593DF06EDB890594F1350CA527C45DF3F657CD0A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/changelog/changelog.txt",
+      "sha256": "B07008471AB79954AB0E9E0702E362AF3F00AB544613BC0D3CCBF3A289B0D471"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/config/config.ini",
+      "sha256": "711186373A9FB7293CB82479C0E5B3B6E46D28EC098CA8381423D678291768C3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/config/Copyright.txt",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/licenses/License.md",
+      "sha256": "B0A00284B204DD254E0AC062B20C0D457B96B0ABFCD8FC62F20D7160C6643900"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo_archive.ico",
+      "sha256": "60CEFBA113F4A6341177E1B4A73B600C8EC4C7C46E321D75EB06ECDEEAA9A7B2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo_archive.png",
+      "sha256": "922610CFAB3D6BD304026B827B1FE2D5C12114174A9E093C5C548E8D5843FBBA"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo_archive.svg",
+      "sha256": "EDC5296FC3BD2755661F62523BD7B2678E86C44CD762DD8E4223070D864871FB"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo.ico",
+      "sha256": "3F973EF363E7D04FC41A005BEF1DE52E336250B725E97C0058C41F9CBA3DB00C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo.png",
+      "sha256": "E23C15A3A7FA0BB0C1C16B15D4129858CA06EDAA3812DE05949464DEC1BC6DC6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/logo.svg",
+      "sha256": "A6F5CA86287AC7316FA474237E4D8CD6D84A84268D4D5386A3C41077DEAC77B5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/logo/resources.rc",
+      "sha256": "DBE0CDE8BD99609D118A5A3BD9D144D270F880476AB53EA02E8DF213E5FE818B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/arrows/arrow_1.svg",
+      "sha256": "D3CCBBEADF60C291F504B7BB4974A86390A9ADE9D30B660A3EB3B5988317D428"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/arrows/arrow_2.svg",
+      "sha256": "E63BAE5D6361ED9053C52063B8B0424C53B5F2AB03F6DE107BBC3374FCE9C5ED"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/arrows/arrow_3.svg",
+      "sha256": "E6E982297B056DED9362D9EE921407DD6AEB28C132BD93D2AEE5E74055597309"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/arrows/arrow_4.svg",
+      "sha256": "273F7D16B786F2677FEAA8ECE0B88583C74F9291E9F96096BE30A753A141EEE3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/ellipses/ellipse_fill.svg",
+      "sha256": "F0A6B53A5E100F131F0DFE92BF4FF0F85DDAB674273755CC71E0413672718242"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/ellipses/ellipse.svg",
+      "sha256": "B803CC9F488DDEBE46CF54F8AB1114E8E8AB4CE28222EA7CA98995330F4BEFA6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/line_width/line_width_1.svg",
+      "sha256": "9279E3B4B662081981141B12329D239A7F76683F78C3E0BABA6E44F0397AD746"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/line_width/line_width_2.svg",
+      "sha256": "54D04C567FC6697199870B06383890F12BDA39E64EA50AE65D96DD769744428A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/line_width/line_width_3.svg",
+      "sha256": "D04D5E44FD5FE53D7CF921C8506B3A4615AB1F169BF48B3D2D42FCC550760C16"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/mosaics/pixelated.svg",
+      "sha256": "D07EF3569A72681C108AC4C3924D0227868A2E99EE1F4A82CF6445AF5B123AE6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/mosaics/smooth.svg",
+      "sha256": "65E0BCC5012FE800E1DC5EF178A48035483E0C7C5C0C424E4876C01458262260"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/rectangles/rectangle_fill.svg",
+      "sha256": "BE6520399B9B1BA3DB3545F994DE9EEF2AF2C6F03FCCB46DD72D0CDCF385477A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/rectangles/rectangle.svg",
+      "sha256": "525D11197AD433CC045F2B0DD31FF3896A3E5FF58E660E5D58ED840803C0B020"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/serialnumber/ellipse_fill.svg",
+      "sha256": "F0A6B53A5E100F131F0DFE92BF4FF0F85DDAB674273755CC71E0413672718242"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/serialnumber/letters.svg",
+      "sha256": "5EDDEE0AA165D70BBBE7178ED181830BACF3AD80E76C2E51BBAF3CF71880C139"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/serialnumber/numbers.svg",
+      "sha256": "82DAA1467083EB7444407F46896E3C4263BDD26471A06942141462AE9230EA9E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/serialnumber/rectangle_fill.svg",
+      "sha256": "BE6520399B9B1BA3DB3545F994DE9EEF2AF2C6F03FCCB46DD72D0CDCF385477A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/text/bold.svg",
+      "sha256": "B622AB59366CCF28D8820B0FC4704F8B45791A834EBD3E6B004330F10DAAFB4F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/text/italic.svg",
+      "sha256": "08FAC7D9EECF19D8806E016273E5C07EBE7C3BB7D0B21621CAD74A77B99FE578"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool_para/text/outline.svg",
+      "sha256": "0DABC27F468A6C72686527EFE5985D174274E83B3CE0B9D37ADEAB469BEEFE8B"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/arrow.svg",
+      "sha256": "CBD844CB98618623DC01337A581DFFA4192D57C27E28B9DBF5A6C68F55409E7F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/cancel.svg",
+      "sha256": "33B5832E9FC312DBF5C915667A871404EB61501C9654A9B4D4EEE1342B3FDBFE"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/custompath.svg",
+      "sha256": "109B93FFA79CBC516C16E478A291A02EDD530F851146305BD46A4C8A9B7DF022"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/ellipse.svg",
+      "sha256": "151CAEE2D8A7FAE33DF6DDEFE473714CAC3431556DF6EA9799C2EFC80E0FD21C"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/finish.svg",
+      "sha256": "0708F47766499683437E2AE272154FAA92A2FFA3CAE69A8D2F0BD2C72E96A29E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/gif.svg",
+      "sha256": "FB4728E7CB6865D0F1C0D7540625E0ABF451CD9D2756F47E6364B49257F8E692"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/mosaic.svg",
+      "sha256": "D07EF3569A72681C108AC4C3924D0227868A2E99EE1F4A82CF6445AF5B123AE6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/pin.svg",
+      "sha256": "F77557305058E1EED7A5EF227F66B956F409603E9CD61160B48F6261E518C606"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/rectangle.svg",
+      "sha256": "F833D340B7F4DF82B1CA71D76F1223FF57A3A554E0ED659B7D3997467DCA1C44"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/renewal.svg",
+      "sha256": "C7D31899C866BB6E6CD9B251687AB75D6FBD263C8E964D9B4E5A145D74EA7B62"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/revocation.svg",
+      "sha256": "CBB46EA0C5B94F6851198A38262A3FFF042DF96323DED431F2A0CD3C3AFF4047"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/save.svg",
+      "sha256": "EF73C8D06534EA76F8F7A4BAA340A59F8296997174615E7956F2765DBE185AA6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/serialnumber.svg",
+      "sha256": "F2AA8E66FFE158B15AFE6055C29E4194279752FBCCA22742148B8467FA4D95BE"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/smooth.svg",
+      "sha256": "65E0BCC5012FE800E1DC5EF178A48035483E0C7C5C0C424E4876C01458262260"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/resources/tool/text.svg",
+      "sha256": "A6D1E4C5061313DB5A91148C5ADB1DEF52D201C7FC5459A58CCC8EF76E5E40A1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/datamaid.cpp",
+      "sha256": "1612596CBC1F834CF35E4C0732B0B1C1C25EEE9933DB8010982C74629688ABFA"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/datamaid.h",
+      "sha256": "7D4A268683139C4404C1D5EA4089DC04D308118E17E2446F06BC4F4A360DABC3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/drawhelper.cpp",
+      "sha256": "BC1203997CD9EDF8B57C12413B6D72F68F6AB976EA6A0F28F5F34F2D3028C79F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/drawhelper.h",
+      "sha256": "21D53BE883FB3E231869DB2DF2DBEA17ABCD5C20EF4851FC14A774E4E1F8AFFF"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/rectcalcu.cpp",
+      "sha256": "B57E19A44A168E964AB0FF14EC0BE8A1A7500CB55AC32B15BD25444DB2E60AFA"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/rectcalcu.h",
+      "sha256": "EE973A5F3D7320DEB9F8FF38067A73E00B2E3BB972B3BA3579CF659A1B401D5D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/screenshot.cpp",
+      "sha256": "ED7B7CD3CE81F8C9817F2F5A4852A18DD145979DB8ABB47D699D510B6C83B05E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/screenshot.h",
+      "sha256": "07E39DD2EFC4865FF3FE36E43D93F6626ABC54FFFB3BF9826B8DA4B5D9E80BD3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/tray.cpp",
+      "sha256": "4B6D8FEA8A9981E6D14F20FAC41A9E484258E7146556D356B488584A533A9A17"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/screen/tray.h",
+      "sha256": "236556C13E79823A79729EBDA873F8D86C8D187AD80502F1F502358C862D8ED6"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/blurwidget.cpp",
+      "sha256": "C498B0D7DCD23888E247F95C829A37B7A66A0182DE8B0BE355CCE6838492C8D0"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/blurwidget.h",
+      "sha256": "3DBFC3F6990325AE5E95491485237F16D5CBF0BA153B5CA84E1ECBB58613D846"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/colorparabar.cpp",
+      "sha256": "88F238A08049A5EA2286ADDD74DD14C779A02C11589F07D818FC73B29B6D7AD0"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/colorparabar.h",
+      "sha256": "2216D3402AF8A77A13C02EF9DF59D43B946EFC8D7A42C8E6DE05D117293DA7E1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/managebar.cpp",
+      "sha256": "AF79C78BFFA88307795F0DCCCF1222F4DDF193DE5F4765EB3C98D3B439EEA1CE"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/base/managebar.h",
+      "sha256": "294054639A7152BB3442DCCBF1F23C1EE8A469A1987A402DA11B19CBCE070F1F"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/magnifier/magnifier.cpp",
+      "sha256": "44A0B3863763DC83AD9B9C56FD39FDD0065090F3F638D43A258F6ABE9714B7CD"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/magnifier/magnifier.h",
+      "sha256": "ADE7092B16A35B0D97A085F0947DA9D413E9790C6B1FDEA8A1EA935A09F2DCC3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/parameterbar.cpp",
+      "sha256": "4A54BC27AA5782558D0A4C0ADB95EC7CC904FB132C7E56455609E06E124D7F01"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/parameterbar.h",
+      "sha256": "F2FAFE992F31436134E2BC741849A5C3C9CED7F00660B038AD420E91E1299033"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/pin/pinwidget.cpp",
+      "sha256": "C44A8F9C98F169E49528C806187A3D37CB5135F52559548944F7BE06901E8608"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/pin/pinwidget.h",
+      "sha256": "61C1DC034F94F216FE55D7EA263CC4D7275806B044D9F729282AD21EB038C263"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/selectbar.cpp",
+      "sha256": "06B42CECC318243F7B9D949B028F24C0A01A79DE3AAB2E04E9FE4E490BB69834"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/selectbar.h",
+      "sha256": "D076CE95A35ED8AF5170A008C35098E5EA01A546DA819F571D809DEB591C3074"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/selectsize/selectsize.cpp",
+      "sha256": "8A94911020F503D93387AD4D6CEB0A25457B652B69A8A3962F9A3B326BC99908"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/tool/selectsize/selectsize.h",
+      "sha256": "C931CEA43866FCF8393414DF3E3B09BA26A9568529F8EFAC45A393D6D1A12B36"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/translations/en_US.ts",
+      "sha256": "3ACEBBEA4960EB861CF81B3C6679CC268F0359847A0A839264D3E01FD6E6D7E2"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/translations/zh_CN.ts",
+      "sha256": "E5EBDA219302764E7377D98191043D9B001A4A8858EAE4E6EBD6DAD682DD9B4E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/translations/zh_TW.ts",
+      "sha256": "D6D692FE3DB5D7098787B518F16C89FABC7332DEBE90992CB865BFC0E12F6705"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xframewidget.cpp",
+      "sha256": "5CBFA93D4AC344E14D172C8FFC43DDD6A7904ADBEFBB12B408CBBB8DD209CB0E"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xframewidget.h",
+      "sha256": "F7E6A49211840C3E0889428F078DA909AE0DD1F7B2DE2AB0DA45A50D89E73EBC"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xhorizontalline.cpp",
+      "sha256": "3CF2EE9EB8ABB5942105C3D5AA73190CA2CFF1B8A28663B459A8339C90E6D97D"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xhorizontalline.h",
+      "sha256": "E61BD9E4131907B3FE7944DBAD25B6FAF57DA347DA929A11BF85C228091CBA70"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xkeysequenceedit.cpp",
+      "sha256": "44CD4A169C85F2258A7FFCDCDC8CAC7E3F51E3B85B480EC72401D8AC41EEB4D5"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xkeysequenceedit.h",
+      "sha256": "3C1A9F309274C4CFC28FA43CBCAD9648B35808650CBF1611B9D04B9099C68066"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xlabel.cpp",
+      "sha256": "704455D023DF80425F47D37B3A57E08844BB89A28FD5719ED63477D977DADE51"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xlabel.h",
+      "sha256": "61FB6C7ED652E64A0501961424909360C41012554DD914CF6D95282DAC9F8221"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xroundwidget.cpp",
+      "sha256": "5FEFB41E69E6ED98DECB0A7914B547228F37E29014A82B64A0082E59DD4AB16A"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xroundwidget.h",
+      "sha256": "86DEB506C7D263115DE75EC7ECB1F0DB145AF9AB88E4262B55010DFC147EE983"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xtextwidget.cpp",
+      "sha256": "BF9222773A4D07994781966F89778C9B1D07235292B648642AF11195BE138E28"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xtextwidget.h",
+      "sha256": "C3E0D6DE8F7A4C03C144606D0C1CC07B4A03E3F37CA60316A8F78B8706D41CA1"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xverticalline.cpp",
+      "sha256": "FED96518D4C5F8AA05DFEBE5EAB1F776DB863124C2C8CDA07F469A9DE87FB2B7"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/widget/xverticalline.h",
+      "sha256": "398030ED9BC32672F4E451372D4D1FFF2E97FD3FFA64B7ABCA39BC11315391BA"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/src/xglobal.h",
+      "sha256": "849BCC9A595E65A88AED7E40D9A1C622DEF73C7797945DAC4FE884CD6E91FAA3"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/tech.xmuli.flipped/linglong.yaml",
+      "sha256": "09F5AEECEEA821691642EB7E44CA877204FDBB4D45563FEEC85B38E3374C5573"
+    },
+    {
+      "path": "history-version-code/1st_FLIPPED-Screenshot-Code/updateI18N.bat",
+      "sha256": "56F7C376C30A00A7A31BC4320D57BC8803D9AFC158EE496782C6E386A6788F62"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/.gitignore",
+      "sha256": "B7B7FA0DAE8F926789D409761F0F0ABCF760751D4371138B8DCBEF727CAE8394"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/.gitmodules",
+      "sha256": "CF96C2044EE459627A762F008A2CD48FCDA2FE017A8521D10047432F748BEF21"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/build.bat",
+      "sha256": "C7AF5D6EFC2E42931FC945206B5436DE9072F77F447DC73148C5343DEBAB1C01"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/CMakeLists.txt",
+      "sha256": "64E547E98FEA4E5977424E434C49C4A4E8DCEB4F8C5F30C6238FF8CD0F1A0CE4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/convert_to_utf8_bom.py",
+      "sha256": "F011263B2B75AA58B0EB6A1B19F35C79FF99198615EE2702420289E092CBDCE6"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/log.conf",
+      "sha256": "033A29BC1AFA050C962F8E686D764EC9A15DAD5467CD4E2340B3A1A9EAD04DCA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/README.md",
+      "sha256": "053D1FC1E281DD60B796A85C32D024A29FB24AB985994BDC075AAE77A4F07BCE"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/setup_package_user.iss",
+      "sha256": "1450D4BF7DBBB753C2D72AC558302E022AE74329164696D1E0B00CE204B0F037"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/CMakeLists.txt",
+      "sha256": "00D3CE01615717A9E405FB119A2DF4D22C4A993D9003669661103A033709350A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/data_analytics/dbanalytics.cpp",
+      "sha256": "5C59360614D8C2B61DA10B4B4C48B8F1DA90B95B7968DF7CA862601554A8D55F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/data_analytics/dbanalytics.h",
+      "sha256": "6F1B9D0A0CF21090A11D7DB0B0AF901E5B64DB025620C1C479E54A14F68AEC74"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/include/isingleton.h",
+      "sha256": "7FF0FF51284AF984FAB268913ECC10F260ABACB84159A3E87353FBC48B2C6E7A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/include/systeminfo.h",
+      "sha256": "F5A804A51ED7328FD2679DA0855A3BBC960FC33FA0880FBEB40EBE81E556F3BB"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/include/xapphelper.h",
+      "sha256": "4AD60B6653E6669E6DF3CDDE9F1E0DC7EE1FF98B0E27CA31775F5327947F612E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/include/xlog.h",
+      "sha256": "B713C446B6FAFED53C2A1477177AB3C7578332FB0AA7EB583AA3D68907FAD605"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/sources/systeminfo.cpp",
+      "sha256": "9C27E69F9A35AA60381704A1DFAAB868A51AB3A9EF0A7048DEEF26F8474AEC51"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/sources/xapphelper.cpp",
+      "sha256": "89B010238A1645FBB124F27A92C3DC719D061E56E6ABF12FCF6512B6903F3114"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/common/sources/xlog.cpp",
+      "sha256": "FA2F8F2F7A8B14351F1BA062EFB8E46990003CD4A0090DD22A7EC731DAF6BE66"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/create_update_ts2qm.bat",
+      "sha256": "AEDC07EA4A75796529647C0432B5A1474A2488F27249B78AEB5B9537494108DA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/data/config_global.h",
+      "sha256": "6085010DA756FA6574892D63E84A8CE78E71C7992FED443D32F30E906A0C8DAB"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/data/configjson.cpp",
+      "sha256": "51472CFB282CB182527FFBD5FA64989CEE14F32867B1259F919E83D12C8775EA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/data/configjson.h",
+      "sha256": "651D30F11259F62898C7E75EB7CC23A1F3AA8FC10FC90BA4390F377830670D36"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/data/configmanager.cpp",
+      "sha256": "AF7DBD1F63189E86F9719160D165B6834C3B01F37107FC3A943F488527460BF8"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/data/configmanager.h",
+      "sha256": "B56A48A456F0ECF6951FB07045DF6D2F34A53B70BD55ED495F215B170CD6263A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/main.cpp",
+      "sha256": "C53A9CB262945740288C07749091A0341478B8BE8B6E1D09E3E11013ADC40BE0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources.qrc",
+      "sha256": "FC87E0E914FECD61B8989CD82D6921E7541D7DE04FDA46217551D1374720F2E4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/change_log.txt",
+      "sha256": "14BB3D8937732D7F64F4C38F708BF6A1DBAB34F015A4335C9196E21D35893FC0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/cpack/appstream/tech.xmuli.sunny.metainfo.xml",
+      "sha256": "BAAC03386DB1EE4FBCBDB75C3700062D401D36D5AD25550E115954619707AE66"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/cpack/ldd.sh",
+      "sha256": "B6E0296CC42ADEB16A4ACA3EA842E55D079E820DF8005D5D426BE4AA84A90827"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/cpack/Sunny.sh",
+      "sha256": "30891E6B857DE221D8E0824C1F41D559E6A4DA8B7DD8C0DFF2D5E42BEF175495"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/cpack/tech.xmuli.sunny.desktop",
+      "sha256": "CFF2A20DEA355BB580848A3E484C8E4D9E42A8C7CCA24EE4CEB6B7F5A77BEDDD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/changelog",
+      "sha256": "83C54C93EC8F5A4C686804118239EA10E723E723F632822C366BED80EB2E32FC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/compat",
+      "sha256": "412A8DA13330793D63A3A17BED32C76BE361EDAD27FE0F6A0CEB144D3F0AA50E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/control",
+      "sha256": "4FD9FAE707820BD385A7EEB01AC52F5AC3E8B47C4977CC3FE48A02073B0294AC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/copyright",
+      "sha256": "A7D5AE352BA2A76521B42E891489CAB0FFB1EB408165C63B1D9996269A756353"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/postinst",
+      "sha256": "25BF2258BD1454DAC7122A97539A95044DAE94CD631BE4F8998D74AFD7F8FFAA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/postrm",
+      "sha256": "7CCBB3FE92FA4DD9099D1B3C211B410B53CD54E505830882ED95381FBD37B646"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/rules",
+      "sha256": "F63BC0CF2FEC0A10D7318305A55EC39CFD424E7DBCAA86F785CC11EBFCB0489F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/debian/source/format",
+      "sha256": "41058583C1CEE899B0F86DD9400131FC69441FB475239515FF963785FBE362FE"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/border_effect/dde/board_circle.svg",
+      "sha256": "94E52386CC0900D2CAE12ABE593DF06EDB890594F1350CA527C45DF3F657CD0A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/guide_tips/wheel_mouse.svg",
+      "sha256": "DB1F18F3CD2B76F6BA6B522AD0E1164EFDD4E54506B69FA44E43A25D44A7B0FF"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/arrow.svg",
+      "sha256": "A2713763F2446F66C1BB143CC0E94E4305B49C7FFDCBDCAED7C033667E13935C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/cancel.svg",
+      "sha256": "932AF934BCB436184C9A47090165FF56A81CB0A3ACAE623F0975E5C743CD6351"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/copy.svg",
+      "sha256": "CA2B031444554225D21593518C22151ECE2AB86448E6BDA876204B16A02F69E7"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/ellipse.svg",
+      "sha256": "84B55BFD8E115A174583471D55B346169567653B8A8E9BBAC12D87F84A54DCA8"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/eraser.svg",
+      "sha256": "A4AAC5ADA1F151DB36F0D521DDE75D254BA9F0D489E11EDF702F058FAF5BBDFA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/gif.svg",
+      "sha256": "39BB9B6BB883ED79AE04D5E8257A3527BD6C21E96D6D577C81C91B51B0B363D6"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/marker_pen.svg",
+      "sha256": "9CBB7FF3387396A213DBE0B02264A023AA9B779CAB5AC819CC6DEF298B6B9798"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/mosaic.svg",
+      "sha256": "C1655DB932EC00423CB4FF0D984835A166C937BA76D41D6B5923A8B271A5F4C1"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/ocr_text.svg",
+      "sha256": "600735E11411958FD70F0DEB3DF70C84D1C017E2D10541A3886D9A96756E0319"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/pencil.svg",
+      "sha256": "829D1D5FDDF1B9640631ABB8D47E71D8E701B4959C5E1F7276E70F1CDC1DF263"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/pin.svg",
+      "sha256": "0C2BA619B2EC96334C57A9FF026E84B0A4583273DB41D1537451DDEBF8EACBCC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/rectangle.svg",
+      "sha256": "74B8AFBD143C139C578A2951453E98A1716F2224196C16AFD54F7D5BA39E0724"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/redo.svg",
+      "sha256": "77AA46B896768873BB1CF38BC08E5572C66C2BCBCC6955804989D0D1B798FE79"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/save.svg",
+      "sha256": "16E2D7B25B952AC57CD5435185F7A2A8A8469403DCB10674D1FF02A869615064"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/scroll_capture.svg",
+      "sha256": "4676659EBCA8080DDA00A8E96B9A124C64310EB36F877F0FAB3286F0D3427FEE"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/serial.svg",
+      "sha256": "C5FC966D288F42C221A2E7FAF327388E95F29408EF120C6A156EE94879555428"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/text.svg",
+      "sha256": "A26A2B46F0BEE9A5945CA26BC1F196741DD27477B31E5678DD95727D9BBA55F0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/translate.svg",
+      "sha256": "888585F2357F9A5BC29857F7FFD9D9EF617C07AEAFDB86AC9833A8B6FE11E6C4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_btn/undo.svg",
+      "sha256": "291F75303263EFA0975546E21B4D586D8799E30837FA8291BF30B51F9378644F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/arrow_bloken.svg",
+      "sha256": "9BE63E95ED9B49C806B1AFC1704B42A81F5ECE6E4F7229CE442A3BB1B0946D38"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/arrow.svg",
+      "sha256": "298A30949F6D934C37A36F54726BEA43F5E360BE95375FAF5DE781142C4CEA7D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/blur.svg",
+      "sha256": "71594B459D2E02724B79D0FF5EB3391BA340120F0B87F01D759D8E90F6CF7E84"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/bold.svg",
+      "sha256": "5EB85DBAD7F2D9EABFC33478873985A0026C4AE67FC8D0DC2C15A934621B5430"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ellipse_fill.svg",
+      "sha256": "278DD653514682F92DF533B114F572892ECF10DCCC6CB7C64B3C50FEDFEF8706"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ellipse.svg",
+      "sha256": "106FB69F813852B781F7C49952EB8B53EFE36505759FA5ACA58F3A157A3EE678"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/italic.svg",
+      "sha256": "AEC5F28919FF30F33A2CD75C0CDF322131E4F369BEDE2907BE6DB515650AFF15"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/line.svg",
+      "sha256": "C68A0C36DA3CB106D70837F068A39E3F298210404012DD3AE5AEED78D6E7EB53"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/mosaic.svg",
+      "sha256": "21B9FC842FBA263B0C35CA13618E5710222D7399EE75220CF9FB533915A3E0B8"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ocr_text_copy.svg",
+      "sha256": "A8667CFCCB0FA7C205C68112CCBB6205FB002A4921C8D154A72B0CEC26FC4B00"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ocr_text_edit.svg",
+      "sha256": "0C2E5C46F589B34BFBD3B2214069296101BAF0BD364F994D4744D1383F819868"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ocr_text_model_switch.svg",
+      "sha256": "D5266FC0AA2423C6972D5C9B6724436962AB3B66D3976FF6993CFD02AD15DE9C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ocr_text_translate.svg",
+      "sha256": "D164080E56D83E9149262A4B5BE6A4187BE8D8E47ECCC38B91F48268F133B748"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/ocr_text_update.svg",
+      "sha256": "C2F89C5AFB6176C9E1A3094A6A4E3F78D0177A5557C1C1531F6A7D62F7C9C761"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/outline.svg",
+      "sha256": "9A5AB4EA23B36FE1F810181DD83E78E69F4ADAD007C501F045106113DF467C90"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/point_large.svg",
+      "sha256": "440C3980AEA31461067A753B8CC8C2850C4EE274D17CA77E11A2395A6BD5D06A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/point_medium.svg",
+      "sha256": "8B5EB0FD81225CE1DC94905C0EED120DBB27A7F51E5FE7067AAC328C1E8577EB"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/point_small.svg",
+      "sha256": "B8A38A72EA46AE5C01571A6A0F242EB3155C516433E92938765FE13E12BA1F10"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/rectangle_fill.svg",
+      "sha256": "7177EAA1D0F06BC9E1C225419D8391C2BBD6CE7756F84A93C251A24596686E60"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/rectangle.svg",
+      "sha256": "5DC3F1B854125078BDE91A943CD6C7E2946A8E6073A1B9B757C967C2797289EA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/serial_letter.svg",
+      "sha256": "47C20C848B4AB70CCA34EFF68C426FAACA009894B9EDAB87F1BD2568A4DE7BF0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/serial_number.svg",
+      "sha256": "6D20C8515C9B239EF6CF24A4CE6A1A3C56A3AF5802A4161BDD65B1BCCBBE0B52"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/source_language.svg",
+      "sha256": "DD5154E68956282255E2FF43EDDEA058803ED017431831A4C5F8EC4758174CCB"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/strikeout.svg",
+      "sha256": "764959909892F49B4CBAEABBC7F3730A585650107ABC8BFE4D0329A7B12EB222"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/paint_tool_bar/paint_ctrl_btn/underline.svg",
+      "sha256": "1E69E5AF4D5B05704CFDBAFDB168CAA40075589D79991EEBE7A0964BE913F7B6"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/error.svg",
+      "sha256": "E920026193754A77A477B23EF41CA39AC0A120326C1D66D42B3D711B4861A40F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/infomation.svg",
+      "sha256": "B95E83E493D180A071EC2B60211A6EAE01B2B13412600F75D8543ECF662EEC49"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/success.svg",
+      "sha256": "38C195436924621212E8B546A5188606F5AC306F5F5441D97D08A43FF6AB0E47"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/tokens/auto.svg",
+      "sha256": "BB1B012EF10FCAB5EBAD520AB89081062E9DF481349E03D1431D0C67E221376D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/tokens/baidu.svg",
+      "sha256": "917F81136098723179FF0E44F7A89DB91C6816EB5C8E9D2580665A82099F540B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/setting/tokens/youdao.svg",
+      "sha256": "2BE772B4D434FA5198B56683C47B40F86915C7022899AACD606A60873F909C42"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/tbd/logo/logo.ico",
+      "sha256": "45F0AB36C242191AFDA6A035A070A88AEF8A76E1CD755AB9E5E41BA701875FB5"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/tbd/logo/logo.svg",
+      "sha256": "A447050EF18CF37A3D957A50CB94DFFF588CBF43E38D562DA35BA561F6C27A26"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/icons/tbd/resources.rc",
+      "sha256": "DBE0CDE8BD99609D118A5A3BD9D144D270F880476AB53EA02E8DF213E5FE818B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/License.md",
+      "sha256": "4FC296D1836B1728B00A36A91CB0B35C1D6E778A2497B364F88898429C731BBD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/Other.md",
+      "sha256": "F97E9DA0E3B879F0A9DF979AE260A5F7E1371EDB127C1862D4F861981166CDC1"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/PrivacyAndDataProtection.md",
+      "sha256": "EB2DFCCEAE6A3DD228589FADBCE157C9A42137352C7A1D59FE5419852F7D4E29"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/tripartite/abumq_easylogging++_MIT_LICENSE.txt",
+      "sha256": "C17D548DF29EF9E06D1CCEB66A9FC977D73E4BAC31FCBF7CF88F5EAEB6D3BE1E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/tripartite/bricke_Qt-AES_Unlicense_LICENSE.txt",
+      "sha256": "BC4C710E3829994E377C65B6671D2EFE79236D852F1B514514C311706EA152BF"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/tripartite/nlohmann_json_MIT_LICENSE.txt",
+      "sha256": "45995FEA7A76C012BFD4F832A0711FA4F77BB22F8516B8442829B74847C0C7A7"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/tripartite/README.txt",
+      "sha256": "365AEA4019A41DB3ED6748572DEFFC535E4F931F6D5CC651982E2EE2A2BCB054"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/licenses/tripartite/Skycoder42_QHotkey_LICENSE.txt",
+      "sha256": "32C4D314321BD9FAB269CB11AE290367020A5E6D56A4CB0782F746671E41DAEC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/logo/logo.ico",
+      "sha256": "DC1B5504208F00E96B043ACB26172E0CBEFCFB91B9B616404E911C13A04F4F4E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/logo/logo.png",
+      "sha256": "D1F39362D2B67981F910CB1563FB6F4CC0821A870A3450E38D38B7F69B3C671F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/logo/logo.svg",
+      "sha256": "683024580724A9CCA5B5BD8E88DF4692E804E3AD27B823FB57B16DDC396BA784"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/resources/logo/resources.rc",
+      "sha256": "DBE0CDE8BD99609D118A5A3BD9D144D270F880476AB53EA02E8DF213E5FE818B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/translations/de.ts",
+      "sha256": "2965FEAEF372E13287B20D31FB56D5E16F569AA20187F0481FDD2B4DF104F838"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/translations/en_us.ts",
+      "sha256": "59DA51A16F8D536F2E0C1F5FC39DDCB797F3672B2D4D650065CFE45E32AC4F76"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/translations/pt_br.ts",
+      "sha256": "A830BDA4AA470C27488FEA7C498EF1A5962D332E5009417BD0CEF153D2582435"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/translations/zh_cn.ts",
+      "sha256": "FB8781F8B00A950EEFFEDBA7EB990FE00A5A8D01C010D574939C4E6B96902618"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/translations/zh_tw.ts",
+      "sha256": "CE55E40D4535500AE7334490C19EF307D9D0403BB1D76245A948D98D458553CD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/communication/communication.cpp",
+      "sha256": "ED13A944E3EE9D36ED94765FBD9AC26E323639D6BFD5EF2D3356EEA3D2DCE10D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/communication/communication.h",
+      "sha256": "F24308D62F90DC8D2334B8E8641AE925AD3012AF12CB405021911D8D5494C016"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/ocr/authv3util.cpp",
+      "sha256": "3315C9DB7540BF15F92B946152391A1C45C38D491BF3D4D48AD495794946A5AA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/ocr/authv3util.h",
+      "sha256": "3132345C28CB9A7BFCEC71D26C188D3A25762EBB718F4218766A31F204F3720A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/ocr/networkocr.cpp",
+      "sha256": "430DD6855EB56B01AD3B26C266EE52F566252966DF0F242F7EC76C6BF361E9E3"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/commom/ocr/networkocr.h",
+      "sha256": "1E5EDC94D3DD56D18AA1854FD2E6401E43DAC10B04193CCF81AD49F6F9029032"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/about.cpp",
+      "sha256": "3305028C8F98E0DA5E73551A21662284883F502E8B790BB361A3E42469B3052E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/about.ui",
+      "sha256": "221D91637E326F122A000D2E14FC5B804DDADF063A86B779DD292A9A8BC3968D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/aboutinfo.cpp",
+      "sha256": "3B555F725B5B5A8F01515BF7E7CE0A8F2E36DB6B9F837561AF498A85170D26AD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/aboutinfo.ui",
+      "sha256": "DFE21EBF34EC8D02C1DDD14B635DA5459AE7B3B0A75F0A56C903D3FB70757D67"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/colorpicker.cpp",
+      "sha256": "746D379C48C16605FC9F1E611B20088330F0A77377BB716445209AE4D9593E2E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/general.cpp",
+      "sha256": "CA4956E04FDD3D2BE8D4BB87249F97EA0091444CBB959E099C25F2D6F4CB90D1"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/general.ui",
+      "sha256": "C9FAB2FFBA7282717C25A8AB7EEF3DBCFB249563CAD5B4CEC925161ED7B55A00"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/horspacerline.cpp",
+      "sha256": "62AC7154C67FEE18DD5B148666265E611BB1071755209437E5BAC1DFB81C0C0D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/hotkeys.cpp",
+      "sha256": "23F834B1CE00411541ADEF71185C127B7A9B888904CE1E1185B3E580AEEC9082"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/hotkeys.ui",
+      "sha256": "DF184B0B2912DE29A7BAC69EFE1B8DD90DA9883BA7F793F9EF63B285EAF7588E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/imageview.cpp",
+      "sha256": "3DFCEEF3CADBAE8FC0D7369BE2E7C797C6E963A8041D798E035C35A9EA09AFA9"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/interface.cpp",
+      "sha256": "06E861097561EFD4DE16116529D40EB0D524365175F3D12DF819CBF89EE3485E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/interface.ui",
+      "sha256": "C5533B07913047B89BE886018DCE40882400CB451D50F2DD2192A2BA3814E726"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/licenseui.cpp",
+      "sha256": "461F8D87CFC3B770BED301BEBE275F9CB5D8999B8445F399AD211E841E7F6124"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/licenseui.ui",
+      "sha256": "DEEB4D90DCAFB32875105057F29D2F68AC54A5A3ECCA77C4B1616B948FE42F5A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/output.cpp",
+      "sha256": "E1BE0A297B227551650FEDFADA8E48E0EE2ED0863FDA8E67C0132CA9C8D363D3"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/output.ui",
+      "sha256": "0BECEAA32A8ECAE97910467C914F897E34FDC0BC4D32BC918CAF516D75FB9D69"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/pin.cpp",
+      "sha256": "38C1FDC541494D78221AD2B1687A68D25DB7D7E1D5CF395FCF71AF2821517AE7"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/pin.ui",
+      "sha256": "3BD99B1F71D34D6F012080ACF9EA416E4F31DBDD2EEAB8F63BB2466380988D2A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/resetui.cpp",
+      "sha256": "D14DDB5FF0229CBB2CCFB060FCE4EF96825F0D6B54E1CD42980101003C8CE40D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/resetui.ui",
+      "sha256": "B554F6A7B9726736ADEB3C8D5C2F8DB66D0FD4DC77BD773FC6A5B2916570A9C6"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/switchbutton.cpp",
+      "sha256": "28304EB7AA522E50070DF5FDD32E220D9A3812C9AA493824735C94423CE7C550"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/tips.cpp",
+      "sha256": "384B920EEB48A920B4C5B01FD7808BD62D0A15AF4CB989A64391B153F87BE032"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/tokens.cpp",
+      "sha256": "106B7B0A3321A5712998C9749C17C934306DB3D6763D091A3B91D3C7BB22E93F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/tokens.ui",
+      "sha256": "35A2C8E9E996AF93DE02EB5F15D9E2FD4C649C64FFBBDBF4EFB768521820C5E4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/verspacerline.cpp",
+      "sha256": "D211168638F4583FCB6106D0A473A29B53EB82C552765E79DCACE5864D39BC4D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xblureffect.cpp",
+      "sha256": "F45110209DAAD6CD3127C87207B9927BBC0A1189F3573A1580B5A5E946A6AD3B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xcolorbutton.cpp",
+      "sha256": "D849704B00D490A2C6137827E233BB7A42E89618ECB5FA0EC56884FC0A97759B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xkeysequenceedit.cpp",
+      "sha256": "694130089A4926AE585812D3D464F49F6915A58AA6190FD0FBED625B1F034733"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xmagnifyingglass.cpp",
+      "sha256": "F8C0A6F87239895C1D9009658A5FC0C45DB1AF2D77D3E24E3F1C60DB2528197B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xmagnifyingglass.ui",
+      "sha256": "F77D44A0B47F5938F22DEFE1260DC26EC551F1DFD7D5F8AD79BB71431AC78319"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xmonitorlabel.cpp",
+      "sha256": "3B3C50FE807594B2BB3A67A6B597DC1806070B54324BEBFCF04F922460CB4FDF"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xtextedit.cpp",
+      "sha256": "260B3105500BBE25C8D1421BB9F34AB04F55D8EB36C7139724BBE3B46FA74EB3"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/composite_widgets/xtoolbutton.cpp",
+      "sha256": "2C5961E8C7598378EE6FF811CD49DB93DD25420C31FE78D38073F12112E60386"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/about.h",
+      "sha256": "20F180809991274377161876E94E4A3D859065F599B237D31317903912B02481"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/aboutinfo.h",
+      "sha256": "DFDA50A4AA160486349D8AB17F0D74680F0373FD97A24CFD04CA9678FCDC51C1"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/colorpicker.h",
+      "sha256": "03CD3E52E1C28FA13B69456950D63A26F295E84DFB59D053444750D76BFD933C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/general.h",
+      "sha256": "8E511680551FA64529EAF4204AF43B4A6D169E675D6C1765DB1DFB2085C6D599"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/horspacerline.h",
+      "sha256": "6E9B1DF3D86CC6FC046D77B28DE53F74E4C830FD018AB485D3F33DE503DB24F2"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/hotkeys.h",
+      "sha256": "84A6B0A16E6C54FFC6660C47937093F28BA129C1E3D06B8E2E4AC03919CF5B73"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/imageview.h",
+      "sha256": "3462F76D41FAC47072B17F818251727E4F6C72D444532C2041D2BFD0C6CC50B7"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/interface.h",
+      "sha256": "D330677738BC4B177C4E6B760A10C3021A4DF6304E8B1563E7908C73DAD6B076"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/licenseui.h",
+      "sha256": "D12758DD78DAC1AC53000F29B7EA27BA35207E73EFF8A042701F10C44348C959"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/output.h",
+      "sha256": "2F3F652C40C3A166430739E7BEA3E940EA7DF53FDB3AE66EBC72509AF2E79433"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/pin.h",
+      "sha256": "6E210568D8FEACC5B0DDAB1F8EC75984A850A0ADFF09D17C59437BA07C3BAA4B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/resetui.h",
+      "sha256": "9B9FBC98A57E2871E7F541794F10C0E143E2C2CEE307CA426326B6E154F3C8AC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/switchbutton.h",
+      "sha256": "73F962B83C12614A82744ADDBD8D908C88AC811520B2E890710B1EEA9530F2E5"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/tips.h",
+      "sha256": "0B6AC037B6DCCD10EA87B17F2F55FC4E8E5C73213ADCD5C8D33E4D06F052CB5A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/tokens.h",
+      "sha256": "C987BE9C8E57E2BD423E70DF06B4A920055555C55CB1F022378CB0A44CB85043"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/verspacerline.h",
+      "sha256": "2026308F1DCADD3734112BBC3D0BD1C8EC982EFD04FD7DCF992A9E3A625E29F4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xblureffect.h",
+      "sha256": "50011D685B58D800BE4FA32AC3F4B19EC39733A138D77367D443112916E27CDB"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xcolorbutton.h",
+      "sha256": "5F197AC9D4DBE112A0913C36365D531E7B804825953DF5FBE6E42748ED92AFBD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/ximagedlg.h",
+      "sha256": "7C5E3FCD2C1FD7B946B75EE778A01427AB357FDF7DCA30EAEB8BA32EA39CFDE7"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xkeysequenceedit.h",
+      "sha256": "5A6EAC92A371E55EB415A4C6130260FF1E230C85CB937EC98A3E04EDC34A2A1C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xmagnifyingglass.h",
+      "sha256": "108A34E84814B8662CF4F79ECD163AE1B2F9F080D51EB730E99D58B18BE1A0C5"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xmonitorlabel.h",
+      "sha256": "8C397CC0BC298FB367018DEF016BFF22CE8C1330BF7A78B4B0AEB037AEA81260"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xtextedit.h",
+      "sha256": "E78E2921C91021E07F063578B4979F04F9DAF7D04BEFEFC0CDE9F36AD07EB630"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xtoolbutton.h",
+      "sha256": "D4B53692120554D605502BA1789995A3E7B24088948DA40ACB76313EA7E6804C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/include/xwidget_global.h",
+      "sha256": "A5697C0F6AA6F0463092B27E99D1E94ABA220C3AF796E1FF1B81B9970A499AB9"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/paintbar.cpp",
+      "sha256": "7A1602226DD95FE2ABE4DCA593EC3F2BAD682B6A254683630902B4C281FA7CF4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/paintbar.h",
+      "sha256": "1257E94F5757CF97F4F94847D0F6478EA5B93A56C1088517AF44578724EA686D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/common/absbtnsctrl.cpp",
+      "sha256": "DCE61AB8954FF9BC60C405A7D3E3CE9E5BBBA28BD2DE75C5E6B31841F940DD8D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/common/absbtnsctrl.h",
+      "sha256": "614CD4241C005FAD580AE87379EE732422A78A91841931490D5D32625EF6B2A3"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/guide_tips/xguidebutton.cpp",
+      "sha256": "CA9E701ED97C8EDBC7B3785865A08087927704314EECD26BA76176A96D15CF1A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/guide_tips/xguidebutton.h",
+      "sha256": "1D838F25945A8A8716F1D2CB7685D06B6135E7F53152D514322AD1313C21FCEC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/guide_tips/xguidetips.cpp",
+      "sha256": "91E2EC72CDE42EB59400B9FC96DA3F46654C713F4955BE6445F3CDD559A213B0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/guide_tips/xguidetips.h",
+      "sha256": "24D6B25A54C6DFE3B6EA2201AA0FA9102F2B2458A49625F499E6D2C9E2EF7B1B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/guide_tips/xguidetips.ui",
+      "sha256": "E45BBB2C51E58FE8402A4C1533CE959FA0192D4E591F7FAACA37EA89008B092B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/img_translate/imagetranslatedlg.cpp",
+      "sha256": "BBE673C2BB084988428E137045D8A978804CDE7882A46AF5A5C1E8CBA429095B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/img_translate/imagetranslatedlg.h",
+      "sha256": "CA1E08A1008F22E8CC3517D54D3740093F382047B0C10F60440A5AD1ABD16E8F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/img_translate/imagetranslatedlg.ui",
+      "sha256": "9B64CDAD5C0AA76F63396611AA5E49D1CF4B5B0CDC1953586E1D772EEBABA176"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/img_translate/ximagetranslatewidget.cpp",
+      "sha256": "7AE5D4CCA2CC69EECD16C55046941638EC8C775CCE9100DAB4CDC737B3C8B708"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/img_translate/ximagetranslatewidget.h",
+      "sha256": "F33839F9CD4AAAF940C0982EF932D15393EF39B0EF01B2A467FF6C2A01B37D1B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/ocr_text/xocrwidget.cpp",
+      "sha256": "E2CA58AF80406D2FC22833CC58172671565A83B25FBBD6EED8F938FE062EA5AD"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/ocr_text/xocrwidget.h",
+      "sha256": "C2D72C0286AF3E08BE5D08AE09F10E54B0E4A3ABA497FBA4EFA825B64644DB84"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/ocr_text/xocrwidget.ui",
+      "sha256": "D1BCF16D78E3A9D4D593104B4F9E528CC8EC9C8E2BA273A88EAF556554EAA982"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/paintbarhelper.cpp",
+      "sha256": "CB0FDCCD4C0E8A0BB74A184A98403BAC12FCC16DB16B9BC68CEEDB1DF880DB5E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/paintbarhelper.h",
+      "sha256": "42E25B75AFC613FB9272F0973F25E67AE9B19BCE950EBD18833C38BED0210E82"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/paintctrlbar.cpp",
+      "sha256": "8B603861C2A0D9308BEF6D50D6C20CE8FA664B6A25B5518C1A809E336B02B2CA"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/paintctrlbar.h",
+      "sha256": "76B22D930D958E6635A25FA6887CFCBE8BE8FB031B7091018C84E9DEBE031AB0"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/painttoolbar.cpp",
+      "sha256": "9A8587ABA8E2C9C281D8F33EE6CCD87BD7241CF3282228C29A443D9FE426D98F"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/painttoolbar.h",
+      "sha256": "0E400FF040BD09AA3D4E9F912A5ED6621E9347FDCABB2DF2949AA5E5E3BEDE08"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/pin/pinwidget.cpp",
+      "sha256": "BA8566F0AF4136C0C03F37CF7C61E9DB68580080C7570129DEA3A39BC7D0B6E6"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/pin/pinwidget.h",
+      "sha256": "2ECDD53CE025DC0BD4FBBDB1DB14FFBF47FFA7B0FEF3E5F898A2C17F8655E8FE"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/paint_bar/toolbar_level/pin/pinwidget.ui",
+      "sha256": "CF6078926724FCBBA9793DE21C853F249568A2B2A7A043A944B2FC340B30BE7E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/capturehelper.cpp",
+      "sha256": "779427D7508EFAB01FEA19EC0758DD3726F8B7024D23832E47C777B89CBA0F80"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/capturehelper.h",
+      "sha256": "6EC6FC2F789DB33612CA66C9703B18AC02FEBC771A00EB06050D2065BD95D8D4"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/screenshot.cpp",
+      "sha256": "9A43CDC3177E85FE1054482325B2A6CEF193D91D32007B2091D2C5EB7C159D8C"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/screenshot.h",
+      "sha256": "9744E633867060C180FA9080EE661CE56E7C2F726AF863CFA5D2198721146028"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/tray.cpp",
+      "sha256": "E21D8831E8A8844BE19A3438DA7AC65F16B0FC0767D6DA63052F68B128E347FC"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/screenshot/tray.h",
+      "sha256": "878B37ED360C23005DE0A3BA2C156B7C5B637DD19E21AED713FDA7A7FFC70827"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/abssettingui.cpp",
+      "sha256": "75144A105DD3E63D6308613B26B4B24AD12B21CAD716AE47262D531E6CF2EC35"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/abssettingui.h",
+      "sha256": "EA39D0B9653E8B7E01326078E7E4A33899FA396E16F731F45E1AC5A3B253FB81"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/abssettingui.ui",
+      "sha256": "398FE930BFDDB22E53E2FC8DA0826D2AD95BAA80BFFDA0FBE188F7F980D14310"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/sidesettingui.cpp",
+      "sha256": "31A989651D8DB987F84B02FA7EEBA76DF52FA03A81CFC2569B1E66F2EB46E17A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/sidesettingui.h",
+      "sha256": "F0947392ED0ACE3B90E99E08B997A7B4212718EF757AE355142AE3A064AF0423"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/src/ui/setting/sidesettingui.ui",
+      "sha256": "DB0725CA387B53E9A75B68E7DAC738CF5C4E803BDA0B2DAF4EDEE6DFCE0BE373"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/CMakeLists.txt",
+      "sha256": "DFFAB0B5364622C9ABA702639C4C345DEA28D7AAC130D6BB5480C896D2EB1C83"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/include/ntwindowsrect.h",
+      "sha256": "1ABA3C6E98CEC5A85630A0B2FF1F205AE1988051717905CD66375668898FED91"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/include/windowsrect_global.h",
+      "sha256": "06A4753648788347B2FCAB531218CC6A2AA6A1A06865F70C555845F67EE18F1E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/include/windowsrect.h",
+      "sha256": "590ACB4224946BE3406D3E35357EB794211851570349CCFE5CAA1787167ACA22"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/include/x11windowsrect.h",
+      "sha256": "1C9B4B3B7929256178E37E9D8BD3F90324F13680AB784A4445B699DFC47E9715"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/sources/ntwindowsrect.cpp",
+      "sha256": "553691536CC25CFEB7504E6880EC5878A704082DC082BC8F4BC8D5DCD5023147"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/sources/windowsrect.cpp",
+      "sha256": "19EAFFBF269FB5AE8D1C8D3D75EF90E6FB2274A5356B9D5BE69EA4F267743C28"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/windows_rect/sources/x11windowsrect.cpp",
+      "sha256": "F792F4286E624FCE172C750FD32D2EF33585730880ED481099BAB8CEACE5427D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xconfig.json",
+      "sha256": "1B5D07A8A5D6D1171C5AD09AF0C570F7F8901E9D13EB1B87F15DE0600156D12A"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/CMakeLists.txt",
+      "sha256": "4A771B0299E8A042C6DBEDAB319ADDB9ED9119440AE126BA411D74AD0D9D9278"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/demo/CMakeLists.txt",
+      "sha256": "CA3DF8911EAAD4B2984BEA9E9C6C51EDC2D05B5E4B46243FB7C6AB291DF54115"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/demo/main.cpp",
+      "sha256": "16FDAC8519A4EB37811E6AB4C819657A6FD0274897F02BC3C6B8AAB58D444E85"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/demo/widget.cpp",
+      "sha256": "8B2F62217069352907B3491E404CD33652B58BB3DB65BBA838F45F2BEB670752"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/demo/widget.h",
+      "sha256": "E29FE1D5EFDB443F0F94C80DF54936EF438BE3ECDB440146EB8D23185F1E866E"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/demo/widget.ui",
+      "sha256": "D2DB1C51ED388F7B0FC7DFFDC2477A8D6427723E783B0F431FD418B2C8A4699B"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/CMakeLists.txt",
+      "sha256": "B2B32CE2BCEE4A47900EE8D17458B92E5D30D8D06E9697BC877DBEC6B5C3E58D"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/include/chatinputedit.h",
+      "sha256": "BBC85CDF88ACB1F2C7F9DB50FB37B01546A65A226D9549FE43A465327DAA8946"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/include/xkeysequenceedit.h",
+      "sha256": "6E8B1CA306CA374C3238E8A7D53837E2108B05B8DD31B988A93CEB9446BCE968"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/include/xwidgets_global.h",
+      "sha256": "B0938F146F688BA2BE61DB139EF8F9EEA530A04C50FC5EB9BC91664EF79A0EF5"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/include/xwidgets.h",
+      "sha256": "66A72F8DAF051414D60CD87810A3C97BBEE9C6E618A741EDD71A094C1ECA2890"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/source/base/chatinputedit.cpp",
+      "sha256": "C80C67868ED38E7AF05D1C022AD42EFD83AA6A3134113383E7947E0324F2FE38"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/source/base/xkeysequenceedit.cpp",
+      "sha256": "601E3D40322B7120BC81B4588A365D9150010136A5C0186D656FBDB630C7BEEE"
+    },
+    {
+      "path": "history-version-code/2nd-SunnyCapturer-v1.x-Code/xwidgets/src/source/base/xwidgets.cpp",
+      "sha256": "57CC166FAC55B8BCE057A635767490BC0F6B7EF6D83F5A5908A6811930FFC7A0"
+    },
+    {
+      "path": "history-version-code/3rd-SunnyCapturer-v2.x-Code/README.md",
+      "sha256": "C32F92A224F7E5401F18FBEC375518B7B1BA3E895164A03ABEE879AC4680635E"
+    },
+    {
+      "path": "history-version-code/4th-SunnyCapturer-v3.x-Code/README.md",
+      "sha256": "C32F92A224F7E5401F18FBEC375518B7B1BA3E895164A03ABEE879AC4680635E"
+    },
+    {
+      "path": "history-version-code/5th-SunnyCapturer-v5.x-Code/README.md",
+      "sha256": "6A9AE12F253D80D36EBCB9CD51753BAFF995C7BD5B575CB85BB30F0E4D7ED90C"
+    },
+    {
+      "path": "history-version-code/README.md",
+      "sha256": "3F2771D8D6A74362BD781723FA8AB2F324F2D43D6C4C4DDC54128B77B35D238A"
+    },
+    {
+      "path": "history-version-code/README.zh_CN.md",
+      "sha256": "16C65FE590D4F05F133691F2D1AA48ACBDC8F5F9BA5B06C3FF66061FE6BBEDBA"
+    },
+    {
+      "path": "image_translation.md",
+      "sha256": "EB6C59DBDE9344D4263986AF111143F87E83D2B79F7F421C9E0566CF98CDA25D"
+    },
+    {
+      "path": "index.html",
+      "sha256": "878AA801FC734AC5D7599D796B7F9DE32877C2BFBAA24774216CFAB1A56A45D3"
+    },
+    {
+      "path": "KAIROS.md",
+      "sha256": "EE1303543EB91BA5ABB08E84D38B5D3691B5E46A336FD53985AED23B46747CA6"
+    },
+    {
+      "path": "logo.svg",
+      "sha256": "4AB1ACC5B4B37AEA7F7314C3B72D8BD3B7FF5F48357C47D3412E6E91F9BD08D4"
+    },
+    {
+      "path": "office_site.md",
+      "sha256": "46B195C8D240885775EC0F45C89A53626B70634CE01089DF114A82C458D30DDE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "AB11FFF819CD0ECFD0EDE42F074343B127D31291076E7FFBDE77917F5972B9E6"
+    },
+    {
+      "path": "scripts/build.ps1",
+      "sha256": "49B4CB324D55C71BE4CF6C92EC93ECA39F762A27BC84A95278C3A295738ABA16"
+    },
+    {
+      "path": "scripts/render-icons.ps1",
+      "sha256": "9B47AE9C3806AE14717E1A2EA4E9638AA03191C9CC786C11C81A6DE6A36BB3AD"
+    },
+    {
+      "path": "scripts/reverse/native_deep.mjs",
+      "sha256": "55A567350A9D9A6FEC50BC35D3C24CE03017B0F40B5A9F0E332DCAD3010A5C7D"
+    },
+    {
+      "path": "scripts/reverse/native_deep.ps1",
+      "sha256": "7BE8E0B9E7DB5009118EA10DF66196EFF648062DB43E2D438029A48AC3A23286"
+    },
+    {
+      "path": "scripts/reverse/Observe-SunnyRuntime.ps1",
+      "sha256": "4FDFD9A01D4EEEF0E57611D6924F4C4D51C7D9BFFBEBD485CBB5397BEF9B0C83"
+    },
+    {
+      "path": "scripts/reverse/overlay_native.mjs",
+      "sha256": "90B4676BA6927A5172B121AC4D341F6CEFD73ABEA13A3B8BC036A12284B5AAEA"
+    },
+    {
+      "path": "scripts/reverse/qt_resources.py",
+      "sha256": "ABD368CC489E24CF6EEDBC3B964164C35D2F1489622EB0BA40E63C5D4F9B61E5"
+    },
+    {
+      "path": "scripts/reverse/static_inventory.py",
+      "sha256": "8CCD211D5B3331370B28D4EFF5D466600D6F3EC0E2B685811424237B3887250D"
+    },
+    {
+      "path": "scripts/reverse/verify_evidence.py",
+      "sha256": "92C0DB4375EAF234F0F237F8D3BA8D4DCB51376C7D7DAF86F90CCF124058DFA2"
+    },
+    {
+      "path": "src/KairosCapture/app.manifest",
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+    },
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+    },
+    {
+      "path": "src/KairosCapture/App.xaml",
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+    },
+    {
+      "path": "src/KairosCapture/AppSettings.cs",
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CaptureSelfChecks.cs",
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CaptureService.cs",
+      "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CaptureSessionResult.cs",
+      "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+    },
+    {
+      "path": "src/KairosCapture/Capture/GlobalHotkey.cs",
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+    },
+    {
+      "path": "src/KairosCapture/Capture/HotkeyGesture.cs",
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ImageOutput.cs",
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "sha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157"
+    },
+    {
+      "path": "src/KairosCapture/Capture/PinWindow.cs",
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "sha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "src/KairosCapture/Editor/AnnotationCanvas.cs",
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+    },
+    {
+      "path": "src/KairosCapture/Editor/EditorSelfChecks.cs",
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+    },
+    {
+      "path": "src/KairosCapture/Glass.xaml",
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+    },
+    {
+      "path": "src/KairosCapture/GlassWindow.cs",
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+    },
+    {
+      "path": "src/KairosCapture/Icons.xaml",
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.ico",
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml",
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "sha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD"
+    },
+    {
+      "path": "src/KairosCapture/OcrResultWindow.cs",
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiDiagnostics.cs",
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiOcr.cs",
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiOcrProbe.cs",
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiOcrProtocolException.cs",
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiProbe.cs",
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiProtocol.cs",
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiSelfChecks.cs",
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiService.cs",
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiStorage.cs",
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+    },
+    {
+      "path": "src/KairosCapture/Services/OpenAiUserException.cs",
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+    },
+    {
+      "path": "src/KairosCapture/Theme.xaml",
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+    },
+    {
+      "path": "src/KairosCapture/TrayMenu.cs",
+      "sha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420"
+    },
+    {
+      "path": "src\\KairosCapture\\app.manifest",
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+    },
+    {
+      "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml",
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml.cs",
+      "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF"
+    },
+    {
+      "path": "src\\KairosCapture\\AppDiagnostics.cs",
+      "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+    },
+    {
+      "path": "src\\KairosCapture\\AppSettings.cs",
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+      "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "sha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "sha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+    },
+    {
+      "path": "src\\KairosCapture\\Glass.xaml",
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+    },
+    {
+      "path": "src\\KairosCapture\\GlassWindow.cs",
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+    },
+    {
+      "path": "src\\KairosCapture\\Icons.xaml",
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.csproj",
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.ico",
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml",
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+      "sha256": "DF980E12C73E538FF85578B67EA3D33E2573139413B6604DB40520677EEEE2CD"
+    },
+    {
+      "path": "src\\KairosCapture\\OcrResultWindow.cs",
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+    },
+    {
+      "path": "src\\KairosCapture\\Theme.xaml",
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+    },
+    {
+      "path": "src\\KairosCapture\\TrayMenu.cs",
+      "sha256": "496F3FA394B6ACDCA9B59451158BA6A352A4AA63547CB294357E02021CA3B420"
+    },
+    {
+      "path": "Start-KairosCapture.ps1",
+      "sha256": "04A120F932B79DD290D85F05343238DA57D11504EB6C006A8227492579F8F5F0"
+    },
+    {
+      "path": "supported_os.md",
+      "sha256": "4FDA28DDC5F27BE0B5841D41D9D77801A1B5E64CEB041582C72B25F1F278B106"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "sha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Program.cs",
+      "sha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    },
+    {
+      "path": "translation.md",
+      "sha256": "79A7F3E1D3A655CCED4E67A877CEB022B49701256845ED3A586B38BA4DE7D567"
+    },
+    {
+      "path": "troubleshooting.md",
+      "sha256": "08C8F84B05B1C722A4D7B85F1E629EA15144CE384E8661E05E53256801268778"
+    },
+    {
+      "path": "zh-cn/_sidebar.md",
+      "sha256": "120B1B5E465A9B9831E443C8D27CA1DB563109C01A92FE4639DF2465F674125E"
+    },
+    {
+      "path": "zh-cn/acknowledgement.md",
+      "sha256": "C509D9034A6116401992DE55F72B9E488ED236D5317E187BA40A1E2F38764493"
+    },
+    {
+      "path": "zh-cn/changelog.md",
+      "sha256": "FC114998E49D9EA9CA2F5506CFB7CF1AD04C8C0E150A7787425259A5020D5985"
+    },
+    {
+      "path": "zh-cn/development_technology.md",
+      "sha256": "41F5F3525B2D977AD70198F309E84331BBCEB5F378BC64A946FE5044AF5F5DE0"
+    },
+    {
+      "path": "zh-cn/extract_text_ocr.md",
+      "sha256": "CEE7DBB7D94F0E9E10D566D64A006CB157905AE46E9A8111D385A2EE3F0396A3"
+    },
+    {
+      "path": "zh-cn/getting_started.md",
+      "sha256": "320A391F2B8D3D3D63DC7F87435E1E82E687B200C08D7790C8C612E18D0EC6F7"
+    },
+    {
+      "path": "zh-cn/image_translation.md",
+      "sha256": "B64A15117F624E6490425A5F3506AEAFEBBCE06D851782CF77A77F303FB6FF95"
+    },
+    {
+      "path": "zh-cn/office_site.md",
+      "sha256": "BD57D767AAA66AA6610090431BAF43C146DE3A0087362EAE30946A9AA495FB12"
+    },
+    {
+      "path": "zh-cn/README.md",
+      "sha256": "B47AB61085B487DBAD9DD2B4AA6F3470EF924B2C9CA8D030F23186962102BB95"
+    },
+    {
+      "path": "zh-cn/supported_os.md",
+      "sha256": "E3DC5E92B251FE50B7053FF95BEC1D7ED11B5C8DF3EF9939D72F5F93291D3742"
+    },
+    {
+      "path": "zh-cn/translation.md",
+      "sha256": "C0046878C4AE1A4CF17CC5E28A4E0527A3E86F36572EDDEC7B5246157E0894CE"
+    },
+    {
+      "path": "zh-cn/troubleshooting.md",
+      "sha256": "D92E348FD080C60D7FA8C920856EDFCA661484AC70A8FC5A3F43502B9F6C24BF"
+    }
+  ],
+  "oldArtifacts": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.deps.json",
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.dll",
+      "sha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.exe",
+      "sha256": "09E37CA315E0B8DC5D6EEE7AD033D003272BF35A4E98AD6CE81727280BCDF031"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.pdb",
+      "sha256": "49A0FF4DBA543CBF28740E8A72E3CA88A3341FB133CF0F74A807E61B3E6CC4D1"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.runtimeconfig.json",
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.Bcl.Cryptography.dll",
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "liveProcess": {
+    "Id": 64188,
+    "ProcessName": "KairosCapture",
+    "startTimeUtc": "2026-10-21T15:31:22.6098923Z",
+    "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+  },
+  "kairosProcesses": [
+    {
+      "Id": 64188,
+      "startTimeUtc": "2026-10-21T15:31:22.6098923Z",
+      "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    }
+  ]
+}

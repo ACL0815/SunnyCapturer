@@ -1,0 +1,43 @@
+{
+  "observations": [
+    {
+      "initial": false,
+      "changedSetting": true,
+      "command": false,
+      "traces": 0,
+      "sessions": 0
+    },
+    {
+      "initial": true,
+      "changedSetting": false,
+      "command": true,
+      "traces": 9,
+      "sessions": 1
+    },
+    {
+      "action": "Copy",
+      "copies": 1,
+      "completion": "Copied",
+      "ReturnToPreviousForeground": false
+    },
+    {
+      "action": "Check",
+      "copies": 1,
+      "completion": "Copied",
+      "ReturnToPreviousForeground": true
+    },
+    {
+      "onExit": "actual protected App.OnExit invoked without ordinary startup",
+      "completedTaskIdentityUnchanged": true,
+      "pendingBefore": 0,
+      "pendingAfter": 0,
+      "limit": "Does not prove summary ordering for a real open overlay during Application.Shutdown"
+    }
+  ],
+  "assembly": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\session-bin\\KairosCapture.dll",
+  "sha256": "71513D5CDED400364A8B75C42D4D35F1277289FF7420653CA84F5BB5270A983E",
+  "mvid": "cf84c2fe-e107-4018-bea0-d8ba09a42732",
+  "clipboardWritten": false,
+  "foregroundActivated": false,
+  "nativeProductWindowCreated": false
+}

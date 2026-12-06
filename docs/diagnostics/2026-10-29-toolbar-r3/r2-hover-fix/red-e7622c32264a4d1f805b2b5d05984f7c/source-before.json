@@ -1,0 +1,10 @@
+[
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "sha256": "733A1B6C7F7974EBC2EBE85516F626E96FC9FAE9216C67D8ED22AACA5F34305A"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409"
+  }
+]

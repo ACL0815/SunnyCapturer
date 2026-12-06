@@ -1,0 +1,246 @@
+{
+  "recordedUtc": "2026-10-22T18:15:56.1339724+00:00",
+  "sourceCheckout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e",
+  "sourceManifestSha256": "1405F0194D48E03CBB101950E7C1B3E3E55EBEADD6DF0ADADC6CF731740FC5DA",
+  "status": "INTEGRATED; OPEN A; incomplete guarded native series retained; not released or committed",
+  "files": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "sourceSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "targetBeforeSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "sourceSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "targetBeforeSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "sourceSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "targetBeforeSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "sourceSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "targetBeforeSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "sourceSha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "targetBeforeSha256": "7E776F7EC36BAD460523971A5473B04E4C296389F3B44A72271AD6B666C341B4",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "sourceSha256": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+      "targetBeforeSha256": "9720AFB71031BE3B37F61111D2FDDDD8CEA83C760836B52A2D0097BEF7EBB180",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "sourceSha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "targetBeforeSha256": "D80E3B4630E821A5791D523F5CE937691CBE841AD846E80ACD97589D35C19062",
+      "changed": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "sourceSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "targetBeforeSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "sourceSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "targetBeforeSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "sourceSha256": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+      "targetBeforeSha256": "A06CA1D4BA15F69BBBA1EAE52A1C950877F7159DC840D95554943DE26AF363A5",
+      "changed": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "sourceSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "targetBeforeSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "sourceSha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "targetBeforeSha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "sourceSha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "targetBeforeSha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+      "changed": false
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "sourceSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "targetBeforeSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "sourceSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "targetBeforeSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "sourceSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "targetBeforeSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "sourceSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "targetBeforeSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "sourceSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "targetBeforeSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+      "sourceSha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "targetBeforeSha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+      "changed": false
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+      "sourceSha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "targetBeforeSha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+      "changed": false
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "sourceSha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "sourceSha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "sourceSha256": "A976A9B1E40CA1A1F22B2B2E9A2E9694C3793EE4EDAE723922EC6FFDC0219ADD",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+      "sourceSha256": "2C41E6032AE201FFF4925BA8C10A49D89C972D1D15CF2859924E0E5FAC10B15B",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+      "sourceSha256": "A51C3E1518A0C242217ED7275A1D503EA3646858CA1760ABB6329A6C9BE699E4",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+      "sourceSha256": "63EFF0CCA267132E7ADF3D61AFBD04E8669F81A4D7BDE2D103DA372E8BBADEED",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+      "sourceSha256": "D2A5AD77792F16A8F9E682A4B7FF2A31D6CE9BE535DF6320B00A60BDE160CD9A",
+      "targetBeforeSha256": null,
+      "changed": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+      "sourceSha256": "56165F95CCA135EF0C7CC0A8616E8EA62F27FC2DF6F79B7C8A93FF0F003DD65C",
+      "targetBeforeSha256": null,
+      "changed": true
+    }
+  ],
+  "evidence": [
+    {
+      "relative": "copy-identity.json",
+      "sha256": "7AE52751DC10F5C8D0AE46864F71B95C5D7E1DEAC447949C151813A103275965"
+    },
+    {
+      "relative": "input-evidence.json",
+      "sha256": "87FBB58E93BCE2429C17993360F69D36BE8BA014F67CF84801923AB4238E009D"
+    },
+    {
+      "relative": "final-manifest.json",
+      "sha256": "1405F0194D48E03CBB101950E7C1B3E3E55EBEADD6DF0ADADC6CF731740FC5DA"
+    },
+    {
+      "relative": "fix.diff",
+      "sha256": "44928DF32BBA794CEDFC923F67430587FBDCF66FC91BA9D3F3A2E785906AC1A0"
+    },
+    {
+      "relative": "summary.json",
+      "sha256": "6826F16B3800577AACB24A2D9F1558B7F4E483F7B503E07287FBEF5E9DF48D8A"
+    },
+    {
+      "relative": "final-safety.json",
+      "sha256": "90BD86842CFEE597B33E31DD77E2E9986EE06738FE0AAE2A0843DA593E227F64"
+    },
+    {
+      "relative": "red-measurement.json",
+      "sha256": "5CD27D30AE92007C91A83F42ACA14DAA8059A410A4FDB7701C6429F843A0AF73"
+    },
+    {
+      "relative": "red/baseline-run.json",
+      "sha256": "47605CA2B9F84EC79503030F2247564A545E96F4EBB8ED3CF2BFB1BEA6C0ED1F"
+    },
+    {
+      "relative": "red/fixture/commands.json",
+      "sha256": "107255FBDC43930215E9CC4F22A6360802EB1BB1ABB19E32B6AC5564079471FF"
+    },
+    {
+      "relative": "red/fixture/result.json",
+      "sha256": "4709DD5508132FD2B1EB665ADF0B30CE110FA799250A1CA08B85856462052360"
+    },
+    {
+      "relative": "final/baseline-run.json",
+      "sha256": "2CDE7F9335F40964C463BAC8A4D64CE2EA14010FCF637CC5ADD43D8378E65C05"
+    },
+    {
+      "relative": "final/build.stdout.log",
+      "sha256": "ADC6D9DC87495F2DB0F36C4C8D3C50D93380D52FACA66B602A7C52AF9C915A11"
+    },
+    {
+      "relative": "final/self-test/self-test.json",
+      "sha256": "C2A4B7341D70CB606548C0B08E5982A64811E231F94E3811FB444191E0C50658"
+    },
+    {
+      "relative": "final/series-commands.json",
+      "sha256": "5CC0FF1D5E99FA743E15C1ACB35C28F2C61A50F5571512ED7605C199AA870B9D"
+    },
+    {
+      "relative": "final/run-01/result.json",
+      "sha256": "D4412AE6059B6259954B264EB0AD3D97080D410C76CB9FFCF3C45FDA1A569DFD"
+    },
+    {
+      "relative": "final/run-02/result.json",
+      "sha256": "64CAE5ADE6EF8E5C4F90A3D137F896B2A8E570B7E347E86FFF704E9963C9C84B"
+    },
+    {
+      "relative": "final/run-03/result.json",
+      "sha256": "0CEDCC76757E27EA61D65F9A651BF4511398CF7D73BBA26C11971BA1803EC10E"
+    }
+  ]
+}

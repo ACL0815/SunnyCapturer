@@ -1,0 +1,43 @@
+{
+  "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "arguments": [
+    "build",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness\\ExitLockChecks.csproj",
+    "-c",
+    "Release",
+    "-r",
+    "win-x64",
+    "--self-contained",
+    "false",
+    "--nologo",
+    "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\obj\\",
+    "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\obj\\",
+    "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\bin\\",
+    "-p:UseSharedCompilation=false",
+    "-nodeReuse:false"
+  ],
+  "environment": {
+    "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+    "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\dotnet-home",
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+    "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+    "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+    "DOTNET_NOLOGO": "1",
+    "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+    "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\temp",
+    "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\nuget-packages",
+    "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\nuget-http",
+    "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\nuget-plugins",
+    "MSBUILDDISABLENODEREUSE": "1",
+    "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\diagnostic-logs",
+    "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\temp",
+    "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-exit-fix\\harness-build\\temp"
+  },
+  "process": {
+    "Id": 40428,
+    "StartTimeUtc": "2026-10-24T01:25:04.3482417Z",
+    "ExitCode": 1,
+    "HasExited": true,
+    "TimedOut": false
+  }
+}

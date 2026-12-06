@@ -1,0 +1,87 @@
+[
+  {
+    "name": "h1-red",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\Reproduce-Red.ps1"
+    ],
+    "expected": 1,
+    "exit": 1,
+    "pid": 58712,
+    "startUtc": "2026-10-29T13:35:35.7034434Z",
+    "endUtc": "2026-10-29T13:35:36.6458590Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-red.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-red.stderr.txt"
+  },
+  {
+    "name": "h1-green",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\Reproduce-PartialSummary.ps1"
+    ],
+    "expected": 0,
+    "exit": 0,
+    "pid": 39800,
+    "startUtc": "2026-10-29T13:35:36.7192653Z",
+    "endUtc": "2026-10-29T13:35:37.8704200Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-green.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-green.stderr.txt"
+  },
+  {
+    "name": "helpers-121",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\Test-Helpers.ps1"
+    ],
+    "expected": 0,
+    "exit": 0,
+    "pid": 47564,
+    "startUtc": "2026-10-29T13:35:37.8894853Z",
+    "endUtc": "2026-10-29T13:35:41.1790375Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\helpers-121.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\helpers-121.stderr.txt"
+  },
+  {
+    "name": "producer-build",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\ProducerFixture\\ProducerFixture.csproj",
+      "-c",
+      "Release",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "expected": 0,
+    "exit": 0,
+    "pid": 51280,
+    "startUtc": "2026-10-29T13:35:41.1948101Z",
+    "endUtc": "2026-10-29T13:35:46.2025798Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\producer-build.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\producer-build.stderr.txt"
+  },
+  {
+    "name": "producer-run",
+    "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-bin\\PostDeployProducerFixture.exe",
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-h1-verifier-work\\producer-output"
+    ],
+    "expected": 0,
+    "exit": 0,
+    "pid": 72784,
+    "startUtc": "2026-10-29T13:35:46.2164958Z",
+    "endUtc": "2026-10-29T13:35:49.3804192Z",
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\producer-run.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\producer-run.stderr.txt"
+  }
+]

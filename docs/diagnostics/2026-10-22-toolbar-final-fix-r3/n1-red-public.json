@@ -1,0 +1,4 @@
+{
+  "exitCode": 1,
+  "command": "pwsh -NoProfile -File docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 -DotnetPath C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe -ExpectedHead b44a54a279f267f6e4c2305e6cae462c992f0665 -OutputDirectory C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-22ac031f\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\n1-red"
+}

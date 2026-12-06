@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "cases": 4,
+  "source": "Synthetic boundary mutation, no actual F12 or repeat capture claimed"
+}

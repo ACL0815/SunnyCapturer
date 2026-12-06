@@ -1,0 +1,161 @@
+{
+  "recordedUtc": "2026-10-22T19:41:29.0773619+00:00",
+  "worker": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-22ac031f",
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "originalMergeBase": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "retainedStash": "2c16f5ca77ef12b9885f217b525eb44a0face0a9",
+  "workerManifestSha256": "7A5ED908936B6A314A55F0C3207E34ACDE6B9921D4D133FBFBFFF0AF3391D86F",
+  "productSourceSetSha256": "D8CCBA0298075E669ED0290868B76E8EF335C308013E68A313BD34962C028184",
+  "verifiedProductFiles": 43,
+  "files": [
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "beforeSha256": "A976A9B1E40CA1A1F22B2B2E9A2E9694C3793EE4EDAE723922EC6FFDC0219ADD",
+      "afterSha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "beforeSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+      "afterSha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "beforeSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+      "afterSha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "beforeSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+      "afterSha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "beforeSha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+      "afterSha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "beforeSha256": "FBCC75A1054A3D0E1F19D0994DFA0BBF403406F7DED001BA22734B55ABA047F7",
+      "afterSha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "argv-echo.ps1",
+      "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24"
+    },
+    {
+      "path": "compile-fixture.ps1",
+      "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A"
+    },
+    {
+      "path": "copy-manifest.json",
+      "sha256": "F8531EE7E7921E5ED066078319E733AE474BBBC9825F7C3A1AF30469B1F9B0E3"
+    },
+    {
+      "path": "final-manifest.json",
+      "sha256": "7A5ED908936B6A314A55F0C3207E34ACDE6B9921D4D133FBFBFFF0AF3391D86F"
+    },
+    {
+      "path": "final-safety.json",
+      "sha256": "A35B12071C20AA2439E5534E2D9C44C18400E652D4279F1EDD465180BBE40530"
+    },
+    {
+      "path": "fix.diff",
+      "sha256": "97006B4EA81F84529EE6695D947DB493619CAF8FCB0D8CDD99CEE277ACF8486B"
+    },
+    {
+      "path": "fixture-compile.json",
+      "sha256": "A11E5ABD37A7C9C282BDA1EAAB51A85CC87980DDDFB812E334675718A6013063"
+    },
+    {
+      "path": "fixture-compile.log",
+      "sha256": "509DA1B0740C25120FA4EFDA36A3AF5598B0C73FF0E7221724A48397CF2C083F"
+    },
+    {
+      "path": "green-public.json",
+      "sha256": "6A5393073EBC4681C07F1727DCA576BD0CED83D6404BC15E815673D8A1CE2A84"
+    },
+    {
+      "path": "green-public.log",
+      "sha256": "17DCBDA4BCE5B79AD0E14E0C7258F06CCAE9927A65E31BF838295EB14AE37017"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "38DBF777C113199A79CE868830419279BCE00527EF0C2FEAA4D0FBACFD389B7C"
+    },
+    {
+      "path": "manifest-check.log",
+      "sha256": "FC62AF2DC92FF54E7714162912BEB6B794664655CEA3851FA62B662280D07062"
+    },
+    {
+      "path": "MATRIX.md",
+      "sha256": "2A3878EE9DF8A6C49FFED267B248C8552D9A83D2EF461163342B824008F35D81"
+    },
+    {
+      "path": "n1-red-public.json",
+      "sha256": "62B19ECE4A0B02A7F817A8E53249DD35D2CF66E149FE92AC1434C6886BCDBDB6"
+    },
+    {
+      "path": "n1-red-public.log",
+      "sha256": "A03F5D8C62E76E23DFB32E3B7E37BFDA761D6DC9D4549EB419A98DBDE22813CC"
+    },
+    {
+      "path": "p2-green-arguments.log",
+      "sha256": "166C28ED5CA58254DF2A117E6B9B3E04E58F068709A5BD70F6AC98FFC962B14F"
+    },
+    {
+      "path": "p2-red-arguments.log",
+      "sha256": "EF782AAC0DC6E65AFD6030ED392B0586E22ACF28053DE6DC46A10E4600EE4642"
+    },
+    {
+      "path": "p2-red-public.json",
+      "sha256": "73E0B0DB58235B367463A0C6D6C11BE84BC516C03E1C345761D0283B10FA70C8"
+    },
+    {
+      "path": "p2-red-public.log",
+      "sha256": "56A8C7EE13E14C7F917694BDF027238388C5807B90587BAFE29AE525CC1544A5"
+    },
+    {
+      "path": "test-runner-arguments.ps1",
+      "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882"
+    },
+    {
+      "path": "write-final-manifest.ps1",
+      "sha256": "3AD932204E8C7092DB65E29AD628267089611D59724E5D1A66A65A67A3E4F7F6"
+    },
+    {
+      "path": "green product spaces\\baseline-run.json",
+      "sha256": "141FBF7A4DEBA7C9BE1A2FD64C92302FFF33498FDF0D3E9A4FECB18A4853C835"
+    },
+    {
+      "path": "green product spaces\\build.stdout.log",
+      "sha256": "6775FBE8371B5657185E56BBA298ADD7CC5069D2DD8AAE0FB8F92B38355BBC45"
+    },
+    {
+      "path": "green product spaces\\self-test\\self-test.json",
+      "sha256": "1189CB3A2CC2DB6D5E2BCB5713A2A9FFA91C92FC111BED777B0C18F22D172493"
+    },
+    {
+      "path": "n1-red\\baseline-run.json",
+      "sha256": "3EF7FBDA1A534E58B13B9D0E7F75A46387C71C51158B4C64C296621AC2CD84DE"
+    },
+    {
+      "path": "n1-red\\self-test\\self-test.json",
+      "sha256": "47D7E4F92EF9458A0FAE523520AA0EE7B18C7F57D1A6581C0D6C1AD52F69BA16"
+    },
+    {
+      "path": "p2-green argument paths\\results.json",
+      "sha256": "603B0E8D1C3C66C8D27FB45721236D3C1682F783C65823826363066AADFB3966"
+    },
+    {
+      "path": "p2-red argument paths\\results.json",
+      "sha256": "F9642240FBF12AA74E0F91EAA0D8C98FCE43FD1F2A6F91D9060EDEAA2E241746"
+    },
+    {
+      "path": "red public runner spaces\\build.stdout.log",
+      "sha256": "7C1D43027614B799C73533375EEBD9A3332F4C9DC4D55F39A890EFCCD1B41EA1"
+    }
+  ],
+  "status": "INTEGRATED; 3 of 3 fix rounds consumed; A OPEN/PATCHSTOP; independent Opus review BLOCKED; no commit"
+}

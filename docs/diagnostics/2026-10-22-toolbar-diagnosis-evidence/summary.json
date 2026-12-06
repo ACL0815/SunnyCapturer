@@ -1,0 +1,1440 @@
+{
+  "acceptedProcesses": [
+    "complete-final-01",
+    "complete-final-02",
+    "complete-final-03",
+    "complete-final-04",
+    "complete-final-05",
+    "complete-final-06",
+    "complete-final-07"
+  ],
+  "excluded": [
+    {
+      "dir": "complete-final-08",
+      "exitCode": 1,
+      "error": "System.InvalidOperationException: Fixture changed activation or input capture.\r\n   at Program.Require(Boolean value, String message) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\ToolbarDiagnosis\\Program.cs:line 341\r\n   at Program.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\ToolbarDiagnosis\\Program.cs:line 147",
+      "foregroundUnchangedAtExit": false
+    }
+  ],
+  "retainedFailures": [
+    "fresh-01/result.json",
+    "complete-01/result.json"
+  ],
+  "variants": {
+    "original": {
+      "coldFirstProcessMaximumCallbackMs": {
+        "n": 4,
+        "median": 74.69085,
+        "min": 63.2136,
+        "max": 105.6583,
+        "p95": 105.6583
+      },
+      "coldFirstProcessOwnedMaximumCallbackMs": {
+        "n": 4,
+        "median": 74.69085,
+        "min": 63.2136,
+        "max": 105.6583,
+        "p95": 105.6583
+      },
+      "coldRows": [
+        {
+          "dir": "complete-final-01",
+          "max": 82.9293,
+          "ownedMax": 82.9293,
+          "wall": 263.2933,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 19.2882
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 82.9293
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 10.2393
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 5.9589
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 5.9861
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 1.4675
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 3.3613
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 1.8488
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 28.3658
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 6.0281
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 5.3204
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 5.5865
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 7.7032
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 5.2786
+            }
+          ]
+        },
+        {
+          "dir": "complete-final-03",
+          "max": 66.4524,
+          "ownedMax": 66.4524,
+          "wall": 275.0926,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 15.917
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 66.4524
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 15.7931
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 8.7016
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 7.1775
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 2.4175
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 4.234
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 2.5433
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 34.3519
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 6.8744
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 6.3048
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 6.3726
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 8.5423
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 4.8124
+            }
+          ]
+        },
+        {
+          "dir": "complete-final-05",
+          "max": 63.2136,
+          "ownedMax": 63.2136,
+          "wall": 323.7681,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 15.6544
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 63.2136
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 37.8067
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 12.9557
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 9.0867
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 4.4015
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 13.2473
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 1.88
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 32.6934
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 7.807
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 5.8273
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 5.7163
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 1.2369
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 4.6624
+            }
+          ]
+        },
+        {
+          "dir": "complete-final-07",
+          "max": 105.6583,
+          "ownedMax": 105.6583,
+          "wall": 447.3523,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 31.9122
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 105.6583
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 16.0336
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 8.3874
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 7.394
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 2.7095
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 33.838
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 3.4863
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 47.9597
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 8.7399
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 7.374
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 12.3465
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 13.3069
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 26.1519
+            }
+          ]
+        }
+      ],
+      "firstUseAfterOtherMaximumCallbackMs": {
+        "n": 3,
+        "median": 56.8847,
+        "min": 47.2207,
+        "max": 90.4697,
+        "p95": 90.4697
+      },
+      "warmMaximumCallbackMs": {
+        "n": 35,
+        "median": 40.7563,
+        "min": 20.6479,
+        "max": 82.9271,
+        "p95": 79.6724
+      },
+      "warmOwnedMaximumCallbackMs": {
+        "n": 35,
+        "median": 40.7563,
+        "min": 20.6479,
+        "max": 82.9271,
+        "p95": 79.6724
+      },
+      "warmWholeReferenceCaptureRecheckMs": {
+        "n": 35,
+        "median": 164.7199,
+        "min": 101.8279,
+        "max": 321.4289,
+        "p95": 304.4904
+      },
+      "warmValidationMs": {
+        "n": 910,
+        "median": 0.7041,
+        "min": 0.3677,
+        "max": 34.8786,
+        "p95": 1.6979
+      },
+      "warmStages": {
+        "build-setup": {
+          "n": 35,
+          "median": 2.1974,
+          "min": 1.2457,
+          "max": 24.0003,
+          "p95": 3.9726
+        },
+        "build-prepare": {
+          "n": 35,
+          "median": 37.8968,
+          "min": 20.6433,
+          "max": 82.9271,
+          "p95": 79.6724
+        },
+        "build-scene-patch-0": {
+          "n": 35,
+          "median": 7.4271,
+          "min": 5.1405,
+          "max": 24.573,
+          "p95": 16.8744
+        },
+        "build-scene-patch-1": {
+          "n": 35,
+          "median": 7.563,
+          "min": 5.22,
+          "max": 31.9963,
+          "p95": 25.0572
+        },
+        "build-scene-patch-2": {
+          "n": 35,
+          "median": 7.2386,
+          "min": 5.1726,
+          "max": 16.112,
+          "p95": 13.4434
+        },
+        "build-assemble": {
+          "n": 35,
+          "median": 1.4556,
+          "min": 0.8168,
+          "max": 8.0943,
+          "p95": 3.4384
+        },
+        "queue-native": {
+          "n": 35,
+          "median": 0.6155,
+          "min": 0.393,
+          "max": 2.2433,
+          "p95": 1.7047
+        },
+        "recheck-setup": {
+          "n": 35,
+          "median": 2.0686,
+          "min": 1.2784,
+          "max": 4.9065,
+          "p95": 2.6854
+        },
+        "recheck-prepare": {
+          "n": 35,
+          "median": 37.8095,
+          "min": 20.6479,
+          "max": 64.6787,
+          "p95": 59.5161
+        },
+        "recheck-scene-patch-0": {
+          "n": 35,
+          "median": 7.6351,
+          "min": 4.9043,
+          "max": 31.8978,
+          "p95": 20.1555
+        },
+        "recheck-scene-patch-1": {
+          "n": 35,
+          "median": 7.2367,
+          "min": 4.7371,
+          "max": 21.3908,
+          "p95": 16.763
+        },
+        "recheck-scene-patch-2": {
+          "n": 35,
+          "median": 7.4867,
+          "min": 4.8623,
+          "max": 42.3988,
+          "p95": 23.0294
+        },
+        "recheck-assemble": {
+          "n": 35,
+          "median": 1.5318,
+          "min": 0.8415,
+          "max": 22.6137,
+          "p95": 3.417
+        },
+        "final-comparison": {
+          "n": 35,
+          "median": 1.2381,
+          "min": 0.7197,
+          "max": 22.9411,
+          "p95": 2.701
+        }
+      },
+      "completeValidations": 1092,
+      "nativeDrawn": 42,
+      "included": [
+        3072
+      ],
+      "controls": [
+        2
+      ],
+      "presentSha256": [
+        "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      ]
+    },
+    "shared": {
+      "coldFirstProcessMaximumCallbackMs": {
+        "n": 3,
+        "median": 40.4864,
+        "min": 35.426,
+        "max": 76.1325,
+        "p95": 76.1325
+      },
+      "coldFirstProcessOwnedMaximumCallbackMs": {
+        "n": 3,
+        "median": 40.4864,
+        "min": 35.426,
+        "max": 76.1325,
+        "p95": 76.1325
+      },
+      "coldRows": [
+        {
+          "dir": "complete-final-02",
+          "max": 76.1325,
+          "ownedMax": 76.1325,
+          "wall": 428.7579,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 76.1325
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 65.4854
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 47.2231
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 17.5353
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 12.096
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 3.6988
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 61.8584
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 2.8218
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 4.9203
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 7.8439
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 7.6937
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 7.4586
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 2.6691
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 7.926
+            }
+          ]
+        },
+        {
+          "dir": "complete-final-04",
+          "max": 35.426,
+          "ownedMax": 35.426,
+          "wall": 187.8115,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 16.9109
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 35.426
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 13.1772
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 7.7392
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 6.7543
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 1.5534
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 4.948
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 2.3204
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 4.6785
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 6.4037
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 6.2922
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 7.2557
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 1.3697
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 5.364
+            }
+          ]
+        },
+        {
+          "dir": "complete-final-06",
+          "max": 40.4864,
+          "ownedMax": 40.4864,
+          "wall": 219.4412,
+          "callbacks": [
+            {
+              "Priority": "Background",
+              "Stages": [
+                "dispatch",
+                "build-setup"
+              ],
+              "ms": 18.636
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-prepare"
+              ],
+              "ms": 40.4864
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-0"
+              ],
+              "ms": 13.6121
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-1"
+              ],
+              "ms": 6.3768
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-scene-patch-2"
+              ],
+              "ms": 7.7252
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "build-assemble"
+              ],
+              "ms": 2.3041
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "queue-native"
+              ],
+              "ms": 5.1389
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-setup",
+                "recheck-setup"
+              ],
+              "ms": 2.2209
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-prepare"
+              ],
+              "ms": 4.0103
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-0"
+              ],
+              "ms": 7.2343
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-1"
+              ],
+              "ms": 7.5047
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-scene-patch-2"
+              ],
+              "ms": 10.6346
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "recheck-assemble"
+              ],
+              "ms": 2.4717
+            },
+            {
+              "Priority": "Background",
+              "Stages": [
+                "final-comparison"
+              ],
+              "ms": 4.2375
+            }
+          ]
+        }
+      ],
+      "firstUseAfterOtherMaximumCallbackMs": {
+        "n": 4,
+        "median": 15.54425,
+        "min": 12.0968,
+        "max": 23.0249,
+        "p95": 23.0249
+      },
+      "warmMaximumCallbackMs": {
+        "n": 35,
+        "median": 8.1744,
+        "min": 5.5989,
+        "max": 55.9616,
+        "p95": 50.0791
+      },
+      "warmOwnedMaximumCallbackMs": {
+        "n": 35,
+        "median": 8.1744,
+        "min": 5.5989,
+        "max": 55.9616,
+        "p95": 50.0791
+      },
+      "warmWholeReferenceCaptureRecheckMs": {
+        "n": 35,
+        "median": 92.5872,
+        "min": 64.3687,
+        "max": 317.9363,
+        "p95": 199.7801
+      },
+      "warmValidationMs": {
+        "n": 910,
+        "median": 0.66615,
+        "min": 0.3647,
+        "max": 11.902,
+        "p95": 1.3514
+      },
+      "warmStages": {
+        "build-setup": {
+          "n": 35,
+          "median": 2.0861,
+          "min": 1.1801,
+          "max": 6.642,
+          "p95": 5.5894
+        },
+        "build-prepare": {
+          "n": 35,
+          "median": 4.4437,
+          "min": 2.4421,
+          "max": 11.7198,
+          "p95": 8.2873
+        },
+        "build-scene-patch-0": {
+          "n": 35,
+          "median": 7.4648,
+          "min": 4.7456,
+          "max": 50.0791,
+          "p95": 14.3165
+        },
+        "build-scene-patch-1": {
+          "n": 35,
+          "median": 7.078,
+          "min": 4.6904,
+          "max": 23.7833,
+          "p95": 15.5536
+        },
+        "build-scene-patch-2": {
+          "n": 35,
+          "median": 7.6203,
+          "min": 5.0326,
+          "max": 42.5779,
+          "p95": 22.6422
+        },
+        "build-assemble": {
+          "n": 35,
+          "median": 1.3804,
+          "min": 0.8078,
+          "max": 14.6404,
+          "p95": 8.4211
+        },
+        "queue-native": {
+          "n": 35,
+          "median": 0.6472,
+          "min": 0.395,
+          "max": 2.0784,
+          "p95": 1.5644
+        },
+        "recheck-setup": {
+          "n": 35,
+          "median": 1.9605,
+          "min": 1.3013,
+          "max": 3.4472,
+          "p95": 3.1022
+        },
+        "recheck-prepare": {
+          "n": 35,
+          "median": 4.2331,
+          "min": 2.8096,
+          "max": 9.9174,
+          "p95": 9.7043
+        },
+        "recheck-scene-patch-0": {
+          "n": 35,
+          "median": 7.1503,
+          "min": 4.9503,
+          "max": 19.6277,
+          "p95": 14.7796
+        },
+        "recheck-scene-patch-1": {
+          "n": 35,
+          "median": 7.1673,
+          "min": 4.5569,
+          "max": 16.2336,
+          "p95": 8.8521
+        },
+        "recheck-scene-patch-2": {
+          "n": 35,
+          "median": 7.1538,
+          "min": 4.7568,
+          "max": 55.9616,
+          "p95": 13.1212
+        },
+        "recheck-assemble": {
+          "n": 35,
+          "median": 1.4485,
+          "min": 0.8203,
+          "max": 12.6703,
+          "p95": 11.8946
+        },
+        "final-comparison": {
+          "n": 35,
+          "median": 1.2056,
+          "min": 0.7554,
+          "max": 4.4461,
+          "p95": 3.0395
+        }
+      },
+      "completeValidations": 1092,
+      "nativeDrawn": 42,
+      "included": [
+        3072
+      ],
+      "controls": [
+        2
+      ],
+      "presentSha256": [
+        "7EA006ECCEBB76F0CAAEAE95AEBEED810A6E158DA3E5B1EE163379A093793B82"
+      ]
+    }
+  },
+  "largeVariants": {
+    "original": {
+      "n": 35,
+      "warmMaximumCallbackMs": {
+        "n": 35,
+        "median": 31.2968,
+        "min": 20.8615,
+        "max": 88.2482,
+        "p95": 82.6286
+      },
+      "warmOwnedMaximumCallbackMs": {
+        "n": 35,
+        "median": 31.2968,
+        "min": 20.8615,
+        "max": 88.2482,
+        "p95": 82.6286
+      },
+      "nativeCapture": false,
+      "wholeBuildAndRecheckMs": {
+        "n": 35,
+        "median": 112.9816,
+        "min": 86.1798,
+        "max": 314.0116,
+        "p95": 277.2211
+      }
+    },
+    "shared": {
+      "n": 35,
+      "warmMaximumCallbackMs": {
+        "n": 35,
+        "median": 8.7914,
+        "min": 6.8612,
+        "max": 52.3423,
+        "p95": 46.7782
+      },
+      "warmOwnedMaximumCallbackMs": {
+        "n": 35,
+        "median": 8.7914,
+        "min": 6.8612,
+        "max": 52.3423,
+        "p95": 46.7782
+      },
+      "nativeCapture": false,
+      "wholeBuildAndRecheckMs": {
+        "n": 35,
+        "median": 66.0915,
+        "min": 55.631,
+        "max": 251.5224,
+        "p95": 186.4241
+      }
+    }
+  },
+  "causalOperations": {
+    "retainedButtonsOriginalTransforms": {
+      "n": 7,
+      "median": 30.8377,
+      "min": 25.5087,
+      "max": 46.3947,
+      "p95": 46.3947
+    },
+    "sharedBoundary": {
+      "n": 7,
+      "median": 2.3139,
+      "min": 1.6023,
+      "max": 4.9683,
+      "p95": 4.9683
+    },
+    "glassDescendantBounds": {
+      "n": 7,
+      "median": 1.8551,
+      "min": 1.5201,
+      "max": 2.6939,
+      "p95": 2.6939
+    },
+    "glassToToolbar": {
+      "n": 7,
+      "median": 1.6419,
+      "min": 1.4891,
+      "max": 3.1857,
+      "p95": 3.1857
+    },
+    "allButtonsToGlass": {
+      "n": 7,
+      "median": 0.03,
+      "min": 0.0289,
+      "max": 0.0535,
+      "p95": 0.0535
+    },
+    "oneButtonToToolbar": {
+      "n": 7,
+      "median": 1.6929,
+      "min": 1.4856,
+      "max": 2.8436,
+      "p95": 2.8436
+    },
+    "threeButtonsToToolbar": {
+      "n": 7,
+      "median": 5.7713,
+      "min": 4.6678,
+      "max": 8.6746,
+      "p95": 8.6746
+    }
+  },
+  "profileOperations": {
+    "originalSampleSitesMs": {
+      "n": 7,
+      "median": 28.6022,
+      "min": 24.7535,
+      "max": 42.2467,
+      "p95": 42.2467
+    },
+    "transformsMs": {
+      "n": 7,
+      "median": 27.790599999999998,
+      "min": 26.991700000000005,
+      "max": 29.6259,
+      "p95": 29.6259
+    },
+    "descendants": {
+      "n": 7,
+      "median": 0.0293,
+      "min": 0.0243,
+      "max": 0.0358,
+      "p95": 0.0358
+    },
+    "ofType": {
+      "n": 7,
+      "median": 0.0092,
+      "min": 0.0061,
+      "max": 0.021,
+      "p95": 0.021
+    },
+    "isVisible": {
+      "n": 7,
+      "median": 0.0029,
+      "min": 0.002,
+      "max": 0.0035,
+      "p95": 0.0035
+    },
+    "isEnabled": {
+      "n": 7,
+      "median": 0.0046,
+      "min": 0.0042,
+      "max": 0.0064,
+      "p95": 0.0064
+    },
+    "actualSize": {
+      "n": 7,
+      "median": 0.0015,
+      "min": 0.0013,
+      "max": 0.0022,
+      "p95": 0.0022
+    },
+    "sortSelectOverlap": {
+      "n": 7,
+      "median": 0.029,
+      "min": 0.0223,
+      "max": 0.0471,
+      "p95": 0.0471
+    }
+  },
+  "native": {
+    "drawn": {
+      "n": 7,
+      "verdicts": [
+        "Drawn"
+      ],
+      "reasons": [
+        "None"
+      ],
+      "codes": [
+        0
+      ],
+      "controls": [
+        0
+      ]
+    },
+    "missing": {
+      "n": 7,
+      "verdicts": [
+        "Missing"
+      ],
+      "reasons": [
+        "None"
+      ],
+      "codes": [
+        0
+      ],
+      "controls": [
+        2
+      ]
+    },
+    "ambiguous": {
+      "n": 7,
+      "verdicts": [
+        "Ambiguous"
+      ],
+      "reasons": [
+        "MixedPixels"
+      ],
+      "codes": [
+        0
+      ],
+      "controls": [
+        0
+      ]
+    },
+    "occluded": {
+      "n": 7,
+      "verdicts": [
+        "Unknown"
+      ],
+      "reasons": [
+        "Occluded"
+      ],
+      "codes": [
+        0
+      ],
+      "controls": [
+        0
+      ]
+    }
+  },
+  "coldSetup": {
+    "n": 7,
+    "median": 1809.3591,
+    "min": 1535.6538,
+    "max": 2452.2521,
+    "p95": 2452.2521
+  },
+  "safety": {
+    "allForegroundUnchanged": true,
+    "allProductIdentitiesUnchanged": true,
+    "productIdentities": [
+      "64188/2026-10-21T15:31:22.6098923Z"
+    ],
+    "allNoProductHwnd": true,
+    "allNoCapture": true
+  },
+  "limits": [
+    "Fresh-process means first diagnostic reference after safe host creation, real visual-tree initialization, layout and synthetic selection. It is not application launch latency.",
+    "Cold n=4 original and n=3 shared. Warm n=35 per variant across seven accepted processes. A second foreground-guard failure stopped the batch without another retry. The two variants alternate within processes. Profiling runs are separate and excluded from benchmark numbers.",
+    "Complete callback hooks include private state/key checks using a disconnected RegionOverlay and native observations only of the owned safe host. Actual positive RegionOverlay HWND mapping, product scheduling, publication and real sink latency remain unverified.",
+    "The 7680x2160 scene uses a small viewport with the same complete callback and private validation wrapper but omits native submission. It is not a large desktop capture or product latency proof.",
+    "Unrelated desktop load was not stopped. Aggregate process CPU has 15.625 ms resolution and includes other process threads, so it cannot assign CPU to individual sub-millisecond operations.",
+    "Two foreground-guard failures and one expired-fixture-request Deadline failure were retained and excluded. The one permitted safety retry passed after the first failure. The second failure stopped all fixture work. The fixture refreshes the submitted native request deadline. No foreground restoration was attempted.",
+    "Exact byte parity and native outcomes cover these synthetic cases and retain the actual template ToggleButton. They do not establish arbitrary-state, arbitrary-backdrop, mixed-DPI, HDR or hardware-compositor equivalence."
+  ],
+  "topology": {
+    "glassType": "System.Windows.Controls.Border",
+    "effect": "System.Windows.Media.Effects.DropShadowEffect",
+    "fullGlassDescendants": 174,
+    "retainedButtons": 23,
+    "selectedButtons": 15,
+    "candidateDescendantsBelongToGlass": true
+  },
+  "runtime": {
+    "wpfVersion": "10.0.12-servicing.26422.108+95017c711e6afc1085133d440e42b4bd78155701",
+    "assembly": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\shared\\Microsoft.WindowsDesktop.App\\10.0.12\\PresentationCore.dll",
+    "sha256": "A0CE98A232C65ED2B9F9AF58B39359A6016066AFD62E85ECFD745DA202F0B01B"
+  },
+  "pairedWarmComparison": {
+    "differenceMs": {
+      "n": 35,
+      "median": 30.3755,
+      "min": -0.9686999999999983,
+      "max": 64.8928,
+      "p95": 60.028400000000005
+    },
+    "positivePairs": 34,
+    "totalPairs": 35,
+    "clusters": [
+      {
+        "dir": "complete-final-01",
+        "differenceMs": 21.6327
+      },
+      {
+        "dir": "complete-final-02",
+        "differenceMs": 38.9757
+      },
+      {
+        "dir": "complete-final-03",
+        "differenceMs": 33.7499
+      },
+      {
+        "dir": "complete-final-04",
+        "differenceMs": 29.786199999999997
+      },
+      {
+        "dir": "complete-final-05",
+        "differenceMs": 30.2683
+      },
+      {
+        "dir": "complete-final-06",
+        "differenceMs": 30.8694
+      },
+      {
+        "dir": "complete-final-07",
+        "differenceMs": 38.68470000000001
+      }
+    ],
+    "positiveProcessMedians": 7,
+    "totalProcesses": 7,
+    "allSameSignTwoSidedP": 0.015625
+  },
+  "sharedNormalComponentWarmMaximumCallbackMs": {
+    "n": 35,
+    "median": 5.7018,
+    "min": 4.2162,
+    "max": 26.9044,
+    "p95": 12.8402
+  },
+  "sharedLargeComponentWarmMaximumCallbackMs": {
+    "n": 35,
+    "median": 6.2296,
+    "min": 4.6686,
+    "max": 11.4666,
+    "p95": 9.7613
+  },
+  "sparseRgbDifferences": [
+    0
+  ],
+  "completePairReferenceParity": true,
+  "proposedRedCriterion": {
+    "budgetMs": 16.666666666666668,
+    "description": "RED if any complete diagnostic-owned dispatcher callback exceeds one 60 Hz frame, including setup, key/state validation, build and recheck, assembly and final comparison, in the frozen fresh-process plus warm matrix. This is a proposed minimum budget, not a user-supplied acceptance threshold.",
+    "originalColdRed": true,
+    "sharedColdRed": true,
+    "originalWarmRed": true,
+    "sharedWarmRed": true
+  }
+}

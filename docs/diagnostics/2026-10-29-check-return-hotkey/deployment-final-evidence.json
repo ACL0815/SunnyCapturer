@@ -1,0 +1,28 @@
+{
+  "attemptTime": "2026-10-29T18:17:34.374Z",
+  "state": "Pending",
+  "reason": "Pending input gate",
+  "exit": 2,
+  "hostEffects": {
+    "stopAttempted": false,
+    "stopStatus": "not-attempted",
+    "stoppedIdentity": null,
+    "startAttempted": false,
+    "startedIdentity": null
+  },
+  "observedIdentities": [],
+  "observations": [],
+  "priorRuntimeChangeEvidence": "artifacts/final-verifier-r2-20261029/runtime-change.json",
+  "settings": {
+    "bytes": 784,
+    "sha256": "66d71e58c392d08a6f109f4e2cc740db14e7840da2b3f3b1a06547070aaa4671",
+    "OverlayDiagnosticsEnabled": true,
+    "WelcomeShown": true,
+    "CheckReturnHotkeyPresent": false,
+    "CheckReturnHotkey": null
+  },
+  "settingsByteIdentical": true,
+  "backupCreated": false,
+  "receipt": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\runs\\live-2026-10-29T18-17-34-578Z-38438343-cde1-412c-80a3-e6223ed697a8\\receipt.json",
+  "standardInstallationReplaced": false
+}

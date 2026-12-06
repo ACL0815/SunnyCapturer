@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-10-29T16:37:37.1464555+00:00",
+  "passed": true,
+  "mode": "safe-offscreen",
+  "nativeChecks": [
+    {
+      "name": "native-pin-z-order",
+      "status": "pending (idle window)",
+      "reason": "Requires a separate idle-gated native run and user acceptance."
+    },
+    {
+      "name": "check-return-foreground",
+      "status": "pending (idle window)",
+      "reason": "Injected checks do not prove native foreground behavior."
+    }
+  ],
+  "exitCode": 0,
+  "checks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 82,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 763,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "durationMs": 24513,
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "passed",
+      "durationMs": 28803,
+      "errors": []
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 43057,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "durationMs": 2969,
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 144,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 5,
+      "errors": []
+    },
+    {
+      "name": "check-return",
+      "status": "passed",
+      "durationMs": 3208,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 67,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 440,
+      "errors": []
+    },
+    {
+      "name": "restart",
+      "status": "passed",
+      "durationMs": 581,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+    "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+  ]
+}

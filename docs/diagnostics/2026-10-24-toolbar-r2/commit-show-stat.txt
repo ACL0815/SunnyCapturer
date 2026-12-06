@@ -1,0 +1,42 @@
+commit d68d01b4f4de5e5a2f76e8cbd0171350c58927d5
+Author:     AlpSantoGlobalMomentumLLC <128291039+AlpSantoGlobalMomentumLLC@users.noreply.github.com>
+AuthorDate: Sat Oct 24 03:54:00 2026 +0200
+Commit:     AlpSantoGlobalMomentumLLC <128291039+AlpSantoGlobalMomentumLLC@users.noreply.github.com>
+CommitDate: Sat Oct 24 03:54:00 2026 +0200
+
+    Toolbar-Diagnose um Bildschirmprüfung und Sitzungsprotokoll ergänzen
+    
+    Begrenze die neue Probe auf den aktivierten Diagnosemodus und überspringe beim Beenden abgeschlossene Diagnosequeues.
+    
+    Dokumentiere die bekannte Diagnoseverzögerung, die unabhängige Prüfung und die bewusst offenen Runnerbefunde.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ .../run-series.ps1                                 |  82 ++++
+ .../2026-10-22-toolbar-final-fix-r3/argv-echo.ps1  |   6 +
+ .../compile-fixture.ps1                            |  29 ++
+ .../test-runner-arguments.ps1                      |  49 +++
+ .../2026-10-22-toolbar-final-handoff.md            | 127 ++++++
+ .../run-screen-fixture.ps1                         |  51 +++
+ .../run-verification.ps1                           |  80 ++++
+ .../verification-environment.ps1                   |  80 ++++
+ docs/diagnostics/2026-10-22-toolbar-missing.md     | 304 +++++++++++++++
+ .../2026-10-22-toolbar-verifier-matrix.md          |  98 +++++
+ src/KairosCapture/App.OverlayDiagnostics.cs        |  62 ++-
+ src/KairosCapture/App.xaml.cs                      |   1 +
+ src/KairosCapture/AppDiagnostics.cs                |   1 +
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |   1 +
+ .../Capture/RegionOverlay.Diagnostics.cs           |  32 +-
+ .../Capture/RegionOverlay.ToolbarDiagnostics.cs    | 426 +++++++++++++++++++++
+ src/KairosCapture/Capture/RegionOverlay.cs         |  39 +-
+ src/KairosCapture/Capture/ToolbarProbeReference.cs | 177 +++++++++
+ .../Capture/ToolbarProbeRegressionChecks.cs        | 329 ++++++++++++++++
+ .../Capture/ToolbarProbeSelfChecks.cs              | 281 ++++++++++++++
+ src/KairosCapture/Capture/ToolbarScreenProbe.cs    | 271 +++++++++++++
+ src/KairosCapture/KairosCapture.csproj             |   2 +
+ .../CompleteCallbackMeasurement.cs                 | 161 ++++++++
+ tests/ToolbarProbeFixture/FullReferenceBaseline.cs |  86 +++++
+ tests/ToolbarProbeFixture/Program.cs               | 394 +++++++++++++++++++
+ tests/ToolbarProbeFixture/Round1Reference.cs       | 176 +++++++++
+ .../ToolbarProbeFixture/ToolbarProbeFixture.csproj |  21 +
+ 27 files changed, 3346 insertions(+), 20 deletions(-)

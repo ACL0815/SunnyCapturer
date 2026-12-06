@@ -1,0 +1,313 @@
+{
+  "verdict": "PASS WITH ACCEPTED LIMITATIONS",
+  "supplementGate": "PASS",
+  "purpose": "Only close the missing native functional execution. Other required tests belong to the separate fresh final verifier and were not rerun here.",
+  "worker": {
+    "providerInstanceId": "codex",
+    "model": "gpt-6.1-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "xhigh"
+      },
+      {
+        "id": "serviceTier",
+        "value": "default"
+      }
+    ],
+    "parentThreadId": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-native-fixture-infra-retry-20261024",
+    "runtimeMode": "full-access"
+  },
+  "priorVerifierThread": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-after-off-fix-20261024",
+  "checks": {
+    "nativeAttemptExactlyOne": true,
+    "realCompileAndRunExitZero": true,
+    "fixtureProcessIdentity": true,
+    "drawn": true,
+    "missingWithTwoControls": true,
+    "partialAmbiguous": true,
+    "occludedUnknown": true,
+    "unmodifiedRoundOutFitsOwnedScene": true,
+    "hostSafeNativeStates": true,
+    "foregroundAndInputPreserved": true,
+    "oldProductProcessPreserved": true,
+    "protectedFilesAndGitPreserved": true,
+    "current24SourcesEqualBothWitnesses": true,
+    "sameFreshProductDllLoaded": true,
+    "soleHarnessDelta": true,
+    "onlyAuthorizedProductGuard": true,
+    "unchangedFixtureInputs": true,
+    "referenceParityAndControls": true,
+    "unshownProductAdapterRemainsRejected": true,
+    "priorMandatoryPassesAttributed": true,
+    "priorMatrixWriterTerminal": true,
+    "noOwnedFixtureRemains": true,
+    "noPersistedCaptureImages": true
+  },
+  "failed": [],
+  "nativeAttemptCount": 1,
+  "priorVerifierNativeAttempts": 1,
+  "totalNativeAttemptsAcrossBothWitnesses": 2,
+  "commands": "commands.json",
+  "buildExit": 0,
+  "nativeExit": 0,
+  "nativeResult": "native-result/result.json",
+  "scenarios": [
+    {
+      "scenario": "drawn",
+      "sequence": 1,
+      "verdict": "Drawn",
+      "reason": "None",
+      "drawn": true,
+      "discriminative": 2926,
+      "present": 2916,
+      "absent": 0,
+      "controlsMatched": 0,
+      "code": 0
+    },
+    {
+      "scenario": "missing",
+      "sequence": 2,
+      "verdict": "Missing",
+      "reason": "None",
+      "drawn": false,
+      "discriminative": 2926,
+      "present": 0,
+      "absent": 2926,
+      "controlsMatched": 2,
+      "code": 0
+    },
+    {
+      "scenario": "ambiguous",
+      "sequence": 3,
+      "verdict": "Ambiguous",
+      "reason": "MixedPixels",
+      "drawn": null,
+      "discriminative": 2926,
+      "present": 2038,
+      "absent": 880,
+      "controlsMatched": 0,
+      "code": 0
+    },
+    {
+      "scenario": "occluded",
+      "sequence": 4,
+      "verdict": "Unknown",
+      "reason": "Occluded",
+      "drawn": null,
+      "discriminative": 0,
+      "present": 0,
+      "absent": 0,
+      "controlsMatched": 0,
+      "code": 0
+    }
+  ],
+  "geometry": {
+    "desktop": {
+      "Location": {
+        "IsEmpty": false,
+        "X": 24,
+        "Y": 24
+      },
+      "Size": {
+        "IsEmpty": false,
+        "Width": 1280,
+        "Height": 640
+      },
+      "X": 24,
+      "Y": 24,
+      "Width": 1280,
+      "Height": 640,
+      "Left": 24,
+      "Top": 24,
+      "Right": 1304,
+      "Bottom": 664,
+      "IsEmpty": false
+    },
+    "measuredToolbar": {
+      "Status": "Known",
+      "X": 164,
+      "Y": 406,
+      "Width": 1020.0000000000073,
+      "Height": 53.999999999999204,
+      "Code": 0
+    },
+    "outwardArea": {
+      "left": 164.0,
+      "top": 406.0,
+      "right": 1185.0,
+      "bottom": 460.0
+    },
+    "dpi": {
+      "Status": "Known",
+      "Value": 144,
+      "Code": 0
+    },
+    "preflight": "geometry-preflight.json"
+  },
+  "source": {
+    "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+    "branch": "dev",
+    "scopeCount": 24,
+    "entireSrcSha256Entry": "AB84B33A8EC701AD026388AAB8B7CA441BA011DA881421DD6B5C52A99EB749C0",
+    "entireSrcSha256Exit": "AB84B33A8EC701AD026388AAB8B7CA441BA011DA881421DD6B5C52A99EB749C0",
+    "priorEntireSrcSha256": "AB84B33A8EC701AD026388AAB8B7CA441BA011DA881421DD6B5C52A99EB749C0",
+    "patchSha256": "4B45927344310D9A5D03883AFBA844A7D547A8190421D7A6DA75007E0465D82A",
+    "appSha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622",
+    "onlyProductPatch": "The previously authorized App.OnExit completed-task guard. This supplement made no product patch."
+  },
+  "product": {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+    "fixtureCopy": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\native build spaces\\bin\\KairosCapture.dll",
+    "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+    "actuallyLoadedSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+    "priorMvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce",
+    "mvidAttribution": "Prior verifier reports this MVID. This supplement verifies complete DLL byte identity."
+  },
+  "harness": {
+    "passed": true,
+    "soleSemanticDelta": {
+      "before": "int width = Math.Min(1024, work.Width - 64), height = Math.Min(640, work.Height - 64);",
+      "after": "int width = Math.Min(1280, work.Width - 64), height = Math.Min(640, work.Height - 64);",
+      "originalLine": 67
+    },
+    "originalPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\functional-fixture\\Program.cs",
+    "originalSha256": "FD2E69045028F53777124AC91E8F5E01F06046F40334B4F068A65340FF8E254F",
+    "modifiedSha256": "6577BAD9D58314C897182DD189CFD3D620143B1227EC815EADD0A04D473EEE49",
+    "reverseReplacementByteIdentical": true,
+    "diffExit": 1,
+    "fixtureInputs": [
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\native-retry\\functional-fixture\\Program.cs",
+        "sha256": "6577BAD9D58314C897182DD189CFD3D620143B1227EC815EADD0A04D473EEE49"
+      },
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+        "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+      },
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\Round1Reference.cs",
+        "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+      },
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+        "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+      },
+      {
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+        "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+      }
+    ],
+    "productReference": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+    "productSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+    "targetsPurpose": "Only route CoreCompile to the owned Program.cs. Remaining fixture sources, project and manifest are unchanged repository inputs."
+  },
+  "preservation": {
+    "passed": true,
+    "protectedCount": 196,
+    "changed": [],
+    "pathDelta": [],
+    "sourceEqual": true,
+    "indexEqual": true,
+    "stashEqual": true,
+    "process": {
+      "Id": 64188,
+      "ProcessName": "KairosCapture",
+      "StartTime": "2026-10-21T17:31:22.6098923+02:00",
+      "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "MainWindowHandle": {
+        "value": 0
+      }
+    }
+  },
+  "priorProofs": {
+    "worker": "codex/gpt-6.1-sol xhigh, independent fresh final verifier",
+    "summary": "../verifier-final/summary.json",
+    "otherRequiredGatesPassed": true,
+    "freshBuildAndTenSuites": "Prior verifier B1",
+    "fourOffTwoOn": "Prior verifier O1",
+    "fourExitLockCases": "Prior verifier E0/E1",
+    "targeted382Assertions": "Prior verifier T1",
+    "argumentsAndBothP2Negatives": "Prior verifier R1",
+    "full24FileReview": "Prior verifier S1 and Opus review before the guard",
+    "retainedNativeFailure": "../verifier-final/native-result/result.json",
+    "retainedNativeExit": 1,
+    "failure": "Fixture reference precondition failed before capture/classification. No product overlay failure was proven."
+  },
+  "acceptedLimitations": [
+    "Diagnosemodus kann nach Ready einmalig etwa 40 ms UI-Arbeit verursachen",
+    "Additional synchronous enabled-diagnostic guards and serialization remain. No total input latency bound is claimed.",
+    "The complete Opus review found no P0/P1, two P2 and nine P3. P2/P3 remain unfixed by instruction.",
+    "The authorized earlier unstage of 49 files is not a product failure. The current entry-to-exit index is identical."
+  ],
+  "untested": [
+    "Positive native RegionOverlay HWND mapping/publication and activation",
+    "Hardware mixed-DPI transitions and HDR",
+    "Historical cause and visual labels for the old sessions",
+    "Real input latency and real foreground-return action",
+    "Summary ordering for a real open overlay during Application.Shutdown"
+  ],
+  "priorProofHashes": [
+    {
+      "path": "../verifier-final/HANDOFF.md",
+      "sha256": "F0E22CBFA2CCE8D4D9E7D3220CF0A1E732B83F2E0B8230C8C859899F83B74647"
+    },
+    {
+      "path": "../verifier-final/summary.json",
+      "sha256": "788717AF7296AF24C47A0109B32DBB0124974273BAB60A14161B2E024CBA2E50"
+    },
+    {
+      "path": "../verifier-final/source-audit.md",
+      "sha256": "7E4D73FA4CCB64BADD8622D2EC66311E9789DD5C4C4459D3E5A0B7A3417D0FC4"
+    },
+    {
+      "path": "../verifier-final/COMMANDS.md",
+      "sha256": "C718AC996570BB75856A35F1079C57BF1D286643EAE04B97EBEE0522E3A9D0FB"
+    },
+    {
+      "path": "../verifier-final/native-result/result.json",
+      "sha256": "362033CC28C041BCFB1EAA81615A2B0F93EE30F517FEDF34F6FE2DD8C4394816"
+    },
+    {
+      "path": "../verifier-final/entry.json",
+      "sha256": "E22004394744F1D72A20AF36486E10B4FAADB8D7B3D58C6B306E3209ABE5D71F"
+    },
+    {
+      "path": "../verifier-final/exit.json",
+      "sha256": "9A99A393D7349CD055BD1A6CDE6F70BD35CE004406FB912D927FF4EDE2E44A98"
+    }
+  ],
+  "matrixTerminalProof": "prior-thread-terminal.json",
+  "nativeBuffersPersisted": false,
+  "userTitlesPersisted": false,
+  "performanceExperimentExecuted": false,
+  "delegation": false,
+  "productWrites": false,
+  "commitPushPR": false,
+  "finalAudit": "final-audit.json",
+  "matrixUpdate": {
+    "passed": true,
+    "priorWriterThread": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-after-off-fix-20261024",
+    "priorWriterActiveRun": null,
+    "priorWriterLastStatus": "completed",
+    "beforeSha256": "B8205186298EE2E7C4A0029A4029A05124FA11D05131C70D24563E100CE066CC",
+    "afterSha256": "AFFC665E3C1C3C6DF34104B3D395DBCD7900B04E85672FE02C91608E7FCB271F",
+    "retainedRowCount": 76,
+    "missingRows": [],
+    "addedSupplementRows": 7,
+    "backup": "matrix-before-native-retry.md",
+    "overall": "PASS WITH ACCEPTED LIMITATIONS",
+    "priorNativeExit": 1,
+    "supplementNativeExit": 0,
+    "priorOtherPassesNotRerun": true
+  },
+  "topLevelCommandExits": {
+    "P2": 0,
+    "B2": 0,
+    "N2": 0,
+    "I2": 0,
+    "V2": 0,
+    "M2": 0,
+    "F2": 0
+  }
+}

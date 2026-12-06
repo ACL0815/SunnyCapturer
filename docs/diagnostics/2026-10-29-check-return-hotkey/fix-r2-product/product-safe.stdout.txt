@@ -1,0 +1,4 @@
+Maximum toolbar retention bytes=155984 evidence=11 contexts=22 appends=109 rotations=4 minimumRetained=24 evidencePath=C:\Users\Axel_desktop\.t3\projects\kapture\docs\diagnostics\2026-10-29-check-return-hotkey\fix-r2-product\product-safe\logs\maximum-retention-10ea12d1dbad40a8a66e63963bd27ad6
+Toolbar action layout={"order":["Ocr","Close","Pin","Save","Copy","Check"],"width":1000,"height":54,"nativeWindowCreated":false}
+Toolbar summary characters=24335
+STA constructor=0 ms; lock held >5300 ms; asynchronous recovery passed.

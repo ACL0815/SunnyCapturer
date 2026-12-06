@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "mode": "safe-offscreen",
+  "nativeRun": false,
+  "captureServiceWiring": "passed",
+  "productResources": [
+    "Theme",
+    "Icons",
+    "Glass"
+  ],
+  "syntheticCopyAndClose": "passed",
+  "zeroHwnd": true,
+  "delayedDestinationAndAbort": "passed",
+  "nativeAcceptance": "pending (idle window)",
+  "userAcceptance": "pending"
+}

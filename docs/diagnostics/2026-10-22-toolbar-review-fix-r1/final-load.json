@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-22T16:57:23.5535854+00:00",
+  "logicalProcessors": 12,
+  "cpu": {
+    "PercentProcessorTime": 57,
+    "PercentUserTime": 29,
+    "PercentPrivilegedTime": 28
+  },
+  "productProcesses": [
+    {
+      "id": 64188,
+      "startUtc": "2026-10-21T15:31:22.6098923Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    },
+    {
+      "id": 81020,
+      "startUtc": "2026-10-22T16:56:50.7932511Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\bin\\KairosCapture.exe"
+    }
+  ]
+}

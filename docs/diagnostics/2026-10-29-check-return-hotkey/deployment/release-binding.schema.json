@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Check RETURN final independent verifier release binding",
+  "type": "object",
+  "required": ["schema", "preparationOnly", "readyPath", "files", "buildInputs", "verifierReceipt"],
+  "properties": {
+    "schema": { "const": "check-return-final-release/v2" },
+    "preparationOnly": { "const": false },
+    "readyPath": { "type": "string", "description": "Absolute final MAIN ready directory." },
+    "packaging": { "const": "framework-dependent single-file EXE plus PDB" },
+    "files": {
+      "type": "array", "minItems": 1,
+      "items": { "oneOf": [{ "$ref": "#/$defs/file" }, { "$ref": "#/$defs/directory" }] }
+    },
+    "buildInputs": {
+      "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/file" },
+      "description": "Exact ordered Release.Binding.cjs.buildInputs(repo) output. All product files except bin and obj, ancestor build configuration, and global NuGet configuration. Paths are relative to the repository, including parent paths for global configuration."
+    },
+    "verifierReceipt": {
+      "type": "object",
+      "required": ["kind", "status", "verifier", "verifiedUtc", "matrixPath", "matrixSha256"],
+      "properties": {
+        "kind": { "const": "independent-final-verifier" },
+        "status": { "const": "PASS" },
+        "verifier": { "type": "string", "minLength": 1 },
+        "verifiedUtc": { "type": "string", "format": "date-time" },
+        "matrixPath": { "type": "string", "description": "Absolute existing independent verification matrix path." },
+        "matrixSha256": { "$ref": "#/$defs/hash" }
+      }
+    }
+  },
+  "$defs": {
+    "hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "file": {
+      "type": "object", "required": ["path", "bytes", "sha256"], "additionalProperties": false,
+      "properties": { "path": { "type": "string", "minLength": 1 }, "bytes": { "type": "integer", "minimum": 0 }, "sha256": { "$ref": "#/$defs/hash" } }
+    },
+    "directory": {
+      "type": "object", "required": ["path", "kind"], "additionalProperties": false,
+      "properties": { "path": { "type": "string", "pattern": "/$" }, "kind": { "const": "directory" } }
+    }
+  }
+}

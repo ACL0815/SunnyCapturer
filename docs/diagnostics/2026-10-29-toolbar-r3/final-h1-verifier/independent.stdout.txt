@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 79,
+  "cases": 34,
+  "actualProducerCases": 5,
+  "source": "Fresh offscreen deployed producer plus separately labelled synthetic negative mutations",
+  "liveAcceptance": "pending user acceptance"
+}

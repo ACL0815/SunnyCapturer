@@ -1,0 +1,371 @@
+{
+  "passed": true,
+  "diffCommand": {
+    "executable": "C:\\Program Files\\Git\\cmd\\git.exe",
+    "arguments": [
+      "diff",
+      "HEAD",
+      "--binary",
+      "--",
+      "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "src/KairosCapture/App.xaml.cs",
+      "src/KairosCapture/AppDiagnostics.cs",
+      "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "src/KairosCapture/Capture/RegionOverlay.cs",
+      "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "src/KairosCapture/KairosCapture.csproj",
+      "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "tests/ToolbarProbeFixture/Program.cs",
+      "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj"
+    ],
+    "process": {
+      "Id": 53064,
+      "StartTimeUtc": "2026-10-24T01:37:34.4126588Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  "patchSha256": "4B45927344310D9A5D03883AFBA844A7D547A8190421D7A6DA75007E0465D82A",
+  "files": [
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "insertions": 82,
+      "deletions": 0,
+      "lines": 82,
+      "sha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3",
+      "reviewedSha256": "B35F0FD668EC32B1E1EAAC93349E8C7D834BF9B6B48BAF8BA8521D53D048F0E3",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+      "insertions": 6,
+      "deletions": 0,
+      "lines": 6,
+      "sha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24",
+      "reviewedSha256": "D8956E354EF8C8996F0E24B2C70FF8FA7FD476048D6A7E3E31B5653BFABDAF24",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+      "insertions": 29,
+      "deletions": 0,
+      "lines": 29,
+      "sha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A",
+      "reviewedSha256": "72E57DB4F445C2BCC50557E0FA81EBD2716EE56916CA7F5D53A685C9FC65190A",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+      "insertions": 49,
+      "deletions": 0,
+      "lines": 49,
+      "sha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882",
+      "reviewedSha256": "B5FDECB2A4D5208283EDA9045BE544161B77A7D0BD3F2631859D0DFFCE979882",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "insertions": 51,
+      "deletions": 0,
+      "lines": 51,
+      "sha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E",
+      "reviewedSha256": "E191133796F6EC472209ACAF28899B352F94DD2D687505B88E200917FD46F09E",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "insertions": 80,
+      "deletions": 0,
+      "lines": 80,
+      "sha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC",
+      "reviewedSha256": "45BA02CFA2A12811AA778F5A2B3E3C8B4A169EDD5308391D0618E100B3A1C1EC",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "insertions": 80,
+      "deletions": 0,
+      "lines": 80,
+      "sha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929",
+      "reviewedSha256": "F7EA0372669849286998DE748CFF27D9210D57571E6F4AC99F120FB213FA9929",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "insertions": 58,
+      "deletions": 4,
+      "lines": 118,
+      "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "reviewedSha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "insertions": 1,
+      "deletions": 0,
+      "lines": 254,
+      "sha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622",
+      "reviewedSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "insertions": 1,
+      "deletions": 0,
+      "lines": 718,
+      "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "reviewedSha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "insertions": 1,
+      "deletions": 0,
+      "lines": 2176,
+      "sha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157",
+      "reviewedSha256": "2A1AD753687971CD33F86D3DFFFC048B2C0E6DF2C586B337649A70BE8AB25157",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "insertions": 30,
+      "deletions": 2,
+      "lines": 507,
+      "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "reviewedSha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "insertions": 426,
+      "deletions": 0,
+      "lines": 426,
+      "sha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+      "reviewedSha256": "B12FC28709C271D3A9584796E658BE53B45C50AEB620DD467B56838CA60461CB",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "insertions": 25,
+      "deletions": 14,
+      "lines": 802,
+      "sha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+      "reviewedSha256": "18653493E95661B528E320ABE7CC36DF36E347454EF05E562A4825F8FB2DB361",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "insertions": 177,
+      "deletions": 0,
+      "lines": 177,
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "reviewedSha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "insertions": 329,
+      "deletions": 0,
+      "lines": 329,
+      "sha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2",
+      "reviewedSha256": "9195CE24D56FEF2B68AED4A15E5E0CFE4698E571B09BBFD96B78A63C6CED6FA2",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "insertions": 281,
+      "deletions": 0,
+      "lines": 281,
+      "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "reviewedSha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "insertions": 271,
+      "deletions": 0,
+      "lines": 271,
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "reviewedSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "insertions": 2,
+      "deletions": 0,
+      "lines": 25,
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1",
+      "reviewedSha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "insertions": 161,
+      "deletions": 0,
+      "lines": 161,
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "reviewedSha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "insertions": 86,
+      "deletions": 0,
+      "lines": 86,
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "reviewedSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "insertions": 394,
+      "deletions": 0,
+      "lines": 394,
+      "sha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331",
+      "reviewedSha256": "4C9563787383FEBBB18F47A681358F1DBC28740BC101C1A7F747093389DB0331",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "insertions": 176,
+      "deletions": 0,
+      "lines": 176,
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "reviewedSha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "insertions": 21,
+      "deletions": 0,
+      "lines": 21,
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "reviewedSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    }
+  ],
+  "count": 24,
+  "insertions": 2817.0,
+  "deletions": 20.0,
+  "reviewDelta": [
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "insertions": 1,
+      "deletions": 0,
+      "lines": 254,
+      "sha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622",
+      "reviewedSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+      "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+    }
+  ],
+  "exactOneLineTransformation": true,
+  "oldAppSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+  "addedFileDiffChecks": [
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 82
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/argv-echo.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 6
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/compile-fixture.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 29
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-final-fix-r3/test-runner-arguments.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 49
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 51
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 80
+    },
+    {
+      "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 80
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 426
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 177
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 329
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 281
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 271
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 161
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 86
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 394
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 176
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+      "completeDiffEqualsActualFile": true,
+      "lineCount": 21
+    }
+  ],
+  "contractsRead": [
+    "src/KairosCapture/Capture/CaptureService.cs",
+    "src/KairosCapture/Capture/CaptureSessionResult.cs",
+    "src/KairosCapture/AppSettings.cs",
+    "global.json"
+  ]
+}

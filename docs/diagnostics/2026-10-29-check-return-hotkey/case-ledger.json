@@ -1,0 +1,41 @@
+{
+  "case": "CHECK_RETURN_GRAMMAR",
+  "invariant": "A configured return chord must include a shortcut modifier rather than only Shift or AltGr typing state.",
+  "attempts": [
+    {
+      "id": "initial",
+      "patch": "review-r1-identity.json",
+      "failure": "Bare keys accepted",
+      "evidence": "review-opus-r1.md"
+    },
+    {
+      "id": "fixround1",
+      "patch": "fix-r1-integrated-identity.json",
+      "failure": "Shift-only and RightAlt-only still accepted",
+      "evidence": "parser-diagnosis/DIAGNOSIS.md"
+    }
+  ],
+  "patchStop": "Applied to parser after repeated invariant violation until fresh diagnosis established root cause.",
+  "diagnosis": {
+    "provider": "codex",
+    "model": "gpt-6.1-sol",
+    "effort": "xhigh",
+    "stage": 1,
+    "result": "Cause proven by source-linked pure harness and memory-only sender. Modifier count is not shortcut eligibility.",
+    "evidence": "parser-diagnosis/MATRIX.md"
+  },
+  "fixround2": {
+    "executor": "in-thread codex/gpt-6.1-sol xhigh",
+    "reason": "Small source-backed guard and regression tests, fixed directly per host instruction.",
+    "rule": "LeftCtrl, RightCtrl, LeftAlt, LeftWin or RightWin must be explicitly present.",
+    "status": "Safe artifact checks passed; fresh Sol, Astra and Opus product review closed parser and Pin behavior"
+  },
+  "reviewFixroundsUsed": 3,
+  "reviewFixroundLimit": 3,
+  "native": "pending (idle window)",
+  "userAcceptance": "pending user acceptance",
+  "reviewFixroundsRemaining": 0,
+  "finalOperationalFix": "PASS final-verifier-r2/MATRIX.md; source and artifact unchanged; all three fixrounds completed",
+  "commit": "0323e2eed748b2c168b0314bca43204a39993ada",
+  "deployment": "Pending input gate; no stop/start"
+}

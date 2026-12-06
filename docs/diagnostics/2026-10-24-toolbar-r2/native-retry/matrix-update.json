@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "priorWriterThread": "thread:delegated-task:command%3Amcp%3Ac18237f3-d5ee-4384-8f1e-a49c4a22e5fc%3Adelegate-task%3Atoolbar-r2-final-verifier-after-off-fix-20261024",
+  "priorWriterActiveRun": null,
+  "priorWriterLastStatus": "completed",
+  "beforeSha256": "B8205186298EE2E7C4A0029A4029A05124FA11D05131C70D24563E100CE066CC",
+  "afterSha256": "AFFC665E3C1C3C6DF34104B3D395DBCD7900B04E85672FE02C91608E7FCB271F",
+  "retainedRowCount": 76,
+  "missingRows": [],
+  "addedSupplementRows": 7,
+  "backup": "matrix-before-native-retry.md",
+  "overall": "PASS WITH ACCEPTED LIMITATIONS",
+  "priorNativeExit": 1,
+  "supplementNativeExit": 0,
+  "priorOtherPassesNotRerun": true
+}

@@ -1,0 +1,18 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const root='C:/Users/Axel_desktop/.t3/projects/kapture',diag=path.join(root,'docs/diagnostics/2026-10-29-check-return-hotkey');
+const attempted=path.join(diag,'deployment-attempt.json');
+if(fs.existsSync(attempted))throw Error('One deployment attempt already exists; no idle polling or retry');
+const receipt=JSON.parse(fs.readFileSync(path.join(diag,'commit.json')));
+if(cp.execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim()!==receipt.commit)throw Error('Unexpected deployment commit');
+const settings=path.join(process.env.LOCALAPPDATA,'KairosCapture/settings.json');
+const snapshot=()=>{const bytes=fs.readFileSync(settings),data=JSON.parse(bytes);return {bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex'),OverlayDiagnosticsEnabled:data.OverlayDiagnosticsEnabled,WelcomeShown:data.WelcomeShown,CheckReturnHotkeyPresent:Object.hasOwn(data,'CheckReturnHotkey'),CheckReturnHotkey:data.CheckReturnHotkey??null};};
+const before=snapshot(),start=new Date().toISOString();
+const args=[path.join(diag,'deployment/Deploy-CheckReturn.cjs'),'--deploy','--manifest',path.join(root,'artifacts/check-return-deployment-prep/verified-release.json')];
+fs.writeFileSync(attempted,JSON.stringify({start,command:process.execPath,args,state:'one attempt started',before},null,2),{flag:'wx'});
+const out=fs.openSync(path.join(diag,'deployment-attempt.stdout.txt'),'w'),err=fs.openSync(path.join(diag,'deployment-attempt.stderr.txt'),'w');
+const result=cp.spawnSync(process.execPath,args,{cwd:root,windowsHide:true,stdio:['ignore',out,err],timeout:180000});
+fs.closeSync(out);fs.closeSync(err);
+const after=snapshot();
+const final={start,end:new Date().toISOString(),command:process.execPath,args,exit:result.status,error:result.error?.message??null,before,after,settingsByteIdentical:before.sha256===after.sha256,output:path.join(diag,'deployment-attempt.stdout.txt'),stderr:path.join(diag,'deployment-attempt.stderr.txt')};
+fs.writeFileSync(attempted,JSON.stringify(final,null,2));
+console.log(JSON.stringify(final,null,2));console.log(fs.readFileSync(final.output,'utf8'));console.error(fs.readFileSync(final.stderr,'utf8'));process.exitCode=result.status??1;

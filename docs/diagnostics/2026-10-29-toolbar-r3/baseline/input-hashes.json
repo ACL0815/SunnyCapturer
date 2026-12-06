@@ -1,0 +1,26 @@
+[
+  {
+    "path": "global.json",
+    "sha256": "6A8E9044030D136BD4C04FFF9684111A3478B27559BFB6D19E4D380F0DE91510"
+  },
+  {
+    "path": "scripts\\build.ps1",
+    "sha256": "49B4CB324D55C71BE4CF6C92EC93ECA39F762A27BC84A95278C3A295738ABA16"
+  },
+  {
+    "path": "src\\KairosCapture\\KairosCapture.csproj",
+    "sha256": "7BBDC3B675769CAE372D9B151EE36E707D04D30737E70A0CB9248CB0C2CBCAA3"
+  },
+  {
+    "path": "src\\KairosCapture\\AppDiagnostics.cs",
+    "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D"
+  },
+  {
+    "path": "docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+    "sha256": "7B5AA2B7B12BCB2D81874AC094116AEF778A78A0DB244462900949767F461605"
+  },
+  {
+    "path": "docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1",
+    "sha256": "FC4DF2C0AD57075D398532B0C722CDA222F2597D30B37BD4732EAA163CA90A68"
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "name": "identity",
+    "ms": 99.6113,
+    "utc": "2026-10-29T14:26:18.6137531Z",
+    "value": {
+      "pid": 46544,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "owner-foreground"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 866.6407,
+    "utc": "2026-10-29T14:26:19.3806849Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "before": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 960.7225,
+    "utc": "2026-10-29T14:26:19.4747671Z",
+    "value": {
+      "hwnd": 795442,
+      "x": 900,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 1136.4559,
+    "utc": "2026-10-29T14:26:19.650502Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "after": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1303.7403,
+    "utc": "2026-10-29T14:26:19.8177846Z",
+    "value": {
+      "target": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "tid": 8124,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 7544252
+      },
+      "before": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1485.8069,
+    "utc": "2026-10-29T14:26:19.999851Z",
+    "value": {
+      "target": {
+        "hwnd": 2301660,
+        "pid": 46544,
+        "tid": 62536,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 2301660
+      },
+      "before": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 2301660,
+        "pid": 46544,
+        "thread": 62536,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "before-capture",
+    "ms": 1487.1336,
+    "utc": "2026-10-29T14:26:20.0011776Z",
+    "value": {
+      "foreground": {
+        "hwnd": 2301660,
+        "pid": 46544,
+        "thread": 62536,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "tid": 8124,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 7544252
+      },
+      "owner": {
+        "hwnd": 2301660,
+        "pid": 46544,
+        "tid": 62536,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 2301660
+      },
+      "visibility": "Visible"
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 1733.3401,
+    "utc": "2026-10-29T14:26:20.2473841Z",
+    "value": {
+      "error": "System.InvalidOperationException: Der aufrufende Thread kann nicht auf dieses Objekt zugreifen, da sich das Objekt im Besitz eines anderen Threads befindet.\r\n   at System.Windows.Threading.Dispatcher.\u003CVerifyAccess\u003Eg__ThrowVerifyAccess|7_0()\r\n   at System.Windows.Window.set_WindowState(WindowState value)\r\n   at KairosCapture.Capture.CaptureService.CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode, CancellationToken cancellationToken) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\source\\Capture\\CaptureService.cs:line 103\r\n   at Harness.RunCapture() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 113\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 65"
+    }
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-10-29T10:07:38.0892417+00:00",
+  "passed": false,
+  "exitCode": 1,
+  "checks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 84,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 834,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "durationMs": 19151,
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "failed",
+      "durationMs": 15714,
+      "errors": [
+        "Run: Last twenty-four full capture identities must survive EVERY append. append=13 missing=1,2,3,4,5,6 retained=7; append=14 missing=1,2,3,4,5,6 retained=8; append=15 missing=1,2,3,4,5,6 retained=9; append=16 missing=1,2,3,4,5,6 retained=10\nMissingRepeatUnavailable: A reference exception must remain Unavailable without claiming a successful Changed comparison or retry. recheck=False"
+      ]
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 22134,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "durationMs": 2341,
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 42,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 2,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 53,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 289,
+      "errors": []
+    },
+    {
+      "name": "restart",
+      "status": "passed",
+      "durationMs": 406,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+    "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+  ]
+}

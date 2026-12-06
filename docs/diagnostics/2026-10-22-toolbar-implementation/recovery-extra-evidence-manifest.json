@@ -1,0 +1,61 @@
+{
+  "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-33d9fb33\\docs\\diagnostics\\2026-10-22-toolbar-implementation",
+  "copiedUnder": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-ee715f40\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\predecessor-evidence",
+  "files": [
+    {
+      "relative": "attempt-compile-control-alias.log",
+      "sha256": "3101456D3BA9957623CECA60A8A6513CDCB481DB3D112109FEAC5D005F994F65",
+      "bytes": 2582
+    },
+    {
+      "relative": "build.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    },
+    {
+      "relative": "build.stdout.log",
+      "sha256": "34D470909048E84630F6BBAACB17EAD4F43D2164891D646A1768201D8C82C58A",
+      "bytes": 555
+    },
+    {
+      "relative": "sdk-info.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    },
+    {
+      "relative": "sdk-info.stdout.log",
+      "sha256": "F6A5C9E6A5D1C6DD3A328386F03BF19FF00584BF3C411EA7BDBF72FEAC7D13A6",
+      "bytes": 2286
+    },
+    {
+      "relative": "self-test.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    },
+    {
+      "relative": "self-test.stdout.log",
+      "sha256": "6FF99A24D6CD5AAD8A1049924EA002791E5038A333049FEDDC60BB5713480E1C",
+      "bytes": 73
+    },
+    {
+      "relative": "fixture\\pixel-build.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    },
+    {
+      "relative": "fixture\\pixel-build.stdout.log",
+      "sha256": "3BFFF8522F404F7F4C9FFD002F3A9EC62E014CE8B725F406E57E6AF103CEB5DF",
+      "bytes": 412
+    },
+    {
+      "relative": "fixture\\pixel-run.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    },
+    {
+      "relative": "fixture\\pixel-run.stdout.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "bytes": 0
+    }
+  ]
+}

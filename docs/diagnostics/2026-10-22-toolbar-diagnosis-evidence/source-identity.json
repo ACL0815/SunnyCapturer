@@ -1,0 +1,122 @@
+[
+  {
+    "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\App.OverlayDiagnostics.cs",
+    "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\App.OverlayDiagnostics.cs"
+  },
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\App.xaml.cs",
+    "sha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\App.xaml.cs"
+  },
+  {
+    "path": "src/KairosCapture/AppDiagnostics.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\AppDiagnostics.cs",
+    "sha256": "DAFD2B6CB2534BF5228C35AA68389D8BED81949B2DDBB9F1740985CD9BA8FC6D",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\AppDiagnostics.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+    "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+    "sha256": "7E776F7EC36BAD460523971A5473B04E4C296389F3B44A72271AD6B666C341B4",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+    "sha256": "9720AFB71031BE3B37F61111D2FDDDD8CEA83C760836B52A2D0097BEF7EBB180",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\RegionOverlay.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+    "sha256": "D80E3B4630E821A5791D523F5CE937691CBE841AD846E80ACD97589D35C19062",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\ToolbarProbeReference.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+    "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+    "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs"
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/Program.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\tests\\ToolbarProbeFixture\\Program.cs",
+    "sha256": "A06CA1D4BA15F69BBBA1EAE52A1C950877F7159DC840D95554943DE26AF363A5",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\tests\\ToolbarProbeFixture\\Program.cs"
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+    "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj"
+  },
+  {
+    "path": "src/KairosCapture/KairosCapture.csproj",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\KairosCapture.csproj",
+    "sha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\KairosCapture.csproj"
+  },
+  {
+    "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+    "sha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+    "sha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs"
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+    "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1",
+    "sha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-verification.ps1"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1",
+    "sha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\run-screen-fixture.ps1"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1",
+    "sha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\verification-environment.ps1"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\HANDOFF.md",
+    "sha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\docs\\diagnostics\\2026-10-22-toolbar-implementation\\HANDOFF.md"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416\\docs\\diagnostics\\2026-10-22-toolbar-missing.md",
+    "sha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+    "copy": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f27b6853\\tests\\frozen\\docs\\diagnostics\\2026-10-22-toolbar-missing.md"
+  }
+]

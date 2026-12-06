@@ -1,0 +1,71 @@
+{
+  "utc": "2026-10-29T16:03:15.791Z",
+  "root": "C:/Users/Axel_desktop/.t3/projects/kapture",
+  "branch": "dev",
+  "base": "627f9e6165c589c5c49996d816806c66a35fddee",
+  "patchSha256": "32a99015a4569767c265bff3466ecab9510ff2017be09e6654a3bdb73142801f",
+  "files": [
+    {
+      "file": "src/KairosCapture/App.xaml.cs",
+      "sha256": "ce59b7da8c0d9933bd4710def0fb6c31e42dbfb8e4dffa3a8343477f61a9c068"
+    },
+    {
+      "file": "src/KairosCapture/AppDiagnostics.cs",
+      "sha256": "b74b57e9baceaacca271335d20e62f0422bb4780a0f6ebbbe86ef25d93a66c99"
+    },
+    {
+      "file": "src/KairosCapture/AppSettings.cs",
+      "sha256": "eebdcf0163036684ca0468e57eb2120ac36e5bb8c52a2027d89c015e8df8ae75"
+    },
+    {
+      "file": "src/KairosCapture/Capture/CaptureService.cs",
+      "sha256": "03eae52149590e64df2e1c4e8cd4bb9ee791a2fd4c09c06fa314bbb3ac4ba43a"
+    },
+    {
+      "file": "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+      "sha256": "9bcf2616f5ae3baa2db91ff7afbb7bd5acec2e91153d7371387edc9919a9b176"
+    },
+    {
+      "file": "src/KairosCapture/Capture/CheckReturnSession.cs",
+      "sha256": "24bb1bb0f92b6fc5826cba068a27145fc106c900dfac25e4512e060e1e499ee5"
+    },
+    {
+      "file": "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+      "sha256": "286bacd76ed03b603ce7606a0550bb9ae43ec9159752546d7127979fe278d15b"
+    },
+    {
+      "file": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "sha256": "6ee95299d90950efc42c322254b1ae6e0c836d7dcb85a2c90c85023e2dc24b4d"
+    },
+    {
+      "file": "src/KairosCapture/Capture/ReturnChord.cs",
+      "sha256": "3f73b0fa42a1d3c195b714c3de11332fd902e43ee098d2bfc4ab037dca162890"
+    },
+    {
+      "file": "src/KairosCapture/KairosCapture.csproj",
+      "sha256": "0879d3ff79487d6839938a8aaee36c648641b2f6842aa4cae668db475dc4b2c9"
+    },
+    {
+      "file": "src/KairosCapture/MainWindow.xaml",
+      "sha256": "592b0a4ea559a80500bcbb8320a1f7c5b4234f99345d7dac53b16dec52bae906"
+    },
+    {
+      "file": "src/KairosCapture/MainWindow.xaml.cs",
+      "sha256": "2ad87192feb84144dd144f27d4d8ae3232ac35038524dcec2c697234a7339358"
+    },
+    {
+      "file": "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+      "sha256": "11402a2f0a5695014814c1d98be6c03e5ea5de865ad761d2a82a710d5efa9ef1"
+    },
+    {
+      "file": "tests/CheckReturnFixture/Program.cs",
+      "sha256": "2c6826c2300c5c86a54ae920c136be234fecf0b3c48362f56a7405dcc460443d"
+    },
+    {
+      "file": "tests/CheckReturnFixture/README.md",
+      "sha256": "a671e7a74294052551dee9475b748e8cf44ffb657f98a643b004c9aad7410191"
+    }
+  ],
+  "stat": " src/KairosCapture/App.xaml.cs                      |   3 +-\n src/KairosCapture/AppDiagnostics.cs                |  11 +-\n src/KairosCapture/AppSettings.cs                   |  15 ++\n src/KairosCapture/Capture/CaptureService.cs        | 134 +++++-----\n src/KairosCapture/Capture/CheckReturnSelfChecks.cs | 288 +++++++++++++++++++++\n src/KairosCapture/Capture/CheckReturnSession.cs    | 123 +++++++++\n .../Capture/NativeCheckReturnDesktop.cs            |  98 +++++++\n src/KairosCapture/Capture/OverlaySelfChecks.cs     |  12 +-\n src/KairosCapture/Capture/ReturnChord.cs           | 127 +++++++++\n src/KairosCapture/KairosCapture.csproj             |   1 +\n src/KairosCapture/MainWindow.xaml                  |   7 +\n src/KairosCapture/MainWindow.xaml.cs               |  14 +\n tests/CheckReturnFixture/CheckReturnFixture.csproj |  15 ++\n tests/CheckReturnFixture/Program.cs                | 258 ++++++++++++++++++\n tests/CheckReturnFixture/README.md                 |  13 +\n 15 files changed, 1050 insertions(+), 69 deletions(-)\n",
+  "realIndex": ""
+}

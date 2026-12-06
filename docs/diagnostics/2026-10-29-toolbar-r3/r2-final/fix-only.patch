@@ -1,0 +1,74 @@
+diff --git a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+index da7a975..11c817f 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs
+@@ -352,7 +352,11 @@ internal sealed partial class RegionOverlay
+             if (_toolbarSession is { Closed: false } session && generation == _probeGeneration)
+             {
+                 session.Stale++;
+-                InvalidateToolbarProbe(Stopwatch.GetTimestamp() > _probeDeadline ? Reason.Deadline : Reason.ReferenceInvalid);
++                if (Stopwatch.GetTimestamp() > _probeDeadline) InvalidateToolbarProbe(Reason.Deadline);
++                else if (ChromeState != FrameChromeState.Ready) InvalidateToolbarProbe(Reason.LostReady);
++                else if (MissingRepeatActive && _missingRepeatKey != ToolbarValidityKey(ReadDiagnosticSnapshot()))
++                    InvalidateChangedToolbarProbe();
++                else InvalidateToolbarProbe(Reason.ReferenceInvalid);
+             }
+         }
+         catch (Exception error)
+diff --git a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+index 896e5bb..481d5e8 100644
+--- a/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
++++ b/src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs
+@@ -26,7 +26,7 @@ internal static class ToolbarProbeRegressionChecks
+     internal static void Run()
+     {
+         var failures = new List<string>();
+-        foreach (Action test in new Action[] { ToolbarProbeMaximumChecks.Run, EvidenceRetention, EvidenceIdentity, MissingRepeatCases, MissingRepeatUnavailable, EvidenceSerialization, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
++        foreach (Action test in new Action[] { ToolbarProbeMaximumChecks.Run, EvidenceRetention, EvidenceIdentity, MissingRepeatCases, MissingRepeatInteractionDuringCapture, MissingRepeatUnavailable, EvidenceSerialization, ActionLayoutSummary, ManualIdleOwnership, AutomaticMissingSurvives, SourceAvailability, QueuedFrameRestart,
+             PreparingLatestChange, PreparingClose, PreparingManualPriority, PendingRequestLimit, PendingDeadline, HoverAndFocusDoNotRetry })
+         {
+             try { test(); }
+@@ -151,6 +151,30 @@ internal static class ToolbarProbeRegressionChecks
+         Frames(s.Overlay); Drain();
+     }
+ 
++    private static void MissingRepeatInteractionDuringCapture()
++    {
++        foreach (string flag in new[] { "IsMouseOverCache", "IsKeyboardFocusWithinCache" })
++        {
++            using var s = new Session(); s.Next = Verdict.Missing; Frames(s.Overlay); Drain();
++            long original = s.Requests.Single().Sequence;
++            s.Capture = request =>
++            {
++                MethodInfo write = typeof(UIElement).GetMethod("WriteFlag", BindingFlags.Instance | BindingFlags.NonPublic)!;
++                write.Invoke(s.Overlay.Toolbar, new[] { Enum.Parse(write.GetParameters()[0].ParameterType, flag), (object)true });
++                return Task.FromResult(new Result(request.Sequence, Verdict.Drawn, Reason.None, Revision: request.Revision));
++            };
++            Repeat(s);
++            using JsonDocument json = s.Close();
++            JsonElement root = json.RootElement, repeat = root.GetProperty("missingRepeat").GetProperty("observation");
++            Require(s.Requests.Count == 2 && repeat.GetProperty("Status").GetString() == "Aborted" &&
++                repeat.GetProperty("Abort").GetString() == "Changed" && repeat.GetProperty("Relation").GetString() == "Changed" &&
++                root.GetProperty("firstMissing").GetProperty("seq").GetInt64() == original &&
++                root.GetProperty("lastProbe").GetProperty("seq").GetInt64() == original &&
++                !Timer(s.Overlay) && Field("_missingRepeatOriginalRequest").GetValue(s.Overlay) == null,
++                "Interaction during repeat capture must remain Changed without replacing the original or retrying. " + flag);
++        }
++    }
++
+     private static void MissingRepeatCases()
+     {
+         foreach (Verdict next in new[] { Verdict.Missing, Verdict.Drawn })
+diff --git a/src/KairosCapture/RestartSelfChecks.cs b/src/KairosCapture/RestartSelfChecks.cs
+index 2d58642..5e99aa5 100644
+--- a/src/KairosCapture/RestartSelfChecks.cs
++++ b/src/KairosCapture/RestartSelfChecks.cs
+@@ -53,7 +53,7 @@ internal static class RestartSelfChecks
+             new[] { AppRestart.Argument, "0", "1" }, new[] { "--restart-unknown" },
+             new[] { AppRestart.Argument, "1", "1", "--settings" }, new[] { "--settings", AppRestart.Argument, "1", "1" },
+             new[] { AppRestart.Argument, Environment.ProcessId.ToString(CultureInfo.InvariantCulture), "1" } })
+-            Require(AppRestart.PrepareStartup(args, out string[] rest, open: _ => throw new SelfCheckFailure("Malformed arguments opened a parent.")) ==
++            Require(AppRestart.PrepareStartup(args, out string[] rest, open: _ => throw new SelfCheckFailure("Malformed arguments opened a parent."), log: _ => { }) ==
+                 AppRestart.Gate.InvalidArguments && rest.Length == 0, "Invalid private arguments must not fall through to normal startup.");
+         Require(AppRestart.PrepareStartup(new[] { "--self-test", "isolated" }, out string[] normal) == AppRestart.Gate.Normal && normal.Length == 2,
+             "Normal diagnostic arguments must remain available.");

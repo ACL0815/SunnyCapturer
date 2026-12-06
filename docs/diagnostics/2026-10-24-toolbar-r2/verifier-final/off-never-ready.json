@@ -1,0 +1,1291 @@
+{
+  "mode": "off-never-ready",
+  "enabled": false,
+  "exitCode": 0,
+  "error": null,
+  "processId": 90472,
+  "assembly": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness-build\\bin\\KairosCapture.dll",
+  "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+  "moduleVersionId": "170ad169-fb48-4f2d-a750-f55a1b37c6ce",
+  "checks": [
+    {
+      "Name": "constructed leaves _liveTrace null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _toolbarSession null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _readNativeSnapshot null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _runToolbarProbe null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _createToolbarReference null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _appendSessionSummary null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _toolbarProbeTimer null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _pendingToolbarRequest null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _pendingAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _toolbarProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _lastAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _lastCompositionTime null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _lastDiagnosticValues null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _lastRegionObservation null",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _probeGeneration zero",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _probeSequence zero",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _probeDeadline zero",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _distinctProbeFrames zero",
+      "Passed": true
+    },
+    {
+      "Name": "constructed leaves _visualRevision zero",
+      "Passed": true
+    },
+    {
+      "Name": "constructed has no product HWND and remains unshown",
+      "Passed": true
+    },
+    {
+      "Name": "constructed has no summary task or frame wait",
+      "Passed": true
+    },
+    {
+      "Name": "constructed has no dispatcher shutdown or composition subscription",
+      "Passed": true
+    },
+    {
+      "Name": "constructed does not touch the session queue",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _liveTrace null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _toolbarSession null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _readNativeSnapshot null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _runToolbarProbe null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _createToolbarReference null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _appendSessionSummary null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _toolbarProbeTimer null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _pendingToolbarRequest null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _pendingAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _toolbarProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _lastAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _lastCompositionTime null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _lastDiagnosticValues null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _lastRegionObservation null",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _probeGeneration zero",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _probeSequence zero",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _probeDeadline zero",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _distinctProbeFrames zero",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event leaves _visualRevision zero",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event has no product HWND and remains unshown",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event has no summary task or frame wait",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event has no dispatcher shutdown or composition subscription",
+      "Passed": true
+    },
+    {
+      "Name": "closing-event does not touch the session queue",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _liveTrace null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _toolbarSession null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _readNativeSnapshot null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _runToolbarProbe null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _createToolbarReference null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _appendSessionSummary null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _toolbarProbeTimer null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _pendingToolbarRequest null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _pendingAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _toolbarProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _lastAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _lastCompositionTime null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _lastDiagnosticValues null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _lastRegionObservation null",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _probeGeneration zero",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _probeSequence zero",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _probeDeadline zero",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _distinctProbeFrames zero",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event leaves _visualRevision zero",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event has no product HWND and remains unshown",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event has no summary task or frame wait",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event has no dispatcher shutdown or composition subscription",
+      "Passed": true
+    },
+    {
+      "Name": "closed-event does not touch the session queue",
+      "Passed": true
+    },
+    {
+      "Name": "The actual close lifecycle completes",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _liveTrace null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _toolbarSession null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _readNativeSnapshot null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _runToolbarProbe null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _createToolbarReference null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _appendSessionSummary null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _toolbarProbeTimer null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _pendingToolbarRequest null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _pendingAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _toolbarProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _lastAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _lastCompositionTime null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _lastDiagnosticValues null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _lastRegionObservation null",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _probeGeneration zero",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _probeSequence zero",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _probeDeadline zero",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _distinctProbeFrames zero",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain leaves _visualRevision zero",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain has no product HWND and remains unshown",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain has no summary task or frame wait",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain has no dispatcher shutdown or composition subscription",
+      "Passed": true
+    },
+    {
+      "Name": "after-close-and-drain does not touch the session queue",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _liveTrace null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _toolbarSession null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _readNativeSnapshot null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _runToolbarProbe null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _createToolbarReference null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _appendSessionSummary null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _toolbarProbeTimer null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _pendingToolbarRequest null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _pendingAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _toolbarProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _lastAutoProbeKey null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _lastCompositionTime null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _lastDiagnosticValues null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _lastRegionObservation null",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _probeGeneration zero",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _probeSequence zero",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _probeDeadline zero",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _distinctProbeFrames zero",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed leaves _visualRevision zero",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed has no product HWND and remains unshown",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed has no summary task or frame wait",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed has no dispatcher shutdown or composition subscription",
+      "Passed": true
+    },
+    {
+      "Name": "shutdown-closed does not touch the session queue",
+      "Passed": true
+    },
+    {
+      "Name": "OFF never calls nativeSnapshot",
+      "Passed": true
+    },
+    {
+      "Name": "OFF never calls traceSink",
+      "Passed": true
+    },
+    {
+      "Name": "OFF never calls referenceFactory",
+      "Passed": true
+    },
+    {
+      "Name": "OFF never calls captureRunner",
+      "Passed": true
+    },
+    {
+      "Name": "OFF never calls sessionSink",
+      "Passed": true
+    },
+    {
+      "Name": "OFF posts no dispatcher operation from toolbar diagnostics",
+      "Passed": true
+    }
+  ],
+  "calls": {},
+  "samples": [
+    {
+      "Stage": "constructed",
+      "State": {
+        "_liveTrace": null,
+        "_toolbarSession": null,
+        "_readNativeSnapshot": null,
+        "_runToolbarProbe": null,
+        "_createToolbarReference": null,
+        "_appendSessionSummary": null,
+        "_toolbarProbeTimer": null,
+        "_pendingToolbarRequest": null,
+        "_pendingAutoProbeKey": null,
+        "_toolbarProbeKey": null,
+        "_lastAutoProbeKey": null,
+        "_lastCompositionTime": null,
+        "_lastDiagnosticValues": null,
+        "_lastRegionObservation": null,
+        "_probeGeneration": 0,
+        "_probeSequence": 0,
+        "_probeDeadline": 0,
+        "_distinctProbeFrames": 0,
+        "_visualRevision": 0,
+        "_toolbarProbePhase": "Idle",
+        "_renderingSubscribed": false,
+        "_diagnosticReading": false,
+        "chrome": "Empty",
+        "summaryTask": null,
+        "hwnd": 0,
+        "isVisible": false,
+        "shutdownOwnedHandlers": 0,
+        "compositionOwnedHandlers": 0,
+        "sessionQueuePending": 0,
+        "sessionQueueTaskUnchanged": true,
+        "timerEnabled": false
+      }
+    },
+    {
+      "Stage": "closing-event",
+      "State": {
+        "_liveTrace": null,
+        "_toolbarSession": null,
+        "_readNativeSnapshot": null,
+        "_runToolbarProbe": null,
+        "_createToolbarReference": null,
+        "_appendSessionSummary": null,
+        "_toolbarProbeTimer": null,
+        "_pendingToolbarRequest": null,
+        "_pendingAutoProbeKey": null,
+        "_toolbarProbeKey": null,
+        "_lastAutoProbeKey": null,
+        "_lastCompositionTime": null,
+        "_lastDiagnosticValues": null,
+        "_lastRegionObservation": null,
+        "_probeGeneration": 0,
+        "_probeSequence": 0,
+        "_probeDeadline": 0,
+        "_distinctProbeFrames": 0,
+        "_visualRevision": 0,
+        "_toolbarProbePhase": "Idle",
+        "_renderingSubscribed": false,
+        "_diagnosticReading": false,
+        "chrome": "Empty",
+        "summaryTask": null,
+        "hwnd": 0,
+        "isVisible": false,
+        "shutdownOwnedHandlers": 0,
+        "compositionOwnedHandlers": 0,
+        "sessionQueuePending": 0,
+        "sessionQueueTaskUnchanged": true,
+        "timerEnabled": false
+      }
+    },
+    {
+      "Stage": "closed-event",
+      "State": {
+        "_liveTrace": null,
+        "_toolbarSession": null,
+        "_readNativeSnapshot": null,
+        "_runToolbarProbe": null,
+        "_createToolbarReference": null,
+        "_appendSessionSummary": null,
+        "_toolbarProbeTimer": null,
+        "_pendingToolbarRequest": null,
+        "_pendingAutoProbeKey": null,
+        "_toolbarProbeKey": null,
+        "_lastAutoProbeKey": null,
+        "_lastCompositionTime": null,
+        "_lastDiagnosticValues": null,
+        "_lastRegionObservation": null,
+        "_probeGeneration": 0,
+        "_probeSequence": 0,
+        "_probeDeadline": 0,
+        "_distinctProbeFrames": 0,
+        "_visualRevision": 0,
+        "_toolbarProbePhase": "Idle",
+        "_renderingSubscribed": false,
+        "_diagnosticReading": false,
+        "chrome": "Closed",
+        "summaryTask": null,
+        "hwnd": 0,
+        "isVisible": false,
+        "shutdownOwnedHandlers": 0,
+        "compositionOwnedHandlers": 0,
+        "sessionQueuePending": 0,
+        "sessionQueueTaskUnchanged": true,
+        "timerEnabled": false
+      }
+    },
+    {
+      "Stage": "after-close-and-drain",
+      "State": {
+        "_liveTrace": null,
+        "_toolbarSession": null,
+        "_readNativeSnapshot": null,
+        "_runToolbarProbe": null,
+        "_createToolbarReference": null,
+        "_appendSessionSummary": null,
+        "_toolbarProbeTimer": null,
+        "_pendingToolbarRequest": null,
+        "_pendingAutoProbeKey": null,
+        "_toolbarProbeKey": null,
+        "_lastAutoProbeKey": null,
+        "_lastCompositionTime": null,
+        "_lastDiagnosticValues": null,
+        "_lastRegionObservation": null,
+        "_probeGeneration": 0,
+        "_probeSequence": 0,
+        "_probeDeadline": 0,
+        "_distinctProbeFrames": 0,
+        "_visualRevision": 0,
+        "_toolbarProbePhase": "Idle",
+        "_renderingSubscribed": false,
+        "_diagnosticReading": false,
+        "chrome": "Closed",
+        "summaryTask": null,
+        "hwnd": 0,
+        "isVisible": false,
+        "shutdownOwnedHandlers": 0,
+        "compositionOwnedHandlers": 0,
+        "sessionQueuePending": 0,
+        "sessionQueueTaskUnchanged": true,
+        "timerEnabled": false
+      }
+    },
+    {
+      "Stage": "shutdown-closed",
+      "State": {
+        "_liveTrace": null,
+        "_toolbarSession": null,
+        "_readNativeSnapshot": null,
+        "_runToolbarProbe": null,
+        "_createToolbarReference": null,
+        "_appendSessionSummary": null,
+        "_toolbarProbeTimer": null,
+        "_pendingToolbarRequest": null,
+        "_pendingAutoProbeKey": null,
+        "_toolbarProbeKey": null,
+        "_lastAutoProbeKey": null,
+        "_lastCompositionTime": null,
+        "_lastDiagnosticValues": null,
+        "_lastRegionObservation": null,
+        "_probeGeneration": 0,
+        "_probeSequence": 0,
+        "_probeDeadline": 0,
+        "_distinctProbeFrames": 0,
+        "_visualRevision": 0,
+        "_toolbarProbePhase": "Idle",
+        "_renderingSubscribed": false,
+        "_diagnosticReading": false,
+        "chrome": "Closed",
+        "summaryTask": null,
+        "hwnd": 0,
+        "isVisible": false,
+        "shutdownOwnedHandlers": 0,
+        "compositionOwnedHandlers": 0,
+        "sessionQueuePending": 0,
+        "sessionQueueTaskUnchanged": true,
+        "timerEnabled": false
+      }
+    }
+  ],
+  "dispatcherPosts": [
+    {
+      "Id": 28672654,
+      "Status": "initial",
+      "Callback": "System.Windows.Application.\u003C.ctor\u003Eb__1_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "System.Windows.Application..ctor @ :0",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:54"
+      ]
+    },
+    {
+      "Id": 26383986,
+      "Status": "constructor",
+      "Callback": "System.Windows.Input.InputManager.HitTestInvalidatedAsyncCallback",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "System.Windows.Input.InputManager.NotifyHitTestInvalidated @ :0",
+        "System.Windows.UIElement.OnIsHitTestVisibleChanged @ :0",
+        "System.Windows.FrameworkElement.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValue @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:134",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 64304486,
+      "Status": "constructor",
+      "Callback": "MS.Internal.Data.AccessorTable.CleanupOperation",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "MS.Internal.Data.AccessorTable.RequestCleanup @ :0",
+        "MS.Internal.Data.AccessorTable.set_Item @ :0",
+        "MS.Internal.Data.PropertyPathWorker.GetInfo @ :0",
+        "MS.Internal.Data.PropertyPathWorker.ReplaceItem @ :0",
+        "MS.Internal.Data.PropertyPathWorker.UpdateSourceValueState @ :0",
+        "MS.Internal.Data.ClrBindingWorker.AttachDataItem @ :0",
+        "System.Windows.Data.BindingExpression.Activate @ :0",
+        "System.Windows.Data.BindingExpression.AttachToContext @ :0",
+        "System.Windows.Data.BindingExpression.AttachOverride @ :0",
+        "System.Windows.Data.BindingExpressionBase.Attach @ :0",
+        "System.Windows.StyleHelper.GetInstanceValue @ :0",
+        "System.Windows.StyleHelper.GetChildValueHelper @ :0",
+        "System.Windows.StyleHelper.GetChildValue @ :0",
+        "System.Windows.StyleHelper.GetValueFromStyleOrTemplate @ :0",
+        "System.Windows.StyleHelper.ApplyStyleOrTemplateValue @ :0",
+        "System.Windows.StyleHelper.InvalidateContainerDependents @ :0",
+        "System.Windows.StyleHelper.DoStyleInvalidations @ :0",
+        "System.Windows.StyleHelper.UpdateStyleCache @ :0",
+        "System.Windows.FrameworkElement.OnStyleChanged @ :0",
+        "System.Windows.FrameworkElement.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValue @ :0",
+        "KairosCapture.GlassWindow.Icon @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\GlassWindow.cs:34",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:161",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 17345954,
+      "Status": "constructor",
+      "Callback": "MS.Internal.WeakEventTable.CleanupOperation",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "MS.Internal.WeakEventTable.ScheduleCleanup @ :0",
+        "System.Windows.WeakEventManager.AddListener @ :0",
+        "System.Windows.Controls.ItemsControl.CreateItemCollectionAndGenerator @ :0",
+        "System.Windows.Controls.Primitives.Selector..ctor @ :0",
+        "System.Windows.Controls.ComboBox..ctor @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:179",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 20174695,
+      "Status": "constructor",
+      "Callback": "MS.Internal.Data.DataBindEngine.Run",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "MS.Internal.Data.DataBindEngine.RequestRun @ :0",
+        "MS.Internal.Data.DataBindEngine.AddTask @ :0",
+        "System.Windows.Data.BindingExpression.AttachOverride @ :0",
+        "System.Windows.Data.BindingExpressionBase.Attach @ :0",
+        "System.Windows.StyleHelper.GetInstanceValue @ :0",
+        "System.Windows.StyleHelper.GetChildValueHelper @ :0",
+        "System.Windows.StyleHelper.GetChildValue @ :0",
+        "System.Windows.StyleHelper.GetValueFromStyleOrTemplate @ :0",
+        "System.Windows.StyleHelper.ApplyStyleOrTemplateValue @ :0",
+        "System.Windows.StyleHelper.InvalidateContainerDependents @ :0",
+        "System.Windows.StyleHelper.DoThemeStyleInvalidations @ :0",
+        "System.Windows.StyleHelper.UpdateThemeStyleCache @ :0",
+        "System.Windows.FrameworkElement.OnThemeStyleChanged @ :0",
+        "System.Windows.StyleHelper.GetThemeStyle @ :0",
+        "System.Windows.FrameworkElement.UpdateThemeStyleProperty @ :0",
+        "System.Windows.FrameworkElement.OnInitialized @ :0",
+        "System.Windows.FrameworkElement.AddLogicalChild @ :0",
+        "System.Windows.Controls.ComboBoxItem.OnContentChanged @ :0",
+        "System.Windows.FrameworkElement.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValue @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:185",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 60944443,
+      "Status": "constructor",
+      "Callback": "MS.Internal.Data.DataBindEngine.Run",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "MS.Internal.Data.DataBindEngine.RequestRun @ :0",
+        "MS.Internal.Data.DataBindEngine.AddTask @ :0",
+        "System.Windows.Data.BindingExpression.AttachOverride @ :0",
+        "System.Windows.Data.BindingExpressionBase.Attach @ :0",
+        "System.Windows.StyleHelper.GetInstanceValue @ :0",
+        "System.Windows.StyleHelper.GetChildValueHelper @ :0",
+        "System.Windows.StyleHelper.GetChildValue @ :0",
+        "System.Windows.StyleHelper.GetValueFromStyleOrTemplate @ :0",
+        "System.Windows.StyleHelper.ApplyStyleOrTemplateValue @ :0",
+        "System.Windows.StyleHelper.InvalidateContainerDependents @ :0",
+        "System.Windows.StyleHelper.DoThemeStyleInvalidations @ :0",
+        "System.Windows.StyleHelper.UpdateThemeStyleCache @ :0",
+        "System.Windows.FrameworkElement.OnThemeStyleChanged @ :0",
+        "System.Windows.StyleHelper.GetThemeStyle @ :0",
+        "System.Windows.FrameworkElement.UpdateThemeStyleProperty @ :0",
+        "System.Windows.FrameworkElement.OnInitialized @ :0",
+        "System.Windows.FrameworkElement.AddLogicalChild @ :0",
+        "System.Windows.Controls.ComboBoxItem.OnContentChanged @ :0",
+        "System.Windows.FrameworkElement.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValue @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:185",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 46260620,
+      "Status": "constructor",
+      "Callback": "MS.Internal.Data.DataBindEngine.CleanupOperation",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "MS.Internal.Data.DataBindEngine.ScheduleCleanup @ :0",
+        "MS.Internal.Data.DataBindEngine.GetViewRecord @ :0",
+        "System.Windows.Data.CollectionViewSource.GetDefaultCollectionView @ :0",
+        "System.Windows.Data.CollectionViewSource.IsDefaultView @ :0",
+        "System.Windows.Controls.Primitives.Selector.SetSynchronizationWithCurrentItem @ :0",
+        "System.Windows.FrameworkElement.AddLogicalChild @ :0",
+        "MS.Internal.Controls.InnerItemCollectionView.Add @ :0",
+        "System.Windows.Controls.ItemCollection.Add @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:185",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 61630709,
+      "Status": "constructor",
+      "Callback": "System.Windows.Media.VisualBrush.LayoutCallback",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "System.Windows.Media.VisualBrush.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValueInternal @ :0",
+        "System.Windows.Controls.ComboBox.UpdateSelectionBoxItem @ :0",
+        "System.Windows.Controls.ComboBox.SelectedItemUpdated @ :0",
+        "System.Windows.Controls.ComboBox.OnSelectionChanged @ :0",
+        "System.Windows.Controls.Primitives.Selector\u002BSelectionChanger.SelectJustThisItem @ :0",
+        "System.Windows.Controls.Primitives.Selector.OnSelectedValueChanged @ :0",
+        "System.Windows.FrameworkElement.OnPropertyChanged @ :0",
+        "System.Windows.DependencyObject.NotifyPropertyChange @ :0",
+        "System.Windows.DependencyObject.UpdateEffectiveValue @ :0",
+        "System.Windows.DependencyObject.SetValueCommon @ :0",
+        "System.Windows.DependencyObject.SetValue @ :0",
+        "KairosCapture.Capture.RegionOverlay..ctor @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\Capture\\RegionOverlay.cs:187",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:61"
+      ]
+    },
+    {
+      "Id": 9290489,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 26588848,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 10110709,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 64330362,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 30988340,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 195236,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 2538076,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 32994989,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 26281683,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 6117571,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 12419569,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 27236676,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 18532474,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 39595582,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 44980518,
+      "Status": "closed-event",
+      "Callback": "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.BeginInvoke @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    },
+    {
+      "Id": 47875822,
+      "Status": "closed-event",
+      "Callback": "System.Windows.Threading.DispatcherFrame\u002B\u003C\u003Ec.\u003Cset_Continue\u003Eb__5_0",
+      "Diagnostic": false,
+      "Frames": [
+        "Program.OnPost @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:238",
+        "System.Windows.Threading.Dispatcher.InvokeAsyncImpl @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyBeginInvokeImpl @ :0",
+        "System.Windows.Threading.DispatcherFrame.set_Continue @ :0",
+        "Program\u002B\u003C\u003Ec__DisplayClass25_0.\u003CPump\u003Eb__0 @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:281",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.DispatcherOperation.InvokeImpl @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.CallbackWrapper @ :0",
+        "System.Threading.ExecutionContext.RunInternal @ :0",
+        "MS.Internal.CulturePreservingExecutionContext.Run @ :0",
+        "System.Windows.Threading.DispatcherOperation.Invoke @ :0",
+        "System.Windows.Threading.Dispatcher.ProcessQueue @ :0",
+        "System.Windows.Threading.Dispatcher.WndProcHook @ :0",
+        "MS.Win32.HwndWrapper.WndProc @ :0",
+        "MS.Win32.HwndSubclass.DispatcherCallbackOperation @ :0",
+        "System.Windows.Threading.ExceptionWrapper.InternalRealCall @ :0",
+        "System.Windows.Threading.ExceptionWrapper.TryCatchWhen @ :0",
+        "System.Windows.Threading.Dispatcher.LegacyInvokeImpl @ :0",
+        "System.Windows.Threading.Dispatcher.Invoke @ :0",
+        "MS.Win32.HwndSubclass.SubclassWndProc @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "MS.Win32.UnsafeNativeMethods.DispatchMessage @ :0",
+        "System.Windows.Threading.Dispatcher.PushFrameImpl @ :0",
+        "Program.Pump @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:282",
+        "Program.Main @ C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\harness\\Program.cs:157"
+      ]
+    }
+  ],
+  "summaries": [],
+  "realScreenCapture": false,
+  "productWindowShown": false,
+  "globalInput": false,
+  "coverage": "Actual Release assembly. Unshown WPF objects. Synthetic reference, native facts and capture runner. Read-only reflection."
+}

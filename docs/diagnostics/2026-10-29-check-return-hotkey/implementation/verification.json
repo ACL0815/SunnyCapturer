@@ -1,0 +1,431 @@
+{
+  "safePassed": true,
+  "safeGroups": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "check-return",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "restart",
+      "status": "passed",
+      "errors": []
+    }
+  ],
+  "native": [
+    {
+      "name": "native-pin-z-order",
+      "status": "pending (idle window)",
+      "reason": "Requires a separate idle-gated native run and user acceptance."
+    },
+    {
+      "name": "check-return-foreground",
+      "status": "pending (idle window)",
+      "reason": "Injected checks do not prove native foreground behavior."
+    }
+  ],
+  "nativeModeExecuted": false,
+  "nativeIdleGateQueried": false,
+  "protectedInstanceTouched": false,
+  "deploymentPerformed": false,
+  "commands": [
+    {
+      "file": "earlier-commands.command.json",
+      "scope": "Earlier build and test attempts, transcribed from observed tool results. Final commands have individual command.json files.",
+      "commands": [
+        {
+          "exe": "C:\\Program Files\\dotnet\\dotnet.exe",
+          "args": [
+            "build",
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+            "-c",
+            "Release",
+            "--nologo",
+            "-warnaserror"
+          ],
+          "exitCode": 1,
+          "observedReason": "global.json requires SDK 10.0.401. The system dotnet installation exposed only SDK 3.1.426. No source SDK pin was changed. Subsequent commands used the SDK path documented in the baseline."
+        },
+        {
+          "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+          "args": [
+            "build",
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+            "-c",
+            "Release",
+            "--nologo",
+            "-warnaserror"
+          ],
+          "exitCode": 1,
+          "log": "product-build.log",
+          "observedReason": "Two tuple integer-to-ushort compile errors. Corrected before the first executable test."
+        },
+        {
+          "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+          "args": [
+            "build",
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+            "-c",
+            "Release",
+            "--nologo",
+            "-warnaserror"
+          ],
+          "exitCode": 0,
+          "log": "fixture-build.log"
+        },
+        {
+          "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+          "args": [
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\bin\\Release\\net10.0-windows\\KairosCapture.dll",
+            "--self-test-safe",
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-1"
+          ],
+          "exitCode": 1,
+          "result": "safe-run-1/self-test.json",
+          "observedReason": "Eleven existing groups passed. The new check-return group exposed a counter bug in the test double. Corrected and re-run."
+        },
+        {
+          "exe": "git",
+          "args": [
+            "-C",
+            "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+            "diff",
+            "--check",
+            "--",
+            "src",
+            "tests"
+          ],
+          "exitCode": 2,
+          "observedReason": "One trailing-whitespace line from the capture-guard indentation change. Normalized before final builds and source patch generation. Final diff check exits 0."
+        }
+      ]
+    },
+    {
+      "file": "fixture-build-final.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-warnaserror"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "fixture-build-final.previous-1793287419773.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-warnaserror"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 1,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "fixture-build-final.previous-1793287653936.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-warnaserror"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "fixture-build-final.previous-1793287774150.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-warnaserror"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "fixture-safe.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\bin\\Release\\net10.0-windows\\CheckReturnFixture.dll",
+        "--safe",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\fixture-safe"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "fixture-safe.previous-1793287858484.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\bin\\Release\\net10.0-windows\\CheckReturnFixture.dll",
+        "--safe",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\fixture-safe"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "product-build-final.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-warnaserror"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "publish.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "publish",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "true",
+        "-p:PublishSingleFile=true",
+        "-p:IncludeNativeLibrariesForSelfExtract=true",
+        "--nologo",
+        "-warnaserror",
+        "-o",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "publish.previous-1793287664437.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "publish",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "true",
+        "-p:PublishSingleFile=true",
+        "-p:IncludeNativeLibrariesForSelfExtract=true",
+        "--nologo",
+        "-warnaserror",
+        "-o",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "publish.previous-1793287788970.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "publish",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "true",
+        "-p:PublishSingleFile=true",
+        "-p:IncludeNativeLibrariesForSelfExtract=true",
+        "--nologo",
+        "-warnaserror",
+        "-o",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": null
+    },
+    {
+      "file": "ready-safe.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready\\KairosCapture.exe",
+      "args": [
+        "--self-test-safe",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\ready-safe"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\ready-safe\\logs"
+    },
+    {
+      "file": "safe-run-2.command.json",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\bin\\Release\\net10.0-windows\\KairosCapture.dll",
+        "--self-test-safe",
+        "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-2"
+      ],
+      "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+      "exitCode": 0,
+      "error": null,
+      "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+      "diagnosticLogs": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-2\\logs"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "sha256": "ce59b7da8c0d9933bd4710def0fb6c31e42dbfb8e4dffa3a8343477f61a9c068"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "sha256": "b74b57e9baceaacca271335d20e62f0422bb4780a0f6ebbbe86ef25d93a66c99"
+    },
+    {
+      "path": "src/KairosCapture/AppSettings.cs",
+      "sha256": "eebdcf0163036684ca0468e57eb2120ac36e5bb8c52a2027d89c015e8df8ae75"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CaptureService.cs",
+      "sha256": "03eae52149590e64df2e1c4e8cd4bb9ee791a2fd4c09c06fa314bbb3ac4ba43a"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+      "sha256": "9bcf2616f5ae3baa2db91ff7afbb7bd5acec2e91153d7371387edc9919a9b176"
+    },
+    {
+      "path": "src/KairosCapture/Capture/CheckReturnSession.cs",
+      "sha256": "24bb1bb0f92b6fc5826cba068a27145fc106c900dfac25e4512e060e1e499ee5"
+    },
+    {
+      "path": "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+      "sha256": "286bacd76ed03b603ce7606a0550bb9ae43ec9159752546d7127979fe278d15b"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ReturnChord.cs",
+      "sha256": "3f73b0fa42a1d3c195b714c3de11332fd902e43ee098d2bfc4ab037dca162890"
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "sha256": "6ee95299d90950efc42c322254b1ae6e0c836d7dcb85a2c90c85023e2dc24b4d"
+    },
+    {
+      "path": "src/KairosCapture/KairosCapture.csproj",
+      "sha256": "0879d3ff79487d6839938a8aaee36c648641b2f6842aa4cae668db475dc4b2c9"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml",
+      "sha256": "592b0a4ea559a80500bcbb8320a1f7c5b4234f99345d7dac53b16dec52bae906"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "sha256": "2ad87192feb84144dd144f27d4d8ae3232ac35038524dcec2c697234a7339358"
+    },
+    {
+      "path": "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+      "sha256": "11402a2f0a5695014814c1d98be6c03e5ea5de865ad761d2a82a710d5efa9ef1"
+    },
+    {
+      "path": "tests/CheckReturnFixture/Program.cs",
+      "sha256": "c189cfe90df6debbfe94994c7c35fb6ec26b04ac44f117b3792a00a53967e7a0"
+    },
+    {
+      "path": "tests/CheckReturnFixture/README.md",
+      "sha256": "0d469e275eca8cdc85735362900f51a247eb30fb7f43254ec5e0d231ee09ebeb"
+    }
+  ]
+}

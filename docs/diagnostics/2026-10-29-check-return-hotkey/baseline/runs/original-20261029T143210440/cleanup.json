@@ -1,0 +1,13 @@
+{
+  "run": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\runs\\original-20261029T143210440",
+  "windowsStopped": [
+    {
+      "pid": 19804,
+      "exited": true
+    },
+    {
+      "pid": 3076,
+      "exited": true
+    }
+  ]
+}

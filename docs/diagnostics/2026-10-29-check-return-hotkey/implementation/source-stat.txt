@@ -1,0 +1,16 @@
+ src/KairosCapture/App.xaml.cs                      |   3 +-
+ src/KairosCapture/AppDiagnostics.cs                |  11 +-
+ src/KairosCapture/AppSettings.cs                   |  15 ++
+ src/KairosCapture/Capture/CaptureService.cs        | 134 +++++-----
+ src/KairosCapture/Capture/CheckReturnSelfChecks.cs | 288 +++++++++++++++++++++
+ src/KairosCapture/Capture/CheckReturnSession.cs    | 123 +++++++++
+ .../Capture/NativeCheckReturnDesktop.cs            |  98 +++++++
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |  12 +-
+ src/KairosCapture/Capture/ReturnChord.cs           | 127 +++++++++
+ src/KairosCapture/KairosCapture.csproj             |   1 +
+ src/KairosCapture/MainWindow.xaml                  |   7 +
+ src/KairosCapture/MainWindow.xaml.cs               |  14 +
+ tests/CheckReturnFixture/CheckReturnFixture.csproj |  15 ++
+ tests/CheckReturnFixture/Program.cs                | 259 ++++++++++++++++++
+ tests/CheckReturnFixture/README.md                 |  13 +
+ 15 files changed, 1051 insertions(+), 69 deletions(-)

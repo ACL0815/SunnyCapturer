@@ -1,0 +1,478 @@
+diff --git a/KAIROS.md b/KAIROS.md
+index 7acef55..9490297 100644
+--- a/KAIROS.md
++++ b/KAIROS.md
+@@ -1,6 +1,6 @@
+ # Kairos Capture
+ 
+-> Stand 19.10.2026, Version 0.4.0: Speichern öffnet wieder den Dialog, rechts in der Glasleiste stehen Schließen, Anpinnen, Speichern und Fertig; angepinnte Bilder schweben rahmenlos im Vordergrund. Markierungen zeigen direkt nach dem Zeichnen Anfasser. Der OCR-Dialog kann übersetzen, die OpenAI-Anmeldung protokolliert Fehler jetzt schrittgenau. Build und neun Offline-Prüfsuiten sind grün; echte Bedienung, Mixed-DPI und echter OpenAI-Login sind weiterhin offen. Siehe [Kernabnahme](docs/kairos/OVERLAY-ABNAHME.md), [Icons](docs/kairos/ICONS.md), [OAuth](docs/kairos/OAUTH.md).
++> Stand 22.10.2026, Version 0.4.0: Speichern öffnet wieder den Dialog. Rechts in der Glasleiste stehen Abbrechen, Anpinnen, Speichern, Kopieren und Fertig. Der Haken kopiert und fordert den Rücksprung zum Fenster vor Aufnahmebeginn an. Kopieren, Enter, Strg+C und Doppelklick kopieren und schließen. Angepinnte Bilder schweben rahmenlos im Vordergrund. Markierungen zeigen direkt nach dem Zeichnen Anfasser. Der OCR-Dialog kann übersetzen. Die OpenAI-Anmeldung protokolliert Fehler schrittgenau. Build und neun Offline-Prüfsuiten sind grün; echte Bedienung, Mixed-DPI und echter OpenAI-Login sind weiterhin offen. Siehe [Kernabnahme](docs/kairos/OVERLAY-ABNAHME.md), [Icons](docs/kairos/ICONS.md), [OAuth](docs/kairos/OAUTH.md).
+ 
+ Native Screenshot-Anwendung für Windows 11, geschrieben in C# mit WPF und .NET 10, in der dunklen Violett-/Lavendel-/Gold-Palette der Nutzervorlage.
+ 
+@@ -24,10 +24,10 @@ Native Screenshot-Anwendung für Windows 11, geschrieben in C# mit WPF und .NET
+ 
+ ## Arbeiten im Overlay
+ 
+-1. Bereich aufziehen. Der eingefrorene Bildschirm bleibt offen. Die Glasleiste enthält Werkzeuge, Farben, Strichstärke, Rückgängig/Wiederholen/Löschen und OCR. Rechts folgen **Abbrechen · Anpinnen · Speichern · Fertig (✓)**; der lavendelfarbene Haken kopiert und schließt.
++1. Bereich aufziehen. Der eingefrorene Bildschirm bleibt offen. Die Glasleiste enthält Werkzeuge, Farben, Strichstärke und Rückgängig/Wiederholen/Löschen. Die rechte Aktionsgruppe enthält **Text erkennen, Trenner, Abbrechen, Anpinnen, Speichern, Kopieren und Fertig (✓)**. Der lavendelfarbene Haken bleibt rechts außen.
+ 2. Den Rahmen über acht Griffe verändern. **Leertaste + Ziehen** verschiebt ihn, auch über die erste Auswahl hinaus.
+-3. Mit **Auswahl** bestehende Objekte verschieben und skalieren. Ein Doppelklick auf eine freie Stelle innerhalb des Bereichs kopiert und schließt wie **Fertig**. Auf Rahmengriffen, mit gedrückter Leertaste oder ohne aufgezogenen Bereich wirkt der zweite Druck wie ein Einzelklick; außerhalb des Bereichs tut er nichts. Ein Doppelklick auf Text bearbeitet ihn weiterhin erneut. Farbe und Dicke wirken auch auf das ausgewählte Objekt.
+-4. **Fertig (Enter / Strg+C)** legt das Bild in die Zwischenablage. **Speichern (Strg+S)** öffnet den Windows-Dialog mit Speicherordner (Standard `Bilder\Kairos`) und `Kairos JJJJ-MM-TT HHmmss.png`. Abbrechen erhält Auswahl, Markierungen und Undo/Redo. Direktspeichern ist ein Opt-in (`SaveWithoutDialog`, Standard `false`); das alte JSON-Feld `AskBeforeSaving` wird ignoriert. „Beim Kopieren zusätzlich speichern“ legt weiterhin direkt im Ordner ab. **Esc** verwirft zuerst eine laufende Geste und beendet sonst die Sitzung.
++3. Mit **Auswahl** bestehende Objekte verschieben und skalieren. Ein Doppelklick auf eine freie Stelle innerhalb des Bereichs kopiert und schließt wie **Kopieren**. Auf Rahmengriffen, mit gedrückter Leertaste oder ohne aufgezogenen Bereich wirkt der zweite Druck wie ein Einzelklick; außerhalb des Bereichs tut er nichts. Ein Doppelklick auf Text bearbeitet ihn weiterhin erneut. Farbe und Dicke wirken auch auf das ausgewählte Objekt.
++4. **Fertig (✓)** kopiert die Auswahl mit Markierungen, schließt das Overlay und fordert die Aktivierung des Fensters vor Aufnahmebeginn an. **Kopieren (Enter / Strg+C)** kopiert dasselbe Bild und schließt ohne zusätzlichen Rücksprung. „Beim Kopieren zusätzlich speichern“ gilt für beide Buttons und legt direkt im Ordner ab. Bei einem Speicher- oder Zwischenablagefehler bleiben Auswahl, Markierungen und Undo/Redo geöffnet. **Speichern (Strg+S)** öffnet den Windows-Dialog mit Speicherordner (Standard `Bilder\Kairos`) und `Kairos JJJJ-MM-TT HHmmss.png`. Abbrechen im Dialog erhält die Sitzung. Direktspeichern ist ein Opt-in (`SaveWithoutDialog`, Standard `false`); das alte JSON-Feld `AskBeforeSaving` wird ignoriert. **Esc** verwirft zuerst eine laufende Geste und beendet sonst die Sitzung.
+ 5. **OCR** schließt das Overlay und öffnet ein kleines Ergebnisfenster mit bearbeitbarem Text. Der Text wird standardmäßig sofort kopiert. Ohne verbundenes Konto bietet das Fenster direkt **Mit ChatGPT verbinden** und danach **Erneut versuchen**.
+ 6. **Anpinnen (I)** zeigt die Auswahl inklusive Markierungen als rahmenloses Bild im Vordergrund. **P** bleibt für den Stift reserviert. Links ziehen verschiebt; Ränder/Ecken skalieren mit festem Seitenverhältnis (mindestens 48 px je Seite), das Mausrad zoomt um den Cursor. Doppelklick oder Esc im fokussierten Pin schließt. Rechtsklick bietet Kopieren, Speichern… (immer mit Dialog), Originalgröße und Schließen. Mehrere Pins und „Letzte Aufnahme fortsetzen“ sind gleichzeitig möglich.
+ 
+@@ -37,6 +37,8 @@ Bei Deaktivierung oder Capture-Verlust prüft das Overlay die linke Maustaste. I
+ 
+ Eine fehlende MouseUp-Meldung wird auch beim nächsten Move mit losgelassener Taste aufgefangen. Dabei gilt die dann gelesene Cursorposition. Die genaue Loslassposition ist ohne die fehlende Meldung nicht bekannt.
+ 
++Beim Rücksprung zählt das Vordergrundfenster unmittelbar vor Aufnahmebeginn. Das kann auch das Kairos-Hauptfenster sein, das nach dem Kopieren verborgen bleibt. Ist das Fenster geschlossen oder lehnt Windows die Aktivierung ab, bleiben Bild und Abschluss erhalten. Kairos versucht die Aktivierung einmal und fügt das Bild nicht automatisch ein.
++
+ ## Einstellungen
+ 
+ Tastenkürzel (Kombination direkt drücken; ist sie belegt, bleibt das alte aktiv), Speicherordner, „Ohne Nachfrage direkt im Ordner speichern“, „Beim Kopieren zusätzlich speichern“, ChatGPT-Konten und OCR-Modell, „Erkannten Text automatisch kopieren“, „Mit Windows starten“. Änderungen gelten sofort und landen in `%LOCALAPPDATA%\KairosCapture\settings.json`.
+@@ -55,7 +57,7 @@ Voraussetzung: .NET 10 SDK. Keine zusätzliche JavaScript-Toolchain erforderlich
+ 
+ Das Skript baut Release, führt neun Offline-Prüfsuiten aus und erzeugt eine kleine, frameworkabhängige Windows-x64-Ausgabe in `artifacts\KairosCapture-win-x64`. Ist die dortige EXE gesperrt, bricht das Skript vor dem Build mit „Kairos läuft noch – bitte über das Tray-Menü beenden“ ab; es beendet keinen Prozess. Ergebnisse (`self-test.json`) und die tatsächlich gerenderten WPF-Ansichten (`overlay.png`, `settings-window.png`, `ocr-result.png`, `tray-menu.png`) landen in `test-results`. Der persönliche OAuth-Login und eine echte Cloud-OCR-Anfrage sind keine Offline-Prüfung und werden dadurch nicht als erfolgreich behauptet.
+ 
+-Die Overlay-Suite prüft außerdem die vier rechten Aktionen, Dialogabbruch, den Pin-Handoff samt Flatten-Bild und fortsetzbarer Sitzung sowie Resize-/Zoom-Verhältnis, Mindestgröße und DPI-Layout (100–300 %). Unsichtbare HWNDs prüfen die nativen Positionen und Größen bei hohen und breiten Bildern; ein 20000-px-Original prüft die Zoomrichtung oberhalb der früheren 16384-px-Grenze. Die Settings-Suite ersetzt den Speicherdialog durch eine injizierte Funktion. `KairosCapture --render-pin test-results/pin.png` rendert den echten Pin-Inhalt mit Schatten auf neutralem Hintergrund, ohne ein Fenster anzuzeigen.
++Die Overlay-Suite prüft die Aktionsreihenfolge einschließlich Trenner, die Nachbarschaft von Kopieren und Haken, Tooltips, Glyph und Buttonstile. Beide Button-Klicks prüfen identische markierte Bildausschnitte, `SaveOnCopy`, die unterschiedliche Rücksprungabsicht und den Erhalt der Sitzung bei Ausgabefehlern. Sie prüft außerdem die unveränderten Kopierpfade für Enter, Strg+C und Doppelklick, Dialogabbruch, den Pin-Handoff samt Flatten-Bild und fortsetzbarer Sitzung sowie Resize-/Zoom-Verhältnis, Mindestgröße und DPI-Layout (100–300 %). Unsichtbare HWNDs prüfen die nativen Positionen und Größen bei hohen und breiten Bildern; ein 20000-px-Original prüft die Zoomrichtung oberhalb der früheren 16384-px-Grenze. Die Settings-Suite ersetzt den Speicherdialog durch eine injizierte Funktion. `KairosCapture --render-pin test-results/pin.png` rendert den echten Pin-Inhalt mit Schatten auf neutralem Hintergrund, ohne ein Fenster anzuzeigen.
+ 
+ Doppelklick-Regressionen verwenden dieselbe Gestenroute wie der Fenster-Handler (`ClickCount=2`) und eine injizierte Kopierfunktion ohne Zugriff auf die echte Zwischenablage. Sie prüfen Copy-Completion, Textbearbeitung, Klicks außerhalb, fehlgeschlagene Ausgabe und erneute Toolbar-Vermessung mit Blur-Hintergrund. Das Hintergrundbild liegt in einem Canvas und bestimmt dadurch nicht die automatische Toolbar-Höhe.
+ 
+diff --git a/docs/kairos/ICONS.md b/docs/kairos/ICONS.md
+index a985d99..414771f 100644
+--- a/docs/kairos/ICONS.md
++++ b/docs/kairos/ICONS.md
+@@ -1,6 +1,6 @@
+ # Kairos Capture: Icons und Glas
+ 
+-Stand und Quellenabruf: **2026-10-19**. Originale WPF-Vektorzeichnungen, inspiriert von Apple Liquid Glass und der optischen Disziplin von SF Symbols. Keine Apple-Symbolpfade, Apple-Schriften oder Icon-Composer-Assets werden mitgeliefert.
++Produktstand: **2026-10-22**. Quellenabruf: **2026-10-19**. Originale WPF-Vektorzeichnungen, inspiriert von Apple Liquid Glass und der optischen Disziplin von SF Symbols. Keine Apple-Symbolpfade, Apple-Schriften oder Icon-Composer-Assets werden mitgeliefert.
+ 
+ ## Entwurf und Raster
+ 
+@@ -22,7 +22,7 @@ Alle acht Vertragsschlüssel bleiben erhalten: `GlassFill`, `GlassStroke`, `Glas
+ 
+ - `GlassPanel`: Border, Radius 22, Padding 10; einziger kleiner DropShadowEffect (16 Blur / 4 Tiefe / 28 %). Keine Schatten pro Icon-Button.
+ - `GlassIconButton`: Button, 36×36, Radius 13. Content ist ein Path mit `GlassIcon`.
+-- `GlassConfirmButton`: abgeleiteter Icon-Button für den rechten Fertig-Haken mit dezent violetter Füllung und hellem Lavendel-Glyph. Die Overlay-Aktionsgruppe trennt eine feine Linie von OCR und den Werkzeugen; Reihenfolge: Close, Pin, Download (Tag `Save`), Check.
++- `GlassConfirmButton`: abgeleiteter Icon-Button für den rechten Fertig-Haken mit dezent violetter Füllung und hellem Lavendel-Glyph. Die Overlay-Aktionsgruppe enthält Ocr, Trenner, Close, Pin, Download (Tag `Save`), Copy, Check. Der Kopierbutton verwendet `Glyph.Copy` und den vorhandenen Nebenaktionsstil `GlassIconButton`.
+ - `GlassToolToggle`: TargetType ToggleButton; funktioniert ausdrücklich auch auf RadioButton. Checked färbt die Kapsel tiefviolett und den Glyphen in helles Lavendel (#D8C8FA) für Kontrast. Der normale Glyph bleibt #F4F2FA.
+ - Hover: weißer Reflex und 1 DIP angehoben. Pressed: abgedunkelt und 1 DIP abgesenkt. Disabled: echte Control-Opacity 0.35. `GlassFocus` liefert bei Tastaturfokus einen 2-DIP-Lavendelring außen; nicht durch einen gefärbten Glyph allein ersetzen.
+ - `GlassSwatch`: 28×28, Farbpunkt aus Background mit Glasring; Checked hat einen weißen 2-DIP-Außenring. Farben brauchen zusätzlich Namen/Tooltips im Aufrufer.
+diff --git a/docs/plans/2026-10-22-overlay-copy-return-spec.md b/docs/plans/2026-10-22-overlay-copy-return-spec.md
+new file mode 100644
+index 0000000..fd20b6b
+--- /dev/null
++++ b/docs/plans/2026-10-22-overlay-copy-return-spec.md
+@@ -0,0 +1,63 @@
++# Haken mit Rücksprung und separatem Kopierbutton
++
++Status: Spezifikation für eine spätere Umsetzung. Dieser PR enthält ausschließlich dieses Dokument.
++
++## Gewünschtes Verhalten
++
++Der Haken in der Menüleiste des Aufnahme-Overlays wird zur Aktion "Kopieren und zur letzten Anwendung zurückkehren". Direkt links daneben kommt ein Button mit Kopiersymbol hinzu. Dieser übernimmt das bisherige Verhalten des Hakens.
++
++- **Haken** kopiert die aktuelle Auswahl einschließlich Markierungen in die Zwischenablage, schließt das Overlay und fordert anschließend die Aktivierung des Fensters der zuletzt verwendeten Anwendung an.
++- **Kopierbutton** kopiert dasselbe Bild und schließt das Overlay wie der bisherige Haken. Er fordert keinen zusätzlichen Wechsel des Vordergrundfensters an.
++
++"Letzte Anwendung" bezeichnet das Fenster, das unmittelbar vor Beginn der Aufnahme im Vordergrund war. Der Rücksprung öffnet keine neue Anwendung und fügt das Bild nicht automatisch ein.
++
++Der Haken bleibt rechts außen und behält seine hervorgehobene Darstellung. Die rechte Aktionsgruppe lautet danach **Text erkennen, Trenner, Abbrechen, Anpinnen, Speichern, Kopieren, Haken**. Der neue Kopierbutton verwendet das vorhandene Kopiersymbol und denselben Buttonstil wie die übrigen Nebenaktionen.
++
++Die Tooltips benennen beide Aktionen eindeutig:
++
++- Haken: "Fertig · Bild kopieren und zur letzten Anwendung zurückkehren". Der Haken nennt kein Tastenkürzel.
++- Kopierbutton: "Bild kopieren und schließen · Enter / Strg+C". Der Hinweis auf die Tastenkürzel wandert vom Haken hierher, weil Enter und Strg+C weiter nur kopieren und schließen.
++
++## Bestehendes Verhalten
++
++Die folgenden Beobachtungen beziehen sich auf den lokalen Kairos-Entwicklungsstand auf `dev` bei `4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750`. Dieser Dokumentations-PR übernimmt keinen Produktcode aus diesem Entwicklungsstand.
++
++- `RegionOverlay` verbindet den Haken mit `CompleteAsync(CaptureCompletion.Copied)`. Enter, Strg+C und der Abschluss per Doppelklick verwenden denselben Kopierpfad.
++- `RegionOverlay.CompleteAsync` berücksichtigt die Einstellung `SaveOnCopy` und schreibt anschließend das Bild in die Zwischenablage. `ExecuteOutput` schließt das Overlay erst nach erfolgreicher Ausgabe. Bei einem Ausgabefehler bleibt die Sitzung geöffnet.
++- `CaptureService` erfasst mit `GetForegroundWindow` das Fenster vor der Aufnahme. Nach dem Anpinnen prüft er den gespeicherten Handle mit `IsWindow` und versucht den Rücksprung mit `SetForegroundWindow`. Beim bisherigen Kopierabschluss gibt es diesen ausdrücklichen Rücksprung nicht.
++- `Icons.xaml` enthält bereits `Glyph.Copy`.
++
++Der gespeicherte Fenster-Handle bezeichnet das Vordergrundfenster beim Aufnahmebeginn. Beim Start aus einem sichtbaren Kairos-Hauptfenster kann dieses Fenster zu Kairos gehören. Die Spezifikation verspricht keinen Verlauf zuletzt verwendeter fremder Anwendungen.
++
++## Grenzen der späteren Umsetzung
++
++Die Änderung betrifft die beiden Buttons in der Menüleiste. Enter, Strg+C und Doppelklick behalten ihr bisheriges Verhalten. Die neue Rücksprungabsicht darf deshalb nicht pauschal an jeden Abschluss mit `CaptureCompletion.Copied` gekoppelt werden.
++
++Beide Buttons verwenden weiterhin denselben bestehenden Kopier- und Fehlerpfad. Die Ausgabe bleibt ein Kopierabschluss. Falls für die Unterscheidung nötig, transportiert das Sitzungsergebnis nur die zusätzliche Rücksprungabsicht des Hakens.
++
++Der Rücksprung verwendet den bereits erfassten Fenster-Handle, dieselbe Bedingung wie der bestehende Rücksprung nach dem Anpinnen und die vorhandene Win32-Anbindung. Der Handle muss ungleich null sein und `IsWindow` erfüllen. Das Ausblenden des Kairos-Hauptfensters nach einem Kopierabschluss bleibt unverändert. War das Hauptfenster selbst das gespeicherte Fenster, wird es für den Rücksprung nicht wieder eingeblendet.
++
++Der Rücksprung erfolgt nach erfolgreichem Kopieren und nach dem Schließen des Overlays. Bei einem Ausgabefehler bleibt die Aufnahme geöffnet und der Fokus wechselt nicht.
++
++Ist das frühere Fenster inzwischen geschlossen oder lehnt Windows die Aktivierung ab, bleibt das Bild kopiert und das Overlay geschlossen. Dafür sind weder Fokus-Erzwingung, künstliche Tastatureingaben noch ein neuer globaler Fensterverlauf vorgesehen.
++
++Die vorhandene Einstellung "Beim Kopieren zusätzlich speichern" gilt weiterhin für beide Buttons. Speichern, Anpinnen, OCR, Abbrechen und das Fortsetzen der letzten Aufnahme behalten ihr Verhalten. Eine neue Einstellung oder ein Umbau der Aufnahmeverwaltung ist nicht vorgesehen.
++
++Voraussichtlich betrifft die spätere Änderung `RegionOverlay.cs`, `CaptureService.cs` und bei Bedarf `CaptureSessionResult.cs` sowie gezielte bestehende Prüfungen. `Glyph.Copy` wird wiederverwendet. Vorhandene Bedienhinweise passt dieselbe spätere Änderung an, sofern es sie gibt.
++
++## Abnahmekriterien für die spätere Umsetzung
++
++1. Der Haken bleibt hervorgehoben rechts außen. Der Kopierbutton steht ohne weiteren Button dazwischen direkt links daneben. Beide Tooltips unterscheiden die Aktionen korrekt. Der Hinweis "Enter / Strg+C" steht nur im Tooltip des Kopierbuttons.
++2. Beide Buttons kopieren dieselbe Auswahl einschließlich Markierungen. `SaveOnCopy` verhält sich bei beiden wie bisher.
++3. Nur der Haken fordert nach erfolgreicher Ausgabe und geschlossenem Overlay die Aktivierung des vor der Aufnahme gespeicherten Fensters an.
++4. Der Kopierbutton schließt nach erfolgreicher Ausgabe und löst keinen ausdrücklichen Rücksprung aus. Die anschließende normale Fokusvergabe von Windows bleibt davon unberührt.
++5. Ein Fehler beim Speichern oder beim Schreiben in die Zwischenablage lässt das Overlay mit Auswahl und Markierungen geöffnet. Es erfolgt kein Rücksprung.
++6. Ein nicht mehr vorhandenes Zielfenster oder eine verweigerte Aktivierung macht den erfolgreichen Kopiervorgang nicht rückgängig und löst keine Fokus-Schleife aus.
++7. Enter, Strg+C und Doppelklick behalten ihr bisheriges Verhalten. Speichern, Anpinnen, OCR und Abbrechen bleiben unverändert.
++8. Die um einen Button breitere Menüleiste bleibt innerhalb der Bildschirmgrenzen bedienbar. Die bestehende Positionierung und Größenberechnung wird dafür wiederverwendet.
++
++Die späteren Prüfungen erweitern gezielt die vorhandenen Overlay- und Capture-Self-Checks. Die bestehende Toolbar-Prüfung schließt einen Kopierbutton derzeit ausdrücklich aus. Sie wird auf die neue Reihenfolge und die Nachbarschaft zum Haken angepasst. Beide tatsächlichen Button-Klicks müssen den gemeinsamen Kopierpfad und ihre unterschiedliche Rücksprungabsicht belegen. Der Fehlerfall und die unveränderte Zuordnung der Tastenkürzel werden ebenfalls geprüft. Der tatsächliche Fokuswechsel wird zusätzlich mit einer anderen geöffneten Anwendung geprüft. Statische Prüfungen gelten dafür nicht als Nachweis.
++
++## Umfang dieses PRs
++
++Dieser PR beschreibt die gewünschte Änderung, den kleinsten vorgesehenen Eingriff und die spätere Abnahme. Er ändert keinen Produktcode, keine Icons, keine Einstellungen und keine Tastenkürzel. Build-, Laufzeit- und Fokustests gehören zur späteren Umsetzung.
+diff --git a/src/KairosCapture/Capture/CaptureService.cs b/src/KairosCapture/Capture/CaptureService.cs
+index dfeeff6..0f011e2 100644
+--- a/src/KairosCapture/Capture/CaptureService.cs
++++ b/src/KairosCapture/Capture/CaptureService.cs
+@@ -115,8 +115,7 @@ public static class CaptureService
+                         owner.Visibility = visibility;
+                     }
+                 }
+-                // The overlay activated itself. Return the user's focus before showing a nonactivating pin.
+-                if (overlay?.Result.Completion == CaptureCompletion.Pinned && previousForeground != IntPtr.Zero && IsWindow(previousForeground))
++                if ((overlay?.Result.Completion == CaptureCompletion.Pinned || overlay?.Result.ReturnToPreviousForeground == true) && previousForeground != IntPtr.Zero && IsWindow(previousForeground))
+                     SetForegroundWindow(previousForeground);
+             }
+             finally
+diff --git a/src/KairosCapture/Capture/CaptureSessionResult.cs b/src/KairosCapture/Capture/CaptureSessionResult.cs
+index 32855b2..63d97f7 100644
+--- a/src/KairosCapture/Capture/CaptureSessionResult.cs
++++ b/src/KairosCapture/Capture/CaptureSessionResult.cs
+@@ -14,4 +14,5 @@ public sealed record CaptureSessionResult(CaptureCompletion Completion, Annotati
+     internal BitmapSource? Image { get; init; }
+     internal Rectangle Bounds { get; init; }
+     internal string? SavedPath { get; init; }
++    internal bool ReturnToPreviousForeground { get; init; }
+ }
+diff --git a/src/KairosCapture/Capture/OverlaySelfChecks.cs b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+index 347d643..2c1e5d4 100644
+--- a/src/KairosCapture/Capture/OverlaySelfChecks.cs
++++ b/src/KairosCapture/Capture/OverlaySelfChecks.cs
+@@ -34,6 +34,9 @@ public static class OverlaySelfChecks
+         CheckSelectedStyle(background);
+         CheckRoutesAndText(background);
+         CheckCompletion(background);
++        CheckCopyButtons(background);
++        CheckCopyFailures(background);
++        CheckCopyRoutes(background);
+         CheckSaveDialog(background);
+         CheckPins(background);
+         CheckNativePinBounds();
+@@ -41,6 +44,7 @@ public static class OverlaySelfChecks
+         CheckOcrMode(background);
+         CheckGestureEscape(background);
+         CheckRendering(background);
++        CheckToolbarReachability();
+         var failures = new List<string>();
+         foreach (Action check in new Action[] { () => CheckFrameReleasePosition(background), CheckFrameInputRecovery,
+             () => CheckRoutedFrameInput(background), () => CheckSynchronousCaptureRelease(background),
+@@ -1215,7 +1219,7 @@ public static class OverlaySelfChecks
+                 "First empty click must leave a valid selection without a zero-sized draft.");
+             PointerClick(overlay, empty, 2);
+             Require(copies == 1 && overlay.IsClosed && overlay.Result.Completion == CaptureCompletion.Copied &&
+-                overlay.Result.Region == crop && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
++                overlay.Result.Region == crop && !overlay.Result.ReturnToPreviousForeground && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
+                 copied != null && expected.SequenceEqual(Bytes(copied)) && !overlay.Editor.HasActiveGesture,
+                 "Double-click must use the copy completion with the exact annotated crop and retained editor.");
+             overlay.HandlePointerDown(empty, 2);
+@@ -1590,11 +1594,25 @@ public static class OverlaySelfChecks
+         overlay.SetRegion(new Int32Rect(80, 70, 760, 410));
+         Layout(overlay.PreviewRoot, background.PixelWidth, background.PixelHeight);
+         string[] actions = Buttons(overlay.Toolbar).Select(b => b.Tag).OfType<string>().ToArray();
+-        Require(actions.TakeLast(5).SequenceEqual(new[] { "Ocr", "Close", "Pin", "Save", "Check" }) && !actions.Contains("Copy"),
+-            "Right action group must be Ocr, then Close, Pin, Save, Check, and contain no Copy button.");
++        Require(actions.TakeLast(6).SequenceEqual(new[] { "Ocr", "Close", "Pin", "Save", "Copy", "Check" }),
++            "Right action group must be Ocr, Close, Pin, Save, Copy, Check.");
+         ButtonBase ocr = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Ocr"));
+         ButtonBase close = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Close"));
+         ButtonBase delete = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Delete"));
++        ButtonBase copy = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Copy"));
++        ButtonBase check = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, "Check"));
++        var actionPanel = (Panel)ocr.Parent;
++        Require(actionPanel.Children.Cast<FrameworkElement>().Select(child => child is Border ? "Divider" : child.Tag as string)
++            .SequenceEqual(new[] { "Ocr", "Divider", "Close", "Pin", "Save", "Copy", "Check" }),
++            "The action divider and adjacent Copy/Check buttons must retain their exact order.");
++        Require(Equals(copy.ToolTip, "Bild kopieren und schließen · Enter / Strg+C") &&
++            Equals(check.ToolTip, "Fertig · Bild kopieren und zur letzten Anwendung zurückkehren") &&
++            Buttons(overlay.Toolbar).Count(button => button.ToolTip is string tip && tip.Contains("Enter / Strg+C", StringComparison.Ordinal)) == 1,
++            "Only Copy must advertise Enter / Strg+C; both action tooltips must be exact.");
++        Require(ReferenceEquals(copy.Style, overlay.FindResource("GlassIconButton")) &&
++            ReferenceEquals(check.Style, overlay.FindResource("GlassConfirmButton")) &&
++            copy.Content is System.Windows.Shapes.Path copyIcon && ReferenceEquals(copyIcon.Data, overlay.FindResource("Glyph.Copy")),
++            "Copy must reuse Glyph.Copy and the secondary style; Check must remain highlighted.");
+         Require(ReferenceEquals(ocr.Parent, close.Parent) && !ReferenceEquals(ocr.Parent, delete.Parent),
+             "Text recognition must sit in the right action group, not beside the editing tools.");
+         ButtonBase rectangle = Buttons(overlay.Toolbar).Single(b => Equals(b.Tag, EditorTool.Rectangle));
+@@ -1698,6 +1716,148 @@ public static class OverlaySelfChecks
+         Require(right.IsClosed && right.Result.Completion == CaptureCompletion.Cancelled, "Right-click route must cancel.");
+     }
+ 
++    private static byte[] PrepareCopy(RegionOverlay overlay, Int32Rect crop)
++    {
++        overlay.SetRegion(crop);
++        Draw(overlay.Editor, EditorTool.Redact, new Point(80, 70), new Point(120, 110));
++        Draw(overlay.Editor, EditorTool.Ellipse, new Point(180, 170), new Point(220, 210));
++        overlay.Editor.Undo();
++        overlay.Editor.Tool = EditorTool.Select;
++        overlay.Editor.BeginGesture(new Point(100, 90));
++        overlay.Editor.EndGesture();
++        return Bytes(overlay.Editor.Flatten(crop));
++    }
++
++    private static void ClickAction(RegionOverlay overlay, string action) =>
++        Buttons(overlay.Toolbar).Single(button => Equals(button.Tag, action)).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
++
++    private static void CheckCopyButtons(BitmapSource background)
++    {
++        string directory = Path.Combine(AppContext.BaseDirectory, $"copy-buttons-{Guid.NewGuid():N}");
++        Directory.CreateDirectory(directory);
++        try
++        {
++            var crop = new Int32Rect(30, 20, 700, 430);
++            foreach (bool saveOnCopy in new[] { false, true })
++            {
++                var copies = new List<BitmapSource>();
++                RegionOverlay? active = null;
++                Action<BitmapSource> copyImage = image =>
++                {
++                    Require(active != null && !active.IsClosed && active.Result.Completion == CaptureCompletion.Cancelled &&
++                        !active.Result.ReturnToPreviousForeground, "Return intent and completion must not be published before the copy succeeds.");
++                    copies.Add(image);
++                };
++                foreach (string action in new[] { "Copy", "Check" })
++                {
++                    string folder = Path.Combine(directory, $"{saveOnCopy}-{action}");
++                    var settings = new AppSettings { SaveOnCopy = saveOnCopy, SaveFolder = folder };
++                    var overlay = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight),
++                        settings: settings, copyImage: copyImage);
++                    active = overlay;
++                    byte[] expected = PrepareCopy(overlay, crop);
++                    ClickAction(overlay, action);
++                    BitmapSource copied = copies.Last();
++                    Require(copies.Count == (action == "Copy" ? 1 : 2) && overlay.IsClosed &&
++                        overlay.Result.Completion == CaptureCompletion.Copied && overlay.Result.ReturnToPreviousForeground == (action == "Check") &&
++                        overlay.Result.Region == crop && ReferenceEquals(overlay.Result.Editor, overlay.Editor) &&
++                        copied.PixelWidth == crop.Width && copied.PixelHeight == crop.Height && expected.SequenceEqual(Bytes(copied)),
++                        $"{action}/SaveOnCopy={saveOnCopy}: the real button must copy the annotated crop and publish only its own return intent.");
++                    Require(Pixel(copied, 70, 70).SequenceEqual(new byte[] { 0, 0, 0, 255 }) &&
++                        !Pixel(background, 100, 90).SequenceEqual(Pixel(copied, 70, 70)),
++                        "The copied crop must contain the independently known black redaction pixel.");
++                    if (saveOnCopy)
++                        Require(overlay.Result.SavedPath != null && Directory.GetFiles(folder).Single() == overlay.Result.SavedPath &&
++                            expected.SequenceEqual(Bytes(ImageOutput.Load(overlay.Result.SavedPath))),
++                            "Both buttons must save the exact copied pixels through SaveOnCopy.");
++                    else Require(overlay.Result.SavedPath == null && !Directory.Exists(folder), "SaveOnCopy=false must not write a file.");
++                }
++                Require(Bytes(copies[0]).SequenceEqual(Bytes(copies[1])), "Copy and Check must export identical annotated pixels.");
++            }
++        }
++        finally { Directory.Delete(directory, true); }
++    }
++
++    private static void CheckCopyFailures(BitmapSource background)
++    {
++        string directory = Path.Combine(AppContext.BaseDirectory, $"copy-failures-{Guid.NewGuid():N}");
++        Directory.CreateDirectory(directory);
++        try
++        {
++            var crop = new Int32Rect(30, 20, 700, 430);
++            foreach (string action in new[] { "Copy", "Check" })
++            foreach (string fault in new[] { "Clipboard", "ClipboardAfterSave", "Save" })
++            {
++                string folder = Path.Combine(directory, action + fault);
++                if (fault == "Save") File.WriteAllText(folder, "This file blocks directory creation.");
++                var settings = new AppSettings { SaveOnCopy = fault != "Clipboard", SaveFolder = folder };
++                int copies = 0;
++                bool failCopy = true;
++                var overlay = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight),
++                    settings: settings, copyImage: _ => { copies++; if (failCopy) throw new InvalidOperationException("offline clipboard failure"); });
++                byte[] expected = PrepareCopy(overlay, crop);
++                AnnotationCanvas editor = overlay.Editor;
++                object? identity = editor.SelectedIdentity;
++                ClickAction(overlay, action);
++                Require(!overlay.IsClosed && overlay.ToolbarVisible && overlay.Selection == crop && ReferenceEquals(overlay.Editor, editor) &&
++                    identity != null && ReferenceEquals(editor.SelectedIdentity, identity) && editor.CanUndo && editor.CanRedo &&
++                    expected.SequenceEqual(Bytes(editor.Flatten(crop))) && overlay.Result.Completion == CaptureCompletion.Cancelled &&
++                    !overlay.Result.ReturnToPreviousForeground && copies == (fault == "Save" ? 0 : 1),
++                    $"{action}/{fault}: failure must retain the live editor, crop, selected annotation and history without return intent.");
++                if (fault == "ClipboardAfterSave")
++                    Require(expected.SequenceEqual(Bytes(ImageOutput.Load(Directory.GetFiles(folder).Single()))),
++                        "SaveOnCopy must finish the exact file before a clipboard failure leaves the editor open.");
++                editor.Undo();
++                Require(!expected.SequenceEqual(Bytes(editor.Flatten(crop))), "Undo after failed output must still remove the annotation.");
++                editor.Redo();
++                Require(expected.SequenceEqual(Bytes(editor.Flatten(crop))) && editor.CanRedo, "Redo after failed output must restore pixels and retain later history.");
++                settings.SaveOnCopy = false;
++                failCopy = false;
++                ClickAction(overlay, "Copy");
++                Require(overlay.IsClosed && overlay.Result.Completion == CaptureCompletion.Copied && !overlay.Result.ReturnToPreviousForeground &&
++                    copies == (fault == "Save" ? 1 : 2), "A successful Copy after either failed button must not inherit return intent.");
++            }
++        }
++        finally { Directory.Delete(directory, true); }
++    }
++
++    private static void CheckCopyRoutes(BitmapSource background)
++    {
++        var crop = new Int32Rect(30, 20, 700, 430);
++        foreach (string route in new[] { "Copy", "Enter", "CtrlC", "DoubleClick", "Save", "Pin", "Ocr", "Close" })
++        {
++            var original = new RegionOverlay(background, new DrawingRectangle(0, 0, background.PixelWidth, background.PixelHeight), copyImage: _ => { });
++            byte[] expected = PrepareCopy(original, crop);
++            ClickAction(original, "Check");
++            CaptureService.Remember(original.Result);
++            CaptureSessionResult session = CaptureService.LastSession!;
++            Require(session.ReturnToPreviousForeground, "Resume fixture must remember a successful Check with return intent.");
++            bool failCopy = true;
++            int copies = 0;
++            var resumed = new RegionOverlay(session.Screenshot!, session.Bounds, editor: session.Editor,
++                copyImage: image =>
++                {
++                    if (failCopy) throw new InvalidOperationException("offline clipboard failure before alternate completion");
++                    Require(expected.SequenceEqual(Bytes(image)), "Resumed copy must export the original annotated crop.");
++                    copies++;
++                }, saveImage: (image, _, _) => { Require(expected.SequenceEqual(Bytes(image)), "Resumed Save must export the same crop."); return "offline-save.png"; });
++            resumed.SetRegion(session.Region);
++            Require(!resumed.Result.ReturnToPreviousForeground, "A resumed overlay must start without historical return intent.");
++            ClickAction(resumed, "Check");
++            Require(!resumed.IsClosed && !resumed.Result.ReturnToPreviousForeground, "A failed Check must not publish return intent before another route.");
++            failCopy = false;
++            if (route == "Enter") Require(resumed.HandleSessionKey(Key.Enter), "Enter must remain a copy shortcut.");
++            else if (route == "CtrlC") Require(resumed.HandleSessionKey(Key.C, ModifierKeys.Control), "Ctrl+C must remain a copy shortcut.");
++            else if (route == "DoubleClick") PointerClick(resumed, new Point(600, 260), 2);
++            else ClickAction(resumed, route);
++            CaptureCompletion completion = route switch { "Save" => CaptureCompletion.Saved, "Pin" => CaptureCompletion.Pinned,
++                "Ocr" => CaptureCompletion.Ocr, "Close" => CaptureCompletion.Cancelled, _ => CaptureCompletion.Copied };
++            Require(resumed.IsClosed && resumed.Result.Completion == completion && !resumed.Result.ReturnToPreviousForeground &&
++                copies == (completion == CaptureCompletion.Copied ? 1 : 0),
++                $"{route}: completion after Resume and a failed Check must retain its route without historical return intent.");
++        }
++    }
++
+     private static void CheckSaveDialog(BitmapSource background)
+     {
+         string directory = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "kairos-overlay-save-" + Guid.NewGuid().ToString("N"));
+@@ -1877,6 +2037,54 @@ public static class OverlaySelfChecks
+             "Preview must render the actual fullscreen overlay tree without showing a window.");
+     }
+ 
++    private static void CheckToolbarReachability()
++    {
++        foreach (int width in new[] { 800, 1024, 1440 })
++        {
++            BitmapSource background = Pattern(width, 768);
++            var overlay = Create(background);
++            foreach (bool error in new[] { false, true })
++            foreach (Int32Rect crop in new[] { new Int32Rect(0, 0, 2, 2), new Int32Rect(width - 2, 0, 2, 2),
++                new Int32Rect(0, 766, 2, 2), new Int32Rect(width - 2, 766, 2, 2), new Int32Rect(0, 0, width, 768) })
++            {
++                overlay.SetRegion(crop);
++                if (error) Require(!overlay.ExecuteOutput(CaptureCompletion.Copied,
++                    _ => throw new InvalidOperationException("Offline output failure. The toolbar must retain every editing and output control.")),
++                    "Reachability fixture must leave an output error visible.");
++                RemeasureToolbar(overlay);
++                Layout(overlay.PreviewRoot, width, 768);
++                Rect desktop = new(0, 0, width, 768);
++                Require(desktop.Contains(overlay.ToolbarBounds), $"{width}/{crop}/error={error}: measured toolbar must stay in the desktop.");
++                FrameworkElement[] controls = Buttons(overlay.Toolbar).Cast<FrameworkElement>()
++                    .Append(Descendant<ComboBox>(overlay.Toolbar)!).ToArray();
++                var rectangles = new List<Rect>();
++                foreach (FrameworkElement control in controls)
++                {
++                    Rect bounds = control.TransformToAncestor(overlay.PreviewRoot).TransformBounds(new Rect(control.RenderSize));
++                    Require(bounds.Width >= 24 && bounds.Height >= 30 && desktop.Contains(bounds) && overlay.ToolbarBounds.Contains(bounds),
++                        $"{width}/{crop}/error={error}: {control.Tag ?? control.ToolTip} must have a full visible button rectangle, actual={bounds}.");
++                    Require(rectangles.All(other => { Rect overlap = Rect.Intersect(other, bounds); return overlap.IsEmpty || overlap.Width == 0 || overlap.Height == 0; }),
++                        "Toolbar controls must not overlap after wrapping.");
++                    rectangles.Add(bounds);
++                    if (!control.IsEnabled) continue;
++                    foreach (Point sample in new[] { new Point(.25, .5), new Point(.5, .25), new Point(.5, .5), new Point(.75, .5), new Point(.5, .75) })
++                    {
++                        Point point = new(bounds.X + bounds.Width * sample.X, bounds.Y + bounds.Height * sample.Y);
++                        DependencyObject? hit = null;
++                        VisualTreeHelper.HitTest(overlay.PreviewRoot,
++                            candidate => candidate is UIElement element && (!element.IsHitTestVisible || element.Visibility != Visibility.Visible)
++                                ? HitTestFilterBehavior.ContinueSkipSelfAndChildren : HitTestFilterBehavior.Continue,
++                            result => { hit = result.VisualHit; return HitTestResultBehavior.Stop; }, new PointHitTestParameters(point));
++                        while (hit != null && !ReferenceEquals(hit, control)) hit = VisualTreeHelper.GetParent(hit);
++                        Require(ReferenceEquals(hit, control),
++                            $"{width}/{crop}/error={error}: {control.Tag ?? control.ToolTip} must be reachable by a real hit-test at {point}.");
++                    }
++                }
++            }
++            overlay.Cancel();
++        }
++    }
++
+     public static BitmapSource RenderPreview(BitmapSource background)
+     {
+         ArgumentNullException.ThrowIfNull(background);
+diff --git a/src/KairosCapture/Capture/RegionOverlay.cs b/src/KairosCapture/Capture/RegionOverlay.cs
+index ceca889..f166e83 100644
+--- a/src/KairosCapture/Capture/RegionOverlay.cs
++++ b/src/KairosCapture/Capture/RegionOverlay.cs
+@@ -195,7 +195,8 @@ internal sealed partial class RegionOverlay : Window
+         AddButton(actions, "Pin", "Anpinnen · I", () => _ = CompleteAsync(CaptureCompletion.Pinned));
+         Button save = AddButton(actions, "Download", "Speichern · Strg+S", () => _ = CompleteAsync(CaptureCompletion.Saved));
+         save.Tag = "Save";
+-        Button check = AddButton(actions, "Check", "Fertig · Bild kopieren und schließen · Enter / Strg+C", () => _ = CompleteAsync(CaptureCompletion.Copied));
++        AddButton(actions, "Copy", "Bild kopieren und schließen · Enter / Strg+C", () => _ = CompleteAsync(CaptureCompletion.Copied));
++        Button check = AddButton(actions, "Check", "Fertig · Bild kopieren und zur letzten Anwendung zurückkehren", () => _ = CompleteAsync(CaptureCompletion.Copied, returnToPreviousForeground: true));
+         check.Style = (Style)FindResource("GlassConfirmButton");
+         var toolbarRow = new Grid();
+         toolbarRow.ColumnDefinitions.Add(new ColumnDefinition());
+@@ -430,7 +431,6 @@ internal sealed partial class RegionOverlay : Window
+         return false;
+     }
+ 
+-    // Shared by routed pointer input and offline checks; completion uses the same path as Enter/Check.
+     internal bool HandlePointerDown(Point point, int clickCount = 1, bool move = false)
+     {
+         if (_closed || _outputPending) return true;
+@@ -617,7 +617,7 @@ internal sealed partial class RegionOverlay : Window
+         return result;
+     }
+ 
+-    internal Task<bool> CompleteAsync(CaptureCompletion completion)
++    internal Task<bool> CompleteAsync(CaptureCompletion completion, bool returnToPreviousForeground = false)
+     {
+         if (completion == CaptureCompletion.Copied)
+             return Task.FromResult(ExecuteOutput(completion, image =>
+@@ -628,13 +628,13 @@ internal sealed partial class RegionOverlay : Window
+                     _savedPath = ImageOutput.SaveDirect(image, _settings.SaveFolder, DateTime.Now);
+                 }
+                 _copyImage(image); return true;
+-            }));
++            }, returnToPreviousForeground));
+         if (completion == CaptureCompletion.Saved)
+             return Task.FromResult(ExecuteOutput(completion, image => (_savedPath = _saveImage(image, this, _settings)) != null));
+         return Task.FromResult(completion is CaptureCompletion.Ocr or CaptureCompletion.Pinned && ExecuteOutput(completion, _ => true));
+     }
+ 
+-    internal bool ExecuteOutput(CaptureCompletion completion, Func<BitmapSource, bool> write)
++    internal bool ExecuteOutput(CaptureCompletion completion, Func<BitmapSource, bool> write, bool returnToPreviousForeground = false)
+     {
+         if (_closed || _outputPending || Selection.IsEmpty || completion == CaptureCompletion.Cancelled) return false;
+         _outputPending = true;
+@@ -648,7 +648,8 @@ internal sealed partial class RegionOverlay : Window
+             _scene.Children.Remove(Editor);
+             Editor.Clip = null;
+             Result = new CaptureSessionResult(completion, Editor, Selection)
+-                { Screenshot = _screenshot, Bounds = _bounds, Image = completion is CaptureCompletion.Ocr or CaptureCompletion.Pinned ? image : null, SavedPath = _savedPath };
++                { Screenshot = _screenshot, Bounds = _bounds, Image = completion is CaptureCompletion.Ocr or CaptureCompletion.Pinned ? image : null,
++                    SavedPath = _savedPath, ReturnToPreviousForeground = returnToPreviousForeground };
+             TraceLiveOnly(OverlayEvent.OutputCompleted, data: (int)completion);
+             Close();
+             return true;

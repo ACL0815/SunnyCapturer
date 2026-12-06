@@ -1,0 +1,115 @@
+{
+  "files": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\acceptance-scope-v2.md",
+      "sha256": "7285ABDDB5836ED7E204AFCB01A0E94EA888BAFB593714CECD4DB4E0021F1B20",
+      "bytes": 2269
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-final\\full-product.patch",
+      "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B",
+      "bytes": 134402
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\review-decision-r3.md",
+      "sha256": "9AA77BDA7541FFBCC4F524579E9CED963273ABAA2FB64946FF2836DB19A845BA",
+      "bytes": 2488
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\review-sol-r3.md",
+      "sha256": "8C11ED99BD202E319B0AE6516FDA9163238F71AD59ACE18A9F9F52AF4E3AB020",
+      "bytes": 4515
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\review-opus-r3.md",
+      "sha256": "91E7BBE92DA8EC1B3E83D607E1635870FF178521E0DC555B2A8437D5D6579507",
+      "bytes": 7135
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\comments-acceptance.md",
+      "sha256": "6A0D33D46514C7BB2131A028F32A4E3D43DECDC4B819A5A9BE3241A33012AECB",
+      "bytes": 532
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\REPORT.md",
+      "sha256": "8A15C3A5E17F2EC3CEF7826839C0E38D81F8205BB98E90C20000E921D75E6DAD",
+      "bytes": 22329
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\verification-matrix.md",
+      "sha256": "7C3B9828087482BFA4C8A14AF099D0CEAED2C12D7CF14AAA94B9B9269D9B8A6D",
+      "bytes": 25651
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\REPORT.md",
+      "sha256": "8988C736B7B07C7B29E318510B881DA88A8F7F5AA6E6DE37A3B8C5D31D92ABEC",
+      "bytes": 12138
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Deploy.ps1",
+      "sha256": "EE00E320CAE0A424186E57C336BF2691AD7C284D15BBB6DB49E26A2E7C22B762",
+      "bytes": 9949
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Common.ps1",
+      "sha256": "18E7F48F0373D29440B089EE2BAC8D54615C5D5AE5219386AC031E4C53249EE4",
+      "bytes": 4847
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\NativeWindows.cs",
+      "sha256": "8F7B24AA877AF06DD4AF85008E3FC4B14D80E701B572681568F6A1954F951587",
+      "bytes": 4977
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Audit-WindowGuards.ps1",
+      "sha256": "668C8D7989BB27232D6DCB020C525B0F96C122157F30A6DB48CD93481ED75851",
+      "bytes": 1885
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\PostDeployment.ps1",
+      "sha256": "5CAB19D7B5EADCC33438312C421A45C558976AFCB3B4A24A175F8F346FD45FDD",
+      "bytes": 3017
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Test-AcceptanceHelpers.ps1",
+      "sha256": "3441F1F506B8C48ED134E94EE59FF4DF34E57FD777456FC9592C3B1693142CBA",
+      "bytes": 8679
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\ANLEITUNG.md",
+      "sha256": "D05894E8B5A503BAA574678E3E11EDA70D00C97DEA9A5B4BADE70A1F86CFE2A1",
+      "bytes": 2543
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Test-TrayRestart.ps1",
+      "sha256": "C1CD2762326575878CEA4FA8C06B3B7E367C94310F71383CFC9CA57C42A0341A",
+      "bytes": 3223
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Show-OverlaySession.ps1",
+      "sha256": "9952E19469ABC45B86178732DA97E04389096FC063C86DF26F5C30A2737655DC",
+      "bytes": 11426
+    }
+  ],
+  "diffReadLineRanges": [
+    [
+      1,
+      500
+    ],
+    [
+      501,
+      1000
+    ],
+    [
+      1001,
+      1500
+    ],
+    [
+      1501,
+      1997
+    ]
+  ],
+  "totalDiffLines": 1997,
+  "allDiffLinesRead": true,
+  "additionalFullRead": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-missing-r3.md"
+}

@@ -1,0 +1,9 @@
+# Maßgebliche reale Abnahme
+
+Der ursprüngliche Nutzerauftrag verlangt den echten Tray-Neustart mit alter und genau einer neuen PID am selben EXE-Pfad, eine reale rechtsbündige Toolbar als Screenshot oder Pixelnachweis, alle Selbsttests, einen warnungsfreien Build sowie eine frische unabhängige Prüfung am integrierten Stand. Er verlangt außerdem zu prüfen, ob die manuelle Diagnosemarkierung im echten Overlay auslöst. Diese Nachweise bleiben verbindlich.
+
+Der Verifier soll Strg+Umschalt+F12 im realen Ready-Overlay betätigen und das zugehörige Ereignis sowie Mark, Resultat und Kontextidentität abgleichen. Textbearbeitung und falsche Modifier sind sinnvolle Ergänzungen. Die Off-Selbsttests bleiben verbindlich, die produktive Diagnosepräferenz steht abschließend wieder auf true.
+
+Die Entwurfsskizze hat zusätzlich einen echten Tastendruck während OutputPending vorgeschlagen. Die lesende UI-Vorbereitung belegt, dass der derzeitige Output synchron auf dem Dispatcher läuft beziehungsweise einen besitzenden Dateidialog öffnet. Eine gleichzeitig am Overlay verarbeitete Taste ist dabei kein nachgewiesen erreichbares Benutzerszenario. Dieser zusätzliche Vorschlag wird deshalb nicht als neue Freigabebedingung über den Nutzerauftrag gelegt. Der Verifier muss die konkrete Grenze benennen und die vorhandenen Handler-/Offscreenprüfungen einordnen. Ein Tastendruck im Dateidialog darf nicht als Overlay-Markierung ausgegeben werden.
+
+Der fenstergebundene Computer-Use-Zugang bietet bisher keinen Taskleistenzugriff. Der Verifier prüft zuerst die tatsächlich verfügbaren zulässigen Bedienwege. Falls für den realen Tray-Klick eine menschliche Aktion unvermeidlich bleibt, bereitet er vorher alle unabhängigen Prüfungen und das konkrete Artefakt vor und benennt die genaue Toolgrenze. Ein Fixture- oder Callback-Ereignis zählt nicht als echter Klick.

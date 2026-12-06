@@ -1,0 +1,118 @@
+{
+  "status": "pass",
+  "commands": [
+    {
+      "file": "Build-LiveHost.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Build-ReleaseCandidate.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Deploy-CheckReturn.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Deployment.Engine.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Prepare-CheckReturn.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Release.Binding.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Repair-OwnedEvidence.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Test-Deployment.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Test-LiveAdapter.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Test-OwnedLaunch.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Test-ReleaseBinding.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Verify-Hosted.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Verify-LiveHandoff.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Verify-Offscreen.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Write-LiveReport.cjs",
+      "exitCode": 0,
+      "error": null
+    },
+    {
+      "file": "Write-PreparationSummary.cjs",
+      "exitCode": 0,
+      "error": null
+    }
+  ],
+  "codeFilesVerified": 30,
+  "helper": {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\live-host\\f822b63c062eb43f9ac82df83101bde88663de00ffbb291740c9a1adac607e26\\Deployment.Live.dll",
+    "sha256": "d8f549121c0ff133d27e4283ac71481b0a669540c2a2dc1c4b8dffaa939686c4",
+    "compiler": {
+      "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": [
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\sdk\\10.0.401\\Roslyn\\bincore\\csc.dll",
+        "@C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\live-host\\f822b63c062eb43f9ac82df83101bde88663de00ffbb291740c9a1adac607e26\\compile.rsp"
+      ],
+      "exitCode": 0,
+      "error": null,
+      "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\live-host\\f822b63c062eb43f9ac82df83101bde88663de00ffbb291740c9a1adac607e26\\compile.stdout.txt",
+      "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\live-host\\f822b63c062eb43f9ac82df83101bde88663de00ffbb291740c9a1adac607e26\\compile.stderr.txt",
+      "warningsAsErrors": true
+    }
+  },
+  "ready": [
+    {
+      "path": "KairosCapture.exe",
+      "bytes": 2408847,
+      "sha256": "99c103381e635270898b7efb8a9cd57e1e302b1088e699a16ae8f8a4f1d3883f"
+    },
+    {
+      "path": "KairosCapture.pdb",
+      "bytes": 215664,
+      "sha256": "67beedcafcb5be86a5bacaf7dae9bbe0c37471b6089e8f87370ce4e179abdfa2"
+    }
+  ],
+  "liveDeploymentExecuted": false,
+  "independentFinalProductVerification": "pending",
+  "nativeAcceptance": "pending (idle window), pending user acceptance",
+  "adapterTestEvidence": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verification\\live-2026-10-29T17-29-51-643Z-55272"
+}

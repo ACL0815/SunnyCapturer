@@ -1,0 +1,31 @@
+{
+  "schema": "check-return-independent-final-verifier-result/v2",
+  "status": "PASS",
+  "productSafeScope": "PASS",
+  "operationalReleaseScope": "PASS",
+  "scope": "safe product and operational readiness only",
+  "verifier": "codex/gpt-6.1-sol xhigh; fresh independent final verifier after fixround 3; no delegates",
+  "verifiedUtc": "2026-10-29T18:09:11.824Z",
+  "matrixPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\final-verifier-r2\\MATRIX.md",
+  "matrixSha256": "1c7ba630947ff25d5798dc7b5c0f81bccbfd9fff3e02627b7fd7da7115e968b1",
+  "auditPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\final-verifier-r2-20261029\\audit.json",
+  "auditSha256": "33d7fa0efcd134a306dbb4c256ae4985244787afb9ecee9d76f2009229fea26e",
+  "manifestPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verified-release.json",
+  "manifestSha256": "a6d475fb1ac04be15839d489ec18006db1a143f74b3e19251442033fce267516",
+  "readyExe": {
+    "path": "KairosCapture.exe",
+    "bytes": 2408847,
+    "sha256": "aeda1ea4cd6258856ea82f12f97d0607571f25befdd9ed28c299ca2e25d964a3"
+  },
+  "productTree": "fbe664f89ebfd240a7c3807f53d9a03af161c200",
+  "pending": [
+    "native return and native Pin bounds: pending (idle window), prior 1406ms gate receipt retained",
+    "pending user acceptance",
+    "actual deployment pending; runner owns separate closing approval and immediate deployment safety gates"
+  ],
+  "finalDeploymentBindingCreated": true,
+  "actualDeploymentPerformed": false,
+  "nativeProbesThisRun": 0,
+  "sourceAndOperationsUnchanged": true,
+  "allLaunchedChildProcessesExited": true
+}

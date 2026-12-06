@@ -1,0 +1,26 @@
+{
+  "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "arguments": [
+    "-NoProfile",
+    "-File",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-echo.ps1",
+    "--owned-synthetic-only",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture output",
+    "",
+    "literal\"quote",
+    "trailing slash\\",
+    "two slashes before quote\\\\\"",
+    "Grüße 日本語",
+    "line one\nline two",
+    "$(literal);&|"
+  ],
+  "workdir": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+  "startedUtc": "2026-10-24T01:36:23.2337626+00:00",
+  "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture\\argv-roundtrip.stdout.log",
+  "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\p2-green argument paths\\fixture\\argv-roundtrip.stderr.log",
+  "pid": 62744,
+  "startTimeUtc": "2026-10-24T01:36:23.2372810Z",
+  "exited": true,
+  "exitCode": 0,
+  "finishedUtc": "2026-10-24T01:36:24.5337605+00:00"
+}

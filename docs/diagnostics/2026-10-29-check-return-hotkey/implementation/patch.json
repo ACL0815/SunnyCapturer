@@ -1,0 +1,28 @@
+{
+  "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\check-return-source.patch",
+  "sha256": "7f00d9abd3d4ea8f8e57af5f2ca28292c14fb744bf50ed0393e72ad1416edc55",
+  "base": "627f9e6165c589c5c49996d816806c66a35fddee",
+  "files": [
+    "src/KairosCapture/App.xaml.cs",
+    "src/KairosCapture/AppDiagnostics.cs",
+    "src/KairosCapture/AppSettings.cs",
+    "src/KairosCapture/Capture/CaptureService.cs",
+    "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+    "src/KairosCapture/Capture/CheckReturnSession.cs",
+    "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+    "src/KairosCapture/Capture/ReturnChord.cs",
+    "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "src/KairosCapture/KairosCapture.csproj",
+    "src/KairosCapture/MainWindow.xaml",
+    "src/KairosCapture/MainWindow.xaml.cs",
+    "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+    "tests/CheckReturnFixture/Program.cs",
+    "tests/CheckReturnFixture/README.md"
+  ],
+  "realIndexUnchanged": true,
+  "reverseApplyCheckExitCode": 0,
+  "excluded": [
+    "docs/diagnostics/**",
+    "artifacts/**"
+  ]
+}

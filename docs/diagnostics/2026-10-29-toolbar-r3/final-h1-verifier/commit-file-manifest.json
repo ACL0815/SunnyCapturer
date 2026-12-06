@@ -1,0 +1,344 @@
+{
+  "utc": "2026-10-29T13:41:58.4540508Z",
+  "root": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+  "branch": "dev",
+  "head": "d68d01b4f4de5e5a2f76e8cbd0171350c58927d5",
+  "files": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "added": 1,
+      "removed": 1,
+      "lines": 118,
+      "bytes": 6116,
+      "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7"
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "added": 27,
+      "removed": 13,
+      "lines": 268,
+      "bytes": 11751,
+      "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "added": 5,
+      "removed": 3,
+      "lines": 720,
+      "bytes": 50102,
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "src/KairosCapture/AppRestart.cs",
+      "added": 98,
+      "removed": 0,
+      "lines": 98,
+      "bytes": 4476,
+      "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "added": 31,
+      "removed": 1,
+      "lines": 2206,
+      "bytes": 153802,
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "added": 3,
+      "removed": 1,
+      "lines": 509,
+      "bytes": 37334,
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+      "added": 183,
+      "removed": 0,
+      "lines": 183,
+      "bytes": 13194,
+      "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "added": 223,
+      "removed": 19,
+      "lines": 630,
+      "bytes": 38926,
+      "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E"
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "added": 3,
+      "removed": 1,
+      "lines": 804,
+      "bytes": 44515,
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+      "added": 211,
+      "removed": 0,
+      "lines": 211,
+      "bytes": 17051,
+      "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "added": 303,
+      "removed": 3,
+      "lines": 629,
+      "bytes": 41384,
+      "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409"
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "added": 18,
+      "removed": 8,
+      "lines": 291,
+      "bytes": 22880,
+      "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5"
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "added": 43,
+      "removed": 6,
+      "lines": 430,
+      "bytes": 21151,
+      "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+    },
+    {
+      "path": "src/KairosCapture/RestartSelfChecks.cs",
+      "added": 117,
+      "removed": 0,
+      "lines": 117,
+      "bytes": 7263,
+      "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176"
+    },
+    {
+      "path": "src/KairosCapture/TrayMenu.cs",
+      "added": 4,
+      "removed": 1,
+      "lines": 183,
+      "bytes": 10001,
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "tests/RestartProcessFixture/Program.cs",
+      "added": 99,
+      "removed": 0,
+      "lines": 99,
+      "bytes": 6040,
+      "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+    },
+    {
+      "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+      "added": 12,
+      "removed": 0,
+      "lines": 12,
+      "bytes": 408,
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "added": 2,
+      "removed": 0,
+      "lines": 396,
+      "bytes": 29737,
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-missing-r3.md",
+      "added": 94,
+      "removed": 0,
+      "lines": 94,
+      "bytes": 17208,
+      "sha256": "D84130517D0CA6170D964FB49C2621A33836E0DE019EE5C4B584A4FA08C094E7"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/ANLEITUNG.md",
+      "added": 23,
+      "removed": 0,
+      "lines": 23,
+      "bytes": 2674,
+      "sha256": "FBE0C26518B186620E95B6CC5117D844341BE415441A60EDBECEFEC03F3C91D5"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Test-TrayRestart.ps1",
+      "added": 38,
+      "removed": 0,
+      "lines": 38,
+      "bytes": 3223,
+      "sha256": "C1CD2762326575878CEA4FA8C06B3B7E367C94310F71383CFC9CA57C42A0341A"
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1",
+      "added": 175,
+      "removed": 0,
+      "lines": 175,
+      "bytes": 12583,
+      "sha256": "AEFE9370DBD1A371E47ABE69C6B6251185BD0DA807E058910DD84DE2D4B180F3"
+    }
+  ],
+  "added": 1713.0,
+  "removed": 57.0,
+  "productAdded": 1383,
+  "productRemoved": 57,
+  "patch": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\final-commit.patch",
+  "patchSha256": "06C45F5673E71935F3CDDF9E5C098B802C1FAEC3E6AB98D0C288FD8B2B09E8EC",
+  "checks": {
+    "count22": true,
+    "allUnique": true,
+    "product18": true,
+    "onlyFinalParagraphAdded": true,
+    "requiredH1Hash": true
+  },
+  "commands": [
+    {
+      "arguments": [
+        "diff",
+        "--binary",
+        "--no-ext-diff",
+        "HEAD",
+        "--",
+        "src",
+        "tests"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/AppRestart.cs"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/AppRestart.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "src/KairosCapture/RestartSelfChecks.cs"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'src/KairosCapture/RestartSelfChecks.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/Program.cs"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/Program.cs', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "tests/RestartProcessFixture/RestartProcessFixture.csproj"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'tests/RestartProcessFixture/RestartProcessFixture.csproj', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "docs/diagnostics/2026-10-29-toolbar-missing-r3.md"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-missing-r3.md', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/ANLEITUNG.md"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/ANLEITUNG.md', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Test-TrayRestart.ps1"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Test-TrayRestart.ps1', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "arguments": [
+        "diff",
+        "--no-index",
+        "--binary",
+        "--",
+        "/dev/null",
+        "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stderr": "warning: in the working copy of 'docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "excluded": "All generated JSON, manifests, fixtures, logs, outputs, verifier files and final-commit.patch are excluded from the 22 intended commit paths."
+}

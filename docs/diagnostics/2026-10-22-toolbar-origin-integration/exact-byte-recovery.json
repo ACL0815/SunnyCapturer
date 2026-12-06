@@ -1,0 +1,76 @@
+[
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/fix.diff",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\diagnostics\\2026-10-22-toolbar-causal-fix-r2\\fix.diff",
+    "sha256": "44928DF32BBA794CEDFC923F67430587FBDCF66FC91BA9D3F3A2E785906AC1A0",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "docs/kairos/ICONS.md",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\docs\\kairos\\ICONS.md",
+    "sha256": "EB6BF499A573954142F8375DAA6327A44BFB1AF534E362E05EA84EDB1B097BB0",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "KAIROS.md",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\KAIROS.md",
+    "sha256": "EFA13C5E62ACFB348E7DA9B1F864AC3B51BAD58718B11C8E4CD3B83D4D525867",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/CaptureService.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\CaptureService.cs",
+    "sha256": "7ECC175D429F9D5189EDAFFF05E61C7552E979DBEE9F12A20275503987D25933",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/CaptureSessionResult.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+    "sha256": "44DB67FB81D340FB99EF1DCC5BBE53CDADD53B934E0FCAA04E2C1AA95371737D",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+    "sha256": "EE74576DB1472CBC269CBD000FFD2B30F3AF6C6E87367AF6FF06EEE100135330",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\RegionOverlay.cs",
+    "sha256": "24009E8DDB9C340ED6C28F3E14D1228E7947754A884EF80C44FC1AEFB98AF919",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+    "sha256": "DBEC495B45CFED1483499F2ADDE57D598EA709D93288B760CEBCEDBAB2777290",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+    "sha256": "43A6FF9111BAFBD1B174A845F4736AE18609D3A3135E045998A5C2D97DA0A131",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "src/KairosCapture/KairosCapture.csproj",
+    "source": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\src\\KairosCapture\\KairosCapture.csproj",
+    "sha256": "CA5D88D74800FFD0EB7B1489A509EE11A7ECDBF90A2D28E3618D0858F7F53EF3",
+    "method": "Exact pre-stash SHA256 matched immutable round-2 source."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-decisions.tsv",
+    "sha256": "228B2432A1B8FB4D5605F73F7A7A6A799F75572333C1C6BD32A704DEAB96ED51",
+    "method": "Recovered original mixed line endings by pre-stash SHA256, no text edit.",
+    "split": 19,
+    "firstCrLf": false
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-dispatch.tsv",
+    "sha256": "4F6560B76FD58B16B42E9AB51C2DCF536058B04679C1CAF101F10EAA23D4EA58",
+    "method": "Recovered original mixed line endings by pre-stash SHA256, no text edit.",
+    "split": 15,
+    "firstCrLf": false
+  }
+]

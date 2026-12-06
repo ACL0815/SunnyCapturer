@@ -1,0 +1,16 @@
+{
+  "name": "h1-red-confirmed",
+  "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "arguments": [
+    "-NoProfile",
+    "-File",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\Reproduce-Red.ps1"
+  ],
+  "expected": 1,
+  "exit": 1,
+  "pid": 49168,
+  "startUtc": "2026-10-29T13:44:19.4943531Z",
+  "endUtc": "2026-10-29T13:44:26.9610616Z",
+  "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-red-confirmed.stdout.txt",
+  "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-h1-verifier\\h1-red-confirmed.stderr.txt"
+}

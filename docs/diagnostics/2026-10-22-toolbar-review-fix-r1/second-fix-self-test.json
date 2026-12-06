@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-10-22T16:48:15.2758047+00:00",
+  "passed": false,
+  "exitCode": 1,
+  "checks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "durationMs": 42,
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "durationMs": 638,
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "durationMs": 29061,
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "failed",
+      "durationMs": 3123,
+      "errors": [
+        "Summary must remain bounded and pixel-free."
+      ]
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "durationMs": 23132,
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "durationMs": 1611,
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "durationMs": 35,
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "durationMs": 1,
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "durationMs": 26,
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "durationMs": 173,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "No real desktop capture, clipboard modification, browser login or live OCR request was performed.",
+    "Mixed-DPI hardware, global hotkey/tray interaction and live account access require separate verification."
+  ]
+}

@@ -1,0 +1,1202 @@
+{
+  "head": "d68d01b4f4de5e5a2f76e8cbd0171350c58927d5",
+  "branch": "dev",
+  "indexSha256": "EB8E2ED7B1E0CF470741F6051320129CE94D989836298E8A376504168CCDDF3F",
+  "stash0": "2c16f5ca77ef12b9885f217b525eb44a0face0a9",
+  "gitignoreSha256": "5A291BDB37D1F01E0EE59ED377710ABAE08CBFBB10AD4671EB717C42E8DEC635",
+  "productSources": [
+    {
+      "path": "src\\KairosCapture\\app.manifest",
+      "directory": false,
+      "bytes": 1018,
+      "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+    },
+    {
+      "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+      "directory": false,
+      "bytes": 6116,
+      "sha256": "E661492FDB08FC0CE06ACF1CF32AC5B6CE08B0571D124F8A1740A851B922FCC7"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml",
+      "directory": false,
+      "bytes": 563,
+      "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+    },
+    {
+      "path": "src\\KairosCapture\\App.xaml.cs",
+      "directory": false,
+      "bytes": 11751,
+      "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+    },
+    {
+      "path": "src\\KairosCapture\\AppDiagnostics.cs",
+      "directory": false,
+      "bytes": 50102,
+      "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+    },
+    {
+      "path": "src\\KairosCapture\\AppRestart.cs",
+      "directory": false,
+      "bytes": 4476,
+      "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+    },
+    {
+      "path": "src\\KairosCapture\\AppSettings.cs",
+      "directory": false,
+      "bytes": 2752,
+      "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+      "directory": false,
+      "bytes": 5952,
+      "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+      "directory": false,
+      "bytes": 8738,
+      "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+      "directory": false,
+      "bytes": 685,
+      "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+      "directory": false,
+      "bytes": 8203,
+      "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+      "directory": false,
+      "bytes": 2514,
+      "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+      "directory": false,
+      "bytes": 5741,
+      "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+      "directory": false,
+      "bytes": 153802,
+      "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+      "directory": false,
+      "bytes": 15842,
+      "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+      "directory": false,
+      "bytes": 44515,
+      "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+      "directory": false,
+      "bytes": 37334,
+      "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ProbeEvidence.cs",
+      "directory": false,
+      "bytes": 13194,
+      "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+      "directory": false,
+      "bytes": 38926,
+      "sha256": "BF45F4B70DF2FF324D606488B03A8CBB46079119A34BC8F4E07A5E243C09874E"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeMaximumChecks.cs",
+      "directory": false,
+      "bytes": 17051,
+      "sha256": "EDB430E5653DF5E4A2BAB27D5DBFCA511A7531EF3872384C88692C1F6F384378"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+      "directory": false,
+      "bytes": 10986,
+      "sha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+      "directory": false,
+      "bytes": 41384,
+      "sha256": "69F85EFF274260E361926A7CF6FEE6BD2615A6E832DD5FF7B4E188462E48B409"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+      "directory": false,
+      "bytes": 22880,
+      "sha256": "D636644A66A3A209F148776C33F534741EA4139300615F8F700B5262227E3CC5"
+    },
+    {
+      "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+      "directory": false,
+      "bytes": 18535,
+      "sha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+      "directory": false,
+      "bytes": 34840,
+      "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+    },
+    {
+      "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+      "directory": false,
+      "bytes": 44017,
+      "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+    },
+    {
+      "path": "src\\KairosCapture\\Glass.xaml",
+      "directory": false,
+      "bytes": 11685,
+      "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+    },
+    {
+      "path": "src\\KairosCapture\\GlassWindow.cs",
+      "directory": false,
+      "bytes": 2591,
+      "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+    },
+    {
+      "path": "src\\KairosCapture\\Icons.xaml",
+      "directory": false,
+      "bytes": 14930,
+      "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.csproj",
+      "directory": false,
+      "bytes": 1135,
+      "sha256": "625D626DC5068DAFFC0BAE6409549975288C3C411260EF93009D530C0755AED1"
+    },
+    {
+      "path": "src\\KairosCapture\\KairosCapture.ico",
+      "directory": false,
+      "bytes": 99044,
+      "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml",
+      "directory": false,
+      "bytes": 8268,
+      "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+    },
+    {
+      "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+      "directory": false,
+      "bytes": 21151,
+      "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+    },
+    {
+      "path": "src\\KairosCapture\\OcrResultWindow.cs",
+      "directory": false,
+      "bytes": 13197,
+      "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+    },
+    {
+      "path": "src\\KairosCapture\\RestartSelfChecks.cs",
+      "directory": false,
+      "bytes": 7263,
+      "sha256": "256F6A6C9A94B4B02BA61A19A86B10C5F6DEA932824262EC302DA8E9C6CE2176"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+      "directory": false,
+      "bytes": 9948,
+      "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+      "directory": false,
+      "bytes": 1959,
+      "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+      "directory": false,
+      "bytes": 6996,
+      "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+      "directory": false,
+      "bytes": 2689,
+      "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+      "directory": false,
+      "bytes": 4005,
+      "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+      "directory": false,
+      "bytes": 19962,
+      "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+      "directory": false,
+      "bytes": 153747,
+      "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+      "directory": false,
+      "bytes": 51559,
+      "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+      "directory": false,
+      "bytes": 14299,
+      "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+    },
+    {
+      "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+      "directory": false,
+      "bytes": 2193,
+      "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+    },
+    {
+      "path": "src\\KairosCapture\\Theme.xaml",
+      "directory": false,
+      "bytes": 7169,
+      "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+    },
+    {
+      "path": "src\\KairosCapture\\TrayMenu.cs",
+      "directory": false,
+      "bytes": 10001,
+      "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+    },
+    {
+      "path": "tests\\RestartProcessFixture\\Program.cs",
+      "directory": false,
+      "bytes": 6040,
+      "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+    },
+    {
+      "path": "tests\\RestartProcessFixture\\RestartProcessFixture.csproj",
+      "directory": false,
+      "bytes": 408,
+      "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+      "directory": false,
+      "bytes": 10741,
+      "sha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+      "directory": false,
+      "bytes": 5837,
+      "sha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Program.cs",
+      "directory": false,
+      "bytes": 29737,
+      "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\Round1Reference.cs",
+      "directory": false,
+      "bytes": 10774,
+      "sha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7"
+    },
+    {
+      "path": "tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+      "directory": false,
+      "bytes": 1034,
+      "sha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D"
+    }
+  ],
+  "release": [
+    {
+      "path": "KairosCapture.deps.json",
+      "directory": false,
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "KairosCapture.dll",
+      "directory": false,
+      "bytes": 1148928,
+      "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+    },
+    {
+      "path": "KairosCapture.exe",
+      "directory": false,
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "KairosCapture.pdb",
+      "directory": false,
+      "bytes": 205012,
+      "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93"
+    },
+    {
+      "path": "KairosCapture.runtimeconfig.json",
+      "directory": false,
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "Microsoft.Bcl.Cryptography.dll",
+      "directory": false,
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "directory": false,
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "directory": false,
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Abstractions.dll",
+      "directory": false,
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+      "directory": false,
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Logging.dll",
+      "directory": false,
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Tokens.dll",
+      "directory": false,
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "finalVerifier": [
+    {
+      "path": "after-git-status.txt",
+      "directory": false,
+      "bytes": 5795,
+      "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+    },
+    {
+      "path": "after-identity-attempt1.json",
+      "directory": false,
+      "bytes": 517992,
+      "sha256": "818515BE9F425116689E61791B00EB24C02AF9A1D845C30B10AFCB94E10E7D8B"
+    },
+    {
+      "path": "after-identity.json",
+      "directory": false,
+      "bytes": 517992,
+      "sha256": "B6506786854B3255A32AE66754A7456FE7575E4A15C43CD89853DF5F9F2AE0C8"
+    },
+    {
+      "path": "before-git-status.txt",
+      "directory": false,
+      "bytes": 5795,
+      "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+    },
+    {
+      "path": "before-identity.json",
+      "directory": false,
+      "bytes": 517993,
+      "sha256": "6D432CFE4F091FCC6254E6DA4974C7D85E02D9BEFF32CCFB0AFBAB37B8E8BF1F"
+    },
+    {
+      "path": "complete-source-binding.json",
+      "directory": false,
+      "bytes": 81,
+      "sha256": "6E9806294F76AA1ECBEBC0B3D309D2BA5B953012FE9FAE7267DB7E4F3615C1C6"
+    },
+    {
+      "path": "diff-check.stderr.txt",
+      "directory": false,
+      "bytes": 151,
+      "sha256": "3A9AB0130CE00AF4BC57FEECA2F0D4B37E4A13140DBE7E2DA787F16DE4D2DDA9"
+    },
+    {
+      "path": "diff-check.stdout.txt",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "diff-read-coverage.json",
+      "directory": false,
+      "bytes": 220,
+      "sha256": "79BA3A3D90B874F7F293BB62A1C51F65EC89C36B433AA7EE8D53F3E114C7AE61"
+    },
+    {
+      "path": "generated-files.json",
+      "directory": false,
+      "bytes": 160101,
+      "sha256": "01781947CF95D007D80001C6F1FE2D10DA23909C4FCA88A075FE1F2B28FEBFD5"
+    },
+    {
+      "path": "identity.ps1",
+      "directory": false,
+      "bytes": 7350,
+      "sha256": "377C9D57B97BA029EBB76778D4007EBB7C6610BBCB160EAB18BBA3921D406265"
+    },
+    {
+      "path": "independent-output-checks.json",
+      "directory": false,
+      "bytes": 2253,
+      "sha256": "639457AEC10A2E277AD398C2AC9A0C19BE3EC3665FDC1FA6D5AC5606DE4E1581"
+    },
+    {
+      "path": "inspect-results.ps1",
+      "directory": false,
+      "bytes": 5667,
+      "sha256": "0BEB616962DE0C130EF92405ED9279E5901180E4BC18B09D8B9EC8B470707549"
+    },
+    {
+      "path": "latest-run-path.txt",
+      "directory": false,
+      "bytes": 136,
+      "sha256": "C3FCFB2681094996F144D4CDB683F9657207D41B5E8C93286BD53C2B6DAE955E"
+    },
+    {
+      "path": "product-diffstat.stderr.txt",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "product-diffstat.txt",
+      "directory": false,
+      "bytes": 1229,
+      "sha256": "B57D7B0A895421301D119E527F5136E790931C4C55264A7944BB53B01DB492CE"
+    },
+    {
+      "path": "product-numstat.stderr.txt",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "product-numstat.tsv",
+      "directory": false,
+      "bytes": 901,
+      "sha256": "26DB63EB5B48DCB6D2A9B26F3D651B2865BA24EB09EE5825323E2F168DB4950C"
+    },
+    {
+      "path": "regenerate-patch.ps1",
+      "directory": false,
+      "bytes": 2217,
+      "sha256": "6DA8B911BD126F8EB5972A545B4ADAAEC6344F10340838E2A1321D3CF0236AFE"
+    },
+    {
+      "path": "regenerated-patch.json",
+      "directory": false,
+      "bytes": 3604,
+      "sha256": "A910DA33A7781E04CAEB1C6752A2AF1C53300FC6D5C484470B6A3D1B1738360D"
+    },
+    {
+      "path": "regenerated-product.patch",
+      "directory": false,
+      "bytes": 134402,
+      "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B"
+    },
+    {
+      "path": "REPORT.md",
+      "directory": false,
+      "bytes": 22329,
+      "sha256": "8A15C3A5E17F2EC3CEF7826839C0E38D81F8205BB98E90C20000E921D75E6DAD"
+    },
+    {
+      "path": "reverse-check.stderr.txt",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "reverse-check.stdout.txt",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra.stdout.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs\\application.log",
+      "directory": false,
+      "bytes": 134,
+      "sha256": "B0FF3FB532AF65FA0585498AC054DE8C2A9A383A64A397BA49964EB02FE89887"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private.stdout.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs\\application.log",
+      "directory": false,
+      "bytes": 134,
+      "sha256": "4895F7ED3E9D1CB553B455E76233FDD707E3DCB06D998D95334C1F195649BB18"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout.stdout.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs\\application.log",
+      "directory": false,
+      "bytes": 151,
+      "sha256": "177905E6989D22924E55487DF28624E2A49426B279DC22F5A6434BE5B1C7A5F6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\build.binlog",
+      "directory": false,
+      "bytes": 461898,
+      "sha256": "7AA7B00ADE2994BE8005DA95CCA182C01A3AFB6F92E9F264D5000619E07F9961"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\build.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\build.stdout.log",
+      "directory": false,
+      "bytes": 645,
+      "sha256": "F36971A1584F6064CAE0E668C407550EC06194A48A11E1305FEABA034676B6AD"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\commands.json",
+      "directory": false,
+      "bytes": 16231,
+      "sha256": "F01EEE3634A4FE1DE376FD29F459981CF10BD487E2656DFC7D1AB1A449A2B484"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\environment.json",
+      "directory": false,
+      "bytes": 1688,
+      "sha256": "4D5679296DEFBF2F297319AE6F7DD8F855E4BA70A223E6ED85CC659B1E5E1CBD"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\gate-line-pid-bindings.json",
+      "directory": false,
+      "bytes": 2090,
+      "sha256": "00AE471C77E9BF2B4CA1C65BF95C92E13AA028BC8F5CAEE4881BA7BC3E00E392"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\native-fixture-build.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\native-fixture-build.stdout.log",
+      "directory": false,
+      "bytes": 485,
+      "sha256": "03BB4B04473668F2815F76C4B5380788D22CC617ECC495BACCEAC27ACD15A8DC"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\already-exited\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\checks.json",
+      "directory": false,
+      "bytes": 1268,
+      "sha256": "A722F096F04F1BA7489C98C364FD5567CA94B3251F7DBA95EA6E16D44E8A8566"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\creation-changed\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\timeout\\result.json",
+      "directory": false,
+      "bytes": 216,
+      "sha256": "0EFCCFCAAB1129B2F14731AC8D940CD972EB1E7EDDF3FBAD9CBA2B9AE618EFE8"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-98c0dd8b98a44bab8224b092f641e5c5\\wait-for-exit\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\already-exited\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\checks.json",
+      "directory": false,
+      "bytes": 1269,
+      "sha256": "0DC16503A38285521820B451C4DF735EF57559A98573AC74BE15154A824A26FA"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\creation-changed\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\timeout\\result.json",
+      "directory": false,
+      "bytes": 216,
+      "sha256": "0EFCCFCAAB1129B2F14731AC8D940CD972EB1E7EDDF3FBAD9CBA2B9AE618EFE8"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\ready",
+      "directory": false,
+      "bytes": 5,
+      "sha256": "B24D6D33736ECD5604A4B17BC9C6481039FAC362BB7DF044EF1C10A2BFD21DB6"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\release",
+      "directory": false,
+      "bytes": 4,
+      "sha256": "E596899F114B5162402325DFB31FDAA792FABED718628336CC7A35A24F38EAA9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process cases with spaces\\run-e91d39adcfa3481591e5ea0b5731e0a0\\wait-for-exit\\result.json",
+      "directory": false,
+      "bytes": 212,
+      "sha256": "E29972B55EED3164FE95E7AF93B835E3628169FC92AE6A8272FF196F2D3AD80C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-1.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-1.stdout.log",
+      "directory": false,
+      "bytes": 199,
+      "sha256": "1495D546E841C26DD5EF655123D8EE11CD127D6851C7975BFAF5922B22BBCB66"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-2.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-cases-2.stdout.log",
+      "directory": false,
+      "bytes": 199,
+      "sha256": "5733FEF945EA24D827E96D6C4A7CDAA42072BF3E56886B60746169DECB1666FA"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-fixture-publish.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\process-fixture-publish.stdout.log",
+      "directory": false,
+      "bytes": 539,
+      "sha256": "7DD459509613246A6A24D4EC04ECF77144BADB861DA2EF6578F7F4B146371CE9"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\publish.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\publish.stdout.log",
+      "directory": false,
+      "bytes": 150,
+      "sha256": "85F95B216B57B3DD8F436B112C12307E046C23605A6320606A30136A94332922"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\release-self-test.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\release-self-test.stdout.log",
+      "directory": false,
+      "bytes": 558,
+      "sha256": "45B9FEA0F9C5407C05BA28DAC42EB4AEE608AFA00D59B882C3D5C02F62B7271A"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\sdk-version.stderr.log",
+      "directory": false,
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\sdk-version.stdout.log",
+      "directory": false,
+      "bytes": 10,
+      "sha256": "3DB6BCA4B50618B2E0D2D55D23B3D0541FE039AB6F731DF0E9C47317B400CE52"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\application.log",
+      "directory": false,
+      "bytes": 11209,
+      "sha256": "71518CD27CC08EA3145377AD5600B532532B2C4AAB27BD60AC107BD8DD13B24D"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\overlay-diagnostics.log",
+      "directory": false,
+      "bytes": 791584,
+      "sha256": "C9DF26AA9570F7F744B970255B770D0C32C9F916E7CA362AC48293F3FF913073"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\overlay-diagnostics.log.previous",
+      "directory": false,
+      "bytes": 8363592,
+      "sha256": "0978C990FA4CB10F9FA96F6B09A6556CA49D028E88634510CF16133F7CC3B08A"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\capture-retention-d8fd2027577746479b9ffbddc505ef5c\\retention.json",
+      "directory": false,
+      "bytes": 345,
+      "sha256": "A632419E2CADF1CF45EE4BFA27F83B1DF18527E42E8AC5CE6733C7275687D51F"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\application.log",
+      "directory": false,
+      "bytes": 19,
+      "sha256": "B0E801F2BC33A15FBD4BFCCA81C728F409C5DEB6E6939B755F6C8340BD31EC7A"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\overlay-diagnostics.log",
+      "directory": false,
+      "bytes": 1196352,
+      "sha256": "164D5789FEDD4F454E314440D2FA384925AEC75397F5B10CFDC3C3F6228C3474"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\overlay-diagnostics.log.previous",
+      "directory": false,
+      "bytes": 8374464,
+      "sha256": "9DB423A2946446F116903F621CD12E5DF75DE4C6645065525117B3F6690FCD8D"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\hard-rotation-dcddf13cfefd40149f3858bf11e5a3d7\\rotation.json",
+      "directory": false,
+      "bytes": 81,
+      "sha256": "24226D5EB9F88643F2E2AB2EA69C3E84847601C39ED109DCDC506BAD8092C5E5"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\live-stream-07406fe6b3594410b1fd90d423874c28",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\live-stream-07406fe6b3594410b1fd90d423874c28\\overlay-diagnostics.log",
+      "directory": false,
+      "bytes": 130366,
+      "sha256": "1B734256A83DA36577F44337E3D7CD12C183D7EE5ECD854BB081F980B56D75A2"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54",
+      "directory": true,
+      "bytes": 0,
+      "sha256": null
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\maximum-toolbar-summary.json",
+      "directory": false,
+      "bytes": 156014,
+      "sha256": "EA90B8F1EBB8097FE910F92354CA899692C0B6F052421FE6FEFF79593F8DBD4C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log",
+      "directory": false,
+      "bytes": 781105,
+      "sha256": "E1EAC8D69CA3FB1C76FE08D324519F715FB9BDFA11462A3DD331FC2E581E9416"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\overlay-sessions.log.previous",
+      "directory": false,
+      "bytes": 4061725,
+      "sha256": "C954763770C92CB65B5636FE767F665CED8172D18675630DC952216AEF3EF1CC"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-retention-480bf4c1e29349db89c4de8d6f4bca54\\rotation-observations.json",
+      "directory": false,
+      "bytes": 20824,
+      "sha256": "45809A6283DAF18A99C09645203932B2615806550167CAC783504B36EB62CD6C"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\maximum-toolbar-summary.json",
+      "directory": false,
+      "bytes": 40144,
+      "sha256": "9BA23547375288A7DC14E4AB9E2F61D399973BE1B4629A4369A0EA0ECB295335"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\repeat-unavailable-build.json",
+      "directory": false,
+      "bytes": 13274,
+      "sha256": "FC6C80FDA6255A06CD2D08CAFCEDFD52C5A199B69A0EA9B9E5B5BB17BD6CFC0E"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test-logs\\repeat-unavailable-recheck.json",
+      "directory": false,
+      "bytes": 14801,
+      "sha256": "55D1DCEB034D7EB6DC6155866EDF81B7FE25B45A2E128A3E020AB8AD2CFD6468"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\self-test\\self-test.json",
+      "directory": false,
+      "bytes": 1643,
+      "sha256": "9B9B8BB890029B52E2B6686C5F4400C4D0F5A67EEC56ECAE8FDFBD9AAED33662"
+    },
+    {
+      "path": "runs\\f2a2effe03a24796adfdad85dec2d19e\\verified.json",
+      "directory": false,
+      "bytes": 3327,
+      "sha256": "D0E8AD33782DF9833B1A9EAD68CAF2C312F95C4CA83C6587068B73202900D670"
+    },
+    {
+      "path": "source-read-manifest.json",
+      "directory": false,
+      "bytes": 2672,
+      "sha256": "2F917EA8100C33E0CA49317E8188642195353FFEDDC7D4EB74D45BBE9B7B5DDA"
+    },
+    {
+      "path": "ui-access.json",
+      "directory": false,
+      "bytes": 3302,
+      "sha256": "78273B5A829A923A6F261EC5C7B384710DD5EB59EC296EE35881A2AEA1969CCE"
+    },
+    {
+      "path": "unchanged-attempt1.json",
+      "directory": false,
+      "bytes": 382,
+      "sha256": "572F2976A2D2936FBD80F9253DB74A835CE9047709BFAA8CABC7149E144D6724"
+    },
+    {
+      "path": "unchanged.json",
+      "directory": false,
+      "bytes": 381,
+      "sha256": "22C9B25A761437A6BDFA3B5705F4DC0CDC545E8EADE365CEFC353706958E5BF7"
+    },
+    {
+      "path": "verification-matrix.md",
+      "directory": false,
+      "bytes": 25651,
+      "sha256": "7C3B9828087482BFA4C8A14AF099D0CEAED2C12D7CF14AAA94B9B9269D9B8A6D"
+    },
+    {
+      "path": "verifier-invocations.json",
+      "directory": false,
+      "bytes": 1190,
+      "sha256": "4199C6C27C101B6953EE6C9686A1F78985E0207AAD293FE13A13D317A61D277D"
+    },
+    {
+      "path": "verify.ps1",
+      "directory": false,
+      "bytes": 11194,
+      "sha256": "C5C6142818188BC5B0D94C153408FE186AA5BE7611A8100B1E27D3D35772B129"
+    },
+    {
+      "path": "write-report.ps1",
+      "directory": false,
+      "bytes": 23841,
+      "sha256": "2A90AF9DC21233F8FE81E075AB6649902F2E24D40C8AD6349DF41963631D0618"
+    }
+  ],
+  "settings": {
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "bytes": 784,
+    "diagnosticsEnabled": true,
+    "hotkey": "Strg+Alt+A"
+  },
+  "autostart": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\"",
+  "shortcut": {
+    "sha256": "45AB2E0A3DA39FEEB4CC05A1FF8014F08101DC11C3A65E8CEC64EB84F3E238CB",
+    "target": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "arguments": "",
+    "workingDirectory": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64"
+  }
+}

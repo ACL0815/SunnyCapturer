@@ -1,0 +1,96 @@
+{
+  "timeUtc": "2026-10-29T14:00:29.337Z",
+  "files": [
+    {
+      "path": "src/KairosCapture/App.OverlayDiagnostics.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/App.xaml.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/AppDiagnostics.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/AppRestart.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.Diagnostics.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ProbeEvidence.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/RegionOverlay.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeMaximumChecks.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/Capture/ToolbarProbeSelfChecks.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/MainWindow.xaml.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/RestartSelfChecks.cs",
+      "match": true
+    },
+    {
+      "path": "src/KairosCapture/TrayMenu.cs",
+      "match": true
+    },
+    {
+      "path": "tests/RestartProcessFixture/Program.cs",
+      "match": true
+    },
+    {
+      "path": "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+      "match": true
+    },
+    {
+      "path": "tests/ToolbarProbeFixture/Program.cs",
+      "match": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-missing-r3.md",
+      "match": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/ANLEITUNG.md",
+      "match": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Test-TrayRestart.ps1",
+      "match": true
+    },
+    {
+      "path": "docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1",
+      "match": true
+    }
+  ],
+  "settingsSha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+  "diagnosticsEnabled": true,
+  "deslop": "Reviewed accepted diff; no further behavior or style edits; all 22 file hashes match final verifier."
+}

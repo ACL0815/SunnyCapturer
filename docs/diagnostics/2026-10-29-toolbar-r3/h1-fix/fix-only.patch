@@ -1,0 +1,65 @@
+diff --git a/docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1 b/docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1
+index 3fd4d18..575bcd4 100644
+--- a/docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1
++++ b/docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance/Show-OverlaySession.ps1
+@@ -40,6 +40,7 @@ function Get-OverlaySummaryEvidence {
+     $row = $Line.row
+     $problems = [Collections.Generic.List[string]]::new()
+     $probes = [Collections.Generic.List[object]]::new()
++    $unavailableProbes = [Collections.Generic.List[object]]::new()
+     if ($row.type -ne 'OverlaySession' -or $row.schema -ne 1) { $problems.Add('Expected schema1 OverlaySession.') }
+     if ($row.build -ne '23ec07d3-d7e0-4662-bf5c-864f9b78c6ae') { $problems.Add('Last line belongs to a different build.') }
+     if (-not $ExpectedProcess -or $row.process -ne $ExpectedProcess.pid -or
+@@ -65,17 +66,26 @@ function Get-OverlaySummaryEvidence {
+         if ($null -eq $evidence -or $index.ContainsKey([string]$evidence.Generation)) { $problems.Add('Null or duplicate Evidence generation.'); continue }
+         $index[[string]$evidence.Generation] = $evidence
+     }
++    $markedEvidenceIds = @($row.marks | ForEach-Object { $_.result.evidenceId })
+     foreach ($slot in $slots.Keys) {
+         $result = $slots[$slot]
+         if ($null -eq $result) { continue }
+         $evidence = $index[[string]$result.evidenceId]
+         if (-not $evidence -or $evidence.Sequence -ne $result.seq -or $evidence.Revision -ne $result.revision) { $problems.Add("$slot has mismatched Result/Evidence identity."); continue }
+-        if ($result.captureStartedTicks -gt $result.captureEndedTicks -or
++        $required = $slot.StartsWith('marks[') -or $slot.StartsWith('firstMarked') -or ($markedEvidenceIds -contains $result.evidenceId)
++        $uncapturedOptional = -not $required -and $result.verdict -eq 'Unknown' -and
++            $result.captureStartedTicks -eq 0 -and $result.captureEndedTicks -eq 0
++        if (-not $uncapturedOptional -and ($result.captureStartedTicks -gt $result.captureEndedTicks -or
+             ($evidence.BeforeReference -and $evidence.BeforeReference.Ticks -gt $result.captureStartedTicks) -or
+-            ($evidence.BeforeRecheck -and $evidence.BeforeRecheck.Ticks -lt $result.captureEndedTicks)) { $problems.Add("$slot context phases do not bracket this capture."); continue }
++            ($evidence.BeforeRecheck -and $evidence.BeforeRecheck.Ticks -lt $result.captureEndedTicks))) { $problems.Add("$slot context phases do not bracket this capture."); continue }
++        $missingPhases = [Collections.Generic.List[string]]::new()
+         foreach ($phase in @('BeforeReference','BeforeRecheck')) {
+             $reference = $evidence[$phase]
+-            if ($null -eq $reference) { $problems.Add("$slot.$phase has no historical context."); continue }
++            if ($null -eq $reference) {
++                if ($uncapturedOptional) { $missingPhases.Add($phase) }
++                else { $problems.Add("$slot.$phase has no historical context.") }
++                continue
++            }
+             $id = $reference.ContextId
+             if ($null -eq $id -or $id -isnot [ValueType] -or [double]$id -ne [int]$id -or [int]$id -lt 0 -or [int]$id -ge @($row.probeContexts).Count) { $problems.Add("$slot.$phase has invalid ContextId."); continue }
+             $context = $row.probeContexts[[int]$id]
+@@ -123,6 +133,13 @@ function Get-OverlaySummaryEvidence {
+                 })
+             } catch { $problems.Add("$slot.$phase unavailable: $($_.Exception.Message)") }
+         }
++        if ($missingPhases.Count -gt 0) {
++            $unavailableProbes.Add([ordered]@{
++                slot=$slot; status='Unavailable'; result=$result; evidenceId=$evidence.Generation
++                missingPhases=@($missingPhases); beforeReference=$evidence.BeforeReference; beforeRecheck=$evidence.BeforeRecheck
++                reason='Unmarked probe ended before capture and both historical phases completed'
++            })
++        }
+     }
+     if ($probes.Count -eq 0) { $problems.Add('No matching historical Ready probe geometry is available.') }
+     [ordered]@{
+@@ -136,7 +153,7 @@ function Get-OverlaySummaryEvidence {
+         }
+         utf8=$Line.bytes; marks=$row.marks
+         firstMarkedNonDrawn=$row.firstMarkedNonDrawn; firstMarkedMissing=$row.firstMarkedMissing
+-        probes=@($probes)
++        probes=@($probes); unavailableProbes=@($unavailableProbes)
+         terminalGeometry='nativeAtEnd, dpiAtEnd and lastReady are not used as historical probe bounds'
+     }
+ }

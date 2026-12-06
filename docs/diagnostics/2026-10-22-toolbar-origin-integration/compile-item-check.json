@@ -1,0 +1,16 @@
+{
+  "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "arguments": [
+    "msbuild",
+    "src/KairosCapture/KairosCapture.csproj",
+    "-getItem:Compile",
+    "-p:Configuration=Release",
+    "-p:RuntimeIdentifier=win-x64",
+    "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-origin-integration\\verification\\obj\\",
+    "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-origin-integration\\verification\\obj\\",
+    "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-origin-integration\\verification\\bin\\"
+  ],
+  "exitCode": 0,
+  "compileItemCount": 35,
+  "generatedItems": []
+}

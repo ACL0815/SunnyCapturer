@@ -1,0 +1,43 @@
+[
+  {
+    "process": {
+      "Id": 39880,
+      "StartTimeUtc": "2026-10-22T20:01:08.7105522Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "command": {
+      "name": "compile",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "arguments": [
+        "build",
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\extra-checks\\Extra.csproj",
+        "-c",
+        "Release",
+        "--nologo",
+        "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\bin\\KairosCapture.dll",
+        "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\extra-checks/bin/",
+        "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\extra-checks/obj/",
+        "-p:UseSharedCompilation=false",
+        "-nodeReuse:false"
+      ]
+    }
+  },
+  {
+    "process": {
+      "Id": 50432,
+      "StartTimeUtc": "2026-10-22T20:01:27.0592747Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "command": {
+      "name": "run",
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\extra-checks\\bin\\ToolbarProbeFixture.exe",
+      "arguments": [
+        "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\extra-checks\\evidence"
+      ]
+    }
+  }
+]

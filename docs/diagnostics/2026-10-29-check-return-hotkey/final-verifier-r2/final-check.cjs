@@ -1,0 +1,34 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../../../..'),out=path.join(root,'artifacts/final-verifier-r2-20261029'),deploy=path.join(__dirname,'../deployment');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const receipt=read(path.join(__dirname,'final-receipt.json')),audit=read(receipt.auditPath),binding=require(path.join(deploy,'Release.Binding.cjs'));
+assert.equal(hash(receipt.matrixPath),receipt.matrixSha256);assert.equal(hash(receipt.auditPath),receipt.auditSha256);assert.equal(hash(receipt.manifestPath),receipt.manifestSha256);
+const frozen=binding.freezeBinding(receipt.manifestPath,root,path.join(root,'artifacts/check-return-ready'),receipt.manifestSha256);assert.equal(frozen.revalidate().sha256,receipt.manifestSha256);
+for(const item of frozen.binding.sourceIdentity.productAndTestHashes)assert.equal(hash(path.join(root,item.path)),item.sha256);
+for(const item of frozen.binding.operationalHashEvidence.files)assert.equal(hash(path.join(root,item.path)),item.sha256);
+for(const item of read(frozen.binding.verificationEvidence.priorProofPath))assert.equal(hash(item.path),item.sha256);
+const settingsBytes=fs.readFileSync(audit.settings.path),settings=JSON.parse(settingsBytes);assert.equal(crypto.createHash('sha256').update(settingsBytes).digest('hex'),audit.settings.sha256);assert.equal(settings.OverlayDiagnosticsEnabled,true);assert.equal(settings.WelcomeShown,true);assert.equal(Object.hasOwn(settings,'CheckReturnHotkey'),false);
+const commands=fs.readdirSync(out).filter(f=>f.endsWith('.command.json')).map(f=>({receiptPath:path.join(out,f),...read(path.join(out,f)),name:read(path.join(out,f)).name||f.replace('.command.json','')}));
+assert.ok(commands.every(c=>c.exitCode===0));
+const pids=new Set(commands.map(c=>c.pid).filter(Boolean));for(const p of read(path.join(out,'launched-process-exit-check.json')).states)pids.add(p.pid);
+const states=[...pids].map(pid=>{let alive;try{process.kill(pid,0);alive=true;}catch{alive=false;}return{pid,alive};});
+fs.writeFileSync(path.join(out,'handoff-liveness-observation.json'),JSON.stringify({observerPid:process.pid,utc:new Date().toISOString(),states},null,2)+'\n');
+assert.ok(states.every(p=>!p.alive),JSON.stringify({observerPid:process.pid,states}));
+let protectedAlive;try{process.kill(59996,0);protectedAlive=true;}catch{protectedAlive=false;}
+const observedRuntime=read(path.join(out,'process-inventory.stdout.txt'));
+assert.equal(observedRuntime.processes.length,1);
+assert.equal(observedRuntime.processes[0].path.toLowerCase(),audit.protectedProcess.path.toLowerCase());
+const runtimeChange={priorObservation:audit.protectedProcess,currentObservation:observedRuntime,originalProtectedPidAliveAtHandoff:protectedAlive,installedExeSha256:hash(audit.protectedProcess.path),settingsSha256:audit.settings.sha256,verifierStopOrStartInvocations:0,cause:'Not established. Runtime identity changed outside verifier operations.',deploymentEffectProof:'Not assessed; no verifier deployment or native acceptance run. Actual deployment verification remains pending.'};
+fs.writeFileSync(path.join(out,'runtime-change.json'),JSON.stringify(runtimeChange,null,2)+'\n');
+const head=cp.spawnSync('git',['rev-parse','HEAD'],{cwd:root,windowsHide:true,encoding:'utf8'});assert.equal(head.status,0);assert.equal(head.stdout.trim(),audit.head);
+const patch=cp.spawnSync('git',['diff','--binary','HEAD'],{cwd:root,windowsHide:true});assert.equal(patch.status,0);assert.equal(crypto.createHash('sha256').update(patch.stdout).digest('hex'),audit.trackedPatchSha256);
+const status=cp.spawnSync('git',['status','--porcelain=v1','--untracked-files=normal'],{cwd:root,windowsHide:true});assert.equal(status.status,0);fs.writeFileSync(path.join(out,'handoff-status.txt'),status.stdout);
+fs.writeFileSync(path.join(out,'final-commands.json'),JSON.stringify(commands,null,2)+'\n');
+const result={status:'PASS',utc:new Date().toISOString(),scope:audit.scope,manifestPath:receipt.manifestPath,manifestSha256:receipt.manifestSha256,matrixPath:receipt.matrixPath,matrixSha256:receipt.matrixSha256,all16ProductAndTestHashesUnchanged:true,all53InputsAndExactReleaseMatch:true,all30OperationalHashesUnchanged:true,priorImmutableProofStillMatches:true,userSettingsSha256:audit.settings.sha256,userSettingsBytes:settingsBytes.length,diagnosticsEnabled:true,welcomeShown:true,missingReturnDefault:'LeftAlt+Tab',originalProtectedPid:59996,originalProtectedPidAlive:protectedAlive,lastObservedUserProcess:observedRuntime.processes[0],protectedPath:audit.protectedProcess.path,runtimeChangeEvidence:path.join(out,'runtime-change.json'),allRetainedLaunchedPidsExited:states.every(p=>!p.alive),states,head:audit.head,branch:audit.branch,cwd:root,dirty:true,sourceOrOperationalEdits:0,nativeIdleProbes:0,preflights:0,deploymentsByThisVerifier:0,allRemainingAuthorizedNativeDeploymentAcceptanceFactsPending:true,backgroundTasksLeft:false};
+fs.writeFileSync(path.join(out,'handoff-check.json'),JSON.stringify(result,null,2)+'\n');
+const files=[];function walk(directory){for(const item of fs.readdirSync(directory,{withFileTypes:true})){const file=path.join(directory,item.name),stat=fs.lstatSync(file);if(stat.isSymbolicLink()){files.push({path:file,kind:'reparse-fixture'});continue;}if(stat.isDirectory())walk(file);else files.push({path:file,bytes:stat.size,sha256:hash(file)});}}
+walk(__dirname);walk(out);walk(read(path.join(out,'prepare.stdout.txt')).evidence);walk(read(path.join(out,'live-tests.stdout.txt')).evidence);
+for(const file of [receipt.manifestPath,path.join(root,'artifacts/check-return-deployment-prep/latest-node-result.json'),path.join(root,'artifacts/check-return-deployment-prep/latest-live-tests.json')])files.push({path:file,bytes:fs.statSync(file).size,sha256:hash(file)});
+fs.writeFileSync(path.join(out,'written-file-manifest.json'),JSON.stringify({scope:'All retained verifier scripts/reports, isolated checks, preparation and live-test outputs, final binding and updated artifact pointers. Excludes this self-referential manifest.',files},null,2)+'\n');
+console.log(JSON.stringify({...result,states:states.length,retainedEvidenceFiles:files.length},null,2));

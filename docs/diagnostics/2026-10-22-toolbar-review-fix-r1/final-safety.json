@@ -1,0 +1,89 @@
+{
+  "utc": "2026-10-22T17:07:23.5842570+00:00",
+  "checkout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-aa95f416",
+  "head": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "reversePatchCheckExit": 0,
+  "ownedProcesses": [],
+  "productProcesses": [
+    {
+      "id": 64188,
+      "startUtc": "2026-10-21T15:31:22.6098923Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    }
+  ],
+  "outsideAllowedGitChanges": [],
+  "isolatedSyntheticTestFiles": 57,
+  "isolatedSyntheticTestBytes": 131950443.0,
+  "testFilesRetained": true,
+  "pendingOwnedWrites": false,
+  "noCommitPushOrPR": true,
+  "independentVerification": false,
+  "openFinding": "A callback cost remains open under repeat-failure stop rule",
+  "artifactHashes": [
+    {
+      "file": "analyze-evidence.mjs",
+      "sha256": "1A3F43EB4B17E588FB8B3813D199664AC847760BDDDB08444A2DF2F54B0B39C3",
+      "bytes": 7406
+    },
+    {
+      "file": "control-search-profile-before.json",
+      "sha256": "679FC4A4FB443E4D89E0777564948248C60B1B8BBF841FF24831744CC7DAE01B",
+      "bytes": 58179
+    },
+    {
+      "file": "copy-manifest.json",
+      "sha256": "40775093236CF16B2A01938644DF1821DC2CB41AE33A3FB5CF58996B1AE5DFBD",
+      "bytes": 4027
+    },
+    {
+      "file": "final-load.json",
+      "sha256": "46E60A650B8DCDE7F71BFFC2201534D38278D1B051CFDA490E5333B89223C8BB",
+      "bytes": 669
+    },
+    {
+      "file": "final-manifest.json",
+      "sha256": "3CFEA9AD2D66217E5830DBB7932BD7661E147E2903C00388C4D646B7B0DEFDA3",
+      "bytes": 25487
+    },
+    {
+      "file": "first-fix-self-test.json",
+      "sha256": "55457866BDC2456B1B2C18F3B43DB25E675E1004F407025989C7FABC8B4B0466",
+      "bytes": 1835
+    },
+    {
+      "file": "first-green-self-test.json",
+      "sha256": "36A1ED14CF14B6489CB4A6EFFD677699A88428593CF1245A39E556781DB6E238",
+      "bytes": 1526
+    },
+    {
+      "file": "first-safe-host-result.json",
+      "sha256": "760F1C998FD352B1B1BC434276AE1026291FD2E86550ED508F37A88A2058E1B0",
+      "bytes": 56627
+    },
+    {
+      "file": "fix.diff",
+      "sha256": "C3427E978CDBAC17BB2EF727D5ED32B2BF11728E0A108D345EF6DB0C0F25EEFF",
+      "bytes": 119139
+    },
+    {
+      "file": "HANDOFF.md",
+      "sha256": "39AFBD749DA04FA2E6BE348A6C557EA6C0E03CAD1C875937845E1139DF6BE61F",
+      "bytes": 13498
+    },
+    {
+      "file": "logical-search-parity-failure.json",
+      "sha256": "5ABD767B75EF175E4AF13180C70B07CDADFF673355816A4204F5D8B5D128A1EC",
+      "bytes": 2145
+    },
+    {
+      "file": "second-fix-self-test.json",
+      "sha256": "C57FFA52BCE4B80FBECA267FF2EA65C621313BC02F98D745BDCE47B56B22E0E1",
+      "bytes": 1591
+    },
+    {
+      "file": "slow-prepare-result.json",
+      "sha256": "3887758D96BC84D9BA728151D0C5FE723277C6D0445F4EF2C02796822EDC5804",
+      "bytes": 58073
+    }
+  ]
+}

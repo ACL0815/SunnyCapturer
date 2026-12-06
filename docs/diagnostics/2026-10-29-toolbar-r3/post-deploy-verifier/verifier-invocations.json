@@ -1,0 +1,82 @@
+[
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase before",
+    "exit": 0,
+    "result": "pass"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-Suites.ps1'",
+    "exit": 0,
+    "result": "11 suites passed; product child exit 0"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1'",
+    "exit": 1,
+    "result": "attempt1 isolated fixture timeout; only PID66740 terminated; no product finding"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1' -Attempt 2",
+    "exit": 1,
+    "result": "two producer rows saved; own Reflection overload failure during layout cleanup"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1' -Attempt 3",
+    "exit": 0,
+    "result": "actual deployed producer and 15 measured offscreen layouts saved"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.ps1'",
+    "exit": 1,
+    "result": "initial and UTC-normalized final runs each 120 pass, H1 fail"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-HelperCommands.ps1'",
+    "exit": 0,
+    "result": "all 11 command cases met expected exits"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": 1,
+    "result": "attempt1 own UTC/local comparison error; preserved"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": 0,
+    "result": "normalized audit all criteria green"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Regenerate-Patch.ps1'",
+    "exit": 0,
+    "result": "canonical product patch byte-identical"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Reproduce-PartialSummary.ps1'",
+    "exit": 1,
+    "result": "H1 reproduced directly on unchanged saved producer bytes"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-CommitScope.ps1'",
+    "exit": 0,
+    "result": "22 files, six guide steps, syntax green"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase after",
+    "exit": 0,
+    "result": "17 protected comparisons unchanged"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Write-Report.ps1'",
+    "exit": 1,
+    "result": "initial own report-generator syntax error, no report was produced"
+  },
+  {
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Write-Report.ps1'",
+    "exit": 0,
+    "result": "REPORT.md and verification-matrix.md written"
+  },
+  {
+    "command": "Final report/links/22 rows/11 suites/2 pending rows/current process checks",
+    "exit": 0,
+    "result": "36 criteria, one fail, exactly two pending groups, P1 alone, zero fixture processes"
+  }
+]

@@ -1,0 +1,8 @@
+<Project>
+  <Target Name="VerifierFunctionalFixture" BeforeTargets="CoreCompile" Condition="'$(MSBuildProjectName)' == 'ToolbarProbeFixture'">
+    <ItemGroup>
+      <Compile Remove="Program.cs" />
+      <Compile Include="C:\Users\Axel_desktop\.t3\projects\kapture\docs\diagnostics\2026-10-24-toolbar-r2\verifier-final\functional-fixture\Program.cs" />
+    </ItemGroup>
+  </Target>
+</Project>

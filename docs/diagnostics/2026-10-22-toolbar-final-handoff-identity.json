@@ -1,0 +1,40 @@
+{
+  "recordedUtc": "2026-10-22T20:19:34.3836828+00:00",
+  "overallVerdict": "BLOCKED",
+  "frozenFiles": 58,
+  "changedFrozenFiles": 0,
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "originalMergeBase": "4a888a07fd5bd7ab8cbe9e8f0529ae6e39ea7750",
+  "retainedStash": "2c16f5ca77ef12b9885f217b525eb44a0face0a9",
+  "indexUnchanged": true,
+  "handoff": "docs/diagnostics/2026-10-22-toolbar-final-handoff.md",
+  "handoffSha256": "979BB585149CA8B82D6562C3E4B1C5B3EC68A08FF3CCEA89AF7A13B2CD11B66E",
+  "verifierManifestSha256": "867D160A6341FCDB8B08D864FA8CAE0940C32E541CD24EC693EDDBD423F3F598",
+  "productAndTestDiffstat": {
+    "insertions": 2440,
+    "deletions": 20,
+    "files": 17
+  },
+  "runnerDiffstat": {
+    "insertions": 377,
+    "deletions": 0,
+    "files": 7
+  },
+  "combinedDiffstat": {
+    "insertions": 2817,
+    "deletions": 20,
+    "files": 24
+  },
+  "ownCommits": [],
+  "noNewBuildOrNativeRunDuringClosure": true,
+  "postVerifierWrites": [
+    "docs/diagnostics/2026-10-22-toolbar-final-handoff.md",
+    "docs/diagnostics/2026-10-22-toolbar-final-handoff-identity.json",
+    "docs/diagnostics/2026-10-22-toolbar-decisions.tsv"
+  ],
+  "blockers": [
+    "A OPEN, no noticeable UI latency UNPROVEN, PATCHSTOP, next stage Opus main chat",
+    "Required independent Opus family review BLOCKED, retained provider reset 2026-10-24 03:00 Europe/Berlin",
+    "3 of MAX 3 fix rounds exhausted"
+  ]
+}

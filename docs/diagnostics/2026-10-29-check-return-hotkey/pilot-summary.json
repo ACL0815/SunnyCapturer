@@ -1,0 +1,16 @@
+{
+  "delegatedOpusReviewTasks": 4,
+  "mainChatOpusOperationalWork": 0,
+  "delegationModelsFromLiveCatalog": true,
+  "modelDefaultsNotUsed": true,
+  "fixroundsUsed": 3,
+  "maxFixrounds": 3,
+  "usageMetrics": {
+    "inputTokens": "unavailable",
+    "cacheCreation": "unavailable",
+    "cacheRead": "unavailable",
+    "outputTokens": "unavailable",
+    "billedCost": "unavailable"
+  },
+  "inadvertentAstraRootFileAbsent": true
+}

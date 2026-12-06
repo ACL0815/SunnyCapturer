@@ -1,0 +1,41 @@
+{
+  "source": "LiveLog",
+  "status": "NOT ACCEPTED",
+  "evidenceChecksPassed": false,
+  "problems": [
+    "Last line belongs to a different build.",
+    "Last line does not belong to the current exact process identity.",
+    "R3 evidence or probeContexts missing.",
+    "This acceptance capture requires exactly one manual mark.",
+    "Null or duplicate Evidence generation.",
+    "lastProbe has mismatched Result/Evidence identity.",
+    "firstNonDrawn has mismatched Result/Evidence identity.",
+    "firstMissing has mismatched Result/Evidence identity.",
+    "No matching historical Ready probe geometry is available."
+  ],
+  "identity": {
+    "build": "74acdb64-0cee-48c5-9037-311c89dda4aa",
+    "process": 72288,
+    "processStartUtc": "2026-10-24T15:23:27.4445682Z",
+    "run": "e6f8b5dd-4233-403a-909f-1f17496bf55e",
+    "capture": 24,
+    "startUtc": "2026-10-24T22:35:27.6198247+00:00",
+    "endUtc": "2026-10-24T22:35:32.2227756+00:00"
+  },
+  "utf8": {
+    "jsonBytes": 8282,
+    "storedLineBytes": 8284,
+    "actualLineEnding": "CRLF",
+    "actualLineEndingBytes": 2,
+    "jsonSha256": "3AFB35103D07A6EE8C1F2B6254FD8CEDC6973F6799CF951B76F8CE6E1F3E598C",
+    "storedLineSha256": "42D0156E0E648071A3136962368570E4596561DAE48F2697889DF576C081D0CE",
+    "fileReadCount": 1,
+    "fileBytesAtRead": 137950,
+    "lineOffset": 129666
+  },
+  "marks": [],
+  "firstMarkedNonDrawn": null,
+  "firstMarkedMissing": null,
+  "probes": [],
+  "terminalGeometry": "nativeAtEnd, dpiAtEnd and lastReady are not used as historical probe bounds"
+}

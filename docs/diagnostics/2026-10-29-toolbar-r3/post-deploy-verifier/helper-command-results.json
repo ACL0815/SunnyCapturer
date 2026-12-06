@@ -1,0 +1,232 @@
+[
+  {
+    "name": "actual-restart-before-click",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\..\\user-acceptance\\Test-TrayRestart.ps1"
+    ],
+    "pid": 34928,
+    "startUtc": "2026-10-29T12:51:52.9096574Z",
+    "endUtc": "2026-10-29T12:51:55.1148889Z",
+    "exit": 2,
+    "expected": 2,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-restart-before-click.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-restart-before-click.stderr.txt"
+  },
+  {
+    "name": "actual-last-log",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\..\\user-acceptance\\Show-OverlaySession.ps1"
+    ],
+    "pid": 56528,
+    "startUtc": "2026-10-29T12:51:55.1660471Z",
+    "endUtc": "2026-10-29T12:51:57.2217175Z",
+    "exit": 2,
+    "expected": 2,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-last-log.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-last-log.stderr.txt"
+  },
+  {
+    "name": "fixture-file-not-live",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\..\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\actual-producer-control.log"
+    ],
+    "pid": 46716,
+    "startUtc": "2026-10-29T12:51:57.2284266Z",
+    "endUtc": "2026-10-29T12:51:59.0437215Z",
+    "exit": 2,
+    "expected": 2,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\fixture-file-not-live.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\fixture-file-not-live.stderr.txt"
+  },
+  {
+    "name": "missing-log",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\..\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\does-not-exist.log"
+    ],
+    "pid": 71256,
+    "startUtc": "2026-10-29T12:51:59.0468918Z",
+    "endUtc": "2026-10-29T12:51:59.6141542Z",
+    "exit": 2,
+    "expected": 2,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\missing-log.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\missing-log.stderr.txt"
+  },
+  {
+    "name": "restart-mock-good",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "good",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-good.json"
+    ],
+    "pid": 61408,
+    "startUtc": "2026-10-29T12:51:59.6179145Z",
+    "endUtc": "2026-10-29T12:52:00.3164802Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-good.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-good.stderr.txt"
+  },
+  {
+    "name": "restart-mock-dll",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "dll",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-dll.json"
+    ],
+    "pid": 53508,
+    "startUtc": "2026-10-29T12:52:00.3199904Z",
+    "endUtc": "2026-10-29T12:52:00.9520076Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-dll.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-dll.stderr.txt"
+  },
+  {
+    "name": "restart-mock-settings-hash",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "settings-hash",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-settings-hash.json"
+    ],
+    "pid": 54632,
+    "startUtc": "2026-10-29T12:52:00.9554460Z",
+    "endUtc": "2026-10-29T12:52:01.8085381Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-settings-hash.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-settings-hash.stderr.txt"
+  },
+  {
+    "name": "restart-mock-diagnostics-off",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "diagnostics-off",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-diagnostics-off.json"
+    ],
+    "pid": 67556,
+    "startUtc": "2026-10-29T12:52:01.8117080Z",
+    "endUtc": "2026-10-29T12:52:02.5780236Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-diagnostics-off.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-diagnostics-off.stderr.txt"
+  },
+  {
+    "name": "restart-mock-duplicate",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "duplicate",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-duplicate.json"
+    ],
+    "pid": 59252,
+    "startUtc": "2026-10-29T12:52:02.5812144Z",
+    "endUtc": "2026-10-29T12:52:03.2640524Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-duplicate.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-duplicate.stderr.txt"
+  },
+  {
+    "name": "restart-mock-wrong-path",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "wrong-path",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-wrong-path.json"
+    ],
+    "pid": 10944,
+    "startUtc": "2026-10-29T12:52:03.2677964Z",
+    "endUtc": "2026-10-29T12:52:04.0054930Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-wrong-path.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-wrong-path.stderr.txt"
+  },
+  {
+    "name": "restart-mock-baseline",
+    "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoLogo",
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+      "-Case",
+      "baseline",
+      "-Output",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-baseline.json"
+    ],
+    "pid": 63364,
+    "startUtc": "2026-10-29T12:52:04.0087590Z",
+    "endUtc": "2026-10-29T12:52:04.7127288Z",
+    "exit": 0,
+    "expected": 0,
+    "pass": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-baseline.stdout.json",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-baseline.stderr.txt"
+  }
+]

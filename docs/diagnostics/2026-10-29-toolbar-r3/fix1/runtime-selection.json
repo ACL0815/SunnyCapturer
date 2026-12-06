@@ -1,0 +1,17 @@
+{
+  "parentThreadId": "thread:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-fix1-infra-retry-v1",
+  "providerInstanceId": "codex",
+  "model": "gpt-6.1-sol",
+  "options": [
+    {
+      "id": "reasoningEffort",
+      "value": "xhigh"
+    },
+    {
+      "id": "serviceTier",
+      "value": "default"
+    }
+  ],
+  "runtimeMode": "full-access",
+  "interactionMode": "default"
+}

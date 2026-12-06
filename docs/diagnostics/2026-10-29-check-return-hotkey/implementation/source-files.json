@@ -1,0 +1,62 @@
+[
+  {
+    "path": "src/KairosCapture/App.xaml.cs",
+    "sha256": "ce59b7da8c0d9933bd4710def0fb6c31e42dbfb8e4dffa3a8343477f61a9c068"
+  },
+  {
+    "path": "src/KairosCapture/AppDiagnostics.cs",
+    "sha256": "b74b57e9baceaacca271335d20e62f0422bb4780a0f6ebbbe86ef25d93a66c99"
+  },
+  {
+    "path": "src/KairosCapture/AppSettings.cs",
+    "sha256": "eebdcf0163036684ca0468e57eb2120ac36e5bb8c52a2027d89c015e8df8ae75"
+  },
+  {
+    "path": "src/KairosCapture/Capture/CaptureService.cs",
+    "sha256": "03eae52149590e64df2e1c4e8cd4bb9ee791a2fd4c09c06fa314bbb3ac4ba43a"
+  },
+  {
+    "path": "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+    "sha256": "9bcf2616f5ae3baa2db91ff7afbb7bd5acec2e91153d7371387edc9919a9b176"
+  },
+  {
+    "path": "src/KairosCapture/Capture/CheckReturnSession.cs",
+    "sha256": "24bb1bb0f92b6fc5826cba068a27145fc106c900dfac25e4512e060e1e499ee5"
+  },
+  {
+    "path": "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+    "sha256": "286bacd76ed03b603ce7606a0550bb9ae43ec9159752546d7127979fe278d15b"
+  },
+  {
+    "path": "src/KairosCapture/Capture/ReturnChord.cs",
+    "sha256": "3f73b0fa42a1d3c195b714c3de11332fd902e43ee098d2bfc4ab037dca162890"
+  },
+  {
+    "path": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+    "sha256": "6ee95299d90950efc42c322254b1ae6e0c836d7dcb85a2c90c85023e2dc24b4d"
+  },
+  {
+    "path": "src/KairosCapture/KairosCapture.csproj",
+    "sha256": "0879d3ff79487d6839938a8aaee36c648641b2f6842aa4cae668db475dc4b2c9"
+  },
+  {
+    "path": "src/KairosCapture/MainWindow.xaml",
+    "sha256": "592b0a4ea559a80500bcbb8320a1f7c5b4234f99345d7dac53b16dec52bae906"
+  },
+  {
+    "path": "src/KairosCapture/MainWindow.xaml.cs",
+    "sha256": "2ad87192feb84144dd144f27d4d8ae3232ac35038524dcec2c697234a7339358"
+  },
+  {
+    "path": "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+    "sha256": "11402a2f0a5695014814c1d98be6c03e5ea5de865ad761d2a82a710d5efa9ef1"
+  },
+  {
+    "path": "tests/CheckReturnFixture/Program.cs",
+    "sha256": "c189cfe90df6debbfe94994c7c35fb6ec26b04ac44f117b3792a00a53967e7a0"
+  },
+  {
+    "path": "tests/CheckReturnFixture/README.md",
+    "sha256": "0d469e275eca8cdc85735362900f51a247eb30fb7f43254ec5e0d231ee09ebeb"
+  }
+]

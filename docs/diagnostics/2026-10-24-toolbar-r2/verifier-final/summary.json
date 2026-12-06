@@ -1,0 +1,508 @@
+{
+  "verdict": "BLOCKED",
+  "reason": "The required single fresh native functional fixture aborted before capture/classification. No fresh native Drawn, Missing, Ambiguous or Occluded verdict was produced.",
+  "nativeFailure": {
+    "exitCode": 1,
+    "exception": "Reference layout is not valid.",
+    "observedDpi": {
+      "Status": "Known",
+      "Value": 144,
+      "Code": 0
+    },
+    "measuredToolbar": {
+      "Status": "Known",
+      "X": 48,
+      "Y": 406,
+      "Width": 1000.0000000000018,
+      "Height": 53.999999999999204,
+      "Code": 0
+    },
+    "roundedArea": {
+      "x": 48.0,
+      "y": 406.0,
+      "right": 1049.0,
+      "bottom": 460.0
+    },
+    "desktop": {
+      "Location": {
+        "IsEmpty": false,
+        "X": 24,
+        "Y": 24
+      },
+      "Size": {
+        "IsEmpty": false,
+        "Width": 1024,
+        "Height": 640
+      },
+      "X": 24,
+      "Y": 24,
+      "Width": 1024,
+      "Height": 640,
+      "Left": 24,
+      "Top": 24,
+      "Right": 1048,
+      "Bottom": 664,
+      "IsEmpty": false
+    },
+    "rightOutsideDesktop": true,
+    "foregroundUnchangedAtExit": true,
+    "nativeClassificationExecuted": false,
+    "attempts": 1,
+    "repeated": false,
+    "interpretation": "Observed fixture reference-geometry rejection. The rounded right edge is 1049 while the fixture desktop ends at 1048. This is not proof of a product overlay failure or of the historical cause."
+  },
+  "otherRequiredGatesPassed": true,
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "branch": "dev",
+  "sourceSha256Entry": "AB84B33A8EC701AD026388AAB8B7CA441BA011DA881421DD6B5C52A99EB749C0",
+  "sourceSha256Exit": "AB84B33A8EC701AD026388AAB8B7CA441BA011DA881421DD6B5C52A99EB749C0",
+  "sourceDigestAlgorithm": "SHA256 of sorted repo-relative src paths, space, lowercase file SHA256, LF joins, no trailing LF",
+  "patchSha256": "4B45927344310D9A5D03883AFBA844A7D547A8190421D7A6DA75007E0465D82A",
+  "scope": {
+    "count": 24,
+    "insertions": 2817.0,
+    "deletions": 20.0,
+    "exactOneLineTransformation": true,
+    "reviewDelta": [
+      {
+        "path": "src/KairosCapture/App.xaml.cs",
+        "insertions": 1,
+        "deletions": 0,
+        "lines": 254,
+        "sha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622",
+        "reviewedSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+        "readScope": "Entire current HEAD diff and complete current file. For added files the diff is the full file."
+      }
+    ]
+  },
+  "productSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+  "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce",
+  "binaries": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.deps.json",
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.dll",
+      "bytes": 1042432,
+      "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.exe",
+      "bytes": 262656,
+      "sha256": "09E37CA315E0B8DC5D6EEE7AD033D003272BF35A4E98AD6CE81727280BCDF031"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.pdb",
+      "bytes": 186012,
+      "sha256": "2BA1A9B7C2B23D7523D06AFCD9BA0F0D984D4553121D7384302C76384C6F3663"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\KairosCapture.runtimeconfig.json",
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.Bcl.Cryptography.dll",
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.Extensions.Logging.Abstractions.dll",
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.IdentityModel.Abstractions.dll",
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.IdentityModel.JsonWebTokens.dll",
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.IdentityModel.Logging.dll",
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\build spaces\\bin\\Microsoft.IdentityModel.Tokens.dll",
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "binaryCopies": [
+    {
+      "path": "harness-build/bin/KairosCapture.dll",
+      "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "path": "targeted-build/bin/KairosCapture.dll",
+      "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "path": "native build spaces/bin/KairosCapture.dll",
+      "sha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    }
+  ],
+  "artifactIdentityPassed": true,
+  "selfTest": {
+    "passed": true,
+    "count": 10,
+    "checks": [
+      {
+        "name": "capture",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "editor",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "overlay",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "toolbar-probe",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "openai",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "shell",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "settings",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "hotkey",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "ocr-result",
+        "status": "passed",
+        "errors": []
+      },
+      {
+        "name": "tray",
+        "status": "passed",
+        "errors": []
+      }
+    ]
+  },
+  "offOn": [
+    {
+      "mode": "off-never-ready",
+      "exitCode": 0,
+      "assertions": 122,
+      "failed": 0,
+      "calls": {},
+      "diagnosticPosts": 0,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    },
+    {
+      "mode": "off-close",
+      "exitCode": 0,
+      "assertions": 503,
+      "failed": 0,
+      "calls": {
+        "modifierGuardRead": 1
+      },
+      "diagnosticPosts": 0,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    },
+    {
+      "mode": "off-close-dragging",
+      "exitCode": 0,
+      "assertions": 528,
+      "failed": 0,
+      "calls": {
+        "modifierGuardRead": 1,
+        "legacyAnomalyLog": 1
+      },
+      "diagnosticPosts": 0,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    },
+    {
+      "mode": "off-shutdown",
+      "exitCode": 0,
+      "assertions": 504,
+      "failed": 0,
+      "calls": {
+        "modifierGuardRead": 1
+      },
+      "diagnosticPosts": 0,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    },
+    {
+      "mode": "on-control",
+      "exitCode": 0,
+      "assertions": 40,
+      "failed": 0,
+      "calls": {
+        "nativeSnapshot": 85,
+        "traceSink": 39,
+        "modifierGuardRead": 1,
+        "referenceFactory": 2,
+        "captureRunner": 1,
+        "sessionSink": 1
+      },
+      "diagnosticPosts": 23,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    },
+    {
+      "mode": "on-shutdown",
+      "exitCode": 0,
+      "assertions": 44,
+      "failed": 0,
+      "calls": {
+        "nativeSnapshot": 90,
+        "traceSink": 42,
+        "modifierGuardRead": 1,
+        "referenceFactory": 2,
+        "captureRunner": 1,
+        "sessionSink": 1
+      },
+      "diagnosticPosts": 25,
+      "assemblySha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E",
+      "mvid": "170ad169-fb48-4f2d-a750-f55a1b37c6ce"
+    }
+  ],
+  "exitLockChecks": [
+    {
+      "scenario": "completed-never-used",
+      "exitCode": 0,
+      "passed": true,
+      "gateHolderWatchdogExpired": false,
+      "exitReturnedWhileGateHeld": true,
+      "pendingOnExitReturn": null,
+      "artifactSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "scenario": "completed-used",
+      "exitCode": 0,
+      "passed": true,
+      "gateHolderWatchdogExpired": false,
+      "exitReturnedWhileGateHeld": true,
+      "pendingOnExitReturn": null,
+      "artifactSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "scenario": "pending-completes",
+      "exitCode": 0,
+      "passed": true,
+      "gateHolderWatchdogExpired": null,
+      "exitReturnedWhileGateHeld": null,
+      "pendingOnExitReturn": false,
+      "artifactSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    },
+    {
+      "scenario": "pending-bounded",
+      "exitCode": 0,
+      "passed": true,
+      "gateHolderWatchdogExpired": null,
+      "exitReturnedWhileGateHeld": null,
+      "pendingOnExitReturn": true,
+      "artifactSha256": "D3CDABD63C430AB5D5A9FEEFF4200BBA6C4C0429331E71696144229F3BA9958E"
+    }
+  ],
+  "targeted": {
+    "exitCode": 0,
+    "assertions": 382,
+    "failed": 0,
+    "observations": [
+      {
+        "sessionLines": 1,
+        "summaries": 1,
+        "width": 876,
+        "height": 90
+      },
+      {
+        "enabled": false,
+        "action": "Copy",
+        "attempts": 2,
+        "summaries": 0,
+        "ReturnToPreviousForeground": false
+      },
+      {
+        "enabled": false,
+        "action": "Check",
+        "attempts": 2,
+        "summaries": 0,
+        "ReturnToPreviousForeground": true
+      },
+      {
+        "enabled": true,
+        "action": "Copy",
+        "attempts": 2,
+        "summaries": 1,
+        "ReturnToPreviousForeground": false
+      },
+      {
+        "enabled": true,
+        "action": "Check",
+        "attempts": 2,
+        "summaries": 1,
+        "ReturnToPreviousForeground": true
+      },
+      {
+        "accepted": 64,
+        "rejected": 1,
+        "overflowCalls": 0,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ]
+      },
+      {
+        "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-diagnostics.log",
+        "rows": 2,
+        "bytes": 2096032
+      },
+      {
+        "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-diagnostics.log.previous",
+        "rows": 8,
+        "bytes": 8384128
+      },
+      {
+        "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-sessions.log",
+        "rows": 6,
+        "bytes": 60096
+      },
+      {
+        "file": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\targeted-result\\rotation\\overlay-sessions.log.previous",
+        "rows": 105,
+        "bytes": 1041676
+      }
+    ]
+  },
+  "runnerProbeSummary": "runner-probes/summary.json",
+  "preservation": {
+    "passed": true,
+    "protectedCount": 196,
+    "changed": [],
+    "pathDelta": [],
+    "sourceEqual": true,
+    "indexEqual": true,
+    "stashEqual": true,
+    "process": {
+      "Id": 64188,
+      "ProcessName": "KairosCapture",
+      "StartTime": "2026-10-21T17:31:22.6098923+02:00",
+      "Path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+      "MainWindowHandle": {
+        "value": 0
+      }
+    }
+  },
+  "indexSha256Entry": "1BF8A9CF04C95414086E8BB38B95F164E5DEB5626549C3EF0549752349ADB76D",
+  "indexSha256Exit": "1BF8A9CF04C95414086E8BB38B95F164E5DEB5626549C3EF0549752349ADB76D",
+  "stashEntry": [
+    "2c16f5ca77ef12b9885f217b525eb44a0face0a9 stash@{0} On dev: toolbar-origin-integration-20261022-20261022T182721549Z"
+  ],
+  "stashExit": [
+    "2c16f5ca77ef12b9885f217b525eb44a0face0a9 stash@{0} On dev: toolbar-origin-integration-20261022-20261022T182721549Z"
+  ],
+  "acceptedLimitations": [
+    "Diagnosemodus kann nach Ready einmalig etwa 40 ms UI-Arbeit verursachen",
+    "Additional synchronous enabled-diagnostic guards and serialization remain. No total input latency bound is claimed.",
+    "The complete Opus review found no P0/P1, two P2 and nine P3. P2/P3 remain unfixed by instruction.",
+    "The authorized earlier unstage of 49 files is not a product failure. The current entry-to-exit index is identical."
+  ],
+  "untested": [
+    "Positive native RegionOverlay HWND mapping/publication and activation",
+    "Hardware mixed-DPI transitions and HDR",
+    "Historical cause and visual labels for the old sessions",
+    "Real input latency and real foreground-return action",
+    "Summary ordering for a real open overlay during Application.Shutdown"
+  ],
+  "localCommitGate": "BLOCKED pending a valid independent fresh native functional proof or a specific lead acceptance of this new fixture limitation. No product changes or rerun were authorized in this verifier task.",
+  "dispatch": "in-thread independent end verifier, codex/gpt-6.1-sol, xhigh. No delegation."
+}

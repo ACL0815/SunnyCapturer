@@ -1,0 +1,34 @@
+[
+  {
+    "path": "off-proof/harness/Program.cs",
+    "sha256": "35E192A31CA9CD0E0CC9DC097BBA3686E9E1B49A26F7ED47183F4FEB7DD3DE7C"
+  },
+  {
+    "path": "off-proof/harness/OffProof.csproj",
+    "sha256": "75A79D009AA7F59711D504C3B929637FA85F5CF1C4C5FF38F180C33C6C0B8CA7"
+  },
+  {
+    "path": "off-proof/run-harness.ps1",
+    "sha256": "6E456A52839335760C745424D3F947BD42F92A1C20F2E0EB605F3407EA6B0398"
+  },
+  {
+    "path": "off-exit-fix/harness/Program.cs",
+    "sha256": "719A106E2B7D845ED06A7748DE0B2ADCA198BD3E1E2B40BF3BB9C096D5933D3D"
+  },
+  {
+    "path": "off-exit-fix/harness/ExitLockChecks.csproj",
+    "sha256": "F5DEC603F7BD5420916E78654DAED4187FDF5DD4A92F8C6CA7FCEBE440074C43"
+  },
+  {
+    "path": "off-exit-fix/build-harness.ps1",
+    "sha256": "BA31694E8CF0119191E2EA71587D8032515E094CF5F5158FC3FB1FAFB0E83268"
+  },
+  {
+    "path": "off-exit-fix/run-lock-checks.ps1",
+    "sha256": "04F4281A41999DEB3F03C2CD79227D06196CC7BA7C11748091FB165DCAEB0F7F"
+  },
+  {
+    "path": "verifier/prepare-functional-fixture.ps1",
+    "sha256": "8A3BB86839D7A6B2B5D7371A23D1E6E5D5C8864D93D6F776095B655CD145D065"
+  }
+]

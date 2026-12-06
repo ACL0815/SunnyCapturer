@@ -1,0 +1,37 @@
+{
+  "scope": "Earlier build and test attempts, transcribed from observed tool results. Final commands have individual command.json files.",
+  "commands": [
+    {
+      "exe": "C:\\Program Files\\dotnet\\dotnet.exe",
+      "args": ["build", "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj", "-c", "Release", "--nologo", "-warnaserror"],
+      "exitCode": 1,
+      "observedReason": "global.json requires SDK 10.0.401. The system dotnet installation exposed only SDK 3.1.426. No source SDK pin was changed. Subsequent commands used the SDK path documented in the baseline."
+    },
+    {
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": ["build", "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\KairosCapture.csproj", "-c", "Release", "--nologo", "-warnaserror"],
+      "exitCode": 1,
+      "log": "product-build.log",
+      "observedReason": "Two tuple integer-to-ushort compile errors. Corrected before the first executable test."
+    },
+    {
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": ["build", "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\tests\\CheckReturnFixture\\CheckReturnFixture.csproj", "-c", "Release", "--nologo", "-warnaserror"],
+      "exitCode": 0,
+      "log": "fixture-build.log"
+    },
+    {
+      "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+      "args": ["C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\bin\\Release\\net10.0-windows\\KairosCapture.dll", "--self-test-safe", "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-1"],
+      "exitCode": 1,
+      "result": "safe-run-1/self-test.json",
+      "observedReason": "Eleven existing groups passed. The new check-return group exposed a counter bug in the test double. Corrected and re-run."
+    },
+    {
+      "exe": "git",
+      "args": ["-C", "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133", "diff", "--check", "--", "src", "tests"],
+      "exitCode": 2,
+      "observedReason": "One trailing-whitespace line from the capture-guard indentation change. Normalized before final builds and source patch generation. Final diff check exits 0."
+    }
+  ]
+}

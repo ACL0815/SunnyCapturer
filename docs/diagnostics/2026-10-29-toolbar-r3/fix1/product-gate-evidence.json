@@ -1,0 +1,16 @@
+[
+  {
+    "command": "apphost-invalid-private",
+    "childPid": 70196,
+    "childStartUtc": "2026-10-29T10:13:09.5296325Z",
+    "exitCode": 2,
+    "line": "2026-10-29T10:13:09.8515733+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0"
+  },
+  {
+    "command": "apphost-parent-timeout",
+    "childPid": 39840,
+    "childStartUtc": "2026-10-29T10:13:09.9264283Z",
+    "exitCode": 2,
+    "line": "2026-10-29T10:13:25.2927387+00:00 Restart startup gate=TimedOut parentPid=58748 creationUtcTicks=639288654710435836 waitLimitMs=15000 elapsedMs=15030"
+  }
+]

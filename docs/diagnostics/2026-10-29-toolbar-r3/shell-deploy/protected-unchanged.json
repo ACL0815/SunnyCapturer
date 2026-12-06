@@ -1,0 +1,13 @@
+{
+  "head": true,
+  "branch": true,
+  "indexSha256": true,
+  "stash0": true,
+  "gitignoreSha256": true,
+  "productSources": true,
+  "release": true,
+  "finalVerifier": true,
+  "settings": true,
+  "autostart": true,
+  "shortcut": true
+}

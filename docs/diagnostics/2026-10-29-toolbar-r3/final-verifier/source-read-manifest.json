@@ -1,0 +1,72 @@
+[
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-missing-r3.md",
+    "bytes": 11650,
+    "sha256": "F13FE76AB55560C755F23266633E3EF67BDEEFCF1500F75195CF98223AA48E7F"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/review-decision-r1.md",
+    "bytes": 3005,
+    "sha256": "B7BC247A845B0C3C6E61A63844DEC5BA38730C168E70ED090B1834F5513BDA18"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/review-decision-r2.md",
+    "bytes": 2113,
+    "sha256": "A5447B2247094F8EDCBD1CE1FB4A5BE084A2B366C7886B2645038DE346847DB5"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/review-decision-r3.md",
+    "bytes": 2488,
+    "sha256": "9AA77BDA7541FFBCC4F524579E9CED963273ABAA2FB64946FF2836DB19A845BA"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/review-sol-r3.md",
+    "bytes": 4515,
+    "sha256": "8C11ED99BD202E319B0AE6516FDA9163238F71AD59ACE18A9F9F52AF4E3AB020"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/review-opus-r3.md",
+    "bytes": 7135,
+    "sha256": "91E7BBE92DA8EC1B3E83D607E1635870FF178521E0DC555B2A8437D5D6579507"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/retention-decision.md",
+    "bytes": 2658,
+    "sha256": "C038565EBD63CF50A596B7237F97B260D68B928F95B81DEEF58B1745CE5C90F9"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/real-verification-scope.md",
+    "bytes": 1881,
+    "sha256": "9E736A1F5E529AF658C95442477A9295CBB65E2597A1B7C126A19CFDC051C0E4"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/ui-deploy-preparation.md",
+    "bytes": 15960,
+    "sha256": "336FF8B8551DBFC0F3468655EA031D43C419FF4644BB81F3EB678E918B0D25F0"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/REPORT.md",
+    "bytes": 4528,
+    "sha256": "7BB7A012D02E51776C325FC0C0A405AE041CDF868F2056DF4D40A1E53C013627"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/full-product.patch",
+    "bytes": 134402,
+    "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/patch-manifest.json",
+    "bytes": 19587,
+    "sha256": "E3BE0D3AECC7F717941552D630F615986C79A13778329640D2FB473AC692706B"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/r2-final/staging-manifest.json",
+    "bytes": 2540,
+    "sha256": "49BD9FA4BED39FC9EAE2455D9B6985305CFAE50396E723B2E17C22D765346924"
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-toolbar-r3/fix1/verify.ps1",
+    "bytes": 10212,
+    "sha256": "02D1B529A6BD702D3791DC69023C2A96D8D9831201207402F1605EEAA6D67AE5"
+  }
+]

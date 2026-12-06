@@ -1,0 +1,218 @@
+[
+  {
+    "path": "src\\KairosCapture\\app.manifest",
+    "sha256": "4D24099FB3F4140ECD9FC9DEC45FD5E91613A721DA2A5CC34FC6C98CFEB2D4AA"
+  },
+  {
+    "path": "src\\KairosCapture\\App.OverlayDiagnostics.cs",
+    "sha256": "CC17666071C05E041FDCF9CA37C1285A4D712546835EABFC72CBF5C20DF49B7E"
+  },
+  {
+    "path": "src\\KairosCapture\\App.xaml",
+    "sha256": "60E25BE31D2E788E582B655EB95FADFCACFAD457FEB8E5052944EB0F43E537F6"
+  },
+  {
+    "path": "src\\KairosCapture\\App.xaml.cs",
+    "sha256": "74FEF0A51ABF827D5DF4696FB18F8F3B0FA9A4F5011349DA9DA6CCF075709535"
+  },
+  {
+    "path": "src\\KairosCapture\\AppDiagnostics.cs",
+    "sha256": "F674BDE1C73DA52B03644B172CF74659613F35DE1EEE3D89599D6A05B7D21458"
+  },
+  {
+    "path": "src\\KairosCapture\\AppRestart.cs",
+    "sha256": "756108240144BD06BB8C81171087C4948F2C1C986B19820FD8573BE72224351B"
+  },
+  {
+    "path": "src\\KairosCapture\\AppSettings.cs",
+    "sha256": "FF954E30ADA5FCEB6DBA65BF3791B116FAFF2C30207C0743AA2B3E06FB43B4B8"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\CaptureSelfChecks.cs",
+    "sha256": "895EFCDFBEA519EA2C0632D083CC9D1556754346B8CA5A2A99CA875CCDB95921"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\CaptureService.cs",
+    "sha256": "A7AF00F371D1A39D01B93702DCDFD8B788BD6386DDF566D0D5D7A750059EA1FC"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\CaptureSessionResult.cs",
+    "sha256": "B639F88B6EF57F6F63DFD8FEC75189EF697974447674BA3459AF77EDCA59804D"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\GlobalHotkey.cs",
+    "sha256": "0E6203D4D649BC4366FB86FDBA2347D05D4AA4AAA12FA41BBD419F74E4445FAE"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\HotkeyGesture.cs",
+    "sha256": "4407D0E5533C3C7C5A3AC87A6F34133616D880F54BE83064DF001B240D6E70E4"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ImageOutput.cs",
+    "sha256": "2D62D56342C916785799D60A1BA1B6788A86BC734955AFD0AECE08CF7E688E54"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\OverlaySelfChecks.cs",
+    "sha256": "76FBA691D1EFB0495B15EC4E345892032F06C1E098B4BD0737076422B57F8DB4"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\PinWindow.cs",
+    "sha256": "62EF5AB4016B15E65AC28A88284C0B90055EE9C80E82FF8E42313B92B9A5DA0C"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\RegionOverlay.cs",
+    "sha256": "D9968F3EB7135CE02887D9E9E95581432302A9973B8A0F84B310F057D17BC0A4"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\RegionOverlay.Diagnostics.cs",
+    "sha256": "849FE373107FE060A58F1527DE9C246CBEF29D538C2068BDEC52D6BF83254695"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\RegionOverlay.ProbeEvidence.cs",
+    "sha256": "27224681B4FAF372FE5B81EF135C61287FAEE0A30C177B82CA94E6207A5CE584"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\RegionOverlay.ToolbarDiagnostics.cs",
+    "sha256": "B29E47E55555F48C3D20A99BED24CBF1704B45B4E8E8F99F2798594E718B0351"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ToolbarProbeMaximumChecks.cs",
+    "sha256": "72A42490C2A71467B28C2E54EC6AE928C68FA029B32FBBD5B5798CBD8C4310FB"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ToolbarProbeReference.cs",
+    "sha256": "6994FA8EE36B8069D9A47EE2A8C7397DE266F06C15D1F002DCD4E4BE9CA57034"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ToolbarProbeRegressionChecks.cs",
+    "sha256": "465D36688BD18109703413DED5D4F3A55BE41994E8A2215080D6F85BF085C1B7"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ToolbarProbeSelfChecks.cs",
+    "sha256": "BB8757590A5FB2FF01E1071CBD65513DE81CA21667A3429884A9DDBAA749BC32"
+  },
+  {
+    "path": "src\\KairosCapture\\Capture\\ToolbarScreenProbe.cs",
+    "sha256": "F82326637FD6500FD915F7E2A7CC3355ED07A042F34F76DB14DA77C87771B9CC"
+  },
+  {
+    "path": "src\\KairosCapture\\Editor\\AnnotationCanvas.cs",
+    "sha256": "AC7B735A93A4F63D51EF3AEE28116EF1E8C8D7A871433BAA7A4F023D46153876"
+  },
+  {
+    "path": "src\\KairosCapture\\Editor\\EditorSelfChecks.cs",
+    "sha256": "F44D2486A8FEDB431643574417513BD952D7D17F5A49EEFEDF7235268C6239DA"
+  },
+  {
+    "path": "src\\KairosCapture\\Glass.xaml",
+    "sha256": "E0D4BD7A7E7CD09C0DE5A7811AE0E40D1C96FE771A455AA0CC3FC27FC0BA5FFD"
+  },
+  {
+    "path": "src\\KairosCapture\\GlassWindow.cs",
+    "sha256": "B0B07CFDF94C44ECDA98724F57D6F8DBED9A2083F1786F8F306EECF82CC9D729"
+  },
+  {
+    "path": "src\\KairosCapture\\Icons.xaml",
+    "sha256": "80C7F87510267905FA733B15DC429DD5F5505F68F495B1ABEF476E921579E150"
+  },
+  {
+    "path": "src\\KairosCapture\\KairosCapture.csproj",
+    "sha256": "7BBDC3B675769CAE372D9B151EE36E707D04D30737E70A0CB9248CB0C2CBCAA3"
+  },
+  {
+    "path": "src\\KairosCapture\\KairosCapture.ico",
+    "sha256": "C5A109FC311103B39666BBDE54489E067ECEE5EB5AD23FD01E9EBF49E2AB7B27"
+  },
+  {
+    "path": "src\\KairosCapture\\MainWindow.xaml",
+    "sha256": "213FE7DE1434051123A4258E36DFE06FA77B236AF4668B47A26641623D8F01C1"
+  },
+  {
+    "path": "src\\KairosCapture\\MainWindow.xaml.cs",
+    "sha256": "64F8D971C2811BE4991C9264FDE91C9C5894BF7A4960A0CE71C061BAC2182009"
+  },
+  {
+    "path": "src\\KairosCapture\\OcrResultWindow.cs",
+    "sha256": "B813B66C92415C977BA6965037FA44D3035C2EE774D9AFBE4A0AE2585FF9962C"
+  },
+  {
+    "path": "src\\KairosCapture\\RestartSelfChecks.cs",
+    "sha256": "8D0E38DB3A066555091B7C1BC340EEBB1427AEBD320D64769CCF25089E1A2207"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiDiagnostics.cs",
+    "sha256": "7E747A27B82BECEF263D832CDB904FCE21CC87A5879BCDA15D13AEBB8E40DDAD"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiOcr.cs",
+    "sha256": "BA5751DE64AECDA1B30996460E1C05D783C4C84FF91DEBF31B7C39C06BBFB6BA"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiOcrProbe.cs",
+    "sha256": "EED71A1C7554E5BA1D26B5DD8FC5A8B77C8B489E1DB67E90B451633CAA817A59"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiOcrProtocolException.cs",
+    "sha256": "A1137A6FA96EBCDFEA95AB2733BED41E8F777DED2911ECBE944BF461A8C5DFB2"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiProbe.cs",
+    "sha256": "6091038B662F125FB50BB6858773DC8DFA05C2F310368BFAF34D638A6485739C"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiProtocol.cs",
+    "sha256": "D318A0DE3CB76227DCA83F84C7E8A99C02DAF4C53E689BB5C0648B529A7EA6E1"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiSelfChecks.cs",
+    "sha256": "3BAFB82940A48B10C8C8EEB5E0BA9E5543FE538914DECE17A190D115E1DEF628"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiService.cs",
+    "sha256": "F82AA894B41A4748D6AF0262081EE9FC32BD868DD8949D2CEDB75AC511DA6A9D"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiStorage.cs",
+    "sha256": "9E54D97C68D954E0EB8B8A6AF2BFA2F51BD670D7CE042AAFE7307DFFED39D47F"
+  },
+  {
+    "path": "src\\KairosCapture\\Services\\OpenAiUserException.cs",
+    "sha256": "64591AF54E83F32752F57C65940DB993A463A1BD97CC078D7CEB4D0FEBD02BEF"
+  },
+  {
+    "path": "src\\KairosCapture\\Theme.xaml",
+    "sha256": "DE7C0575A10F12936C9DBB4E8A1B63495A71FF8DD146FBCAC0197354B37C6BD4"
+  },
+  {
+    "path": "src\\KairosCapture\\TrayMenu.cs",
+    "sha256": "0066B9BEEC9EA94E2607D288EC98397AE2DC7D7B8693EA80CBEC4DC25BE4A82F"
+  },
+  {
+    "path": "tests\\RestartProcessFixture\\Program.cs",
+    "sha256": "6DF8B615420F453E27E3103DB0AA7484318B2A5F3110CB46AEF4965381146042"
+  },
+  {
+    "path": "tests\\RestartProcessFixture\\RestartProcessFixture.csproj",
+    "sha256": "3788C3882B5EA21BA6DFF792C114877A1A36CAA16C2F17A3A793BA69E4A687D7"
+  },
+  {
+    "path": "tests\\ToolbarProbeFixture\\CompleteCallbackMeasurement.cs",
+    "sha256": "7913094F8C7727924A3D878C1C1E18C1BFABBC32176C9B1FCBEB3F8DD2A20C6D"
+  },
+  {
+    "path": "tests\\ToolbarProbeFixture\\FullReferenceBaseline.cs",
+    "sha256": "A3E863350C60C9DCACB648991CB733AD676173F90C6B6015CD18040907AE4237"
+  },
+  {
+    "path": "tests\\ToolbarProbeFixture\\Program.cs",
+    "sha256": "99AED62522F1F9CB3F5C1873DE41BCC04E055B0E1E10336EFFC24A531E706AF7"
+  },
+  {
+    "path": "tests\\ToolbarProbeFixture\\Round1Reference.cs",
+    "sha256": "5F28400C5B88249DE250F741A2B8A3C40299381BB526EF342880F199056ADF0C"
+  },
+  {
+    "path": "tests\\ToolbarProbeFixture\\ToolbarProbeFixture.csproj",
+    "sha256": "61420D3288C1C29CFAFBA3A8CF0DC3379D90C774C1B7A738F087D7F3EE3EA69E"
+  }
+]

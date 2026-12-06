@@ -1,0 +1,809 @@
+{
+  "fixRound": 1,
+  "maximumFixRounds": 3,
+  "workspaceRoot": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4",
+  "generatedUtc": "2026-10-29T16:46:45.028Z",
+  "sdk": "10.0.401",
+  "consolidatedInputs": [
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-r1.patch",
+      "sha256": "32a99015a4569767c265bff3466ecab9510ff2017be09e6654a3bdb73142801f"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/USER-SAFETY.md",
+      "sha256": "22ef3af6dc88e58d226325b62d00825166ea522f38c44d269b5ca60a0c809c07"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/design-decision.md",
+      "sha256": "6697367a6ac42ae75c28a1aa42577545a84e0df501f62e37b195b630190f33c6"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-astra-r1.md",
+      "sha256": "daafe9446103a192ab1c82dcbfd43dda83ce872a480a7600f456adf2f1670f58"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-sol-r1.md",
+      "sha256": "146ed289c9a26327fd891a37c5044819c5a0846feda00a6157829cde5caf0053"
+    },
+    {
+      "path": "C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-check-return-hotkey/review-opus-r1.md",
+      "sha256": "8ddd8a2b562cfa71aeb8455a6737d468015dc085d9edab7155be882c492fa2c0"
+    }
+  ],
+  "launchEnvironment": {
+    "DOTNET_ROOT": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet",
+    "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\artifacts\\dotnet-home",
+    "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\artifacts\\nuget-packages",
+    "TMP": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\artifacts\\tmp",
+    "TEMP": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\artifacts\\tmp",
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+    "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+    "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+    "DOTNET_NOLOGO": "1",
+    "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": ""
+  },
+  "source": {
+    "head": "627f9e6165c589c5c49996d816806c66a35fddee",
+    "reviewedTree": "5a6f5fea3b9637971319ea3a3a56e3eca21a97fe",
+    "realIndex": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\.git\\worktrees\\t3-f10717b4\\index",
+    "realIndexHash": "2c62534ef2b6bd51e2d178805d4bfb4138756c214f641144d51cd196440d3706",
+    "finalTree": "68aea153800a7fba929d149e2a8613c7d422b798",
+    "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+    "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+    "actualIndexUnchanged": true,
+    "patches": {
+      "total-source.patch": {
+        "base": "627f9e6165c589c5c49996d816806c66a35fddee",
+        "sha256": "b36ef9f9d9583df98f8ffc5ba79941bc48ab8a99c385b62b95b07c90fd082eb8",
+        "bytes": 110463
+      },
+      "fix-r1.patch": {
+        "base": "5a6f5fea3b9637971319ea3a3a56e3eca21a97fe",
+        "sha256": "f036b7d8383724cf930bc69ba48d84c61b2657f57ad2a5260a0fe3a276f1e9dd",
+        "bytes": 71368
+      }
+    },
+    "changedFiles": [
+      {
+        "file": "src/KairosCapture/App.xaml.cs",
+        "sha256": "10731ffd3f52108f6c8f9c7fd6eac1102dac358a62c7e200cb4431a0a8c8071a"
+      },
+      {
+        "file": "src/KairosCapture/AppDiagnostics.cs",
+        "sha256": "03016ba206509ed0becf392bea7ba125e2a7e6f664481bcd3958451cc4bef3d4"
+      },
+      {
+        "file": "src/KairosCapture/AppSettings.cs",
+        "sha256": "1c3b76d31224792b9bee959d4acd4042573d500da4f585d34aeed6f161cef6ad"
+      },
+      {
+        "file": "src/KairosCapture/Capture/CaptureService.cs",
+        "sha256": "bcd98cdb56bdef1c961a19431dd4e8959bec7a1ff5a6ecd067deb473f6c8b98b"
+      },
+      {
+        "file": "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+        "sha256": "1aa34fd02347957c5ff5321ac8fc983bac6dd155f5dbf6997fc108b337709756"
+      },
+      {
+        "file": "src/KairosCapture/Capture/CheckReturnSession.cs",
+        "sha256": "f7a1769a92e74905ed94a65a465010dd13ecaaceb7ce3308510df537dca677b4"
+      },
+      {
+        "file": "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+        "sha256": "ed4f0a11703087ccf963d88ac3fbc85f8b62bba0c6aa3a43d2133d4659a8336f"
+      },
+      {
+        "file": "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+        "sha256": "640e5fd3fb695f590fd5dea3b0b9cd8ccb1613d3642a6dbc0a035de0d004c336"
+      },
+      {
+        "file": "src/KairosCapture/Capture/ReturnChord.cs",
+        "sha256": "5d6a757e6deae732ceeb375dd24c329fc525ef4458c2a88ca3ea3554117eb02b"
+      },
+      {
+        "file": "src/KairosCapture/KairosCapture.csproj",
+        "sha256": "0879d3ff79487d6839938a8aaee36c648641b2f6842aa4cae668db475dc4b2c9"
+      },
+      {
+        "file": "src/KairosCapture/MainWindow.xaml",
+        "sha256": "592b0a4ea559a80500bcbb8320a1f7c5b4234f99345d7dac53b16dec52bae906"
+      },
+      {
+        "file": "src/KairosCapture/MainWindow.xaml.cs",
+        "sha256": "0d3e9063f129ee8ee35cd302b3cda1ad004c4c4e4b0389312a9efa0f9a7ab039"
+      },
+      {
+        "file": "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+        "sha256": "11402a2f0a5695014814c1d98be6c03e5ea5de865ad761d2a82a710d5efa9ef1"
+      },
+      {
+        "file": "tests/CheckReturnFixture/Program.cs",
+        "sha256": "85d510dd18fbfe05f7a34d10be4fa78f9c08cb21bd2a6b8d6416164f9fd08a91"
+      },
+      {
+        "file": "tests/CheckReturnFixture/README.md",
+        "sha256": "f9478b7c14f5ebba245a16e7cafa8a18973904d57e349edca0e0eb07c7778ff3"
+      }
+    ],
+    "fixFiles": [
+      "src/KairosCapture/App.xaml.cs",
+      "src/KairosCapture/AppDiagnostics.cs",
+      "src/KairosCapture/AppSettings.cs",
+      "src/KairosCapture/Capture/CaptureService.cs",
+      "src/KairosCapture/Capture/CheckReturnSelfChecks.cs",
+      "src/KairosCapture/Capture/CheckReturnSession.cs",
+      "src/KairosCapture/Capture/NativeCheckReturnDesktop.cs",
+      "src/KairosCapture/Capture/OverlaySelfChecks.cs",
+      "src/KairosCapture/Capture/ReturnChord.cs",
+      "src/KairosCapture/MainWindow.xaml.cs",
+      "tests/CheckReturnFixture/Program.cs",
+      "tests/CheckReturnFixture/README.md"
+    ]
+  },
+  "ready": {
+    "path": "artifacts/check-return-ready/KairosCapture.exe",
+    "sha256": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586",
+    "bytes": 2408847,
+    "directoryFiles": [
+      "KairosCapture.exe"
+    ],
+    "frameworkDependent": true,
+    "singleFile": true,
+    "publishCommand": "publish-ready-final",
+    "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+    "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699"
+  },
+  "aliases": [
+    {
+      "alias": "--self-test",
+      "commandLabel": "ready-self-test",
+      "exit": 0,
+      "checks": [
+        {
+          "name": "capture",
+          "status": "passed"
+        },
+        {
+          "name": "editor",
+          "status": "passed"
+        },
+        {
+          "name": "overlay",
+          "status": "passed"
+        },
+        {
+          "name": "toolbar-probe",
+          "status": "passed"
+        },
+        {
+          "name": "openai",
+          "status": "passed"
+        },
+        {
+          "name": "shell",
+          "status": "passed"
+        },
+        {
+          "name": "settings",
+          "status": "passed"
+        },
+        {
+          "name": "hotkey",
+          "status": "passed"
+        },
+        {
+          "name": "check-return",
+          "status": "passed"
+        },
+        {
+          "name": "ocr-result",
+          "status": "passed"
+        },
+        {
+          "name": "tray",
+          "status": "passed"
+        },
+        {
+          "name": "restart",
+          "status": "passed"
+        }
+      ],
+      "mode": "safe-offscreen",
+      "nativeChecks": [
+        {
+          "name": "native-pin-z-order",
+          "status": "pending (idle window)",
+          "reason": "Requires a separate idle-gated native run and user acceptance."
+        },
+        {
+          "name": "check-return-foreground",
+          "status": "pending (idle window)",
+          "reason": "Injected checks do not prove native foreground behavior."
+        }
+      ],
+      "isolatedLogSha256": "507d3055673bc2f16da9461af83c2914c2312f5b47df5b4e6430c5025349ace2"
+    },
+    {
+      "alias": "--self-check",
+      "commandLabel": "ready-self-check",
+      "exit": 0,
+      "checks": [
+        {
+          "name": "capture",
+          "status": "passed"
+        },
+        {
+          "name": "editor",
+          "status": "passed"
+        },
+        {
+          "name": "overlay",
+          "status": "passed"
+        },
+        {
+          "name": "toolbar-probe",
+          "status": "passed"
+        },
+        {
+          "name": "openai",
+          "status": "passed"
+        },
+        {
+          "name": "shell",
+          "status": "passed"
+        },
+        {
+          "name": "settings",
+          "status": "passed"
+        },
+        {
+          "name": "hotkey",
+          "status": "passed"
+        },
+        {
+          "name": "check-return",
+          "status": "passed"
+        },
+        {
+          "name": "ocr-result",
+          "status": "passed"
+        },
+        {
+          "name": "tray",
+          "status": "passed"
+        },
+        {
+          "name": "restart",
+          "status": "passed"
+        }
+      ],
+      "mode": "safe-offscreen",
+      "nativeChecks": [
+        {
+          "name": "native-pin-z-order",
+          "status": "pending (idle window)",
+          "reason": "Requires a separate idle-gated native run and user acceptance."
+        },
+        {
+          "name": "check-return-foreground",
+          "status": "pending (idle window)",
+          "reason": "Injected checks do not prove native foreground behavior."
+        }
+      ],
+      "isolatedLogSha256": "8f7512a157a8bba68899896a8d9edaddf71506fe8bdcd015f6ee1e9394c0c4a7"
+    },
+    {
+      "alias": "--self-test-safe",
+      "commandLabel": "ready-self-test-safe",
+      "exit": 0,
+      "checks": [
+        {
+          "name": "capture",
+          "status": "passed"
+        },
+        {
+          "name": "editor",
+          "status": "passed"
+        },
+        {
+          "name": "overlay",
+          "status": "passed"
+        },
+        {
+          "name": "toolbar-probe",
+          "status": "passed"
+        },
+        {
+          "name": "openai",
+          "status": "passed"
+        },
+        {
+          "name": "shell",
+          "status": "passed"
+        },
+        {
+          "name": "settings",
+          "status": "passed"
+        },
+        {
+          "name": "hotkey",
+          "status": "passed"
+        },
+        {
+          "name": "check-return",
+          "status": "passed"
+        },
+        {
+          "name": "ocr-result",
+          "status": "passed"
+        },
+        {
+          "name": "tray",
+          "status": "passed"
+        },
+        {
+          "name": "restart",
+          "status": "passed"
+        }
+      ],
+      "mode": "safe-offscreen",
+      "nativeChecks": [
+        {
+          "name": "native-pin-z-order",
+          "status": "pending (idle window)",
+          "reason": "Requires a separate idle-gated native run and user acceptance."
+        },
+        {
+          "name": "check-return-foreground",
+          "status": "pending (idle window)",
+          "reason": "Injected checks do not prove native foreground behavior."
+        }
+      ],
+      "isolatedLogSha256": "e6d4dae93965e76cab01fc257c64b46721304a8d4f7782939c52d0eadd65ceba"
+    }
+  ],
+  "fixture": {
+    "status": "passed",
+    "mode": "safe-offscreen",
+    "nativeRun": false,
+    "captureServiceWiring": "passed",
+    "productResources": [
+      "Theme",
+      "Icons",
+      "Glass"
+    ],
+    "syntheticCopyAndClose": "passed",
+    "zeroHwnd": true,
+    "delayedDestinationAndAbort": "passed",
+    "nativeAcceptance": "pending (idle window)",
+    "userAcceptance": "pending"
+  },
+  "restart": {
+    "receipt": "restart/run-da42cea9546a42caa3938780a5074977/checks.json",
+    "passed": true,
+    "results": [
+      {
+        "scenario": "wait-for-exit",
+        "passed": true,
+        "childPid": 65028,
+        "exitCode": 0,
+        "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\tests\\RestartProcessFixture\\bin\\Release\\net10.0-windows\\win-x64\\KairosCapture.exe"
+      },
+      {
+        "scenario": "already-exited",
+        "passed": true,
+        "childPid": 73220,
+        "exitCode": 0,
+        "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\tests\\RestartProcessFixture\\bin\\Release\\net10.0-windows\\win-x64\\KairosCapture.exe"
+      },
+      {
+        "scenario": "creation-changed",
+        "passed": true,
+        "childPid": 18260,
+        "exitCode": 0,
+        "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\tests\\RestartProcessFixture\\bin\\Release\\net10.0-windows\\win-x64\\KairosCapture.exe"
+      },
+      {
+        "scenario": "timeout",
+        "passed": true,
+        "childPid": 61220,
+        "exitCode": 2,
+        "path": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-f10717b4\\tests\\RestartProcessFixture\\bin\\Release\\net10.0-windows\\win-x64\\KairosCapture.exe"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "label": "build-product",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:24:01.021Z",
+      "finished": "2026-10-29T16:24:01.085Z",
+      "exit": 2147516571,
+      "signal": null
+    },
+    {
+      "label": "build-product-sdk10",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:24:48.245Z",
+      "finished": "2026-10-29T16:25:04.518Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "build-return-fixture",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:26:30.555Z",
+      "finished": "2026-10-29T16:26:48.694Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "return-fixture-safe-initial",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "tests/CheckReturnFixture/bin/Release/net10.0-windows/win-x64/CheckReturnFixture.dll",
+        "--safe",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/fixture-safe-initial"
+      ],
+      "started": "2026-10-29T16:27:27.810Z",
+      "finished": "2026-10-29T16:27:30.486Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "self-test-safe-initial",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "src/KairosCapture/bin/Release/net10.0-windows/win-x64/KairosCapture.dll",
+        "--self-test-safe",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/safe-initial"
+      ],
+      "started": "2026-10-29T16:25:33.842Z",
+      "finished": "2026-10-29T16:27:33.615Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "build-return-fixture-final",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:29:05.611Z",
+      "finished": "2026-10-29T16:29:14.158Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "return-fixture-safe-final",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "tests/CheckReturnFixture/bin/Release/net10.0-windows/win-x64/CheckReturnFixture.dll",
+        "--safe",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/fixture-safe"
+      ],
+      "started": "2026-10-29T16:29:19.427Z",
+      "finished": "2026-10-29T16:29:22.357Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "build-product-final",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:31:19.694Z",
+      "finished": "2026-10-29T16:31:29.449Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "build-return-fixture-release",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:32:17.124Z",
+      "finished": "2026-10-29T16:32:19.916Z",
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "publish-ready",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "publish",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-p:PublishSingleFile=true",
+        "-p:DebugType=embedded",
+        "-warnaserror",
+        "--nologo",
+        "-o",
+        "artifacts/check-return-ready"
+      ],
+      "started": "2026-10-29T16:33:03.587Z",
+      "finished": "2026-10-29T16:34:22.926Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "71190737c74d4d64e589b9a907b996dd9703ca39",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "build-restart-fixture",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "tests/RestartProcessFixture/RestartProcessFixture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:34:29.248Z",
+      "finished": "2026-10-29T16:34:34.214Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "71190737c74d4d64e589b9a907b996dd9703ca39",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "build-product-release",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:34:48.574Z",
+      "finished": "2026-10-29T16:34:54.547Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "build-return-fixture-final-source",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "build",
+        "tests/CheckReturnFixture/CheckReturnFixture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-warnaserror",
+        "--nologo"
+      ],
+      "started": "2026-10-29T16:35:02.322Z",
+      "finished": "2026-10-29T16:35:05.475Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "restart-fixture",
+      "command": "tests/RestartProcessFixture/bin/Release/net10.0-windows/win-x64/KairosCapture.exe",
+      "args": [
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/restart"
+      ],
+      "started": "2026-10-29T16:35:02.336Z",
+      "finished": "2026-10-29T16:35:05.831Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": "f6f1da26dd6e6313cd4c187bb604e69d6e2ffae6423b9960e5a723bcd83a71e9",
+      "executableAfter": "f6f1da26dd6e6313cd4c187bb604e69d6e2ffae6423b9960e5a723bcd83a71e9"
+    },
+    {
+      "label": "return-fixture-safe",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "tests/CheckReturnFixture/bin/Release/net10.0-windows/win-x64/CheckReturnFixture.dll",
+        "--safe",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/fixture-safe-source"
+      ],
+      "started": "2026-10-29T16:35:11.155Z",
+      "finished": "2026-10-29T16:35:14.416Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": "70b2bfe01f7022b3dcf42d5f7ee1beb214098e2efb23e41815d5f95a6221f7de",
+      "executableAfter": "70b2bfe01f7022b3dcf42d5f7ee1beb214098e2efb23e41815d5f95a6221f7de"
+    },
+    {
+      "label": "publish-ready-final",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "publish",
+        "src/KairosCapture/KairosCapture.csproj",
+        "-c",
+        "Release",
+        "-r",
+        "win-x64",
+        "--self-contained",
+        "false",
+        "-p:PublishSingleFile=true",
+        "-p:DebugType=embedded",
+        "-warnaserror",
+        "--nologo",
+        "-o",
+        "artifacts/check-return-ready"
+      ],
+      "started": "2026-10-29T16:35:11.186Z",
+      "finished": "2026-10-29T16:35:21.819Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "ready-self-test",
+      "command": "artifacts/check-return-ready/KairosCapture.exe",
+      "args": [
+        "--self-test",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/ready-self-test"
+      ],
+      "started": "2026-10-29T16:35:51.736Z",
+      "finished": "2026-10-29T16:37:37.331Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586",
+      "executableAfter": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586"
+    },
+    {
+      "label": "sdk-version",
+      "command": "C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe",
+      "args": [
+        "--version"
+      ],
+      "started": "2026-10-29T16:39:01.850Z",
+      "finished": "2026-10-29T16:39:02.726Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": null,
+      "executableAfter": null
+    },
+    {
+      "label": "ready-self-check",
+      "command": "artifacts/check-return-ready/KairosCapture.exe",
+      "args": [
+        "--self-check",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/ready-self-check"
+      ],
+      "started": "2026-10-29T16:39:19.725Z",
+      "finished": "2026-10-29T16:41:06.135Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586",
+      "executableAfter": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586"
+    },
+    {
+      "label": "ready-self-test-safe",
+      "command": "artifacts/check-return-ready/KairosCapture.exe",
+      "args": [
+        "--self-test-safe",
+        "docs/diagnostics/2026-10-29-check-return-hotkey/fix-r1/ready-self-test-safe"
+      ],
+      "started": "2026-10-29T16:41:17.565Z",
+      "finished": "2026-10-29T16:43:08.591Z",
+      "exit": 0,
+      "signal": null,
+      "sourceTree": "8b9d7150a666d0dd495c84cf1186a0d5d013333d",
+      "testsTree": "9fdad60e3704df1c75d5263e93902c7b110db699",
+      "executableBefore": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586",
+      "executableAfter": "33b72ce0ae70aa419dcf5bf89d1601490cb6104183dcdc6fc3195e5056915586"
+    }
+  ],
+  "userFilesUnchanged": true,
+  "actualIndexUnchanged": true,
+  "allRecordedSubprocessesExited": true,
+  "nativeAcceptance": "pending (idle window)",
+  "nativePinAcceptance": "pending (idle window)",
+  "userAcceptance": "pending",
+  "nativeInvocations": 0,
+  "deployment": "not performed",
+  "protectedUserInstanceInteraction": "none",
+  "independentReview": "pending runner dispatch",
+  "commit": "none",
+  "push": "none",
+  "pr": "none",
+  "delegates": "none, explicit worker scope"
+}

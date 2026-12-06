@@ -1,0 +1,170 @@
+[
+  {
+    "name": "identity",
+    "ms": 181.2789,
+    "utc": "2026-10-29T14:26:23.296184Z",
+    "value": {
+      "pid": 44124,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "focus-B-before-close"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1083.5775,
+    "utc": "2026-10-29T14:26:24.1983554Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "before": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 1172.0368,
+    "utc": "2026-10-29T14:26:24.2868152Z",
+    "value": {
+      "hwnd": 795442,
+      "x": 900,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 1346.929,
+    "utc": "2026-10-29T14:26:24.4617069Z",
+    "value": {
+      "target": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "tid": 63156,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 795442
+      },
+      "after": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1514.3491,
+    "utc": "2026-10-29T14:26:24.6291277Z",
+    "value": {
+      "target": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "tid": 8124,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 7544252
+      },
+      "before": {
+        "hwnd": 795442,
+        "pid": 65388,
+        "thread": 63156,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "before-capture",
+    "ms": 1515.6194,
+    "utc": "2026-10-29T14:26:24.6303968Z",
+    "value": {
+      "foreground": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "thread": 8124,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 7544252,
+        "pid": 49404,
+        "tid": 8124,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 7544252
+      },
+      "owner": {
+        "hwnd": 2366356,
+        "pid": 44124,
+        "tid": 13740,
+        "exists": true,
+        "visible": false,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 114229248,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 2366356
+      },
+      "visibility": "Collapsed"
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 1731.6383,
+    "utc": "2026-10-29T14:26:24.846418Z",
+    "value": {
+      "error": "System.Windows.ResourceReferenceKeyNotFoundException: Die Ressource \u0022GlassPanel\u0022 wurde nicht gefunden.\r\n   at MS.Internal.Helper.FindResourceHelper.DoTryCatchWhen(Object arg)\r\n   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)\r\n   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)\r\n   at System.Windows.Threading.Dispatcher.WrappedInvoke(Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)\r\n   at MS.Internal.Helper.FindResourceHelper.TryCatchWhen()\r\n   at System.Windows.FrameworkElement.FindResource(Object resourceKey)\r\n   at KairosCapture.Capture.RegionOverlay..ctor(BitmapSource screenshot, Rectangle bounds, Boolean editing, AppSettings settings, Boolean ocrMode, AnnotationCanvas editor, Func\u00604 saveImage, Action\u00601 copyImage, Action\u00601 logState, Func\u00601 readCursor, Func\u00601 readLeftButton, Func\u00601 captureMouse, Func\u00601 hasCapture, Action releaseCapture, Func\u00602 appendTraceSnapshot, Func\u00602 readNativeSnapshot, Func\u00601 readDiagnosticModifiers, Func\u00602 appendSessionSummary, Func\u00602 runToolbarProbe, Func\u00602 createToolbarReference) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\source\\Capture\\RegionOverlay.cs:line 146\r\n   at KairosCapture.Capture.CaptureService.CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode, CancellationToken cancellationToken) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\source\\Capture\\CaptureService.cs:line 68\r\n   at Harness.RunCapture() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 113\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 65"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "arguments": [
+    "build",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\PixelProbe.csproj",
+    "-c",
+    "Release",
+    "--nologo",
+    "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\obj\\",
+    "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\obj\\",
+    "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\bin\\",
+    "-p:UseSharedCompilation=false",
+    "-nodeReuse:false"
+  ],
+  "workdir": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e",
+  "startedUtc": "2026-10-22T15:06:24.5697518+00:00",
+  "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\pixel-build.stdout.log",
+  "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-7f234c8e\\docs\\diagnostics\\2026-10-22-toolbar-baseline\\pixel-probe\\pixel-build.stderr.log",
+  "exitCode": 1,
+  "finishedUtc": "2026-10-22T15:06:28.6351206+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "exe": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-ready\\KairosCapture.exe",
+  "args": [
+    "--self-test-safe",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\ready-safe"
+  ],
+  "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+  "exitCode": 0,
+  "error": null,
+  "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+  "diagnosticLogs": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\ready-safe\\logs"
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "name": "argv-positive",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-positive.ps1",
+      "-Phase",
+      "green"
+    ],
+    "process": {
+      "Id": 93552,
+      "StartTimeUtc": "2026-10-24T01:36:19.4122313Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-positive.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-positive.stderr.log",
+    "generatedSha256": "A0725E6D73EC0C058C053F69DB0703A8190D027EECA56CCE5D0A7342D60150E6"
+  },
+  {
+    "name": "argv-negative",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\argv-negative.ps1",
+      "-Phase",
+      "green"
+    ],
+    "process": {
+      "Id": 35480,
+      "StartTimeUtc": "2026-10-24T01:36:27.1154573Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-negative.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\argv-negative.stderr.log",
+    "generatedSha256": "5987DB7F418D984C95BCDAC452872358C60D1E0F7904803455367BB9B80E9349"
+  },
+  {
+    "name": "compile-negative",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\compile-negative.ps1"
+    ],
+    "process": {
+      "Id": 81220,
+      "StartTimeUtc": "2026-10-24T01:36:30.7675916Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    },
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\compile-negative.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier-final\\runner-probes\\compile-negative.stderr.log",
+    "generatedSha256": "CF1308DE253738DE7F681DEAE1CEDEFF5CD3D14EB83EDAC1B13CEFCD0EDB84AA"
+  }
+]

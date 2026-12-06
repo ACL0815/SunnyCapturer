@@ -1,0 +1,18 @@
+{
+  "head": true,
+  "branch": true,
+  "indexSha256": true,
+  "stash0": true,
+  "gitignoreSha256": true,
+  "patchSha256": true,
+  "allSource": true,
+  "product": true,
+  "standard": true,
+  "release": true,
+  "backups": true,
+  "settings": true,
+  "autostart": true,
+  "shortcut": true,
+  "foreignEvidence": true,
+  "normalProcessIdentity": true
+}

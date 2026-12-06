@@ -1,0 +1,53 @@
+{
+  "n1Passed": false,
+  "n1Exit": 1,
+  "n1FailedSuites": [
+    {
+      "name": "toolbar-probe",
+      "status": "failed",
+      "durationMs": 3196,
+      "errors": [
+        "PreparingLatestChange: The latest Ready tool change during Preparing must capture once without another external trace.\nPendingRequestLimit: The pending automatic request must observe the existing six-request cap exactly once.\nPendingDeadline: Deadline must drain a changed pending state once.\nAppearanceDoesNotRetry: A changed automatic appearance key must be captured."
+      ]
+    }
+  ],
+  "p2Public": {
+    "command": "pwsh -NoProfile -File docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1 -DotnetPath C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe -ExpectedHead b44a54a279f267f6e4c2305e6cae462c992f0665 -OutputDirectory C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-22ac031f\\docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\red public runner spaces",
+    "exitCode": 1
+  },
+  "p2ArgumentBoundaries": [
+    {
+      "boundary": "verification",
+      "exitCode": 0,
+      "exactArguments": false,
+      "passed": false
+    },
+    {
+      "boundary": "fixture",
+      "exitCode": 0,
+      "exactArguments": false,
+      "passed": false
+    },
+    {
+      "boundary": "series",
+      "exitCode": 0,
+      "exactArguments": false,
+      "passed": false
+    }
+  ],
+  "files": [
+    {
+      "path": "docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\n1-red\\self-test\\self-test.json",
+      "sha256": "47D7E4F92EF9458A0FAE523520AA0EE7B18C7F57D1A6581C0D6C1AD52F69BA16"
+    },
+    {
+      "path": "docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\p2-red-public.json",
+      "sha256": "73E0B0DB58235B367463A0C6D6C11BE84BC516C03E1C345761D0283B10FA70C8"
+    },
+    {
+      "path": "docs\\diagnostics\\2026-10-22-toolbar-final-fix-r3\\p2-red argument paths\\results.json",
+      "sha256": "F9642240FBF12AA74E0F91EAA0D8C98FCE43FD1F2A6F91D9060EDEAA2E241746"
+    }
+  ],
+  "claim": "Retained implementation RED artifacts read and assertions inspected. Fresh independent GREEN is separate. No old binary executed."
+}

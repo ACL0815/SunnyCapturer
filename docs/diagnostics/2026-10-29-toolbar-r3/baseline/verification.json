@@ -1,0 +1,36 @@
+{
+  "verifiedUtc": "2026-10-28T23:40:06.9382243+00:00",
+  "headUnchanged": true,
+  "runnerExitCode": 0,
+  "commandExitCodes": [
+    {
+      "name": "sdk-info",
+      "exitCode": 0,
+      "exited": true
+    },
+    {
+      "name": "build",
+      "exitCode": 0,
+      "exited": true
+    },
+    {
+      "name": "self-test",
+      "exitCode": 0,
+      "exited": true
+    }
+  ],
+  "buildZeroWarnings": true,
+  "buildZeroErrors": true,
+  "stderrLogsEmpty": true,
+  "suiteCount": 10,
+  "registeredSuiteCount": 10,
+  "allRegisteredSuitesExecuted": true,
+  "allSuitesPassed": true,
+  "sourceHashesUnchanged": true,
+  "trackedDiffEmpty": true,
+  "untrackedFilesOnlyUnderBaseline": true,
+  "binariesMatchBuildManifest": true,
+  "settingsUnchanged": true,
+  "productProcessIdentitiesUnchanged": true,
+  "testProcessExited": true
+}

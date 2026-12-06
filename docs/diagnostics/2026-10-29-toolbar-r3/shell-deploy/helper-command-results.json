@@ -1,0 +1,90 @@
+[
+  {
+    "name": "fixture-suite",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Test-AcceptanceHelpers.ps1"
+    ],
+    "pid": 36316,
+    "startedUtc": "2026-10-29T12:28:47.3427957Z",
+    "endedUtc": "2026-10-29T12:28:56.0415878Z",
+    "exit": 0,
+    "expectedExit": 0,
+    "passed": true
+  },
+  {
+    "name": "actual-restart-before-user-click",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\..\\user-acceptance\\Test-TrayRestart.ps1",
+      "-BaselinePid",
+      "26460",
+      "-BaselineStartUtc",
+      "2026-10-29T12:14:37.6170047Z"
+    ],
+    "pid": 49628,
+    "startedUtc": "2026-10-29T12:28:56.0992125Z",
+    "endedUtc": "2026-10-29T12:28:57.4075835Z",
+    "exit": 2,
+    "expectedExit": 2,
+    "passed": true
+  },
+  {
+    "name": "actual-old-overlay-line",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\..\\user-acceptance\\Show-OverlaySession.ps1"
+    ],
+    "pid": 13592,
+    "startedUtc": "2026-10-29T12:28:57.4129748Z",
+    "endedUtc": "2026-10-29T12:28:58.7660018Z",
+    "exit": 2,
+    "expectedExit": 2,
+    "passed": true
+  },
+  {
+    "name": "missing-overlay-log",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\..\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\missing.log"
+    ],
+    "pid": 35248,
+    "startedUtc": "2026-10-29T12:28:58.8014875Z",
+    "endedUtc": "2026-10-29T12:29:00.5751818Z",
+    "exit": 2,
+    "expectedExit": 2,
+    "passed": true
+  },
+  {
+    "name": "fixture-file-cannot-claim-live-pass",
+    "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "arguments": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\..\\user-acceptance\\Show-OverlaySession.ps1",
+      "-LogPath",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-same-phase-with-unusable-terminal.log"
+    ],
+    "pid": 42432,
+    "startedUtc": "2026-10-29T12:29:00.5787492Z",
+    "endedUtc": "2026-10-29T12:29:02.3824494Z",
+    "exit": 2,
+    "expectedExit": 2,
+    "passed": true
+  }
+]

@@ -1,0 +1,39 @@
+step	taskId	provider	model	reasoning	speed	status
+grounding	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-ground-20261029-v1	codex	gpt-6.1-sol	high	default	completed
+baseline	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-baseline-20261029-v1	codex	gpt-6.1-sol	xhigh	default	completed
+design-a	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-design-a-v1	codex	gpt-6.1-sol	xhigh	default	completed
+design-b-config	kairos-r3-design-b-config-v1	codex	gpt-6-astra	effort=high	fastMode=false	rejected invalid options
+design-b-incomplete	kairos-r3-design-b-fallback-v1	codex	gpt-6.1-sol	xhigh	default	interrupted; no live children
+design-b	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-design-b-fallback-v2	codex	gpt-6.1-sol	xhigh	default	completed
+design-judge	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-design-judge-v1	codex	gpt-6.1-sol	max	default	completed; configured pool exception
+implementation	node:delegated-task:command%3Amcp%3A15212278-404d-462a-8c1b-b165c37d9b1d%3Adelegate-task%3Akairos-r3-implementation-v1	codex	gpt-6.1-sol	xhigh	default	running
+comments	kairos-r3-comments-v1	codex	gpt-6.1-sol	xhigh	default	completed review-sol-r1	kairos-r3-review-sol-r1	codex	gpt-6.1-sol	xhigh	default	completed review-opus-r1	kairos-r3-review-opus-r1	claudeAgent	claude-opus-5-5	high	fastMode=false	completed terra-experiment-plan	kairos-r3-terra-experiment-plan-v1	codex	gpt-6.1-sol	xhigh	default	completed fix-r1	kairos-r3-fix-r1-v1	codex	gpt-6.1-sol	xhigh	default	failed provider; partial worktree retained retention-diagnosis	kairos-r3-retention-diagnosis-xhigh-v1	codex	gpt-6.1-sol	xhigh	default	running; prior mapping retained ui-deploy-preflight	kairos-r3-ui-deploy-preflight-v1	codex	gpt-6.1-sol	xhigh	default	running; prior mapping retained runner-weiter-phase	in-thread	codex	gpt-6.1-terra	xhigh	priority	actual mistaken runtime per user; now Sol xhigh/default
+fix1-infra-retry	kairos-r3-fix1-infra-retry-v1	codex	gpt-6.1-sol	xhigh	default	running
+comments-fix1	kairos-r3-comments-fix1-v1	codex	gpt-6.1-terra	xhigh	default	failed before provider start comments-fix1-retry	kairos-r3-comments-fix1-retry-v1	codex	gpt-6.1-terra	xhigh	default	completed no findings review-sol-r2	kairos-r3-review-sol-r2-v1	codex	gpt-6.1-sol	xhigh	default	running review-opus-r2	kairos-r3-review-opus-r2-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	running
+
+fix1-infra-retry-final	kairos-r3-fix1-infra-retry-v1	codex	gpt-6.1-sol	xhigh	default	completed integrated 18 files
+review-sol-r2-final	kairos-r3-review-sol-r2-v1	codex	gpt-6.1-sol	xhigh	default	completed one runner warning
+review-opus-r2-final	kairos-r3-review-opus-r2-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	completed two warnings three nits
+fix2-runner	in-thread	codex	gpt-6.1-sol	xhigh	default	small review fix per orchestrator; actual product RED and GREEN suites passed; full process checks finishing
+fix2-verification	in-thread	codex	gpt-6.1-sol	xhigh	default	completed regular product RED then full GREEN; 11 suites; process twice; sourceUnchanged; clean 12-file release staged
+comments-fix2	kairos-r3-comments-fix2-v1	codex	gpt-6.1-terra	xhigh	default	completed zero findings
+review-sol-r3	kairos-r3-review-sol-r3-v1	codex	gpt-6.1-sol	xhigh	default	requested small fixdiff review
+review-opus-r3	kairos-r3-review-opus-r3-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	requested small fixdiff family review
+review-opus-r3-final	kairos-r3-review-opus-r3-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	completed no critical no warning two nits noted; explicit user family role
+review-sol-r3-final	kairos-r3-review-sol-r3-v1	codex	gpt-6.1-sol	xhigh	default	completed no findings; all R2 act-on resolved
+final-verifier	kairos-r3-final-verifier-v1	codex	gpt-6.1-sol	xhigh	default	requested full integrated diff and actual artifact; UI and deployment gates explicit
+final-verifier-final	kairos-r3-final-verifier-v1	codex	gpt-6.1-sol	xhigh	default	completed could not run overall; executed checks pass; native Windows pipe missing; no deploy or commit
+shell-deploy-acceptance	kairos-r3-shell-deploy-v1	codex	gpt-6.1-sol	xhigh	default	requested explicit user shell deployment and <=6 step acceptance guide
+shell-deploy-final	kairos-r3-shell-deploy-v1	codex	gpt-6.1-sol	xhigh	default	completed guarded P0 stop and single P1=26460; full timestamped backup; settings unchanged; 101 helper assertions
+comments-acceptance	kairos-r3-comments-acceptance-v1	codex	gpt-6.1-terra	xhigh	default	requested two PowerShell acceptance helpers audit
+comments-acceptance-final	kairos-r3-comments-acceptance-v1	codex	gpt-6.1-terra	xhigh	default	completed no findings functional Requires retained
+post-deploy-verifier	kairos-r3-post-deploy-verifier-v1	codex	gpt-6.1-sol	xhigh	default	requested fresh independent deployed artifact and user helper verification under explicit scope v2
+fix3-H1	in-thread	codex	gpt-6.1-sol	xhigh	default	third fix round; RED producer repro then GREEN 121 suite plus 12 boundary checks; app unchanged
+comments-h1-final	kairos-r3-comments-h1-v1	codex	gpt-6.1-terra	xhigh	default	completed no findings
+review-sol-r4-h1	kairos-r3-review-sol-r4-h1-v1	codex	gpt-6.1-sol	xhigh	default	requested third fix round H1 small helper diff
+review-opus-r4-h1	kairos-r3-review-opus-r4-h1-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	requested explicit counterfamily third fix round H1
+review-opus-r4-h1-final	kairos-r3-review-opus-r4-h1-v1	claudeAgent	claude-opus-5-5	high	fastMode=false	completed H1 fixed; W1 dismissed as blocker with explicit repeat policy and four boundary cases; text nit noted; no code patch
+review-sol-r4-h1-final	kairos-r3-review-sol-r4-h1-v1	codex	gpt-6.1-sol	xhigh	default	completed no findings H1 static fix confirmed
+final-verifier-h1	kairos-r3-final-verifier-h1-v1	codex	gpt-6.1-sol	xhigh	default	requested final fresh verification of third helper fix and scope v2
+final-verifier-h1-final	kairos-r3-final-verifier-h1-v1	codex	gpt-6.1-sol	xhigh	default	completed PASS technical scope v2; two groups pending user acceptance
+commit	in-thread	codex	gpt-6.1-sol	xhigh	default	completed 627f9e6165c589c5c49996d816806c66a35fddee; exact 22 files; +1713/-57; no push

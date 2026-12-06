@@ -1,0 +1,155 @@
+diff --git a/src/KairosCapture/Capture/CheckReturnSelfChecks.cs b/src/KairosCapture/Capture/CheckReturnSelfChecks.cs
+index f3ec055..a1af87a 100644
+--- a/src/KairosCapture/Capture/CheckReturnSelfChecks.cs
++++ b/src/KairosCapture/Capture/CheckReturnSelfChecks.cs
+@@ -39,13 +39,15 @@ internal static class CheckReturnSelfChecks
+             { new(new(0xA4), false), new(new(9), false), new(new(9), true), new(new(0xA4), true) }), "Default must be exactly left Alt plus Tab.");
+         foreach ((string text, string canonical) in new[] { ("Alt+Tab", "LeftAlt+Tab"), ("Strg+Umschalt+f8", "LeftCtrl+LeftShift+F8"),
+             ("RWin+RShift+RAlt+RCtrl+7", "RightCtrl+RightAlt+RightShift+RightWin+7"), ("Control+Escape", "LeftCtrl+Escape"),
+-            ("Win+Right", "LeftWin+Right"), ("  ", "") })
++            ("Win+Right", "LeftWin+Right"), ("RightCtrl+Tab", "RightCtrl+Tab"), ("LeftAlt+Shift+Tab", "LeftAlt+LeftShift+Tab"),
++            ("Ctrl+RightAlt+Q", "LeftCtrl+RightAlt+Q"), ("  ", "") })
+         {
+             Require(ReturnChord.TryParse(text, out ReturnChord chord) && chord.ToString() == canonical, "Return parser rejected " + text);
+             Require(ReturnChord.TryParse(chord.ToString(), out ReturnChord again) && chord.CreateBatch().SequenceEqual(again.CreateBatch()), "Return chord must roundtrip.");
+         }
+         foreach (string? invalid in new string?[] { null, "+Tab", "Alt+", "Ctrl++A", "Ctrl+Ctrl+A", "LCtrl+RCtrl+A", "Alt+Shift", "F0", "F25", "F01", "12345", "None", "0x41", "Alt+Tab+X",
+-            "Delete", "Enter", "Backspace", "Tab", "Escape", "Space", "A", "z", "0", "7", "F8", "Left" })
++            "Delete", "Enter", "Backspace", "Tab", "Escape", "Space", "A", "z", "0", "7", "F8", "Left",
++            "Shift+A", "Shift+7", "Shift+Enter", "Shift+Delete", "Shift+Tab", "RightShift+F8", "RightAlt+Q", "AltGr+Q", "RAlt+Tab", "Shift+AltGr+Q" })
+             Require(!ReturnChord.TryParse(invalid, out _), "Malformed chord accepted: " + invalid);
+         ReturnChord.TryParse("RightCtrl+RightAlt+RightShift+RightWin+Delete", out ReturnChord right);
+         ReturnKeyEvent[] events = right.CreateBatch();
+@@ -65,6 +67,7 @@ internal static class CheckReturnSelfChecks
+             foreach ((string raw, string expected, string persisted, bool diagnostic) in new[] {
+                 ("\"LeftAlt+Tab\"", "LeftAlt+Tab", "\"LeftAlt+Tab\"", false),
+                 ("null", "", "null", true), ("\"FutureModifier+FutureKey\"", "", "\"FutureModifier+FutureKey\"", true),
++                ("\"sHiFt + a\"", "", "\"sHiFt + a\"", true), ("\"AltGr+Q\"", "", "\"AltGr+Q\"", true),
+                 ("\"\"", "", "\"\"", false), ("\"  \"", "", "\"\"", false),
+                 ("\"Strg+F8\"", "LeftCtrl+F8", "\"LeftCtrl+F8\"", false),
+                 ("false", "", "false", true), ("true", "", "true", true), ("42", "", "42", true),
+@@ -103,14 +106,14 @@ internal static class CheckReturnSelfChecks
+             Require(!text.IsReadOnly && text.Text == "LeftAlt+Tab", "Return UI must use editable text with the default chord.");
+             int saves = 0;
+             window.SettingsChanged += () => saves++;
+-            text.Text = "RAlt+Tab";
++            text.Text = "Ctrl+RAlt+Tab";
+             apply.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+-            Require(window.Settings.CheckReturnHotkey == "RightAlt+Tab" && text.Text == "RightAlt+Tab" && saves == 1, "Apply must persist a validated chord.");
++            Require(window.Settings.CheckReturnHotkey == "LeftCtrl+RightAlt+Tab" && text.Text == "LeftCtrl+RightAlt+Tab" && saves == 1, "Apply must persist a validated chord.");
+             text.Text = "Ctrl++A";
+             apply.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+-            Require(window.Settings.CheckReturnHotkey == "RightAlt+Tab" && saves == 1 && error.Visibility == Visibility.Visible, "Invalid edits must retain the last valid preference and show an inline error.");
++            Require(window.Settings.CheckReturnHotkey == "LeftCtrl+RightAlt+Tab" && saves == 1 && error.Visibility == Visibility.Visible, "Invalid edits must retain the last valid preference and show an inline error.");
+             window.RefreshCheckReturnSetting();
+-            Require(text.Text == "RightAlt+Tab" && error.Visibility == Visibility.Collapsed, "Reopening settings must reset unapplied edits to the persisted chord.");
++            Require(text.Text == "LeftCtrl+RightAlt+Tab" && error.Visibility == Visibility.Collapsed, "Reopening settings must reset unapplied edits to the persisted chord.");
+             window.Settings.CheckReturnHotkey = "FutureModifier+FutureKey";
+             window.RefreshCheckReturnSetting();
+             Require(text.Text == "FutureModifier+FutureKey" && error.Visibility == Visibility.Visible && error.Text == window.Settings.CheckReturnDiagnostic,
+diff --git a/src/KairosCapture/Capture/ReturnChord.cs b/src/KairosCapture/Capture/ReturnChord.cs
+index d085ceb..d2f02a9 100644
+--- a/src/KairosCapture/Capture/ReturnChord.cs
++++ b/src/KairosCapture/Capture/ReturnChord.cs
+@@ -52,7 +52,8 @@ internal sealed class ReturnChord
+             };
+             if (family < 0 || !modifiers.TryAdd(family, (new((ushort)vk, extended), name))) return false;
+         }
+-        if (modifiers.Count == 0 || !TryKey(parts[^1], out ReturnKey key, out string keyName)) return false;
++        bool hasShortcutModifier = modifiers.Values.Any(value => value.Key.VirtualKey is 0xA2 or 0xA3 or 0xA4 or 0x5B or 0x5C);
++        if (!hasShortcutModifier || !TryKey(parts[^1], out ReturnKey key, out string keyName)) return false;
+         chord = new(modifiers.Values.Select(value => value.Key).ToImmutableArray(), key,
+             string.Join('+', modifiers.Values.Select(value => value.Name).Append(keyName)));
+         return true;
+diff --git a/tests/CheckReturnFixture/NativePinChecks.cs b/tests/CheckReturnFixture/NativePinChecks.cs
+new file mode 100644
+index 0000000..626f3fa
+--- /dev/null
++++ b/tests/CheckReturnFixture/NativePinChecks.cs
+@@ -0,0 +1,65 @@
++using System;
++using System.Linq;
++using System.Runtime.InteropServices;
++using System.Threading;
++using System.Threading.Tasks;
++using System.Windows;
++using System.Windows.Controls;
++using System.Windows.Interop;
++using System.Windows.Media;
++using System.Windows.Media.Imaging;
++using System.Windows.Threading;
++using KairosCapture;
++using KairosCapture.Capture;
++
++namespace CheckReturnFixture;
++
++internal static class NativePinChecks
++{
++    internal static async Task RunAsync(Action verifyIdle, CancellationToken cancellationToken)
++    {
++        foreach (Size size in new[] { new Size(1000, 1600), new Size(16000, 1000) })
++        {
++            int width = (int)size.Width, height = (int)size.Height;
++            var source = BitmapSource.Create(width, height, 96, 96, PixelFormats.Bgra32, null, new byte[width * height * 4], width * 4);
++            source.Freeze();
++            var pin = new PinWindow(source, new System.Drawing.Rectangle(-20000, -20000, width, height), new Int32Rect(0, 0, width, height), new AppSettings());
++            try
++            {
++                await Dispatcher.CurrentDispatcher.InvokeAsync(verifyIdle, DispatcherPriority.ContextIdle, cancellationToken);
++                verifyIdle();
++                IntPtr handle = new WindowInteropHelper(pin).EnsureHandle();
++                var origin = new NativePoint();
++                Require(!IsWindowVisible(handle) && GetClientRect(handle, out NativeRect client) && ClientToScreen(handle, ref origin) &&
++                    client.Right == width + 2 * PinWindow.ShadowPixels && client.Bottom == height + 2 * PinWindow.ShadowPixels &&
++                    origin.X == -20000 - PinWindow.ShadowPixels && origin.Y == -20000 - PinWindow.ShadowPixels,
++                    "Hidden native pin bounds must match large/tall source pixels plus outside shadow without desktop MaxTrack clipping.");
++                DpiScale dpi = VisualTreeHelper.GetDpi(pin);
++                var view = (FrameworkElement)pin.Content;
++                var layout = new Size((width + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleX, (height + 2 * PinWindow.ShadowPixels) / dpi.DpiScaleY);
++                pin.Measure(layout); pin.Arrange(new Rect(layout)); pin.UpdateLayout();
++                view.Measure(layout); view.Arrange(new Rect(layout)); view.UpdateLayout();
++                var image = ((Canvas)pin.PreviewRoot).Children.OfType<Image>().Single();
++                Rect drawn = image.TransformToAncestor(view).TransformBounds(new Rect(image.RenderSize));
++                Require(Math.Abs(drawn.Width * dpi.DpiScaleX - width) < .00001 && Math.Abs(drawn.Height * dpi.DpiScaleY - height) < .00001 &&
++                    !pin.IsVisible && !IsWindowVisible(handle), "Native pin layout must retain 1:1 dimensions without showing its HWND.");
++                await Dispatcher.CurrentDispatcher.InvokeAsync(verifyIdle, DispatcherPriority.ContextIdle, cancellationToken);
++                verifyIdle();
++                pin.ZoomAt(pin.ImageBounds.TopLeft + new Vector(width / 2d, height / 2d), 1.12);
++                Require(GetClientRect(handle, out client) && client.Right == Math.Round(pin.ImageBounds.Width) + 2 * PinWindow.ShadowPixels &&
++                    client.Bottom == Math.Round(pin.ImageBounds.Height) + 2 * PinWindow.ShadowPixels,
++                    "Native resized pin client bounds must remain synchronized with zoom geometry.");
++            }
++            finally { pin.Close(); }
++        }
++    }
++
++    private static void Require(bool condition, string message)
++    { if (!condition) throw new InvalidOperationException(message); }
++
++    [StructLayout(LayoutKind.Sequential)] private struct NativePoint { public int X, Y; }
++    [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool GetClientRect(IntPtr handle, out NativeRect rectangle);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool ClientToScreen(IntPtr handle, ref NativePoint point);
++    [DllImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] private static extern bool IsWindowVisible(IntPtr handle);
++}
+diff --git a/tests/CheckReturnFixture/Program.cs b/tests/CheckReturnFixture/Program.cs
+index 897af3f..6adf109 100644
+--- a/tests/CheckReturnFixture/Program.cs
++++ b/tests/CheckReturnFixture/Program.cs
+@@ -76,6 +76,7 @@ internal static class Program
+                 return 0;
+             }
+             effectsStarted = true;
++            await NativePinChecks.RunAsync(() => RequireIdle(abort.Token), abort.Token);
+             (Process first, IntPtr a) = await StartWindowAsync("A", abort.Token); children.Add(first);
+             (Process second, IntPtr b) = await StartWindowAsync("B", abort.Token); children.Add(second);
+             owner = new Window { Title = "CheckReturnFixture owner", Width = 200, Height = 100 };
+@@ -118,7 +119,7 @@ internal static class Program
+                 outcome?.Status is "AlreadyReturned" or "SubmittedConfirmed" && GetForegroundWindow() == a;
+             evidence = new { status = passed ? "passed" : "failed", nativeRun = true, copies, modalOwnerVerified, closedAfterCopy, returnStatus = outcome?.Status,
+                 reason = outcome?.Reason, delivery = outcome?.Delivery, observedKind = outcome?.Observed?.Kind.ToString(), observed = outcome?.Observed?.Window.Handle.ToInt64(),
+-                source = a.ToInt64(), other = b.ToInt64(), actual = GetForegroundWindow().ToInt64(), batches = sender.Batches };
++                source = a.ToInt64(), other = b.ToInt64(), actual = GetForegroundWindow().ToInt64(), batches = sender.Batches, nativePinBounds = "passed" };
+             exit = passed ? 0 : 1;
+         }
+         catch (OperationCanceledException)

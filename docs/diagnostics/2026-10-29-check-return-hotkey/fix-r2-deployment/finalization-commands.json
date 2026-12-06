@@ -1,0 +1,30 @@
+[
+  {
+    "name": "final-documents",
+    "executable": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-deployment\\Write-Docs.cjs"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "shell": "cmd.exe",
+    "login": false,
+    "exitCode": 0,
+    "error": null,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-deployment\\final-documents.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-deployment\\final-documents.stderr.txt"
+  },
+  {
+    "name": "final-handoff-hashes",
+    "executable": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Verify-LiveHandoff.cjs"
+    ],
+    "cwd": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture",
+    "shell": "cmd.exe",
+    "login": false,
+    "exitCode": 0,
+    "error": null,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-deployment\\final-handoff-hashes.stdout.txt",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\fix-r2-deployment\\final-handoff-hashes.stderr.txt"
+  }
+]

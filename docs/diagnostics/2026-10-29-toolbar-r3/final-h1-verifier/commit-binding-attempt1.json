@@ -1,0 +1,6 @@
+{
+  "command": "Bind-Commit.ps1",
+  "exit": 1,
+  "scope": "Own verifier script only",
+  "error": "PowerShell could not bind MemoryExtensions.SequenceEqual<T> for the byte-prefix comparison. No product or acceptance helper was changed."
+}

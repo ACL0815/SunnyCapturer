@@ -1,0 +1,13 @@
+diff --git a/src/KairosCapture/App.xaml.cs b/src/KairosCapture/App.xaml.cs
+index 07e9942..45ffcbf 100644
+--- a/src/KairosCapture/App.xaml.cs
++++ b/src/KairosCapture/App.xaml.cs
+@@ -213,7 +213,7 @@ public partial class App : Application
+ 
+     protected override void OnExit(ExitEventArgs e)
+     {
+-        DrainOverlaySessions(TimeSpan.FromMilliseconds(250));
++        if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250));
+         IsExiting = true;
+         ClosePins();
+         _countdown?.Stop();

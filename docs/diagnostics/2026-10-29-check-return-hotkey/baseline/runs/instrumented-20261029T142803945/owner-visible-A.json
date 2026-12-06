@@ -1,0 +1,170 @@
+[
+  {
+    "name": "identity",
+    "ms": 240.2737,
+    "utc": "2026-10-29T14:28:13.1563296Z",
+    "value": {
+      "pid": 38916,
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\ToolbarProbeFixture.exe",
+      "product": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-baseline\\harness\\KairosCapture.dll",
+      "Case": "owner-visible-A"
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1116.3106,
+    "utc": "2026-10-29T14:28:14.0322394Z",
+    "value": {
+      "target": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "tid": 43992,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 2497138
+      },
+      "before": {
+        "hwnd": 8131168,
+        "pid": 38916,
+        "thread": 19804,
+        "owned": true
+      },
+      "returned": true,
+      "after": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "activate-owned",
+    "ms": 1283.5739,
+    "utc": "2026-10-29T14:28:14.1995031Z",
+    "value": {
+      "target": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "tid": 60176,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 8919664
+      },
+      "before": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      },
+      "returned": false,
+      "after": {
+        "hwnd": 2497138,
+        "pid": 73632,
+        "thread": 43992,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "owned-click",
+    "ms": 1355.3389,
+    "utc": "2026-10-29T14:28:14.2712682Z",
+    "value": {
+      "hwnd": 8919664,
+      "x": 200,
+      "y": 260,
+      "sent": 3,
+      "expected": 3
+    }
+  },
+  {
+    "name": "activate-after-owned-click",
+    "ms": 1531.5552,
+    "utc": "2026-10-29T14:28:14.4474846Z",
+    "value": {
+      "target": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "tid": 60176,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 8919664
+      },
+      "after": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "thread": 60176,
+        "owned": true
+      }
+    }
+  },
+  {
+    "name": "before-capture",
+    "ms": 1533.8555,
+    "utc": "2026-10-29T14:28:14.4497843Z",
+    "value": {
+      "foreground": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "thread": 60176,
+        "owned": true
+      },
+      "targetA": {
+        "hwnd": 8919664,
+        "pid": 44236,
+        "tid": 60176,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 327936,
+        "ownerHwnd": 0,
+        "rootOwner": 8919664
+      },
+      "owner": {
+        "hwnd": 8131168,
+        "pid": 38916,
+        "tid": 19804,
+        "exists": true,
+        "visible": true,
+        "enabled": true,
+        "iconic": false,
+        "cloaked": 0,
+        "style": 382664704,
+        "exStyle": 262400,
+        "ownerHwnd": 0,
+        "rootOwner": 8131168
+      },
+      "visibility": "Visible"
+    }
+  },
+  {
+    "name": "failed",
+    "ms": 1822.8243,
+    "utc": "2026-10-29T14:28:14.7387536Z",
+    "value": {
+      "error": "System.InvalidOperationException: Der aufrufende Thread kann nicht auf dieses Objekt zugreifen, da sich das Objekt im Besitz eines anderen Threads befindet.\r\n   at System.Windows.Threading.Dispatcher.\u003CVerifyAccess\u003Eg__ThrowVerifyAccess|7_0()\r\n   at System.Windows.Window.set_WindowState(WindowState value)\r\n   at KairosCapture.Capture.CaptureService.CaptureEditedAsync(Window owner, AppSettings settings, CaptureMode mode, CancellationToken cancellationToken)\r\n   at Harness.RunCapture() in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 116\r\n   at Harness.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\baseline\\Harness.cs:line 67"
+    }
+  }
+]

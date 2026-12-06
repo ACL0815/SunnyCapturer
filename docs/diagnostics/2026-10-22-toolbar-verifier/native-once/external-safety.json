@@ -1,0 +1,53 @@
+{
+  "utc": "2026-10-22T19:58:36.5852832+00:00",
+  "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\fixture\\bin\\ToolbarProbeFixture.exe",
+  "arguments": [
+    "--owned-synthetic-only",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\native-once"
+  ],
+  "environment": {
+    "DOTNET_ROOT": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet",
+    "DOTNET_CLI_HOME": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\dotnet-home",
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+    "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+    "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+    "DOTNET_NOLOGO": "1",
+    "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+    "DOTNET_BUNDLE_EXTRACT_BASE_DIR": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp",
+    "NUGET_PACKAGES": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-packages",
+    "NUGET_HTTP_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-http",
+    "NUGET_PLUGINS_CACHE_PATH": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\nuget-plugins",
+    "MSBUILDDISABLENODEREUSE": "1",
+    "KAIROS_DIAGNOSTIC_LOG_DIRECTORY": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\diagnostic-logs",
+    "TEMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp",
+    "TMP": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-22-toolbar-verifier\\build spaces\\temp"
+  },
+  "before": [
+    {
+      "pid": 64188,
+      "startUtc": "2026-10-21T15:31:22.6098923Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    }
+  ],
+  "checks": 747,
+  "productChecks": 192,
+  "guardFailure": null,
+  "timeout": false,
+  "expectedForegroundRecordedWithoutHandle": true,
+  "fixtureSha256": "07C5E387BA3F2CC3DDCDCCA6767B151009D4ED34B2550FA33F393CDE4B7BB4CC",
+  "pid": 21096,
+  "startUtc": "2026-10-22T19:58:36.6029208Z",
+  "exitCode": 0,
+  "exited": true,
+  "after": [
+    {
+      "pid": 64188,
+      "startUtc": "2026-10-21T15:31:22.6098923Z",
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe"
+    }
+  ],
+  "foregroundUnchanged": true,
+  "productsUnchanged": true,
+  "finishedUtc": "2026-10-22T19:59:07.6789981+00:00",
+  "noRestoration": true
+}

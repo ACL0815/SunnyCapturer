@@ -1,0 +1,49 @@
+[
+  {
+    "name": "product-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\KairosCapture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\product-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\product-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\product-bin\\"
+    ],
+    "pid": 67564,
+    "exitCode": 0,
+    "expected": 0
+  },
+  {
+    "name": "harness-build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\r2-hover-fix\\harness\\HoverChecks.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\product-bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\harness-obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\harness-obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-r3-r2-hover\\red-3688b91bdfff438db4a2d4f81b3d984d\\harness-bin\\"
+    ],
+    "pid": 61612,
+    "exitCode": 0,
+    "expected": 0
+  }
+]

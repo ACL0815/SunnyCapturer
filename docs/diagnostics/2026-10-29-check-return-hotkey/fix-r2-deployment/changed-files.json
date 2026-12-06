@@ -1,0 +1,170 @@
+[
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Binding-Reference.md",
+    "beforeSha256": null,
+    "afterSha256": "8981a530ebb56a87cb83cc8536698c0c8612414b44c006555a4bcff208a81572",
+    "beforeBytes": 0,
+    "afterBytes": 3994
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Build-LiveHost.cjs",
+    "beforeSha256": "33109983250afc30d823c0f383aff8c2aeaa8aa628d1199300aa82ee41fa3a6a",
+    "afterSha256": "f99464c15188d379fee3da99c6352e222064a044a5ac26222cab97f9491a5d36",
+    "beforeBytes": 3805,
+    "afterBytes": 4205
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Build-ReleaseCandidate.cjs",
+    "beforeSha256": null,
+    "afterSha256": "00810940983e356bcead95ec8a40fca08261ae1cef95512e47672ff90526f6b0",
+    "beforeBytes": 0,
+    "afterBytes": 879
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/CheckReturn.Deployment.psm1",
+    "beforeSha256": "3ab7abac6ea67b83e759405f699fe890f4afa0d1e15e0b34e1eacad8534a22f6",
+    "afterSha256": "97f863476c0091ae23d5734476d8f199994841e9183dfb0860683631c3db7b87",
+    "beforeBytes": 37124,
+    "afterBytes": 413
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Deploy-CheckReturn.cjs",
+    "beforeSha256": "7125380dd90be3c13655d97efcfb48e241f494eb7e354517eaad00ebc4c48ff3",
+    "afterSha256": "d764510f0e8b9ae36d2081d2d242d2d0e3446f047f6209aad089dec1907ccee0",
+    "beforeBytes": 7556,
+    "afterBytes": 7785
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Deployment.Engine.cjs",
+    "beforeSha256": "0596848747982a67c43baa017f50637f2a41be0a7bfc5ff9d81a6b6acf8e84b1",
+    "afterSha256": "5e5fc92abe6fbe4389174ddd13bc2ffb1dd30ef950a4b9190ecb3e9ce80b4b89",
+    "beforeBytes": 10203,
+    "afterBytes": 13405
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Deployment.Live.cs",
+    "beforeSha256": "d2078bf4e161a8e42a176f8ebeca6b98583a9fe7bcbbd3efb63e0642dd0c5754",
+    "afterSha256": "cf702818cb449301020886bcd279735bdb293cd11cf58e64a0db4b8391555d22",
+    "beforeBytes": 26810,
+    "afterBytes": 34490
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Launch-Evidence.md",
+    "beforeSha256": null,
+    "afterSha256": "fe7ff19688c094c0a9e303bbd85b5435b7f76850326426ece1951ce2e1642526",
+    "beforeBytes": 0,
+    "afterBytes": 3380
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Launch.Detached.cs",
+    "beforeSha256": null,
+    "afterSha256": "0be8cd65da5453f44f8b9d2f24a3dcebad3a3353fcc003a1f787df72970d59f7",
+    "beforeBytes": 0,
+    "afterBytes": 3911
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Prepare-CheckReturn.cjs",
+    "beforeSha256": "e1516f1f52bd5527ab4af1ec78fadeb496b81f9991116f1040777c7c17281a65",
+    "afterSha256": "0314eb624336422261cf1a46920f56d00aadb0ba2ce4b224496a10e1d320d754",
+    "beforeBytes": 7930,
+    "afterBytes": 7822
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/README.md",
+    "beforeSha256": "433917078af9b83b352e0206caf3f5e2477e46d5d7b05982ae87d428cd555c0c",
+    "afterSha256": "fe967871dd8ed82e2ae9bf070155a7b37396d777b3ff8b5e908041fcdb4b2b3e",
+    "beforeBytes": 5632,
+    "afterBytes": 6656
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/REPORT.md",
+    "beforeSha256": "385e5bed25cecd7100adb7c37c8eaaa90972f85bdc7c30d4ac78b6f35f362743",
+    "afterSha256": "e1a93413c10290462432d46cb391791017d2b4bb1c7b068b9f8008d9b67ded51",
+    "beforeBytes": 6926,
+    "afterBytes": 5810
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Release.Binding.cjs",
+    "beforeSha256": null,
+    "afterSha256": "f0316683bb8f4614ca53d3003776030b9dff573ea73bf26ad2c772bd40ac5e87",
+    "beforeBytes": 0,
+    "afterBytes": 5387
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Test-Deployment.cjs",
+    "beforeSha256": "2d0a0d8760c032fb51d603a758af7098eaef81d36db490b7d6fecb7b6b7d6af3",
+    "afterSha256": "319adf044e0a5fb1205518976797775024bfce1c6a5885b93159e12a77a93b19",
+    "beforeBytes": 11900,
+    "afterBytes": 15987
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Test-DeploymentGuards.ps1",
+    "beforeSha256": "1c62b9cedeed3674f86a13a36b97126df9f5bb0e64712b3fd0add14320419b9c",
+    "afterSha256": "385b7c04936ac593c11bb0774cdfc7b1e1b14c74dcf74bd5a962d1ebaf8139d9",
+    "beforeBytes": 15790,
+    "afterBytes": 125
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Test-LiveAdapter.cjs",
+    "beforeSha256": "4476756286c81218dcb8be33cdaffacc0ee42f9a3c5caad346760d8fac91319d",
+    "afterSha256": "1e6d24fc20e2a46381fe91bbe0925a0380cde5059f42fe9fcddfe9508f39babf",
+    "beforeBytes": 8358,
+    "afterBytes": 7316
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Test-OwnedLaunch.cjs",
+    "beforeSha256": null,
+    "afterSha256": "05b6c470eb8740be6a89adf76422a602c72bce4ef836aa4e1e7610581ef1f93b",
+    "beforeBytes": 0,
+    "afterBytes": 4196
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Test-ReleaseBinding.cjs",
+    "beforeSha256": null,
+    "afterSha256": "2c640cffc43d3228efda8c118bea42db9eb915ce1a1684d55d701b2676a7c3d2",
+    "beforeBytes": 0,
+    "afterBytes": 7999
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Verify-Hosted.cjs",
+    "beforeSha256": "6350f5ffc67c768929c7a83861d6dcb2bcc94fe8f0c040d6722f1c70feed0d29",
+    "afterSha256": "e5f6df341ff0e387e71588526cb64e84286ba32f0655c6de0f08a3f1efeb89b6",
+    "beforeBytes": 4717,
+    "afterBytes": 565
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Verify-LiveHandoff.cjs",
+    "beforeSha256": "d62a4f1b0f0e1017691eeb84d08c281d7f3863d03cad249bfdf6ab5216cc570f",
+    "afterSha256": "177167d7fed695d0103ce8a21c2bfdd928111e44dc5086fc4c460701900a6d46",
+    "beforeBytes": 1984,
+    "afterBytes": 2023
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Verify-Offscreen.cjs",
+    "beforeSha256": "7bf7469b69c9b38c0c396c4b4b2f76166bb756dc08dc1e32fd248aaa1c153e57",
+    "afterSha256": "e5f6df341ff0e387e71588526cb64e84286ba32f0655c6de0f08a3f1efeb89b6",
+    "beforeBytes": 2366,
+    "afterBytes": 565
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Write-LiveReport.cjs",
+    "beforeSha256": "1d9f7b0723ed782b1fae638b7ddfc4440891a112cf1b5ebf874c1c3e2efbb444",
+    "afterSha256": "87c2a8ca0337b4ca6bb59dea2fc7045ead4fed6c3e6e86f2a261f0776ddf2cb4",
+    "beforeBytes": 13376,
+    "afterBytes": 259
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/Write-PreparationSummary.cjs",
+    "beforeSha256": "b6f3e1f2b26b9da35508c6ecc5fd041efd1434d94c0944458556dde34e3e27da",
+    "afterSha256": "dc7e081aaa4e4aa445824de47520aeafb1b913078ed7ef0b46d787bca465ef00",
+    "beforeBytes": 2079,
+    "afterBytes": 860
+  },
+  {
+    "path": "docs/diagnostics/2026-10-29-check-return-hotkey/deployment/release-binding.schema.json",
+    "beforeSha256": null,
+    "afterSha256": "0066d285f70aee3d67f9cebf3dd58e63588a5a176f13ceea75d02e4d7d115065",
+    "beforeBytes": 0,
+    "afterBytes": 2214
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "reportWritingAttempt1": {
+    "exit": 1,
+    "scope": "Shell command to write a new report",
+    "cause": "Nested here-string terminated outer literal; no Write-Report.ps1 or requested report was created",
+    "resolution": "Direct apply_patch wrote both documents"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "apphost-invalid-private",
+    "pid": 72648,
+    "parentPid": 0,
+    "creationUtcTicks": 0,
+    "exitCode": 2,
+    "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-private\\logs\\application.log",
+    "lineNumber": 1,
+    "line": "2026-10-29T11:47:12.2498672+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+    "elapsedMs": 0,
+    "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+  },
+  {
+    "name": "apphost-invalid-extra",
+    "pid": 64760,
+    "parentPid": 0,
+    "creationUtcTicks": 0,
+    "exitCode": 2,
+    "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-invalid-extra\\logs\\application.log",
+    "lineNumber": 1,
+    "line": "2026-10-29T11:47:12.5877368+00:00 Restart startup gate=InvalidArguments parentPid=0 creationUtcTicks=0 waitLimitMs=15000 elapsedMs=0",
+    "elapsedMs": 0,
+    "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+  },
+  {
+    "name": "apphost-parent-timeout",
+    "pid": 27028,
+    "parentPid": 39716,
+    "creationUtcTicks": 639288710488282557,
+    "exitCode": 2,
+    "log": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\final-verifier\\runs\\f2a2effe03a24796adfdad85dec2d19e\\apphost-parent-timeout\\logs\\application.log",
+    "lineNumber": 1,
+    "line": "2026-10-29T11:47:27.9088342+00:00 Restart startup gate=TimedOut parentPid=39716 creationUtcTicks=639288710488282557 waitLimitMs=15000 elapsedMs=15017",
+    "elapsedMs": 15017,
+    "pidBinding": "Fresh exclusive per-process directory and timestamp inside recorded process lifetime. Product log has no child PID field."
+  }
+]

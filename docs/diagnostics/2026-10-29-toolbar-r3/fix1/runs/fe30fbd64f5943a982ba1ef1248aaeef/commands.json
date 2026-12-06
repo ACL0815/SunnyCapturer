@@ -1,0 +1,98 @@
+[
+  {
+    "name": "sdk-version",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "--version"
+    ],
+    "workingDirectory": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9",
+    "expected": 0,
+    "pid": 48412,
+    "startUtc": "2026-10-29T10:06:08.3424772Z",
+    "exitCode": 0,
+    "timedOut": false,
+    "hasExited": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\sdk-version.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\sdk-version.stderr.log"
+  },
+  {
+    "name": "build",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\src\\KairosCapture\\KairosCapture.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false",
+      "-bl:C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\build.binlog"
+    ],
+    "workingDirectory": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9",
+    "expected": 0,
+    "pid": 40384,
+    "startUtc": "2026-10-29T10:06:09.5614229Z",
+    "exitCode": 0,
+    "timedOut": false,
+    "hasExited": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\build.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\build.stderr.log"
+  },
+  {
+    "name": "publish",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "arguments": [
+      "publish",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\src\\KairosCapture\\KairosCapture.csproj",
+      "--no-build",
+      "--no-restore",
+      "-o",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\obj\\",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\obj\\",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\.verification\\fe30fbd64f5943a982ba1ef1248aaeef\\bin\\",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "workingDirectory": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9",
+    "expected": 0,
+    "pid": 39944,
+    "startUtc": "2026-10-29T10:06:34.4468321Z",
+    "exitCode": 0,
+    "timedOut": false,
+    "hasExited": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\publish.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\publish.stderr.log"
+  },
+  {
+    "name": "self-test",
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\artifacts\\KairosCapture-toolbar-r3-fix1-staging\\KairosCapture.exe",
+    "arguments": [
+      "--self-test",
+      "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\self-test"
+    ],
+    "workingDirectory": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9",
+    "expected": 1,
+    "pid": 8504,
+    "startUtc": "2026-10-29T10:06:36.4960787Z",
+    "exitCode": 1,
+    "timedOut": false,
+    "hasExited": true,
+    "stdout": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\self-test.stdout.log",
+    "stderr": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-3063fea9\\docs\\diagnostics\\2026-10-29-toolbar-r3-fix1-retry\\runs\\fe30fbd64f5943a982ba1ef1248aaeef\\self-test.stderr.log"
+  }
+]

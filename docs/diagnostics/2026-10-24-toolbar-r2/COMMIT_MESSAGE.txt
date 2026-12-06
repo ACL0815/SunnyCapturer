@@ -1,0 +1,7 @@
+Toolbar-Diagnose um Bildschirmprüfung und Sitzungsprotokoll ergänzen
+
+Begrenze die neue Probe auf den aktivierten Diagnosemodus und überspringe beim Beenden abgeschlossene Diagnosequeues.
+
+Dokumentiere die bekannte Diagnoseverzögerung, die unabhängige Prüfung und die bewusst offenen Runnerbefunde.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

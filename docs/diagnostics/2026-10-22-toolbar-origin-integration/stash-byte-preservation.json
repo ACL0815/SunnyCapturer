@@ -1,0 +1,278 @@
+[
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/desktop-preflight.ps1",
+    "afterApplySha256": "FD3575F64D385F31F41B2D34BC391A8E638BA17BB405D658C9D840B821B15FAB",
+    "restoredOriginalSha256": "D426BF12025036D89791E8DBBBBFBE7936AF31C23FEC0DFD246BC4AF9A6E30C3",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/PixelProbe.csproj",
+    "afterApplySha256": "9DE447E1528ACCCEF0B8C65505432DFDB5F1C80A7D51064705306EE813B20E31",
+    "restoredOriginalSha256": "03DAF5EEDCBD8E48350EC3F32516ED38FDA03E3D9094A51D2979A6B8D8E61DAC",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/pixel-probe/Program.cs",
+    "afterApplySha256": "FDCA2EDD0F194A3F74BB26623DFB230C6F7B8A79F00AD19405301E20F1E1019E",
+    "restoredOriginalSha256": "7C9E718622EF6CFF0A7E183F3A52A7638F277C88DAB6CEF33F42AC249298262A",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/README.md",
+    "afterApplySha256": "2FA23A2A7AFE0965A465377AD5AE8F70D646FD3F4432F6CE7B473AF60A00FB18",
+    "restoredOriginalSha256": "E4DF60F884E596FA3F649953D4E0250E150241C723208DFEDC72C688E8D514B5",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/run-baseline.ps1",
+    "afterApplySha256": "CFF660F58CA53DACCDDCCF57B127C775F90FC0C052AEC7F2379B011B4876E80E",
+    "restoredOriginalSha256": "94361876B1F6EF1616632F0AD6D6603D7EC94E636974DD5AF07D3BCA0296C813",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-baseline/run-pixel-probe.ps1",
+    "afterApplySha256": "5E1C9B8544E302E16CB9C91396C34F0661B0BF2AB72B3CBC60FC975D9BF3E1C1",
+    "restoredOriginalSha256": "2D8FEEA7C13856BE36CFF26F4FF728CF897180658F8446D7A88BA47107A6EE1B",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/analyze-results.mjs",
+    "afterApplySha256": "B1A41433A6ECFD56B2FFD557D8175AC739E1F5F3C94154385B0305F8CA751741",
+    "restoredOriginalSha256": "2C41E6032AE201FFF4925BA8C10A49D89C972D1D15CF2859924E0E5FAC10B15B",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/final-manifest.json",
+    "afterApplySha256": "3DF8BA8D5A4EA305F8BBDC22693AE8B9DA5F4EC11134BB6508AD06F4189B40EF",
+    "restoredOriginalSha256": "1405F0194D48E03CBB101950E7C1B3E3E55EBEADD6DF0ADADC6CF731740FC5DA",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/HANDOFF.md",
+    "afterApplySha256": "867FCB2A682F6DB275197740DDE6A64C1B88E516596E72EE32988608153A9039",
+    "restoredOriginalSha256": "D2A5AD77792F16A8F9E682A4B7FF2A31D6CE9BE535DF6320B00A60BDE160CD9A",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/input-evidence.json",
+    "afterApplySha256": "2218AD63232711D486B688E4731E6581EAA872E2E97BAC1654E6B2E50E5BA22C",
+    "restoredOriginalSha256": "87FBB58E93BCE2429C17993360F69D36BE8BA014F67CF84801923AB4238E009D",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/MATRIX.md",
+    "afterApplySha256": "9A8D61F56B9C12D72C3E90D4B7BC65C64EB63C41944E735F0C90A56875D46DF5",
+    "restoredOriginalSha256": "56165F95CCA135EF0C7CC0A8616E8EA62F27FC2DF6F79B7C8A93FF0F003DD65C",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/red-measurement.json",
+    "afterApplySha256": "014B89580A6AAF99C4AC3BF235B29BE0899735265A5AB4F3D6C0B3CB843C4A67",
+    "restoredOriginalSha256": "5CD27D30AE92007C91A83F42ACA14DAA8059A410A4FDB7701C6429F843A0AF73",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/run-series.ps1",
+    "afterApplySha256": "337721ED8861F03725B9A3B3A9AA179DFEC410374957AECFB056187F2406269D",
+    "restoredOriginalSha256": "A976A9B1E40CA1A1F22B2B2E9A2E9694C3793EE4EDAE723922EC6FFDC0219ADD",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/summary.json",
+    "afterApplySha256": "6205EFD11272563C32B0E62D48C120F2110C9220B60B409E9D76745B0624921D",
+    "restoredOriginalSha256": "6826F16B3800577AACB24A2D9F1558B7F4E483F7B503E07287FBEF5E9DF48D8A",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/verify-safety.ps1",
+    "afterApplySha256": "C824FFEEA63AFAD474694710A14E2F63A547ABFBC630D9A75A35D9272391951F",
+    "restoredOriginalSha256": "A51C3E1518A0C242217ED7275A1D503EA3646858CA1760ABB6329A6C9BE699E4",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-causal-fix-r2/write-artifacts.mjs",
+    "afterApplySha256": "AD20D2F1DC013AE556081ED3FFA36FB06A262532BB9BD64916376F6AFA4E2400",
+    "restoredOriginalSha256": "63EFF0CCA267132E7ADF3D61AFBD04E8669F81A4D7BDE2D103DA372E8BBADEED",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-comment-review.md",
+    "afterApplySha256": "5E5C710EADA73B4C4F2E19DF9DFFE0248ED8673CA2688356F78B141CD98F364D",
+    "restoredOriginalSha256": "B20E68B9CE9EC319E0BFA0D1B96076CDBF7915D4FE54D795C22E4F8814187D8B",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-design-decision.md",
+    "afterApplySha256": "334928BB7DF8E4735E32E03E4A42C7B752D70C6E4601B1B35B9261D90A8EF547",
+    "restoredOriginalSha256": "879080859ABCFD4055B62FAE58EAAAB94ACED87A69D905CD0C4754A1C0385CD7",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-design-review.md",
+    "afterApplySha256": "F5E507D33A370627C7E4444411E7BB630679A6302E717D44A1FAB4B6199868F8",
+    "restoredOriginalSha256": "8BEE748F042AFD1A64861767A59F03E908166139DE791B0F3C548E626B0FDC19",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/premise.md",
+    "afterApplySha256": "E11F0B62B354EBF91E937325546FDF085F89AA314B556157F4EF507C52B921EA",
+    "restoredOriginalSha256": "F007E05D31AC1821438D7812A18F527D69A141B279913267CCE973FCA97CC4C3",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-diagnosis-evidence/summary.json",
+    "afterApplySha256": "DE622089366E916CF703BE181F1BB80174DE143A2F47041C7E4C78054568CEF4",
+    "restoredOriginalSha256": "550F1D86D47DDC9F463B85CB4C37E9274A40EBCE751BA9DB4BA9BFC8CD6E8173",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-forensic-evidence.md",
+    "afterApplySha256": "4E39E072F14E87CCF4AF06543A4CCC1CB239583C6942BF78C12138538A09878E",
+    "restoredOriginalSha256": "EEA0B9C467AAA09A4A6CDA2C7CF3CC723317FFB2C5E838FA95F4EAF4C2C84334",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-grounding.md",
+    "afterApplySha256": "E0A65A3057E3A5ED11E9F6328B6602F7A77FB79E65CBF7574BF010C8782D2B63",
+    "restoredOriginalSha256": "5A4AC4D5235E891DF21CD829F6933BF68FACFFA1FFA8741E94BE83DC94F30472",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/.gitignore",
+    "afterApplySha256": "2E75ADE4806E9EC0547464B509F8DEB70E34C1FBD593D30FEE4A978243F2804E",
+    "restoredOriginalSha256": "17E29A2D89A69992BA97B0788C1860A7818E14F40DF75C54B9B19125601EBF17",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/HANDOFF.md",
+    "afterApplySha256": "A26C360B68AF561E0B5B78D5B88D4805D36F59BAB116A7712EF3C6E56DCE3283",
+    "restoredOriginalSha256": "6FF33A68AABCF06E932B006BE21F648B662118A8BFDF0DA38D2E3523E7AA4419",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-screen-fixture.ps1",
+    "afterApplySha256": "497BC03C0D7BB1FD00DEF17F88AAF98F7467F31730934FE687C0FF834B99D34C",
+    "restoredOriginalSha256": "4DBC7D1768EDBCEDB023704AE1A014155C1C047150ED99B8D44625F6FA7E912B",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1",
+    "afterApplySha256": "C9DAC8EAF7F0E8F069D460B91BE3AFA3FD97137CFA6E3858046D429E9DEF1CA1",
+    "restoredOriginalSha256": "25C262359771661C428370FB05722ED692ABD2379C2CB1F56A55BCB94E6B3BA8",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-implementation/verification-environment.ps1",
+    "afterApplySha256": "9CD3D3F9324E002D74A892056438047960D3DB760D99D143BFEFD03D287EE552",
+    "restoredOriginalSha256": "B60548C8A9644B59567A8C94CF8239E2F721EE2F7ABC780E0086FBE5A7DF9166",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-missing.md",
+    "afterApplySha256": "9759E64AADF0931DEFF546B53026C10DF4761673BE843138B230CE5D430C1371",
+    "restoredOriginalSha256": "D8BDED1F3B35E2A5C9D74D72104354D5EB59E05031FE358FE06CD3A2FBDB5487",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-performance-diagnosis.md",
+    "afterApplySha256": "443DEAA44B989AB618F116C596BAA8D074FC315827D56FC2749198E93386296B",
+    "restoredOriginalSha256": "81B3EB7D730FBA952EC5B5371EEE9C2FCA4104A2A3E9E5727D1A093E29CB3F8C",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-decision-r1.md",
+    "afterApplySha256": "C9544243FF5632E899BF0C74B8218DCF72344FD14576CDFC9C0C8D72F82CF4BC",
+    "restoredOriginalSha256": "E2A1ED213296B5C9208D0FF981E43C700A3D11E9826941854C460B230AE975BE",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1/analyze-evidence.mjs",
+    "afterApplySha256": "A47D7E47B5327906D6D13A6DEB5488D1D1C8F4E2AF7C990F14BA373455531ED5",
+    "restoredOriginalSha256": "1A3F43EB4B17E588FB8B3813D199664AC847760BDDDB08444A2DF2F54B0B39C3",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1/final-manifest.json",
+    "afterApplySha256": "E7D3A0413B0CB4E02303980DC9C523686ABC34AB93C96AE3B689C1A975A60F86",
+    "restoredOriginalSha256": "3CFEA9AD2D66217E5830DBB7932BD7661E147E2903C00388C4D646B7B0DEFDA3",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1/fix.diff",
+    "afterApplySha256": "1F3C24AE8DBD828693184F1F5852DFAF058D536BC0E01FAF0A899D33E6DB5098",
+    "restoredOriginalSha256": "C3427E978CDBAC17BB2EF727D5ED32B2BF11728E0A108D345EF6DB0C0F25EEFF",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-fix-r1/HANDOFF.md",
+    "afterApplySha256": "A1E61EA3B721275ADF968D9C50B9402CFF13C8E239F9D63B94315AD7B4902B3D",
+    "restoredOriginalSha256": "39AFBD749DA04FA2E6BE348A6C557EA6C0E03CAD1C875937845E1139DF6BE61F",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-opus-r1.md",
+    "afterApplySha256": "1B435C19997F1C82E37DF38415C3CBD1E196B46A33529950033AAC418D7B42EE",
+    "restoredOriginalSha256": "BD9406CA3715E8156773349F13259562F8109C61476671D98897390EC94C6BAF",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "docs/diagnostics/2026-10-22-toolbar-review-sol-r1.md",
+    "afterApplySha256": "31DFC1144D165C113369AC543AAD273051B71A29E2E91A9DA732B2C4F9FA156A",
+    "restoredOriginalSha256": "D381E776062F34C874486C6B0B113A017CEB2193AF62556AEA4D18E02404B5FB",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "src/KairosCapture/Capture/RegionOverlay.ToolbarDiagnostics.cs",
+    "afterApplySha256": "FEB8A5D795EC535D2DC24EB76E393AA778D77166115B2FD88D93435123000900",
+    "restoredOriginalSha256": "E9A94E9206C6134CD443B6110D7C9C968EA264FA64504DAD640A21D467E4557A",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeReference.cs",
+    "afterApplySha256": "6994FA8EE36B8069D9A47EE2A8C7397DE266F06C15D1F002DCD4E4BE9CA57034",
+    "restoredOriginalSha256": "1740A6887F6D3E8A1EC0E56E66FE6078CF6F3D8A5602B1FAF875518CA8149853",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarProbeRegressionChecks.cs",
+    "afterApplySha256": "9B34D20CB9FAD15C38A472E10A8CC1D8421A761951BA1C98A53122AB6ED003E2",
+    "restoredOriginalSha256": "CC1FEE0CB16697E57E4814CF5914DC879387C453E55A0B9F401A2A4D0E1CF994",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "src/KairosCapture/Capture/ToolbarScreenProbe.cs",
+    "afterApplySha256": "F82326637FD6500FD915F7E2A7CC3355ED07A042F34F76DB14DA77C87771B9CC",
+    "restoredOriginalSha256": "4BACE6BF62CCACB93B48A725B4E1CADBF42A5BF61E43DDEEBD9F0E234314F110",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/CompleteCallbackMeasurement.cs",
+    "afterApplySha256": "7913094F8C7727924A3D878C1C1E18C1BFABBC32176C9B1FCBEB3F8DD2A20C6D",
+    "restoredOriginalSha256": "F7246F8B92754E9CA0795E141A6E5C979F199622E114912BCEBB49FBF30E1B9E",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/FullReferenceBaseline.cs",
+    "afterApplySha256": "A3E863350C60C9DCACB648991CB733AD676173F90C6B6015CD18040907AE4237",
+    "restoredOriginalSha256": "E28CD79276228BE8E1B194DE6291302067893F8EA36FD8E1F6DB13738971463A",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/Program.cs",
+    "afterApplySha256": "C702CBD8A1FD7FBFB7E59539E8E9D68EC3B53AF0BA4E4DB93E966B57A8ECA94C",
+    "restoredOriginalSha256": "7DD97CAA8A226644168962B15B0F5D594A5B94D528B0F159A50CF2932A7696D2",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/Round1Reference.cs",
+    "afterApplySha256": "5F28400C5B88249DE250F741A2B8A3C40299381BB526EF342880F199056ADF0C",
+    "restoredOriginalSha256": "48F96131D57B2CB439FA977A3D8D3F9AA85301492830F5FA56E1E6D8FA919EE7",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  },
+  {
+    "path": "tests/ToolbarProbeFixture/ToolbarProbeFixture.csproj",
+    "afterApplySha256": "61420D3288C1C29CFAFBA3A8CF0DC3379D90C774C1B7A738F087D7F3EE3EA69E",
+    "restoredOriginalSha256": "E9274BA308386AF4DD784F9EC5C8DF25961D825B27121671CE3928FF8A6F076D",
+    "reason": "Undo Git core.autocrlf smudge only, byte identity checked against pre-stash snapshot."
+  }
+]

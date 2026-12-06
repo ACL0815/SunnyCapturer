@@ -1,0 +1,6473 @@
+{
+  "plannedProcesses": 5,
+  "completedProcesses": 3,
+  "acceptedProcesses": 2,
+  "failures": [
+    {
+      "command": "fixture-03",
+      "exit": 1,
+      "error": "System.InvalidOperationException: Foreground guard failed. Stop all native fixture execution without restoration.\r\n   at Program.Require(Boolean value, String message) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 362\r\n   at Program.GuardSafety() in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 359\r\n   at Program.Pump(Int32 milliseconds) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 353\r\n   at Program.Main(String[] args) in C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-9284634e\\tests\\ToolbarProbeFixture\\Program.cs:line 125"
+    }
+  ],
+  "retainedFailedRunMeasurements": [
+    {
+      "run": "fixture-03",
+      "scenes": {
+        "completeCallbacks": [
+          {
+            "round": 0,
+            "variant": "product",
+            "maximumOperationMs": 34.9725,
+            "wallMs": 236.9527,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 1.4502
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 16.8712
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 34.9725
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.4675
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.4301
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 11.2353
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.3952
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0199
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0095
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 5.624
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0229
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0067
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0108
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 7.5003
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0322
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0084
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.5815
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0073
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.1273
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.4667
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 16.0707
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.2544
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.1445
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0198
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0217
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0208
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 13.5211
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.1013
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.018
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0029
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 1.7104
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 3.4813
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0068
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0069
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 8.1764
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0521
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0096
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.013
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 7.8801
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0405
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0137
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0128
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 7.2772
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0317
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0102
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0113
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.4344
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0046
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0037
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 4.7142
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0287
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 34.2945,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 11.2229,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 5.6112,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.4845,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.5745,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 3.4723,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 8.1605,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.8632,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.2636,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.4241,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 0,
+            "variant": "round1",
+            "maximumOperationMs": 44.777,
+            "wallMs": 198.3714,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0212
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 6.4617
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 44.777
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.4475
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.3988
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.1572
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0275
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0098
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0097
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 5.2063
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0438
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0061
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0027
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0062
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0085
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 6.5111
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0298
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0061
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0074
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.7599
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0118
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.1736
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0071
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.1836
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.026
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0203
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.1224
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 13.1759
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0486
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 1.5729
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 28.9989
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0101
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 5.2878
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0256
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0066
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0084
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.0635
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0213
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0097
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 6.2853
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0267
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0096
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.3926
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0074
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0055
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0059
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.215
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0143
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 44.189,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.1456,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 5.197,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.5015,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.7519,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 28.9869,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 5.2782,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.0536,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.2737,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.3856,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "variant": "round1",
+            "maximumOperationMs": 36.1724,
+            "wallMs": 174.4209,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.1386
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.019
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0079
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.4032
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 28.1605
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0082
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0119
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.2099
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0396
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0117
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 5.461
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0217
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0063
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0088
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 5.7427
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0205
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0085
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 0.9609
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0052
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0035
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0038
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.1003
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0334
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 14.3272
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.009
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.8003
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 36.1724
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.035
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0162
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 5.9927
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0236
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.008
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0096
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 5.4725
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0301
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0103
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.011
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 5.5312
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0257
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.01
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0215
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.9243
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0649
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0033
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0054
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0039
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.6762
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0485
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 28.1148,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.199,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 5.4512,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.7327,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 0.9563,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 36.1389,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 5.9804,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 5.4625,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.5213,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.9127,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "variant": "product",
+            "maximumOperationMs": 14.0986,
+            "wallMs": 129.4748,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0178
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 1.6279
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 3.6772
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0134
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0384
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 5.8154
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0571
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0374
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0269
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 6.5034
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0243
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0088
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 5.7781
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0229
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0063
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.008
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 0.9485
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0052
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0036
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0063
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.0986
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0192
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0244
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 13.6694
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 1.6777
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 3.4897
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 5.9555
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0321
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0086
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0124
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.4719
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0387
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0095
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0137
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 7.6447
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0499
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0135
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0113
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.1905
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0071
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0041
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0041
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 0.7831
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0119
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 3.5651,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 5.8038,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.4883,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.7681,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 0.9436,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 3.4658,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 5.9423,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.4585,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.6314,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.1839,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "variant": "product",
+            "maximumOperationMs": 16.5566,
+            "wallMs": 152.5422,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0234
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0088
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0055
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.1377
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 4.0361
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0189
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0171
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.9187
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.1296
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0265
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0143
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 7.2946
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0291
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0084
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0119
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 7.27
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.051
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0233
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0516
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.7912
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.015
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0119
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0062
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 16.5566
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0316
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0321
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 16.3678
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0115
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.2502
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 8.9726
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0145
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0128
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 7.8385
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0289
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0058
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0082
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.6091
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0282
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.006
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0088
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 7.2643
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0264
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0099
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.5202
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0138
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0053
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0043
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 0.8035
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0749
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 4.0233,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.9039,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.2818,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.2579,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.7733,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 8.9482,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.8288,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.5979,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.2534,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.5092,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "variant": "round1",
+            "maximumOperationMs": 38.1303,
+            "wallMs": 195.7784,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0115
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0067
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0027
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 1.44
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 37.7507
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0973
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0164
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.7093
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0408
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0105
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0136
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 6.7342
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0294
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.011
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0124
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 7.394
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0333
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.013
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0215
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.3254
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0391
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0082
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0069
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.8712
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0241
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0372
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 14.7975
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0086
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.3721
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 38.1303
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.01
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 6.1258
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.1138
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0122
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0041
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0124
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0131
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.6936
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0317
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0073
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.009
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 5.6315
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0273
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0362
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.011
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.078
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0066
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0046
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0049
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 0.8036
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0145
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 37.7362,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.6941,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.7218,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.3799,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.3159,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 38.114,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.115,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.6826,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.6209,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.0724,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "variant": "round1",
+            "maximumOperationMs": 39.9109,
+            "wallMs": 208.5035,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.061
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.2157
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 39.9109
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0284
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0125
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 5.5634
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0216
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 6.5569
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0204
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0068
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0104
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 5.8787
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0215
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0066
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 0.9202
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0058
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0041
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0044
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 17.409
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.1497
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0492
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0054
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0304
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 15.5178
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0658
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.384
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 39.8541
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0155
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.015
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 8.2329
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0488
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0123
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 7.0577
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0274
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0112
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 6.5679
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0218
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0072
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0087
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.6936
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0212
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0169
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0079
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.2084
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0199
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 39.8715,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 5.552,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.5479,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.8696,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 0.9154,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 39.8317,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 8.2182,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.0445,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.5568,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.6799,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "variant": "product",
+            "maximumOperationMs": 15.0488,
+            "wallMs": 152.6901,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0157
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.0397
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 4.8968
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0201
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0181
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.38
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.04
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0367
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.053
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 6.6565
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0305
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0076
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 6.7117
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0249
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0062
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0086
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.1429
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.008
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0062
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0053
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 15.0488
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.019
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0386
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0297
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0039
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0417
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 14.7982
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.2429
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.179
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 10.21
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0629
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0238
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 7.9364
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.038
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0112
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.9065
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.1352
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0165
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0179
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 7.7317
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.028
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0187
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.3492
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0101
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0068
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0058
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.1165
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0178
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 4.8768,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.3671,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.6373,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.7002,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.135,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 10.1906,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.9238,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.8963,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.7181,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.3382,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "variant": "product",
+            "maximumOperationMs": 15.6274,
+            "wallMs": 138.4668,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0232
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 1.8959
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 3.6906
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0313
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0206
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 7.3754
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.032
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0094
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0127
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 7.5427
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0395
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0248
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0133
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 8.0772
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0249
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0089
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0092
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.8303
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0205
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.006
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0087
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 15.6274
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0332
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0341
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0167
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0185
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 14.8713
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0073
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.1181
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 4.7448
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 7.4055
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.048
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0178
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0121
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.1154
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0201
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0051
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.008
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 6.3486
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0195
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0057
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.3421
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0096
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0067
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0056
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.1326
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0215
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 3.6748,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.3569,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.5298,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 8.0659,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.7755,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 4.7279,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.3944,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.1044,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.3404,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.3335,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 4,
+            "variant": "round1",
+            "maximumOperationMs": 42.6058,
+            "wallMs": 207.7047,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0184
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.1048
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 42.6058
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0182
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0101
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.2989
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0204
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0068
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.01
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 6.6667
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0259
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0115
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 7.5301
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0275
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0144
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0233
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 2.0493
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.1178
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0099
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0041
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0056
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 16.9429
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.2804
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.2267
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 16.0702
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0085
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 2.6572
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 37.5316
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.073
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0249
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 6.9182
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0523
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0103
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0182
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.659
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0336
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.015
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0136
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 5.6636
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0194
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0057
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0075
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.0891
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0126
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.006
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0065
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 0.9571
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0153
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 42.5929,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.289,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.6559,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.5178,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 2.0331,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 37.5123,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.9021,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.643,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 5.6489,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.0813,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "variant": "round1",
+            "maximumOperationMs": 33.4655,
+            "wallMs": 185.6145,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0158
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.8726
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 30.5608
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0844
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0188
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 7.2371
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0281
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 7.4094
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0299
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0076
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0109
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 6.2259
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0227
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.01
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0083
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 0.952
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0057
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0044
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0044
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.4607
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0451
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0226
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0029
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0138
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 15.2235
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0572
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 3.6973
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 33.4655
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0241
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0125
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 7.0459
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.043
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0081
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0143
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 7.3886
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0276
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0079
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 7.2867
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0311
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0075
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0092
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.3497
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0063
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0057
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0046
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.5116
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0821
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 30.5399,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.2232,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.3967,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.214,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 0.9472,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 33.4458,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 7.0349,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 7.3773,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 7.2758,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.3441,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          },
+          {
+            "round": 5,
+            "variant": "product",
+            "maximumOperationMs": 14.7384,
+            "wallMs": 123.6722,
+            "callbacks": [
+              {
+                "Priority": "Send",
+                "Stages": [],
+                "ms": 0.0136
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "dispatch",
+                  "build-setup"
+                ],
+                "ms": 2.084
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-prepare"
+                ],
+                "ms": 4.4375
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0121
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0097
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-0"
+                ],
+                "ms": 6.7037
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0279
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0067
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0108
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-1"
+                ],
+                "ms": 5.7892
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0275
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0093
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0111
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-scene-patch-2"
+                ],
+                "ms": 6.8798
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0297
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0067
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0117
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "build-assemble"
+                ],
+                "ms": 1.0989
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0101
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0091
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0045
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "queue-native"
+                ],
+                "ms": 14.7384
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0239
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0211
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "native-continuation"
+                ],
+                "ms": 14.1866
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0629
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0109
+              },
+              {
+                "Priority": "Input",
+                "Stages": [],
+                "ms": 0.0038
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-setup",
+                  "recheck-setup"
+                ],
+                "ms": 1.9657
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-prepare"
+                ],
+                "ms": 3.9212
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0318
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.015
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-0"
+                ],
+                "ms": 6.0584
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0426
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0076
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0172
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-1"
+                ],
+                "ms": 6.6561
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0276
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0079
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0126
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-scene-patch-2"
+                ],
+                "ms": 6.5733
+              },
+              {
+                "Priority": "Render",
+                "Stages": [],
+                "ms": 0.0352
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0075
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0114
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "recheck-assemble"
+                ],
+                "ms": 1.1108
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0108
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0053
+              },
+              {
+                "Priority": "Background",
+                "Stages": [],
+                "ms": 0.0134
+              },
+              {
+                "Priority": "Background",
+                "Stages": [
+                  "final-comparison"
+                ],
+                "ms": 1.0949
+              },
+              {
+                "Priority": "ApplicationIdle",
+                "Stages": [],
+                "ms": 0.0154
+              }
+            ],
+            "costs": [
+              {
+                "Stage": "prepare",
+                "Milliseconds": 4.4075,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.6917,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 5.7769,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.8664,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.091,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "prepare",
+                "Milliseconds": 3.9087,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-0",
+                "Milliseconds": 6.0419,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-1",
+                "Milliseconds": 6.6424,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "scene-patch-2",
+                "Milliseconds": 6.5595,
+                "RenderedPixels": 1024,
+                "BufferedPixels": 54000,
+                "Completed": true
+              },
+              {
+                "Stage": "assemble",
+                "Milliseconds": 1.1048,
+                "RenderedPixels": 0,
+                "BufferedPixels": 54000,
+                "Completed": true
+              }
+            ]
+          }
+        ],
+        "largeCompleteCallbacks": []
+      },
+      "scenarios": {
+        "drawn": {
+          "Sequence": 1,
+          "Verdict": "Drawn",
+          "Reason": "None",
+          "Drawn": true,
+          "Discriminative": 2906,
+          "Present": 2896,
+          "Absent": 0,
+          "ControlsMatched": 0,
+          "Before": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "After": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "Code": 0,
+          "CaptureMs": 27.7639
+        },
+        "missing": {
+          "Sequence": 2,
+          "Verdict": "Missing",
+          "Reason": "None",
+          "Drawn": false,
+          "Discriminative": 2906,
+          "Present": 0,
+          "Absent": 2906,
+          "ControlsMatched": 2,
+          "Before": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "After": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "Code": 0,
+          "CaptureMs": 47.3023
+        },
+        "ambiguous": {
+          "Sequence": 3,
+          "Verdict": "Ambiguous",
+          "Reason": "MixedPixels",
+          "Drawn": null,
+          "Discriminative": 2906,
+          "Present": 1823,
+          "Absent": 1081,
+          "ControlsMatched": 0,
+          "Before": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "After": {
+            "Geometry": {
+              "Window": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Client": {
+                "Status": "Known",
+                "X": 0,
+                "Y": 0,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "ClientScreen": {
+                "Status": "Known",
+                "X": 24,
+                "Y": 24,
+                "Width": 1024,
+                "Height": 640,
+                "Code": 0
+              },
+              "Visible": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              },
+              "Iconic": {
+                "Status": "Known",
+                "Value": 0,
+                "Code": 0
+              },
+              "WindowDpi": {
+                "Status": "Known",
+                "Value": 96,
+                "Code": 0
+              },
+              "MonitorStatus": "Known",
+              "MonitorCode": 0,
+              "Monitors": [
+                {
+                  "Index": 0,
+                  "Primary": true,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1600,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 0,
+                    "Width": 3840,
+                    "Height": 1552,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 96,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 1,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": -3840,
+                    "Y": 541,
+                    "Width": 3840,
+                    "Height": 2088,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 144,
+                    "Code": 0
+                  }
+                },
+                {
+                  "Index": 2,
+                  "Primary": false,
+                  "Bounds": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2160,
+                    "Code": 0
+                  },
+                  "Workarea": {
+                    "Status": "Known",
+                    "X": 0,
+                    "Y": 1600,
+                    "Width": 3840,
+                    "Height": 2040,
+                    "Code": 0
+                  },
+                  "DpiX": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  },
+                  "DpiY": {
+                    "Status": "Known",
+                    "Value": 240,
+                    "Code": 0
+                  }
+                }
+              ],
+              "ProcessAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "ThreadAwareness": {
+                "Status": "Known",
+                "Value": 2,
+                "Code": 0
+              },
+              "PerMonitorV2": {
+                "Status": "Known",
+                "Value": 1,
+                "Code": 0
+              }
+            },
+            "Cloaked": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Topmost": {
+              "Status": "Known",
+              "Value": 1,
+              "Code": 0
+            },
+            "Foreground": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "ForegroundOwnProcess": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            },
+            "Occluded": {
+              "Status": "Known",
+              "Value": 0,
+              "Code": 0
+            }
+          },
+          "Code": 0,
+          "CaptureMs": 40.7906
+        }
+      },
+      "foregroundUnchanged": false
+    }
+  ],
+  "scenes": {
+    "completeCallbacks": {
+      "round1": {
+        "warmMaximumOperationMs": {
+          "n": 10,
+          "median": 56.753299999999996,
+          "min": 33.0663,
+          "max": 85.5752
+        },
+        "firstUseMaximumOperationMs": {
+          "n": 2,
+          "median": 67.88385,
+          "min": 57.0709,
+          "max": 78.6968
+        },
+        "coldFirstVariantMaximumOperationMs": {
+          "n": 1,
+          "median": 78.6968,
+          "min": 78.6968,
+          "max": 78.6968
+        },
+        "warmWholeBuildNativeRecheckWallMs": {
+          "n": 10,
+          "median": 324.9765,
+          "min": 177.6004,
+          "max": 403.2175
+        },
+        "stages": {
+          "dispatch": {
+            "n": 10,
+            "median": 2.26915,
+            "min": 1.5436,
+            "max": 18.4866
+          },
+          "build-setup": {
+            "n": 10,
+            "median": 2.26915,
+            "min": 1.5436,
+            "max": 18.4866
+          },
+          "build-prepare": {
+            "n": 10,
+            "median": 49.7684,
+            "min": 33.0663,
+            "max": 85.5752
+          },
+          "build-scene-patch-0": {
+            "n": 10,
+            "median": 8.740200000000002,
+            "min": 5.5131,
+            "max": 16.8835
+          },
+          "build-scene-patch-1": {
+            "n": 10,
+            "median": 9.793199999999999,
+            "min": 5.3844,
+            "max": 23.163
+          },
+          "build-scene-patch-2": {
+            "n": 10,
+            "median": 8.8701,
+            "min": 5.7329,
+            "max": 14.9324
+          },
+          "build-assemble": {
+            "n": 10,
+            "median": 1.4285,
+            "min": 0.9883,
+            "max": 5.7507
+          },
+          "queue-native": {
+            "n": 10,
+            "median": 20.73545,
+            "min": 14.4394,
+            "max": 71.9522
+          },
+          "native-continuation": {
+            "n": 10,
+            "median": 16.6455,
+            "min": 13.4141,
+            "max": 18.0329
+          },
+          "recheck-setup": {
+            "n": 10,
+            "median": 2.23055,
+            "min": 1.8017,
+            "max": 4.8422
+          },
+          "recheck-prepare": {
+            "n": 10,
+            "median": 56.657,
+            "min": 31.3764,
+            "max": 84.6037
+          },
+          "recheck-scene-patch-0": {
+            "n": 10,
+            "median": 7.7659,
+            "min": 6.6695,
+            "max": 10.981
+          },
+          "recheck-scene-patch-1": {
+            "n": 10,
+            "median": 12.325099999999999,
+            "min": 5.1019,
+            "max": 33.5035
+          },
+          "recheck-scene-patch-2": {
+            "n": 10,
+            "median": 8.50045,
+            "min": 4.9361,
+            "max": 32.0953
+          },
+          "recheck-assemble": {
+            "n": 10,
+            "median": 1.4252500000000001,
+            "min": 1.1765,
+            "max": 6.1423
+          },
+          "final-comparison": {
+            "n": 10,
+            "median": 1.2924,
+            "min": 0.7633,
+            "max": 2.2285
+          }
+        },
+        "initialPrepareComponentMs": {
+          "n": 10,
+          "median": 49.7423,
+          "min": 33.0402,
+          "max": 85.5558
+        },
+        "recheckPrepareComponentMs": {
+          "n": 10,
+          "median": 56.632999999999996,
+          "min": 31.3633,
+          "max": 84.5862
+        },
+        "validationCallsPerPair": [
+          26
+        ],
+        "warmObservations": [
+          {
+            "run": "fixture-01",
+            "round": 1,
+            "maximumOperationMs": 33.0663,
+            "wallMs": 177.6004
+          },
+          {
+            "run": "fixture-01",
+            "round": 2,
+            "maximumOperationMs": 40.1978,
+            "wallMs": 207.924
+          },
+          {
+            "run": "fixture-01",
+            "round": 3,
+            "maximumOperationMs": 43.9343,
+            "wallMs": 209.5794
+          },
+          {
+            "run": "fixture-01",
+            "round": 4,
+            "maximumOperationMs": 84.2124,
+            "wallMs": 383.2649
+          },
+          {
+            "run": "fixture-01",
+            "round": 5,
+            "maximumOperationMs": 50.5601,
+            "wallMs": 339.5535
+          },
+          {
+            "run": "fixture-02",
+            "round": 1,
+            "maximumOperationMs": 62.7539,
+            "wallMs": 310.3995
+          },
+          {
+            "run": "fixture-02",
+            "round": 2,
+            "maximumOperationMs": 85.5752,
+            "wallMs": 403.2175
+          },
+          {
+            "run": "fixture-02",
+            "round": 3,
+            "maximumOperationMs": 84.6037,
+            "wallMs": 340.1031
+          },
+          {
+            "run": "fixture-02",
+            "round": 4,
+            "maximumOperationMs": 63.1801,
+            "wallMs": 339.5768
+          },
+          {
+            "run": "fixture-02",
+            "round": 5,
+            "maximumOperationMs": 50.7527,
+            "wallMs": 266.2943
+          }
+        ],
+        "firstObservations": [
+          {
+            "run": "fixture-01",
+            "maximumOperationMs": 57.0709,
+            "wallMs": 215.4413
+          },
+          {
+            "run": "fixture-02",
+            "maximumOperationMs": 78.6968,
+            "wallMs": 326.7346
+          }
+        ]
+      },
+      "product": {
+        "warmMaximumOperationMs": {
+          "n": 10,
+          "median": 20.2969,
+          "min": 15.5412,
+          "max": 42.1052
+        },
+        "firstUseMaximumOperationMs": {
+          "n": 2,
+          "median": 28.55485,
+          "min": 20.8341,
+          "max": 36.2756
+        },
+        "coldFirstVariantMaximumOperationMs": {
+          "n": 1,
+          "median": 36.2756,
+          "min": 36.2756,
+          "max": 36.2756
+        },
+        "warmWholeBuildNativeRecheckWallMs": {
+          "n": 10,
+          "median": 190.29415,
+          "min": 134.641,
+          "max": 287.4861
+        },
+        "stages": {
+          "dispatch": {
+            "n": 10,
+            "median": 2.42135,
+            "min": 1.599,
+            "max": 6.578
+          },
+          "build-setup": {
+            "n": 10,
+            "median": 2.42135,
+            "min": 1.599,
+            "max": 6.578
+          },
+          "build-prepare": {
+            "n": 10,
+            "median": 4.83045,
+            "min": 3.2691,
+            "max": 18.4866
+          },
+          "build-scene-patch-0": {
+            "n": 10,
+            "median": 8.004900000000001,
+            "min": 6.7825,
+            "max": 12.0643
+          },
+          "build-scene-patch-1": {
+            "n": 10,
+            "median": 7.28645,
+            "min": 6.6203,
+            "max": 19.9846
+          },
+          "build-scene-patch-2": {
+            "n": 10,
+            "median": 8.3377,
+            "min": 6.5834,
+            "max": 23.2937
+          },
+          "build-assemble": {
+            "n": 10,
+            "median": 1.53565,
+            "min": 1.1055,
+            "max": 7.349
+          },
+          "queue-native": {
+            "n": 10,
+            "median": 18.34725,
+            "min": 13.8535,
+            "max": 42.1052
+          },
+          "native-continuation": {
+            "n": 10,
+            "median": 16.41115,
+            "min": 13.7299,
+            "max": 20.0147
+          },
+          "recheck-setup": {
+            "n": 10,
+            "median": 2.10535,
+            "min": 1.7037,
+            "max": 3.1766
+          },
+          "recheck-prepare": {
+            "n": 10,
+            "median": 4.78185,
+            "min": 4.2643,
+            "max": 11.6398
+          },
+          "recheck-scene-patch-0": {
+            "n": 10,
+            "median": 9.35725,
+            "min": 5.656,
+            "max": 25.0962
+          },
+          "recheck-scene-patch-1": {
+            "n": 10,
+            "median": 7.36,
+            "min": 6.3814,
+            "max": 19.2622
+          },
+          "recheck-scene-patch-2": {
+            "n": 10,
+            "median": 9.59345,
+            "min": 6.3163,
+            "max": 40.3925
+          },
+          "recheck-assemble": {
+            "n": 10,
+            "median": 1.5192,
+            "min": 0.8706,
+            "max": 14.3799
+          },
+          "final-comparison": {
+            "n": 10,
+            "median": 1.32015,
+            "min": 0.7651,
+            "max": 8.4122
+          }
+        },
+        "initialPrepareComponentMs": {
+          "n": 10,
+          "median": 4.81235,
+          "min": 3.2586,
+          "max": 18.47
+        },
+        "recheckPrepareComponentMs": {
+          "n": 10,
+          "median": 4.7278,
+          "min": 4.2509,
+          "max": 11.6194
+        },
+        "validationCallsPerPair": [
+          26
+        ],
+        "warmObservations": [
+          {
+            "run": "fixture-01",
+            "round": 1,
+            "maximumOperationMs": 15.5412,
+            "wallMs": 136.9228
+          },
+          {
+            "run": "fixture-01",
+            "round": 2,
+            "maximumOperationMs": 16.6948,
+            "wallMs": 134.641
+          },
+          {
+            "run": "fixture-01",
+            "round": 3,
+            "maximumOperationMs": 17.3001,
+            "wallMs": 151.7238
+          },
+          {
+            "run": "fixture-01",
+            "round": 4,
+            "maximumOperationMs": 16.3141,
+            "wallMs": 188.6734
+          },
+          {
+            "run": "fixture-01",
+            "round": 5,
+            "maximumOperationMs": 17.2381,
+            "wallMs": 160.9875
+          },
+          {
+            "run": "fixture-02",
+            "round": 1,
+            "maximumOperationMs": 42.1052,
+            "wallMs": 256.1588
+          },
+          {
+            "run": "fixture-02",
+            "round": 2,
+            "maximumOperationMs": 23.2937,
+            "wallMs": 246.9185
+          },
+          {
+            "run": "fixture-02",
+            "round": 3,
+            "maximumOperationMs": 26.299,
+            "wallMs": 226.059
+          },
+          {
+            "run": "fixture-02",
+            "round": 4,
+            "maximumOperationMs": 40.3925,
+            "wallMs": 287.4861
+          },
+          {
+            "run": "fixture-02",
+            "round": 5,
+            "maximumOperationMs": 24.6027,
+            "wallMs": 191.9149
+          }
+        ],
+        "firstObservations": [
+          {
+            "run": "fixture-01",
+            "maximumOperationMs": 36.2756,
+            "wallMs": 244.8617
+          },
+          {
+            "run": "fixture-02",
+            "maximumOperationMs": 20.8341,
+            "wallMs": 195.9311
+          }
+        ]
+      }
+    },
+    "largeCompleteCallbacks": {
+      "round1": {
+        "warmMaximumOperationMs": {
+          "n": 10,
+          "median": 23.54485,
+          "min": 15.5056,
+          "max": 35.2367
+        },
+        "firstUseMaximumOperationMs": {
+          "n": 2,
+          "median": 43.8569,
+          "min": 28.9697,
+          "max": 58.7441
+        },
+        "coldFirstVariantMaximumOperationMs": {
+          "n": 1,
+          "median": 58.7441,
+          "min": 58.7441,
+          "max": 58.7441
+        },
+        "warmWholeBuildNativeRecheckWallMs": {
+          "n": 10,
+          "median": 110.43375,
+          "min": 87.5349,
+          "max": 151.2917
+        },
+        "stages": {
+          "dispatch": {
+            "n": 10,
+            "median": 1.95805,
+            "min": 1.4062,
+            "max": 3.2823
+          },
+          "build-setup": {
+            "n": 10,
+            "median": 1.95805,
+            "min": 1.4062,
+            "max": 3.2823
+          },
+          "build-prepare": {
+            "n": 10,
+            "median": 22.64725,
+            "min": 15.5056,
+            "max": 31.6241
+          },
+          "build-scene-patch-0": {
+            "n": 10,
+            "median": 6.19295,
+            "min": 5.4742,
+            "max": 12.0587
+          },
+          "build-scene-patch-1": {
+            "n": 10,
+            "median": 5.9811,
+            "min": 5.1106,
+            "max": 7.2777
+          },
+          "build-scene-patch-2": {
+            "n": 10,
+            "median": 6.28845,
+            "min": 5.4082,
+            "max": 7.8099
+          },
+          "build-assemble": {
+            "n": 10,
+            "median": 1.2015,
+            "min": 0.8753,
+            "max": 1.6074
+          },
+          "queue-native": {
+            "n": 10,
+            "median": 0.4986,
+            "min": 0.3921,
+            "max": 0.8346
+          },
+          "recheck-setup": {
+            "n": 10,
+            "median": 1.5826,
+            "min": 1.1903,
+            "max": 4.9761
+          },
+          "recheck-prepare": {
+            "n": 10,
+            "median": 21.2299,
+            "min": 12.8117,
+            "max": 35.2367
+          },
+          "recheck-scene-patch-0": {
+            "n": 10,
+            "median": 6.472300000000001,
+            "min": 5.7972,
+            "max": 7.683
+          },
+          "recheck-scene-patch-1": {
+            "n": 10,
+            "median": 6.4285,
+            "min": 4.8925,
+            "max": 10.1241
+          },
+          "recheck-scene-patch-2": {
+            "n": 10,
+            "median": 6.6114,
+            "min": 5.3181,
+            "max": 7.6875
+          },
+          "recheck-assemble": {
+            "n": 10,
+            "median": 1.30515,
+            "min": 1.1396,
+            "max": 1.6841
+          },
+          "final-comparison": {
+            "n": 10,
+            "median": 1.1778,
+            "min": 0.8209,
+            "max": 2.4125
+          }
+        },
+        "initialPrepareComponentMs": {
+          "n": 10,
+          "median": 22.6359,
+          "min": 15.4965,
+          "max": 31.6109
+        },
+        "recheckPrepareComponentMs": {
+          "n": 10,
+          "median": 21.21815,
+          "min": 12.801,
+          "max": 35.2251
+        },
+        "validationCallsPerPair": [
+          26
+        ],
+        "warmObservations": [
+          {
+            "run": "fixture-01",
+            "round": 1,
+            "maximumOperationMs": 25.7729,
+            "wallMs": 116.4323
+          },
+          {
+            "run": "fixture-01",
+            "round": 2,
+            "maximumOperationMs": 23.3537,
+            "wallMs": 104.7344
+          },
+          {
+            "run": "fixture-01",
+            "round": 3,
+            "maximumOperationMs": 24.728,
+            "wallMs": 107.8853
+          },
+          {
+            "run": "fixture-01",
+            "round": 4,
+            "maximumOperationMs": 23.736,
+            "wallMs": 106.9626
+          },
+          {
+            "run": "fixture-01",
+            "round": 5,
+            "maximumOperationMs": 27.5168,
+            "wallMs": 117.0696
+          },
+          {
+            "run": "fixture-02",
+            "round": 1,
+            "maximumOperationMs": 35.2367,
+            "wallMs": 151.2917
+          },
+          {
+            "run": "fixture-02",
+            "round": 2,
+            "maximumOperationMs": 16.3734,
+            "wallMs": 126.4819
+          },
+          {
+            "run": "fixture-02",
+            "round": 3,
+            "maximumOperationMs": 15.5056,
+            "wallMs": 87.5349
+          },
+          {
+            "run": "fixture-02",
+            "round": 4,
+            "maximumOperationMs": 22.8659,
+            "wallMs": 99.8797
+          },
+          {
+            "run": "fixture-02",
+            "round": 5,
+            "maximumOperationMs": 18.0626,
+            "wallMs": 112.9822
+          }
+        ],
+        "firstObservations": [
+          {
+            "run": "fixture-01",
+            "maximumOperationMs": 28.9697,
+            "wallMs": 120.6886
+          },
+          {
+            "run": "fixture-02",
+            "maximumOperationMs": 58.7441,
+            "wallMs": 230.6565
+          }
+        ]
+      },
+      "product": {
+        "warmMaximumOperationMs": {
+          "n": 10,
+          "median": 7.1072500000000005,
+          "min": 6.6381,
+          "max": 42.8089
+        },
+        "firstUseMaximumOperationMs": {
+          "n": 2,
+          "median": 22.712850000000003,
+          "min": 16.9323,
+          "max": 28.4934
+        },
+        "coldFirstVariantMaximumOperationMs": {
+          "n": 1,
+          "median": 28.4934,
+          "min": 28.4934,
+          "max": 28.4934
+        },
+        "warmWholeBuildNativeRecheckWallMs": {
+          "n": 10,
+          "median": 72.7679,
+          "min": 65.272,
+          "max": 161.6991
+        },
+        "stages": {
+          "dispatch": {
+            "n": 10,
+            "median": 1.99905,
+            "min": 1.4223,
+            "max": 3.2822
+          },
+          "build-setup": {
+            "n": 10,
+            "median": 1.99905,
+            "min": 1.4223,
+            "max": 3.2822
+          },
+          "build-prepare": {
+            "n": 10,
+            "median": 3.22785,
+            "min": 2.8609,
+            "max": 6.165
+          },
+          "build-scene-patch-0": {
+            "n": 10,
+            "median": 6.4807500000000005,
+            "min": 4.9539,
+            "max": 10.3191
+          },
+          "build-scene-patch-1": {
+            "n": 10,
+            "median": 6.3911999999999995,
+            "min": 5.6413,
+            "max": 42.8089
+          },
+          "build-scene-patch-2": {
+            "n": 10,
+            "median": 6.0535499999999995,
+            "min": 5.5317,
+            "max": 8.0992
+          },
+          "build-assemble": {
+            "n": 10,
+            "median": 1.52745,
+            "min": 1.0526,
+            "max": 18.0857
+          },
+          "queue-native": {
+            "n": 10,
+            "median": 0.5339,
+            "min": 0.3766,
+            "max": 0.7089
+          },
+          "recheck-setup": {
+            "n": 10,
+            "median": 1.6992500000000001,
+            "min": 1.1883,
+            "max": 2.0348
+          },
+          "recheck-prepare": {
+            "n": 10,
+            "median": 2.94315,
+            "min": 2.4268,
+            "max": 3.9662
+          },
+          "recheck-scene-patch-0": {
+            "n": 10,
+            "median": 6.41305,
+            "min": 5.5416,
+            "max": 7.1905
+          },
+          "recheck-scene-patch-1": {
+            "n": 10,
+            "median": 6.0622,
+            "min": 5.2592,
+            "max": 6.7754
+          },
+          "recheck-scene-patch-2": {
+            "n": 10,
+            "median": 6.731199999999999,
+            "min": 4.7824,
+            "max": 14.8593
+          },
+          "recheck-assemble": {
+            "n": 10,
+            "median": 1.2469,
+            "min": 1.0531,
+            "max": 5.3955
+          },
+          "final-comparison": {
+            "n": 10,
+            "median": 1.0503,
+            "min": 0.7189,
+            "max": 1.2608
+          }
+        },
+        "initialPrepareComponentMs": {
+          "n": 10,
+          "median": 3.20155,
+          "min": 2.8502,
+          "max": 6.1353
+        },
+        "recheckPrepareComponentMs": {
+          "n": 10,
+          "median": 2.93105,
+          "min": 2.4162,
+          "max": 3.9526
+        },
+        "validationCallsPerPair": [
+          26
+        ],
+        "warmObservations": [
+          {
+            "run": "fixture-01",
+            "round": 1,
+            "maximumOperationMs": 7.6748,
+            "wallMs": 70.4632
+          },
+          {
+            "run": "fixture-01",
+            "round": 2,
+            "maximumOperationMs": 7.0753,
+            "wallMs": 75.2772
+          },
+          {
+            "run": "fixture-01",
+            "round": 3,
+            "maximumOperationMs": 7.1905,
+            "wallMs": 69.8435
+          },
+          {
+            "run": "fixture-01",
+            "round": 4,
+            "maximumOperationMs": 6.6381,
+            "wallMs": 65.272
+          },
+          {
+            "run": "fixture-01",
+            "round": 5,
+            "maximumOperationMs": 6.8738,
+            "wallMs": 67.2835
+          },
+          {
+            "run": "fixture-02",
+            "round": 1,
+            "maximumOperationMs": 42.8089,
+            "wallMs": 161.6991
+          },
+          {
+            "run": "fixture-02",
+            "round": 2,
+            "maximumOperationMs": 6.7363,
+            "wallMs": 74.0185
+          },
+          {
+            "run": "fixture-02",
+            "round": 3,
+            "maximumOperationMs": 7.131,
+            "wallMs": 72.6536
+          },
+          {
+            "run": "fixture-02",
+            "round": 4,
+            "maximumOperationMs": 7.0835,
+            "wallMs": 72.8822
+          },
+          {
+            "run": "fixture-02",
+            "round": 5,
+            "maximumOperationMs": 7.6601,
+            "wallMs": 77.3978
+          }
+        ],
+        "firstObservations": [
+          {
+            "run": "fixture-01",
+            "maximumOperationMs": 28.4934,
+            "wallMs": 96.4323
+          },
+          {
+            "run": "fixture-02",
+            "maximumOperationMs": 16.9323,
+            "wallMs": 115.9431
+          }
+        ]
+      }
+    }
+  },
+  "native": [
+    {
+      "run": "fixture-01",
+      "scenarios": {
+        "drawn": {
+          "verdict": "Drawn",
+          "reason": "None",
+          "controls": 0,
+          "code": 0
+        },
+        "missing": {
+          "verdict": "Missing",
+          "reason": "None",
+          "controls": 2,
+          "code": 0
+        },
+        "ambiguous": {
+          "verdict": "Ambiguous",
+          "reason": "MixedPixels",
+          "controls": 0,
+          "code": 0
+        },
+        "occluded": {
+          "verdict": "Unknown",
+          "reason": "Occluded",
+          "controls": 0,
+          "code": 0
+        }
+      }
+    },
+    {
+      "run": "fixture-02",
+      "scenarios": {
+        "drawn": {
+          "verdict": "Drawn",
+          "reason": "None",
+          "controls": 0,
+          "code": 0
+        },
+        "missing": {
+          "verdict": "Missing",
+          "reason": "None",
+          "controls": 2,
+          "code": 0
+        },
+        "ambiguous": {
+          "verdict": "Ambiguous",
+          "reason": "MixedPixels",
+          "controls": 0,
+          "code": 0
+        },
+        "occluded": {
+          "verdict": "Unknown",
+          "reason": "Occluded",
+          "controls": 0,
+          "code": 0
+        }
+      }
+    }
+  ],
+  "safety": [
+    {
+      "run": "fixture-01",
+      "foregroundUnchanged": true,
+      "productBefore": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "productAfter": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "overlayHwnd": false,
+      "mouseCaptured": false
+    },
+    {
+      "run": "fixture-02",
+      "foregroundUnchanged": true,
+      "productBefore": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "productAfter": [
+        "64188/2026-10-21T15:31:22.6098923Z"
+      ],
+      "overlayHwnd": false,
+      "mouseCaptured": false
+    }
+  ],
+  "limitations": [
+    "These are safe-host component measurements, not actual product input latency.",
+    "Positive RegionOverlay HWND mapping, real success-driver publication and real file-sink latency remain unverified.",
+    "The large synthetic scene uses a small safe viewport and no large native desktop capture.",
+    "No numeric latency gate was authorized. The diagnosis suggestion of 16.67 ms is not an acceptance threshold.",
+    "Cold costs and warm tails are retained. No external CPU-load cause is assigned to outliers.",
+    "The historical toolbar-missing cause remains OPEN."
+  ],
+  "findingA": "OPEN. The proven repeated effect-boundary transform has a narrow correction. The absence of noticeable delay remains unproved.",
+  "independentReview": false,
+  "sampledRgbDifferences": [
+    0
+  ],
+  "exactReferenceParity": true,
+  "contentOnlyAppearanceChanges": [
+    true,
+    true
+  ],
+  "cancelledBeforeAndAfterPrepare": [
+    [
+      {
+        "beforePrepare": true,
+        "cancelled": true,
+        "renderedPixels": 0
+      },
+      {
+        "beforePrepare": false,
+        "cancelled": true,
+        "renderedPixels": 0
+      }
+    ],
+    [
+      {
+        "beforePrepare": true,
+        "cancelled": true,
+        "renderedPixels": 0
+      },
+      {
+        "beforePrepare": false,
+        "cancelled": true,
+        "renderedPixels": 0
+      }
+    ]
+  ]
+}

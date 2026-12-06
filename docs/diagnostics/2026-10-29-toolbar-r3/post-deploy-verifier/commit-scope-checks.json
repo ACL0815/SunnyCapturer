@@ -1,0 +1,28 @@
+{
+  "commitFiles": 22,
+  "added": 1694.0,
+  "removed": 57.0,
+  "productAdded": 1383,
+  "productRemoved": 57,
+  "guide": {
+    "numberedSteps": 6,
+    "oneLiners": 2,
+    "f12OpenThenFinish": true,
+    "sameP1": true
+  },
+  "syntax": [
+    {
+      "name": "Test-TrayRestart.ps1",
+      "errors": [],
+      "nonDirectiveComments": 0,
+      "sha256": "C1CD2762326575878CEA4FA8C06B3B7E367C94310F71383CFC9CA57C42A0341A"
+    },
+    {
+      "name": "Show-OverlaySession.ps1",
+      "errors": [],
+      "nonDirectiveComments": 0,
+      "sha256": "9952E19469ABC45B86178732DA97E04389096FC063C86DF26F5C30A2737655DC"
+    }
+  ],
+  "generatedOutputsExcluded": true
+}

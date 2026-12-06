@@ -1,0 +1,18 @@
+0323e2e Konfigurierbaren Rücksprung nach Haken-Kopie ergänzen
+ src/KairosCapture/App.xaml.cs                      |   5 +-
+ src/KairosCapture/AppDiagnostics.cs                |  15 +-
+ src/KairosCapture/AppSettings.cs                   |  39 ++
+ src/KairosCapture/Capture/CaptureService.cs        | 160 ++++---
+ src/KairosCapture/Capture/CheckReturnSelfChecks.cs | 475 +++++++++++++++++++++
+ src/KairosCapture/Capture/CheckReturnSession.cs    | 151 +++++++
+ .../Capture/NativeCheckReturnDesktop.cs            |  98 +++++
+ src/KairosCapture/Capture/OverlaySelfChecks.cs     |  51 +--
+ src/KairosCapture/Capture/ReturnChord.cs           | 128 ++++++
+ src/KairosCapture/KairosCapture.csproj             |   1 +
+ src/KairosCapture/MainWindow.xaml                  |   7 +
+ src/KairosCapture/MainWindow.xaml.cs               |  23 +-
+ tests/CheckReturnFixture/CheckReturnFixture.csproj |  15 +
+ tests/CheckReturnFixture/NativePinChecks.cs        |  65 +++
+ tests/CheckReturnFixture/Program.cs                | 288 +++++++++++++
+ tests/CheckReturnFixture/README.md                 |  13 +
+ 16 files changed, 1421 insertions(+), 113 deletions(-)

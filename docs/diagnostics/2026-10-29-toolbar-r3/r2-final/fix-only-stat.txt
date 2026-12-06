@@ -1,0 +1,4 @@
+ .../Capture/RegionOverlay.ToolbarDiagnostics.cs    |    6 ++++-
+ .../Capture/ToolbarProbeRegressionChecks.cs        |   26 +++++++++++++++++++-
+ src/KairosCapture/RestartSelfChecks.cs             |    2 +-
+ 3 files changed, 31 insertions(+), 3 deletions(-)

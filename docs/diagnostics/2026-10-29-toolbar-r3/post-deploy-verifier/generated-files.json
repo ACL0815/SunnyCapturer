@@ -1,0 +1,1827 @@
+[
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\cli-home\\.dotnet\\10.0.401.aspNetCertificateSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\cli-home\\.dotnet\\10.0.401.dotnetFirstUseSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\cli-home\\.dotnet\\10.0.401.toolpath.sentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\application.log",
+    "bytes": 11209,
+    "sha256": "88F3A69D08537615D66742789CAA5B59C3CF847B3374F427A0F67B8CE36953B0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\capture-retention-b107abd7099a4855bb96c947ce90d0f6\\overlay-diagnostics.log",
+    "bytes": 791613,
+    "sha256": "85E045C2399A5083741FD9F81E84928A3DCBAE874113A779B62A4D7B0E1E1286"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\capture-retention-b107abd7099a4855bb96c947ce90d0f6\\overlay-diagnostics.log.previous",
+    "bytes": 8363737,
+    "sha256": "D7513A5B65772D3643D8ACBA3192D3442063CB278859AED1207CE157EE41305F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\capture-retention-b107abd7099a4855bb96c947ce90d0f6\\retention.json",
+    "bytes": 345,
+    "sha256": "D0CA2F207025EF07D27294EE4A66DBB238F6F6DBD93A5F34D27AC2B8B1ADC8CF"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\hard-rotation-ddadd22217494ea2b37024efa1d76cc2\\application.log",
+    "bytes": 19,
+    "sha256": "B0E801F2BC33A15FBD4BFCCA81C728F409C5DEB6E6939B755F6C8340BD31EC7A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\hard-rotation-ddadd22217494ea2b37024efa1d76cc2\\overlay-diagnostics.log",
+    "bytes": 1196352,
+    "sha256": "164D5789FEDD4F454E314440D2FA384925AEC75397F5B10CFDC3C3F6228C3474"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\hard-rotation-ddadd22217494ea2b37024efa1d76cc2\\overlay-diagnostics.log.previous",
+    "bytes": 8374464,
+    "sha256": "9DB423A2946446F116903F621CD12E5DF75DE4C6645065525117B3F6690FCD8D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\hard-rotation-ddadd22217494ea2b37024efa1d76cc2\\rotation.json",
+    "bytes": 81,
+    "sha256": "24226D5EB9F88643F2E2AB2EA69C3E84847601C39ED109DCDC506BAD8092C5E5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\live-stream-ba27eac0f49d4330b0b91fcd64b89a5b\\overlay-diagnostics.log",
+    "bytes": 130306,
+    "sha256": "E3857C91F3ACC1525C64AB77E1DD5EB86456C95AB55139D1C54726EDBA4B3137"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\maximum-retention-9514ec85ea4540838bc7a0252f4adb5b\\maximum-toolbar-summary.json",
+    "bytes": 156013,
+    "sha256": "0493ADC3E1A546E09E6F5FA4A9375C0C954FF22F1531642C9946CDDDDEAD96FD"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\maximum-retention-9514ec85ea4540838bc7a0252f4adb5b\\overlay-sessions.log",
+    "bytes": 781100,
+    "sha256": "31DD77E895962CD34DFE4279DED414A4D50F82F056519F8A859ACDBF95A8BCE1"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\maximum-retention-9514ec85ea4540838bc7a0252f4adb5b\\overlay-sessions.log.previous",
+    "bytes": 4061699,
+    "sha256": "8F6E6A1DA6FA9ED4451F88B06B8AC7E2E1309F997280A22B2350B6168F2C96A4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\maximum-retention-9514ec85ea4540838bc7a0252f4adb5b\\rotation-observations.json",
+    "bytes": 20824,
+    "sha256": "FF84D67B83B0D4D11C5E05B991EEE84564BAC532FE2970B5EA3766F3B49A0F18"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\maximum-toolbar-summary.json",
+    "bytes": 40145,
+    "sha256": "A6523453BF095826F64C16C38EE8EDCF0907BE0E0E66DF66B6AB70EA4F0F2130"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\repeat-unavailable-build.json",
+    "bytes": 13275,
+    "sha256": "B920B1550242B449F8116FAA7CA97596DB99A13D48C247E6B82F8EC809FF1C42"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\diagnostic-logs\\repeat-unavailable-recheck.json",
+    "bytes": 14804,
+    "sha256": "93B047E7AF2376DEE13BE90D520BE74DA5157A715E87C1C3DA401FC656C1086C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\cli-home\\.dotnet\\10.0.401.aspNetCertificateSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\cli-home\\.dotnet\\10.0.401.dotnetFirstUseSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\cli-home\\.dotnet\\10.0.401.toolpath.sentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.deps.json",
+    "bytes": 469,
+    "sha256": "7FCE2795F5FBC18FBDDA14DC0B18F642E3BBDF992487998D3003547BC728FCA4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.dll",
+    "bytes": 16896,
+    "sha256": "0137AA4AD2A4334894B941B94D56BCC2EE61012E22AC6BD08D4106FE8EC94313"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.pdb",
+    "bytes": 15732,
+    "sha256": "DE5104C908258127EBED967F0312F847F13E88D979333CD80CDB5053B51CDAAB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-bin\\PostDeployProducerFixture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-build.stderr.log",
+    "bytes": 1212,
+    "sha256": "10AB1678A6FFA04D98BCD20AFB420688BEF5922EBDAECDEDAFFCC73DC6E59C25"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-build.stdout.log",
+    "bytes": 555,
+    "sha256": "9034BEA53DFCD094BB78607065501186CD8476FDDC94A30812CC10B7C4AF7A63"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\ProducerFixture.csproj.nuget.dgspec.json",
+    "bytes": 23271,
+    "sha256": "C46E445643E2B57F12B9B1260EC9AAC1649A6E3AED4B5B2B3A5CE21B209EF425"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\ProducerFixture.csproj.nuget.g.props",
+    "bytes": 1533,
+    "sha256": "09050647FAD081032BF3072759139679BB53C64A3A7679B2ACAAC73A3D0E0D1F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\ProducerFixture.csproj.nuget.g.targets",
+    "bytes": 150,
+    "sha256": "971CC9B535384849B5C661D776CD7A80833A416265E32E8968E06C367368B8B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\project.assets.json",
+    "bytes": 22568,
+    "sha256": "E2A07AFB8CEC5F0E0EB124D9601365D38B0F7F43D1DB98CCC3CB8A470F270CA1"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\project.nuget.cache",
+    "bytes": 297,
+    "sha256": "50AF473997A0374F33765DD5EECE37E0020C1CA0FADEEA946B1D4A9565E16EC5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+    "bytes": 200,
+    "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\apphost.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.dll",
+    "bytes": 16896,
+    "sha256": "0137AA4AD2A4334894B941B94D56BCC2EE61012E22AC6BD08D4106FE8EC94313"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.pdb",
+    "bytes": 15732,
+    "sha256": "DE5104C908258127EBED967F0312F847F13E88D979333CD80CDB5053B51CDAAB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfo.cs",
+    "bytes": 1210,
+    "sha256": "75ACB3AFFD97653B10B241E2FA7D3217E3077179C400BD30C94BFF83D3B56872"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfoInputs.cache",
+    "bytes": 66,
+    "sha256": "6B017C3A0B2775026DD66679E694B9001BC41CB73610BC26D291952AADF73164"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.assets.cache",
+    "bytes": 288,
+    "sha256": "D3CADF3671D1A2734304112DEC91F4F8266D5393006D76944EE2082D81B312EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.CoreCompileInputs.cache",
+    "bytes": 66,
+    "sha256": "BE49DED1EA7272A766EB8E2148AB5CE5A1205F9504A726CCC87044E7C2A3185C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.FileListAbsolute.txt",
+    "bytes": 3116,
+    "sha256": "960003B083FFD010F244CAA65659D9D2CD02FD9C6972D8C7F89FDED87D4B9583"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.GeneratedMSBuildEditorConfig.editorconfig",
+    "bytes": 1234,
+    "sha256": "293EACBB31728356B9F8415C9D18299CA53623DAF81C102C47CB11578B05C2C4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.genruntimeconfig.cache",
+    "bytes": 66,
+    "sha256": "F3A48BC2458C9DFF70AF88ABAA13E0E1FDCFD09CE456F4BAAA95A4D566D28CAB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.sourcelink.json",
+    "bytes": 169,
+    "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\ref\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "D784F950E4FCD2AA29B3DF0C7494EA251F8C463C413096A08B0BFE8F27853967"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-obj\\Release\\net10.0-windows\\refint\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "D784F950E4FCD2AA29B3DF0C7494EA251F8C463C413096A08B0BFE8F27853967"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output\\completed-mark-control.log",
+    "bytes": 13851,
+    "sha256": "AC465A8F791E1AAAF18AFFF8BF09F04E187F81EF066C0EDD0535FBC7BB2BB7C2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output\\completed-mark-control.trace.jsonl",
+    "bytes": 286636,
+    "sha256": "422F4F9C10D1B2CCBF9FAE2F75D98E8FAAF55BEB9582B28BE783E871E07F4B93"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output\\failure.txt",
+    "bytes": 961,
+    "sha256": "E329268F1A094C5CD832E3FAABBED5EFE4E2EFB7CAE5B6D65CC232819DB8FDE8"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output\\marked-plus-closed-last.log",
+    "bytes": 12714,
+    "sha256": "E36E811636BAA2008290382CEA15B7B467B3FD4F1DD19867AA6076B4C5EE9700"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-output\\marked-plus-closed-last.trace.jsonl",
+    "bytes": 392527,
+    "sha256": "B70A2DF364AC2B020C1E888005441FB025BC1EA7904ADB08B60A9C38B03B3619"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-run.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\producer-run.stdout.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\sdk-version.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\sdk-version.stdout.log",
+    "bytes": 10,
+    "sha256": "3DB6BCA4B50618B2E0D2D55D23B3D0541FE039AB6F731DF0E9C47317B400CE52"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt2\\temp\\2cgms0ko.p3j\\microsoft.net.workloads.10.0.400\\10.403.0\\microsoft.net.workloads.10.0.400.10.403.0.nupkg",
+    "bytes": 15215,
+    "sha256": "9A90F92B77A84AD5E7D078502CEF57EF6E82161666CE1E126A08AB81B8B793BC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\cli-home\\.dotnet\\10.0.401.aspNetCertificateSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\cli-home\\.dotnet\\10.0.401.dotnetFirstUseSentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\cli-home\\.dotnet\\10.0.401.toolpath.sentinel",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-bin\\PostDeployProducerFixture.deps.json",
+    "bytes": 469,
+    "sha256": "7FCE2795F5FBC18FBDDA14DC0B18F642E3BBDF992487998D3003547BC728FCA4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-bin\\PostDeployProducerFixture.dll",
+    "bytes": 17408,
+    "sha256": "59135DA5B0818201C65669088E1D41FA60FE36CAC2A03269F7EDFDD94E3FA48A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-bin\\PostDeployProducerFixture.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-bin\\PostDeployProducerFixture.pdb",
+    "bytes": 15788,
+    "sha256": "9E2AE5FF908A54535F4F299D612372D579A5E2F40CE2C3E10DECEC793F08D715"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-bin\\PostDeployProducerFixture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-build.stderr.log",
+    "bytes": 1212,
+    "sha256": "10AB1678A6FFA04D98BCD20AFB420688BEF5922EBDAECDEDAFFCC73DC6E59C25"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-build.stdout.log",
+    "bytes": 555,
+    "sha256": "8C9278CF27836811F86A6197033BFC0D2D66B60C59EAB6F4C2C829D57F7F4496"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\ProducerFixture.csproj.nuget.dgspec.json",
+    "bytes": 23271,
+    "sha256": "D90DD9F3F4DB8DAC0C5BC56966F0DAF15392EF123B57C3D75F3CBF6102886CC6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\ProducerFixture.csproj.nuget.g.props",
+    "bytes": 1533,
+    "sha256": "8DD9592A88815CB207216BEE95E0727F04AD1AB4DA359CCF1651ECFC37734B90"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\ProducerFixture.csproj.nuget.g.targets",
+    "bytes": 150,
+    "sha256": "971CC9B535384849B5C661D776CD7A80833A416265E32E8968E06C367368B8B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\project.assets.json",
+    "bytes": 22568,
+    "sha256": "B197B4929008E50AFE8B8DE4684933D0CB3F38E94A0DFB711C94B421F91C2F66"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\project.nuget.cache",
+    "bytes": 297,
+    "sha256": "4B52AD0E4D6A80A0F1708F6B0A9BE8CC379E710278EF9715F0B7A699A5201A91"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+    "bytes": 200,
+    "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\apphost.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.dll",
+    "bytes": 17408,
+    "sha256": "59135DA5B0818201C65669088E1D41FA60FE36CAC2A03269F7EDFDD94E3FA48A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.pdb",
+    "bytes": 15788,
+    "sha256": "9E2AE5FF908A54535F4F299D612372D579A5E2F40CE2C3E10DECEC793F08D715"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfo.cs",
+    "bytes": 1210,
+    "sha256": "75ACB3AFFD97653B10B241E2FA7D3217E3077179C400BD30C94BFF83D3B56872"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfoInputs.cache",
+    "bytes": 66,
+    "sha256": "6B017C3A0B2775026DD66679E694B9001BC41CB73610BC26D291952AADF73164"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.assets.cache",
+    "bytes": 288,
+    "sha256": "AC7705BD577DB20F62F8FB650A817049C0DBC85DFC617878D8160239B7619155"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.CoreCompileInputs.cache",
+    "bytes": 66,
+    "sha256": "9C97EEEB25E682633BD09C87B5F9B94550A6AFAE65FC54C8BF0ECAB79354B04A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.FileListAbsolute.txt",
+    "bytes": 3116,
+    "sha256": "2D4549669FBD673A2B387F1F20F3FB72041BC5291AFC2EDCD6313D4445CC50FD"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.GeneratedMSBuildEditorConfig.editorconfig",
+    "bytes": 1234,
+    "sha256": "293EACBB31728356B9F8415C9D18299CA53623DAF81C102C47CB11578B05C2C4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.genruntimeconfig.cache",
+    "bytes": 66,
+    "sha256": "F3A48BC2458C9DFF70AF88ABAA13E0E1FDCFD09CE456F4BAAA95A4D566D28CAB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.sourcelink.json",
+    "bytes": 169,
+    "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\ref\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "E77EDD358276169918EE6693332789E558399F7A703D9053159ADA1768BB8673"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-obj\\Release\\net10.0-windows\\refint\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "E77EDD358276169918EE6693332789E558399F7A703D9053159ADA1768BB8673"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\completed-mark-control.log",
+    "bytes": 13849,
+    "sha256": "0C2901DDDF89E82A625C4E875B0D3C01FFD60EF1F286F3C25DAE4180ACD12698"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\completed-mark-control.trace.jsonl",
+    "bytes": 286636,
+    "sha256": "4E5F178F9B0215EC8D3C239B13659335BF984239E72CC5FF70D36CB246286AAF"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\identity.json",
+    "bytes": 275,
+    "sha256": "87688C1AF7803DE254A3B5CFC3CB5D47C239D1EC4B2576348244350B12BF6609"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\marked-plus-closed-last.log",
+    "bytes": 12714,
+    "sha256": "C40893E494C272173ED8912E8D576D8E43942907112D68CA348180D1A7FCE492"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\marked-plus-closed-last.trace.jsonl",
+    "bytes": 392586,
+    "sha256": "A5ED221DA57C955C388E1A8E6082345CD2D55A3F4C4E7765441629D03043D102"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-output\\measured-layouts.json",
+    "bytes": 6769,
+    "sha256": "E89080092318F66EB00ADCAB23EDA2606068603ED854089AE812D43DBFC3943F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-run.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\producer-run.stdout.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\sdk-version.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-attempt3\\sdk-version.stdout.log",
+    "bytes": 10,
+    "sha256": "3DB6BCA4B50618B2E0D2D55D23B3D0541FE039AB6F731DF0E9C47317B400CE52"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-bin\\PostDeployProducerFixture.deps.json",
+    "bytes": 469,
+    "sha256": "7FCE2795F5FBC18FBDDA14DC0B18F642E3BBDF992487998D3003547BC728FCA4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-bin\\PostDeployProducerFixture.dll",
+    "bytes": 16384,
+    "sha256": "61A83A7140B3515C2934AE8457A1E3360BAD3ED24E73BCFBA1CFC70FD9F35EBC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-bin\\PostDeployProducerFixture.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-bin\\PostDeployProducerFixture.pdb",
+    "bytes": 15660,
+    "sha256": "F016585C01BD26E35DDA5697C95504F3031BA8B606393C75F98CE0808C71A08D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-bin\\PostDeployProducerFixture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-build.stderr.log",
+    "bytes": 1212,
+    "sha256": "10AB1678A6FFA04D98BCD20AFB420688BEF5922EBDAECDEDAFFCC73DC6E59C25"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-build.stdout.log",
+    "bytes": 537,
+    "sha256": "DDF0351EEFB1311D60E0B670E19CA0557D07C1A21C499EBD8D0F5608C59F2234"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-logs\\application.log",
+    "bytes": 216,
+    "sha256": "B2EB1E3436A99E3607BF7A3AE6F6B99CC81BD2BD815E7D4E019A4D6DE52F60BA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\ProducerFixture.csproj.nuget.dgspec.json",
+    "bytes": 23233,
+    "sha256": "1C1D81A216755EC3B1D0A8B468353A516D751F53D1BD73851BB5FC5946556556"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\ProducerFixture.csproj.nuget.g.props",
+    "bytes": 1479,
+    "sha256": "4A954D4A4A3F7E9AF99206FE344B38FF4E5BEDB5C46B9061218A8382C3429F79"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\ProducerFixture.csproj.nuget.g.targets",
+    "bytes": 150,
+    "sha256": "971CC9B535384849B5C661D776CD7A80833A416265E32E8968E06C367368B8B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\project.assets.json",
+    "bytes": 22511,
+    "sha256": "51966D4A4E90DFBE80AD8FC2EF69E858521C0D3974CBC825C076D7B696900009"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\project.nuget.cache",
+    "bytes": 297,
+    "sha256": "F64A7C41FBFD7D610E4C36868CBB7519EFF895A248FD3C2125DADC13338B7229"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+    "bytes": 200,
+    "sha256": "93D67476196EBFC80D1D7D8844B91146CFD678D105F5CE635EB900CA40610C9B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\apphost.exe",
+    "bytes": 162816,
+    "sha256": "41E9716B71FB5A479FFD3BF5C2A64269E34F8020CB3B8E44AE1F238D639EB592"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.dll",
+    "bytes": 16384,
+    "sha256": "61A83A7140B3515C2934AE8457A1E3360BAD3ED24E73BCFBA1CFC70FD9F35EBC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\PostDeployProducerFixture.pdb",
+    "bytes": 15660,
+    "sha256": "F016585C01BD26E35DDA5697C95504F3031BA8B606393C75F98CE0808C71A08D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfo.cs",
+    "bytes": 1210,
+    "sha256": "75ACB3AFFD97653B10B241E2FA7D3217E3077179C400BD30C94BFF83D3B56872"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.AssemblyInfoInputs.cache",
+    "bytes": 66,
+    "sha256": "6B017C3A0B2775026DD66679E694B9001BC41CB73610BC26D291952AADF73164"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.assets.cache",
+    "bytes": 270,
+    "sha256": "AD25896AACD8F8E44FE0F181129C1789E7CAE8F51279733A0823F870CF2B875C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.CoreCompileInputs.cache",
+    "bytes": 66,
+    "sha256": "8E954E4973DCF155D04D69ED88F02D7E67EF54571CEBDD2372F1E8EE6B2EF826"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.csproj.FileListAbsolute.txt",
+    "bytes": 2846,
+    "sha256": "FA681BE3A525973CD1B711FE3A892802EC60A6EB5DA168349B644BBED3326163"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.GeneratedMSBuildEditorConfig.editorconfig",
+    "bytes": 1234,
+    "sha256": "293EACBB31728356B9F8415C9D18299CA53623DAF81C102C47CB11578B05C2C4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.genruntimeconfig.cache",
+    "bytes": 66,
+    "sha256": "F3A48BC2458C9DFF70AF88ABAA13E0E1FDCFD09CE456F4BAAA95A4D566D28CAB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ProducerFixture.sourcelink.json",
+    "bytes": 169,
+    "sha256": "46CB27F27974D7B50B2A9E273B66FF1BFAE6586B2F2E31B3A1A0C46B58276A5B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\ref\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "D784F950E4FCD2AA29B3DF0C7494EA251F8C463C413096A08B0BFE8F27853967"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\producer-obj\\Release\\net10.0-windows\\refint\\PostDeployProducerFixture.dll",
+    "bytes": 6656,
+    "sha256": "D784F950E4FCD2AA29B3DF0C7494EA251F8C463C413096A08B0BFE8F27853967"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\sdk-version.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\sdk-version.stdout.log",
+    "bytes": 10,
+    "sha256": "3DB6BCA4B50618B2E0D2D55D23B3D0541FE039AB6F731DF0E9C47317B400CE52"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test\\self-test.json",
+    "bytes": 1643,
+    "sha256": "7B7A68C05B611A5B90C24689DAE6FC23CE84F9252A6180DF91B960AB1D482797"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\stdout.log",
+    "bytes": 547,
+    "sha256": "20A154A75F760054CBD96AC0CCFE26507F843A720B2D622F1BFB48A32790352B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-2bb855856ea84505b09fd64eef9fcec6\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-3c662b17f1b34beaacfc178b8f36311a\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-41bb0636e52a4235b0e863bf40dcb076\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-4a36280648514ac6a9bbf31ba3b7fe02\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-60b9ac4ba30e451e956204958d46e69f\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-82f00ebc7e874c49a93a6fc1a1e82f8e\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\temp\\KairosCapture-diagnostics-c12fbcedeebb42688087811bb93d0c46\\openai-session.lock",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-last-log.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-last-log.stdout.json",
+    "bytes": 1771,
+    "sha256": "4D9614F6CC274F2B4BBE9C26095DDC23312121D16A315BF66A79C968566EF6A9"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-restart-before-click.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\actual-restart-before-click.stdout.json",
+    "bytes": 1238,
+    "sha256": "F9796219162D39B7B390427F8636048E48F18FFECDEF05B9868ECA31E0D09B88"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\after-checks.json",
+    "bytes": 297,
+    "sha256": "A27D7B9C8F90E0D72BB93A92B8C5D59970C6C795C401778DC109299C5358FE12"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\after-git-status.txt",
+    "bytes": 5795,
+    "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\after-identity.json",
+    "bytes": 638249,
+    "sha256": "F5C6A0FD7D0BE62F4349F2B2A80A5AC26AD2853A131BD46B6F4E24A1DCBF6CC5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\after-product-comparison.json",
+    "bytes": 1625,
+    "sha256": "D54BFB35F45749B9C06C247A988A8B1A8429C51B146C90D50CDDE8C13030541C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\before-checks.json",
+    "bytes": 297,
+    "sha256": "A27D7B9C8F90E0D72BB93A92B8C5D59970C6C795C401778DC109299C5358FE12"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\before-git-status.txt",
+    "bytes": 5795,
+    "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\before-identity.json",
+    "bytes": 638250,
+    "sha256": "DCB943DBEDCCF125180F782ACEDECC8DDB4641B9A49D0AE5ABFAF09478A3BDBE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\before-product-comparison.json",
+    "bytes": 1625,
+    "sha256": "D54BFB35F45749B9C06C247A988A8B1A8429C51B146C90D50CDDE8C13030541C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\commit-file-manifest.json",
+    "bytes": 5415,
+    "sha256": "A9F78E3F940480E265445D3208B1A9E47A3B613EDEB50F5DDFF8FE6C5E1ACDF6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\commit-scope-checks.json",
+    "bytes": 681,
+    "sha256": "1F04389036C66D4E4F830E0E916E72C19334829F357AF222B608A9DA1D27D06A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\final-artifact-checks.json",
+    "bytes": 629,
+    "sha256": "A5DA5580CF6257FEB7004699B6D9DECFDE9498D2ED991C2ED8835EF481AEB17F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\FINDING-H1.md",
+    "bytes": 4774,
+    "sha256": "B087C5C507439EDF674D182B1DAE6207D78A69431F0C179D7BB47A7A53C5D03B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\fixture-file-not-live.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\fixture-file-not-live.stdout.json",
+    "bytes": 42025,
+    "sha256": "54F733192B8F337423058ACBA53ABDD09B629235D9A617F394CA344999C308CB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\git-checks.json",
+    "bytes": 67,
+    "sha256": "862172FE11CDBAB57CA1F0C342BE29E08EF3005B1C0EF115ECCAA7FF66918C49"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-command-results.json",
+    "bytes": 11137,
+    "sha256": "67ABAA1EC888468BADDCB0DCFCDCEBD6A19A5DC203CE79A1A9B12125743A18C9"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\actual-producer-control-output.json",
+    "bytes": 41951,
+    "sha256": "5BA457DD2827FFE0A1E3A91748218ABFE3A95A1544B2532089C6F3C623D6F2EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\actual-producer-control.log",
+    "bytes": 13867,
+    "sha256": "912215EF2569CCC6AC74BD3BE3B3DD724D28C341F5D5594E00CF70CA3B9D7457"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\actual-producer-valid-mark-plus-closed-last-output.json",
+    "bytes": 33087,
+    "sha256": "C96B9BC8F50A4C2C1751ADE6370239D0D0A289CEBD499DE9CC33C4123B13E119"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\actual-producer-valid-mark-plus-closed-last.log",
+    "bytes": 12732,
+    "sha256": "39B94E5A55B5E5CA105D06B37C05F539444131CCB226411A7854EE1F6CD3CCA7"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\bad-last-line.log",
+    "bytes": 13859,
+    "sha256": "CD965BC6CE98775CB397E7D3167BADB9F3F60636B3946685111D59597060F838"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\empty.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\invalid-utf8.log",
+    "bytes": 3,
+    "sha256": "1320B5DC13AA91DBAC6EABC346CB655592AEF8244A8ED04B8C4B3BDD59B8AF4C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\lf-only-output.json",
+    "bytes": 42012,
+    "sha256": "3BC4AF84F3B8249C19D7351BFE98BE21D081C97359FB8FD6B455A22796BA03F6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\lf-only.log",
+    "bytes": 13866,
+    "sha256": "222D5E0E82716542DE43891A079D95C2B6376605FC39AA93659AC7CDC92EB83A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-0-output.json",
+    "bytes": 41983,
+    "sha256": "D7BD786CCDE9392E03B150132E60E832C93478F8117197F7E9F4761B488D2C03"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-0.log",
+    "bytes": 12409,
+    "sha256": "F185C537F59BDECB6D75D99D27E1511E9BDD29AE1E235580FAAD9EDC03E1EC09"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-1-output.json",
+    "bytes": 41943,
+    "sha256": "12922485EB614D304E36C5270AF9206D56E8CD90CC5B6FA3C59BDDBDB2313028"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-1.log",
+    "bytes": 12410,
+    "sha256": "A3AC4779B68A4911DA03DEB04293608A1397534EDD213CC80D5DB2228AD594B0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-10-output.json",
+    "bytes": 42079,
+    "sha256": "34C0DC11FB328355A480BB68D22242E7CCE12115A17C51F37D5FF772613268DA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-10.log",
+    "bytes": 12416,
+    "sha256": "3913C15DFDDEB54E2E30F1D2271348ECF4B9892694168D5E9E8CC6A2C0E17962"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-11-output.json",
+    "bytes": 41951,
+    "sha256": "415AAC75CAA8087C6A0F91F6031F75059DE8E404B21029443FB933F9970DA3A2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-11.log",
+    "bytes": 12408,
+    "sha256": "ACBF571511F51B2912A7EAEFBA3209D8A066856035D68962F3A6EEA548B7B978"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-12-output.json",
+    "bytes": 42007,
+    "sha256": "DB9A6B38833D30DF98407E008D28D10EB7A022CB4DEC7E2E67C15DE341D751F3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-12.log",
+    "bytes": 12410,
+    "sha256": "7A3DD48E48D7A09C92919DD8781FCEF3B1D952E43B15FC1C6A01CC1B75957DA0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-13-output.json",
+    "bytes": 42127,
+    "sha256": "364088606F593CD4304BD0F9EC1A4495DB878DB427F87FBB1EF08D7514D02E9E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-13.log",
+    "bytes": 12418,
+    "sha256": "55FDFAA0727763B6C7F128A3C8E415A743E9C102C67937549C8B2B3FCC0662A3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-14-output.json",
+    "bytes": 41999,
+    "sha256": "D111F0F4F24122C65C46FF0189049BD8E13F8EBA8C315D3E33C9D35A085FB346"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-14.log",
+    "bytes": 12410,
+    "sha256": "97167F07CB037AD7E06E86FCE95216936C30E2FBA8E6A41F2FEF2C48B3DE15EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-2-output.json",
+    "bytes": 41879,
+    "sha256": "5E4D10CFA3E0172A0B1F75BC4E6C40BA1C37CFE2D274460FAB25961655A282AB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-2.log",
+    "bytes": 12404,
+    "sha256": "62EC533308BCBF7B76DE376715D6F32B3A9B59E2CEE8E311F7A024B2E5DC4F92"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-3-output.json",
+    "bytes": 41951,
+    "sha256": "9287C8E896CA04449C6A6931FACFA4F04F3404DF7309C6AA6125B9F45D15BAEC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-3.log",
+    "bytes": 12407,
+    "sha256": "6FEC213747C603462567614B416E0931A34E06590A47BFB0C0446DF9C52C16F2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-4-output.json",
+    "bytes": 41911,
+    "sha256": "503C34F6FA3B0C2339AD69C7E49F5FD815082E397FACC81FCAEDE585B727529D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-4.log",
+    "bytes": 12408,
+    "sha256": "C92B7C308E9CD40FFC0E88B4720F10DA93E22144EA32C61FD68D6FE0144B3A4A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-5-output.json",
+    "bytes": 41831,
+    "sha256": "C1613BB59FE8179F92D0D8C8873C851E7D957FB91B9F5BE21F3745233C6B2A0C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-5.log",
+    "bytes": 12402,
+    "sha256": "26A451F703A08100FE4EEAD9176C9C02BE699AD6CAF17380CA5920501EE3DB8B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-6-output.json",
+    "bytes": 41999,
+    "sha256": "921D03F46A82E905559E438F04893F1B20859FAD5EEB6B42E92771BFDA4966BE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-6.log",
+    "bytes": 12410,
+    "sha256": "9CDCC2C466B1846E8AA62B2BC0429F8679BA671B1B73D97FA5F35A3581EED26D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-7-output.json",
+    "bytes": 41967,
+    "sha256": "E8BF1F611AB6200CAC422A764EB3D5B3AAA63CA25420AAE28D86C1628AE7484D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-7.log",
+    "bytes": 12411,
+    "sha256": "414691CAF2F7D19BDDA4C0C4F2EF2D981E38A8BF346A139E5E565525B21C7EB3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-8-output.json",
+    "bytes": 41895,
+    "sha256": "42D3759E1E9AFF632C6B69DD6B68F508D20A856572A211C7CE62A1F352EF47A5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-8.log",
+    "bytes": 12406,
+    "sha256": "4F64EE2D0E4EB1DFC6C91CD4C8C595D2D785CE49EE8FD819C8FADF436A4E94C8"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-9-output.json",
+    "bytes": 42007,
+    "sha256": "4C161B0E97505AF9CBB2F7E1CA9516F66ADFD63CF205B4BD4EA9E8474DB0B839"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-9.log",
+    "bytes": 12410,
+    "sha256": "82923E62F02868C7731F4B6569A9AF892EBE4B2CB30765BF01EF65914CE55AF8"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\measured-layout-results.json",
+    "bytes": 10782,
+    "sha256": "12BC64E19DC87333B1DDF69E8D083F75A04C0766A5331F0FF62F3754E04AF644"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-bad-crop-output.json",
+    "bytes": 42717,
+    "sha256": "ACFB22FFBEB588B297054339DABADC5A92C1AEB21664C15D53A28D667892E789"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-bad-crop.log",
+    "bytes": 13867,
+    "sha256": "010DA08E62F5F4E5F862182E59F371EB615AF32AC15B8FBCD07A3317993B30E6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-closed-mark-context-output.json",
+    "bytes": 6812,
+    "sha256": "5C50AB0D875EFE92F010C602F57F1D6288BD2F24C17036EE85E28AF20BBF62EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-closed-mark-context.log",
+    "bytes": 13866,
+    "sha256": "1CCFEAEBDC5166629A6D4818225B6CF8F5FF6280BC12025CB5F6CE18F0A17114"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-context-id-output.json",
+    "bytes": 24213,
+    "sha256": "C1D053C9D5AC73DA8FD50AD7375CBD5F9784A152B255DBCFECA624AD278ACCFB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-context-id.log",
+    "bytes": 13871,
+    "sha256": "36821F54FBAB5AAFB66B08262797DE86C04CFE76D72DD7385C84136BA87B07FE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-mark-sequence-output.json",
+    "bytes": 33073,
+    "sha256": "F9E1A9CD20D96A5E05FD49FF3F178AE2991386A3A9E4B962F2D3BC57F1172076"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-mark-sequence.log",
+    "bytes": 13867,
+    "sha256": "350664D52EE1C02A1D923543874A13D741B676D4B9E073A9339323A7BB94DC2B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-misaligned-output.json",
+    "bytes": 43437,
+    "sha256": "3B182DDB7CC83CF6F4FB123585E13D0B77AE451984BE28544880D74C2197B898"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-misaligned.log",
+    "bytes": 13867,
+    "sha256": "495D375068FB983DBAA4675708B890A9CA6C7C3929206884B29C57C8EE15A439"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-old-build-output.json",
+    "bytes": 41997,
+    "sha256": "47DA6620A1EF8CB92A202A73643BDE265019432BA78A9B8E83EABAC667926CBC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-old-build.log",
+    "bytes": 13867,
+    "sha256": "6FF3EB6C4D72BC568C06AB00419C82BE23C712CEA77F58B418E37EE25F732D85"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-old-process-output.json",
+    "bytes": 42035,
+    "sha256": "A92BEB5FB07E46ED1972BFE7376E105E86267C81C39DE00EB69440F583D3467E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-old-process.log",
+    "bytes": 13846,
+    "sha256": "92D3F099A6CE64B94C2D63ECFDEBBF3D7F32F94B071159DE1B6973A1405FAB1E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-phase-time-output.json",
+    "bytes": 6320,
+    "sha256": "216731EF025DBF7E9D1438EA4D610D545508F37EFE0BFCA71B3EE1705C229DEA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-phase-time.log",
+    "bytes": 13874,
+    "sha256": "2785C58066AD24E388A3011BAB0BA575B9B6EB5FA4F64499508DA2A55C5F633E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-stale-output.json",
+    "bytes": 42056,
+    "sha256": "6EDF60DAB759F400493A000F30E143740468DF4E2DB647D9FCCD50A9B2C2E90F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-stale.log",
+    "bytes": 13867,
+    "sha256": "E9D09DB47449AFF2066C6EE0D57755DAF5AF5DC09B1E4BE186D7EF603A70E29F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-two-marks-output.json",
+    "bytes": 53647,
+    "sha256": "E86A05FC426340F34836CAF8D9E5D43BF016A514DD2634B2D13018017B598807"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\negative-two-marks.log",
+    "bytes": 15485,
+    "sha256": "73B9ECB793A9D338ED9524AE2D594AC6A12CD40BE181F5324B4A90DAE35161E0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\no-crlf-output.json",
+    "bytes": 42014,
+    "sha256": "A0F59AF550D001CFA77931639A23DF7C5D6EFB3DEFE0C6C22EEF314F21C7C1B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\no-crlf.log",
+    "bytes": 13865,
+    "sha256": "00812AEB08BC0861A6F2A50332F16630C89E86811AACDE62C8F0D76836D13ABC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-baseline-pid.json",
+    "bytes": 573,
+    "sha256": "44BFBB0B73438523509FE0130744409A94847C44D692A1C29B0D26961BE5497C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-cim-10tick-difference.json",
+    "bytes": 619,
+    "sha256": "5638E6462B2FB24595847CF3F0D6E4CA10A1F4743EAED1882E89771348CAA81F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-equal-time.json",
+    "bytes": 669,
+    "sha256": "0E696D00AA69BD7924C8AF7A24719E285C7232CB9C3F229B54CD985EA0C40A19"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-later-single.json",
+    "bytes": 535,
+    "sha256": "817EA8A72E671AF5F7070F783024EA1C40C67C4FC1A3089A5F0847C05EF9599D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-native-before-cim.json",
+    "bytes": 619,
+    "sha256": "1FE1896643F02644E5DF46E2D40FEC0CE0AE0C480659DD511FC12A69BB0DD037"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-none.json",
+    "bytes": 219,
+    "sha256": "8CB8B26150002F9EFC319232B59FF396178869E46FA34E20586530E759206826"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-older-time.json",
+    "bytes": 669,
+    "sha256": "80775FD418DA35A6F9C778A1562070C96A03922A2C6FDDEFD83E6B801A6E6655"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-other-cim-path.json",
+    "bytes": 516,
+    "sha256": "43CF5C4A3D7AC79C2783E99A18F082A3AB89A0FAEECB596A50888BAB35CDFC4F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-other-native-path.json",
+    "bytes": 516,
+    "sha256": "3A30DF37D0112A8E3E06729BBE279C1B55F210200365FBC306F48C928D78DB51"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\restart-two.json",
+    "bytes": 970,
+    "sha256": "15B6BC8DA9262F9D7EB30BEB60DCA5608D675BA36278C7974E5C88C382EB1DC7"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\same-producer-mark-last-slot-omitted-control-output.json",
+    "bytes": 32969,
+    "sha256": "53103939EC0B60BEC22A5CAD6C9C769AC255A51DE675914EF8BB68BE11E9075D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures-v2\\same-producer-mark-last-slot-omitted-control.log",
+    "bytes": 12517,
+    "sha256": "B8010344F6ABF04DD0CFA22E4A639B46513A662A8DB60A2320C8F267712402E2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\actual-producer-control-output.json",
+    "bytes": 41951,
+    "sha256": "5BA457DD2827FFE0A1E3A91748218ABFE3A95A1544B2532089C6F3C623D6F2EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\actual-producer-control.log",
+    "bytes": 13867,
+    "sha256": "912215EF2569CCC6AC74BD3BE3B3DD724D28C341F5D5594E00CF70CA3B9D7457"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\actual-producer-valid-mark-plus-closed-last-output.json",
+    "bytes": 33087,
+    "sha256": "C96B9BC8F50A4C2C1751ADE6370239D0D0A289CEBD499DE9CC33C4123B13E119"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\actual-producer-valid-mark-plus-closed-last.log",
+    "bytes": 12732,
+    "sha256": "39B94E5A55B5E5CA105D06B37C05F539444131CCB226411A7854EE1F6CD3CCA7"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\bad-last-line.log",
+    "bytes": 13859,
+    "sha256": "CD965BC6CE98775CB397E7D3167BADB9F3F60636B3946685111D59597060F838"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\empty.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\invalid-utf8.log",
+    "bytes": 3,
+    "sha256": "1320B5DC13AA91DBAC6EABC346CB655592AEF8244A8ED04B8C4B3BDD59B8AF4C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\lf-only-output.json",
+    "bytes": 42012,
+    "sha256": "3BC4AF84F3B8249C19D7351BFE98BE21D081C97359FB8FD6B455A22796BA03F6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\lf-only.log",
+    "bytes": 13866,
+    "sha256": "222D5E0E82716542DE43891A079D95C2B6376605FC39AA93659AC7CDC92EB83A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-0-output.json",
+    "bytes": 41983,
+    "sha256": "D7BD786CCDE9392E03B150132E60E832C93478F8117197F7E9F4761B488D2C03"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-0.log",
+    "bytes": 12409,
+    "sha256": "F185C537F59BDECB6D75D99D27E1511E9BDD29AE1E235580FAAD9EDC03E1EC09"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-1-output.json",
+    "bytes": 41943,
+    "sha256": "12922485EB614D304E36C5270AF9206D56E8CD90CC5B6FA3C59BDDBDB2313028"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-1.log",
+    "bytes": 12410,
+    "sha256": "A3AC4779B68A4911DA03DEB04293608A1397534EDD213CC80D5DB2228AD594B0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-10-output.json",
+    "bytes": 42079,
+    "sha256": "34C0DC11FB328355A480BB68D22242E7CCE12115A17C51F37D5FF772613268DA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-10.log",
+    "bytes": 12416,
+    "sha256": "3913C15DFDDEB54E2E30F1D2271348ECF4B9892694168D5E9E8CC6A2C0E17962"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-11-output.json",
+    "bytes": 41951,
+    "sha256": "415AAC75CAA8087C6A0F91F6031F75059DE8E404B21029443FB933F9970DA3A2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-11.log",
+    "bytes": 12408,
+    "sha256": "ACBF571511F51B2912A7EAEFBA3209D8A066856035D68962F3A6EEA548B7B978"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-12-output.json",
+    "bytes": 42007,
+    "sha256": "DB9A6B38833D30DF98407E008D28D10EB7A022CB4DEC7E2E67C15DE341D751F3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-12.log",
+    "bytes": 12410,
+    "sha256": "7A3DD48E48D7A09C92919DD8781FCEF3B1D952E43B15FC1C6A01CC1B75957DA0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-13-output.json",
+    "bytes": 42127,
+    "sha256": "364088606F593CD4304BD0F9EC1A4495DB878DB427F87FBB1EF08D7514D02E9E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-13.log",
+    "bytes": 12418,
+    "sha256": "55FDFAA0727763B6C7F128A3C8E415A743E9C102C67937549C8B2B3FCC0662A3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-14-output.json",
+    "bytes": 41999,
+    "sha256": "D111F0F4F24122C65C46FF0189049BD8E13F8EBA8C315D3E33C9D35A085FB346"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-14.log",
+    "bytes": 12410,
+    "sha256": "97167F07CB037AD7E06E86FCE95216936C30E2FBA8E6A41F2FEF2C48B3DE15EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-2-output.json",
+    "bytes": 41879,
+    "sha256": "5E4D10CFA3E0172A0B1F75BC4E6C40BA1C37CFE2D274460FAB25961655A282AB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-2.log",
+    "bytes": 12404,
+    "sha256": "62EC533308BCBF7B76DE376715D6F32B3A9B59E2CEE8E311F7A024B2E5DC4F92"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-3-output.json",
+    "bytes": 41951,
+    "sha256": "9287C8E896CA04449C6A6931FACFA4F04F3404DF7309C6AA6125B9F45D15BAEC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-3.log",
+    "bytes": 12407,
+    "sha256": "6FEC213747C603462567614B416E0931A34E06590A47BFB0C0446DF9C52C16F2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-4-output.json",
+    "bytes": 41911,
+    "sha256": "503C34F6FA3B0C2339AD69C7E49F5FD815082E397FACC81FCAEDE585B727529D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-4.log",
+    "bytes": 12408,
+    "sha256": "C92B7C308E9CD40FFC0E88B4720F10DA93E22144EA32C61FD68D6FE0144B3A4A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-5-output.json",
+    "bytes": 41831,
+    "sha256": "C1613BB59FE8179F92D0D8C8873C851E7D957FB91B9F5BE21F3745233C6B2A0C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-5.log",
+    "bytes": 12402,
+    "sha256": "26A451F703A08100FE4EEAD9176C9C02BE699AD6CAF17380CA5920501EE3DB8B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-6-output.json",
+    "bytes": 41999,
+    "sha256": "921D03F46A82E905559E438F04893F1B20859FAD5EEB6B42E92771BFDA4966BE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-6.log",
+    "bytes": 12410,
+    "sha256": "9CDCC2C466B1846E8AA62B2BC0429F8679BA671B1B73D97FA5F35A3581EED26D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-7-output.json",
+    "bytes": 41967,
+    "sha256": "E8BF1F611AB6200CAC422A764EB3D5B3AAA63CA25420AAE28D86C1628AE7484D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-7.log",
+    "bytes": 12411,
+    "sha256": "414691CAF2F7D19BDDA4C0C4F2EF2D981E38A8BF346A139E5E565525B21C7EB3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-8-output.json",
+    "bytes": 41895,
+    "sha256": "42D3759E1E9AFF632C6B69DD6B68F508D20A856572A211C7CE62A1F352EF47A5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-8.log",
+    "bytes": 12406,
+    "sha256": "4F64EE2D0E4EB1DFC6C91CD4C8C595D2D785CE49EE8FD819C8FADF436A4E94C8"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-9-output.json",
+    "bytes": 42007,
+    "sha256": "4C161B0E97505AF9CBB2F7E1CA9516F66ADFD63CF205B4BD4EA9E8474DB0B839"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-9.log",
+    "bytes": 12410,
+    "sha256": "82923E62F02868C7731F4B6569A9AF892EBE4B2CB30765BF01EF65914CE55AF8"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\measured-layout-results.json",
+    "bytes": 10782,
+    "sha256": "12BC64E19DC87333B1DDF69E8D083F75A04C0766A5331F0FF62F3754E04AF644"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-bad-crop-output.json",
+    "bytes": 42717,
+    "sha256": "ACFB22FFBEB588B297054339DABADC5A92C1AEB21664C15D53A28D667892E789"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-bad-crop.log",
+    "bytes": 13867,
+    "sha256": "010DA08E62F5F4E5F862182E59F371EB615AF32AC15B8FBCD07A3317993B30E6"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-closed-mark-context-output.json",
+    "bytes": 6812,
+    "sha256": "5C50AB0D875EFE92F010C602F57F1D6288BD2F24C17036EE85E28AF20BBF62EC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-closed-mark-context.log",
+    "bytes": 13866,
+    "sha256": "1CCFEAEBDC5166629A6D4818225B6CF8F5FF6280BC12025CB5F6CE18F0A17114"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-context-id-output.json",
+    "bytes": 24213,
+    "sha256": "C1D053C9D5AC73DA8FD50AD7375CBD5F9784A152B255DBCFECA624AD278ACCFB"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-context-id.log",
+    "bytes": 13871,
+    "sha256": "36821F54FBAB5AAFB66B08262797DE86C04CFE76D72DD7385C84136BA87B07FE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-mark-sequence-output.json",
+    "bytes": 33073,
+    "sha256": "F9E1A9CD20D96A5E05FD49FF3F178AE2991386A3A9E4B962F2D3BC57F1172076"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-mark-sequence.log",
+    "bytes": 13867,
+    "sha256": "350664D52EE1C02A1D923543874A13D741B676D4B9E073A9339323A7BB94DC2B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-misaligned-output.json",
+    "bytes": 43437,
+    "sha256": "3B182DDB7CC83CF6F4FB123585E13D0B77AE451984BE28544880D74C2197B898"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-misaligned.log",
+    "bytes": 13867,
+    "sha256": "495D375068FB983DBAA4675708B890A9CA6C7C3929206884B29C57C8EE15A439"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-old-build-output.json",
+    "bytes": 41997,
+    "sha256": "47DA6620A1EF8CB92A202A73643BDE265019432BA78A9B8E83EABAC667926CBC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-old-build.log",
+    "bytes": 13867,
+    "sha256": "6FF3EB6C4D72BC568C06AB00419C82BE23C712CEA77F58B418E37EE25F732D85"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-old-process-output.json",
+    "bytes": 42035,
+    "sha256": "A92BEB5FB07E46ED1972BFE7376E105E86267C81C39DE00EB69440F583D3467E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-old-process.log",
+    "bytes": 13846,
+    "sha256": "92D3F099A6CE64B94C2D63ECFDEBBF3D7F32F94B071159DE1B6973A1405FAB1E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-phase-time-output.json",
+    "bytes": 6320,
+    "sha256": "216731EF025DBF7E9D1438EA4D610D545508F37EFE0BFCA71B3EE1705C229DEA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-phase-time.log",
+    "bytes": 13874,
+    "sha256": "2785C58066AD24E388A3011BAB0BA575B9B6EB5FA4F64499508DA2A55C5F633E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-stale-output.json",
+    "bytes": 42056,
+    "sha256": "6EDF60DAB759F400493A000F30E143740468DF4E2DB647D9FCCD50A9B2C2E90F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-stale.log",
+    "bytes": 13867,
+    "sha256": "E9D09DB47449AFF2066C6EE0D57755DAF5AF5DC09B1E4BE186D7EF603A70E29F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-two-marks-output.json",
+    "bytes": 53647,
+    "sha256": "E86A05FC426340F34836CAF8D9E5D43BF016A514DD2634B2D13018017B598807"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\negative-two-marks.log",
+    "bytes": 15485,
+    "sha256": "73B9ECB793A9D338ED9524AE2D594AC6A12CD40BE181F5324B4A90DAE35161E0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\no-crlf-output.json",
+    "bytes": 42014,
+    "sha256": "A0F59AF550D001CFA77931639A23DF7C5D6EFB3DEFE0C6C22EEF314F21C7C1B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\no-crlf.log",
+    "bytes": 13865,
+    "sha256": "00812AEB08BC0861A6F2A50332F16630C89E86811AACDE62C8F0D76836D13ABC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-baseline-pid.json",
+    "bytes": 573,
+    "sha256": "87CA8013D460B14AB12FE4B16D05AF718AE3E5D22C6150DF3FE1C3DF8C4517BC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-baseline.json",
+    "bytes": 1368,
+    "sha256": "AB02335CC835A19C917D9760CEDAD84CE0EF94B80A293D38A98787673F10B52D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-diagnostics-off.json",
+    "bytes": 1330,
+    "sha256": "2E2D5074AA5AC76E188BE58615A23CA9A1D74D0680F3DC7FC54D341E3DD86607"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-dll.json",
+    "bytes": 1256,
+    "sha256": "71CD6AFC010C7DE9DAE9C280477AFDC8885FF6F249A03AF139FED7409D119B94"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-duplicate.json",
+    "bytes": 1938,
+    "sha256": "842C54AB71900211302C299412C39AF12F31CAB6EB77C232D51D8C43B7B3CE4C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-good.json",
+    "bytes": 1344,
+    "sha256": "1A3F459997E103741773E9BE41D2D0FBE29DB301299DD2E8B01B89D9B6F8B3BE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-settings-hash.json",
+    "bytes": 1266,
+    "sha256": "BC60C4C7BA1623AB9A05F9407C1BD5DC0ABE8DC1B8A38ADCB57CCB0B3A07D91F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-binding-wrong-path.json",
+    "bytes": 1313,
+    "sha256": "E87D11786295D6B1825E13624CDF73EBAD00BF3058F4EE8A51E606FABB7B5115"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-cim-10tick-difference.json",
+    "bytes": 619,
+    "sha256": "84C29E0731181B5DC76EFC93D48D1EC2BD8FAF65CBCFD879317B0A3E89F9EA9B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-equal-time.json",
+    "bytes": 619,
+    "sha256": "C3277015FB844B73CFEC3857A74BAB81ABC22F80250575BF087EE5F5F32EAF5C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-later-single.json",
+    "bytes": 535,
+    "sha256": "2501F25A611EDA710CD5801DF975F0371B138C9FF94C79132FD0DF90E8E92560"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-native-before-cim.json",
+    "bytes": 619,
+    "sha256": "D520EE8D412781BD6162FDD6053C8F54D13C11A1344A1CFE796CF64954BB30B5"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-none.json",
+    "bytes": 219,
+    "sha256": "8CB8B26150002F9EFC319232B59FF396178869E46FA34E20586530E759206826"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-older-time.json",
+    "bytes": 619,
+    "sha256": "DF809FB95ED1009CFCE230AC1F7671D7EBB780C2A51379A626A05F555BF52B43"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-other-cim-path.json",
+    "bytes": 516,
+    "sha256": "BB10BD3246C32903A9DA7D863ECC6F455D6ECDFE4F2A742FEBD691E08442F34E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-other-native-path.json",
+    "bytes": 516,
+    "sha256": "B3B5F87794276670DB9A2C213EC8A75B6960B5979E451186F61FF1607C9AA9D0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\restart-two.json",
+    "bytes": 970,
+    "sha256": "96E32ADBC6F111207DD1557039134617EBF9442BBD43FD1762E23255932A93DA"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\same-producer-mark-last-slot-omitted-control-output.json",
+    "bytes": 32969,
+    "sha256": "53103939EC0B60BEC22A5CAD6C9C769AC255A51DE675914EF8BB68BE11E9075D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-fixtures\\same-producer-mark-last-slot-omitted-control.log",
+    "bytes": 12517,
+    "sha256": "B8010344F6ABF04DD0CFA22E4A639B46513A662A8DB60A2320C8F267712402E2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-independent-results-v2.json",
+    "bytes": 23644,
+    "sha256": "6496A1B77A1DDD11D01C7AC8B30056C3B37B3C508601C9A1DBFC923F3DB3F96C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\helper-independent-results.json",
+    "bytes": 23644,
+    "sha256": "6496A1B77A1DDD11D01C7AC8B30056C3B37B3C508601C9A1DBFC923F3DB3F96C"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\independent-evidence-audit-attempt1.json",
+    "bytes": 21026,
+    "sha256": "957913CC4BA949DA3F36EF0C90BBDB3FCD6E215C869EF906BF264E273134DCE0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\independent-evidence-audit.json",
+    "bytes": 21022,
+    "sha256": "4B57B4574F4DE78479B7F6074B1D968ABFEDE4213D8130C97DCAE27784FB6DAD"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-CommitScope.ps1",
+    "bytes": 3610,
+    "sha256": "E76F8A4F7C489B91906ADBD3F072CF92E5651A4C5C717CEF2B7298CA65931C6D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.attempt1.ps1.txt",
+    "bytes": 7462,
+    "sha256": "C5C55DDF64CD3AA1DBBF250D11D4B2A9E5F27483CE00A02DE163DE044AAE322A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1",
+    "bytes": 7498,
+    "sha256": "845720BEB830A66AFF2EF384FE3ED2F5D37A50630D8A3DE7420FA4AEF21405CC"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\matrix-data.json",
+    "bytes": 23057,
+    "sha256": "D2AC1F58245D137B7FD118CF68A5FB761CBE6943E4C54EA76C4034F97A165ED2"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\missing-log.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\missing-log.stdout.json",
+    "bytes": 450,
+    "sha256": "210F95F7B583C33B397E2A3B53459CFF51D70294A4E12FC3506651C4A5CFC476"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\partial-producer-repro.json",
+    "bytes": 139286,
+    "sha256": "CA6655E87ECC4FB0910C5AFA0FBD029D0C6B88900458FD61B5B9932ECEAA3C85"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\producer-attempt1-termination.json",
+    "bytes": 387,
+    "sha256": "6CCB49FF79412EAF0412A0D09BE675082C178595102FEF06BBE66A0832B54C7F"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\producer-commands-attempt1.json",
+    "bytes": 2124,
+    "sha256": "18163184FFC589B1CB23BCBEBDB81B56902934855383167C66E6E11AD9E314F0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\producer-commands-attempt2.json",
+    "bytes": 3223,
+    "sha256": "72B17402F6C02B39DFBF39AA6F457CB6666C77F06FA8503A1E293B8420F72889"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\producer-commands-attempt3.json",
+    "bytes": 3222,
+    "sha256": "EFE3978C0AB2D21441C7E98FAA330B788BAB99376ACB635CBFD016A038DDB753"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\producer-commands.json",
+    "bytes": 2124,
+    "sha256": "18163184FFC589B1CB23BCBEBDB81B56902934855383167C66E6E11AD9E314F0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\ProducerFixture\\ProducerFixture.csproj",
+    "bytes": 376,
+    "sha256": "E9464E35B4B9282C72775221DF6AEB1FC5827D20E777D4634EF4930CCB8957C3"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\ProducerFixture\\Program.attempt1.cs.txt",
+    "bytes": 6618,
+    "sha256": "D4DEA9DAB5EBC0ADB6DE03EAE9E27FDF06CA6AD83D774F64B3F25018C39B5E98"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\ProducerFixture\\Program.attempt2.cs.txt",
+    "bytes": 6716,
+    "sha256": "37D650C1A4A0743784B063BC6DC80E9C9BE846DE85988C3C14B264EBF877A72B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\ProducerFixture\\Program.cs",
+    "bytes": 6800,
+    "sha256": "8D9838028FB44C5F2BBD22E7C056B7C726A12213F70386BE231623E6BB21D676"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\product-diffstat.txt",
+    "bytes": 1248,
+    "sha256": "ACB9764AFF134B91EE69891FF65D8E61136247B83A154103AB27237B39D5189E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\product-numstat.tsv",
+    "bytes": 919,
+    "sha256": "69C83F51C85B4B7BC21B5F18D73310D15D1C80911198882529AC54B90BF8058A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\read-coverage.json",
+    "bytes": 5063,
+    "sha256": "F0A39A34DC29FC8BFB38E93051C44BDA86564EDB015163C8446304375AA843E4"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Regenerate-Patch.ps1",
+    "bytes": 2217,
+    "sha256": "6DA8B911BD126F8EB5972A545B4ADAAEC6344F10340838E2A1321D3CF0236AFE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\regenerated-patch.json",
+    "bytes": 3604,
+    "sha256": "A910DA33A7781E04CAEB1C6752A2AF1C53300FC6D5C484470B6A3D1B1738360D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\regenerated-product.patch",
+    "bytes": 134402,
+    "sha256": "5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\REPORT.md",
+    "bytes": 23576,
+    "sha256": "B9B5D980BE57E00E4E71B0C93F9A1FBE9FDB222823898B417C2D4AB93403D864"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Reproduce-PartialSummary.ps1",
+    "bytes": 2107,
+    "sha256": "29F14D7048625A38ED4EE71BDE81B6B233781E1189F803AC89B90203E81B1E4A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-baseline.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-baseline.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-diagnostics-off.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-diagnostics-off.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-dll.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-dll.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-duplicate.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-duplicate.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-good.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-good.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-settings-hash.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-settings-hash.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-wrong-path.stderr.txt",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\restart-mock-wrong-path.stdout.json",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Restart-Mock.ps1",
+    "bytes": 1945,
+    "sha256": "C5D0D2896DDCF61CA568538647D22885A9CCD606DD6B4FC6B558C57EB2182F30"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-HelperCommands.ps1",
+    "bytes": 2481,
+    "sha256": "857BFE0906964D84EC19819973385DB7CED52265A8728FBD12C40B44B88EC49E"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1",
+    "bytes": 2610,
+    "sha256": "27AB69B6908D373C82ECC81BFD0CF0B97A67D9E020D90DA0C3F9BD82766AFFBE"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-Suites.ps1",
+    "bytes": 2423,
+    "sha256": "91451B2BF3C9F218FDEB017AF69D9CF7DADACC57F8D95EB4CC3B83AC6D958DFD"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\suite-run.json",
+    "bytes": 3646,
+    "sha256": "60C3ED02612B585CBEAC70D12E0A203BFED8EE8446F9EF118339693AD8B3A38A"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.attempt1.ps1.txt",
+    "bytes": 8900,
+    "sha256": "9DB7769A643F033661E128A655FD39B5256EE518E9A5CD829DBFA2A7B8DBC54B"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.ps1",
+    "bytes": 8926,
+    "sha256": "0B363BE996B2FD54A4BDE9A2CE8FC0BA2DCC67F62C912B63ADEE086EA65F7C24"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\unchanged.json",
+    "bytes": 389,
+    "sha256": "5F402BDBDDC4F502F51F52FA9ADB3D291F85E5C01E91F58F07C23BD19835E326"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\verification-matrix.md",
+    "bytes": 20577,
+    "sha256": "2F1B54DFDAA1D8F1D108280162CD91CF632FF63CDDEFB68E6DE37061C110D7F0"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\verifier-invocations.json",
+    "bytes": 4031,
+    "sha256": "287B6BBA152C0A78E59509DDA7EFFB26BFD61DE720833965B02AB3C6A26EE572"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1",
+    "bytes": 8808,
+    "sha256": "CC7C6DAE84FB569D3C23DE5CE7F8208BB884E2559B2713C4C89E1440F07CFA7D"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Write-Report.ps1",
+    "bytes": 26497,
+    "sha256": "842B4EC0B2DB364FC09D57C07270CDACC577647D2035DF3CEA6AA17F6D45218A"
+  }
+]

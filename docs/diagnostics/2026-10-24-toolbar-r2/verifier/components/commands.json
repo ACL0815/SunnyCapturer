@@ -1,0 +1,162 @@
+[
+  {
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\harness\\OffProof.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\build spaces\\bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/off-obj/",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/off-obj/",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/off-bin/",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "name": "off-build",
+    "result": {
+      "Id": 78416,
+      "StartTimeUtc": "2026-10-24T01:20:54.3751514Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "off-never-ready",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-never-ready.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "off-never-ready",
+    "result": {
+      "Id": 32812,
+      "StartTimeUtc": "2026-10-24T01:21:01.2375573Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "off-close",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-close.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "off-close",
+    "result": {
+      "Id": 82036,
+      "StartTimeUtc": "2026-10-24T01:21:02.4469482Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "off-close-dragging",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-close-dragging.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "off-close-dragging",
+    "result": {
+      "Id": 28932,
+      "StartTimeUtc": "2026-10-24T01:21:04.5453732Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "off-shutdown",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-shutdown.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "off-shutdown",
+    "result": {
+      "Id": 78816,
+      "StartTimeUtc": "2026-10-24T01:21:06.6638233Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "on-control",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\on-control.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "on-control",
+    "result": {
+      "Id": 81904,
+      "StartTimeUtc": "2026-10-24T01:21:08.5014455Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "on-shutdown",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\on-shutdown.json"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\off-bin\\ToolbarProbeFixture.exe",
+    "name": "on-shutdown",
+    "result": {
+      "Id": 37652,
+      "StartTimeUtc": "2026-10-24T01:21:09.8156426Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "build",
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\session-harness\\SessionChecks.csproj",
+      "-c",
+      "Release",
+      "-r",
+      "win-x64",
+      "--self-contained",
+      "false",
+      "--nologo",
+      "-p:KairosAssembly=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\build spaces\\bin\\KairosCapture.dll",
+      "-p:BaseIntermediateOutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/session-obj/",
+      "-p:MSBuildProjectExtensionsPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/session-obj/",
+      "-p:OutputPath=C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components/session-bin/",
+      "-p:UseSharedCompilation=false",
+      "-nodeReuse:false"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+    "name": "session-build",
+    "result": {
+      "Id": 32632,
+      "StartTimeUtc": "2026-10-24T01:21:11.5220775Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  },
+  {
+    "arguments": [
+      "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\sessions"
+    ],
+    "executable": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\verifier\\components\\session-bin\\ToolbarProbeFixture.exe",
+    "name": "session-runtime",
+    "result": {
+      "Id": 86508,
+      "StartTimeUtc": "2026-10-24T01:21:16.1545879Z",
+      "ExitCode": 0,
+      "HasExited": true,
+      "TimedOut": false
+    }
+  }
+]

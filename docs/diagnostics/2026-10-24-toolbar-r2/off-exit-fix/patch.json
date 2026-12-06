@@ -1,0 +1,8 @@
+{
+  "appliedUtc": "2026-10-24T01:26:18.0335864+00:00",
+  "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\src\\KairosCapture\\App.xaml.cs",
+  "beforeSha256": "31F0870B1C450D2BB161468C26E2069B5ECDF8E478DBFE9C30997F33B34FD4CF",
+  "afterSha256": "E6A4886332961A2FE1DFC64BDDDB75730F1FDC39EB0ABE437BB68B44A41E9622",
+  "old": "        DrainOverlaySessions(TimeSpan.FromMilliseconds(250));",
+  "new": "        if (!_sessionWrites.IsCompleted) DrainOverlaySessions(TimeSpan.FromMilliseconds(250));"
+}

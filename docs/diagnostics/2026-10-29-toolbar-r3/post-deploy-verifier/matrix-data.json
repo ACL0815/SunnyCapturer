@@ -1,0 +1,218 @@
+[
+  {
+    "criterion": "Umfang v2 und vollständige Difflektüre",
+    "command": "Get-Content acceptance-scope-v2.md, full-product.patch in Bereichen 1..500, 501..1000, 1001..1500, 1501..1997 und relevante Primärbelege",
+    "exit": "0",
+    "result": "pass. Gesamtdiff, Kurzbericht, drei neue Commitdateien und geforderte Reviews/Berichte gelesen. [read-coverage.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/read-coverage.json)"
+  },
+  {
+    "criterion": "Frisch erzeugter vollständiger Produktpatch",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Regenerate-Patch.ps1'",
+    "exit": "0; git diff --no-index je neuer Datei 1 erwartet",
+    "result": "pass. Bytegleich und SHA256 5B31193449D11816315B1C8A144036B9A020ACA66EC553B91A82712FB66C058B. [regenerated-patch.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/regenerated-patch.json)"
+  },
+  {
+    "criterion": "Patch rückwärts anwendbar und Whitespace",
+    "command": "git apply --reverse --check docs/diagnostics/2026-10-29-toolbar-r3/r2-final/full-product.patch; git diff --check -- src tests docs/diagnostics/2026-10-29-toolbar-r3/user-acceptance",
+    "exit": "0, 0",
+    "result": "pass. [git-checks.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/git-checks.json)"
+  },
+  {
+    "criterion": "22 beabsichtigte Commitdateien, vollständige Hashes und Stat",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-CommitScope.ps1'",
+    "exit": "0",
+    "result": "pass. 22 Dateien, +1694/-57, Produktanteil +1383/-57. Keine erzeugten Outputs als Commitumfang. [commit-file-manifest.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/commit-file-manifest.json)"
+  },
+  {
+    "criterion": "Branch dev, HEAD, 18 Produktdateien und tatsächliche 54 Quellen",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase before; & 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": "0, 0 nach UTC-Korrektur der eigenen Prüfhilfe",
+    "result": "pass. Alle Namen und Hashes gegen Produktmanifest, frühere unabhängige Prüfung und GREEN identisch. [before-checks.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/before-checks.json); [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "Standard und Release exakt zwölf Dateien samt Disk-MVID",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase before",
+    "exit": "0",
+    "result": "pass. DLL 1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA, MVID 23ec07d3-d7e0-4662-bf5c-864f9b78c6ae. Keine Unterordner. [before-identity.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/before-identity.json)"
+  },
+  {
+    "criterion": "Beide vollständigen Backup-Paare und getrennte Settings",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase before",
+    "exit": "0",
+    "result": "pass. Je zwölf Dateien stimmen mit standard-before-files.json überein. Beide Settingsbackups mit erwartetem SHA256. [before-identity.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/before-identity.json)"
+  },
+  {
+    "criterion": "Gespeicherte vollständige native Fensterchecks vor P0-Stop",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": "0",
+    "result": "pass. Je 852 Fenster und 17 unsichtbare P0-Fenster; keine Fehler, Threads vollständig, transitive Owner-/Parentketten geprüft. [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "P0-Ende und genau ein bereits erfolgter Shellstart",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": "0",
+    "result": "pass. Guard vor Stop, P0-Exit -1, Shellschritt 0, zwischenzeitlich null Produktprozesse, ein P1-Start ohne Argumente. Deployment nicht wiederholt. [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "Aktuelle einzelne Normalinstanz und normale Modulpfade",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase after; & 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": "0, 0",
+    "result": "pass. Unveränderte PID 26460 und native Startzeit 2026-10-29T12:14:37.6170047Z. .NET/WindowsDesktop 10.0.12 aus Program Files. [after-identity.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/after-identity.json)"
+  },
+  {
+    "criterion": "Settings, OverlayDiagnosticsEnabled, HKCU Run und Shortcut",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase after",
+    "exit": "0",
+    "result": "pass. Settings SHA256 66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671, true, Strg+Alt+A, beide Startziele unverändert. [after-identity.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/after-identity.json)"
+  },
+  {
+    "criterion": "SDK 10.0.401 und vorhandener Build/Publish",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1'",
+    "exit": "SDK 0; historischer Build/Publish 0, 0",
+    "result": "pass. Aktuelles SDK gemessen. Vorhandener Produktbuild mit null Warnungen/Fehlern nach vollständiger Identitätsbindung übernommen. [producer-commands-attempt3.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/producer-commands-attempt3.json); [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite capture",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite editor",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite overlay",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite toolbar-probe",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite openai",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite shell",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite settings",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite hotkey",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite ocr-result",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite tray",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Ausgelieferte Offline-Suite restart",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe' '--self-test' 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\post-deploy-verifier-20261029-124224-410644cb4486432e8a076c9ddefe0c94\\self-test'",
+    "exit": "0",
+    "result": "pass. passed. Direkter Standard-Apphost, isoliertes TEMP/TMP/KAIROS_DIAGNOSTIC_LOG_DIRECTORY, diagnostische PID 73260. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json)"
+  },
+  {
+    "criterion": "Diagnostischer Prozess beendet und P1 danach allein",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-Suites.ps1'",
+    "exit": "0",
+    "result": "pass. PID 73260 beendet; einzige Normalinstanz danach P1. Kein Tray-/P2-Nachweis. [suite-run.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/suite-run.json); [unchanged.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/unchanged.json)"
+  },
+  {
+    "criterion": "Prozessfixture zweimal vier Fälle und drei getrennte negative Apphost-Gates",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'",
+    "exit": "Audit 0; historisch Fixture 0, 0 und Gates 2, 2, 2 erwartet",
+    "result": "pass. Gesicherte eigene Ordner, genau eine Gatezeile mit PID-/Zeitbindung pro Fall, nach Quell-/Artefaktbindung übernommen. [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "Evidencegraph, Repeatverträge und Retention",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-Evidence.ps1'; & 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-Suites.ps1'",
+    "exit": "0, 0",
+    "result": "pass offline. Historisch unabhängig geparste 11 Slots/11 Evidence/22 Kontexte, 109 Appends und vier Rotationen gebunden. Repeat-, Changed-, Unavailable- und Offprüfungen frisch in toolbar-probe grün. Kein Realrendernachweis. [independent-evidence-audit.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/independent-evidence-audit.json)"
+  },
+  {
+    "criterion": "Anleitung mit sechs Schritten, zwei Einzeilern und F12 offen dann beenden; Helfersyntax",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Inspect-CommitScope.ps1'",
+    "exit": "0",
+    "result": "pass. Je Helfer null Parserfehler und null normale Kommentare. [commit-scope-checks.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/commit-scope-checks.json)"
+  },
+  {
+    "criterion": "Restarthelfer vor echtem Nutzerklick",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-HelperCommands.ps1'",
+    "exit": "Runner 0; tatsächlicher Helfer 2 erwartet",
+    "result": "pass des Schutzes. Baseline PID und Startzeit korrekt zurückgewiesen. [actual-restart-before-click.stdout.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/actual-restart-before-click.stdout.json)"
+  },
+  {
+    "criterion": "Restarthelfer verlangt spätere Einzel-PID, gleichen Pfad und bindet Settings/DLL",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.ps1'; & 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-HelperCommands.ps1'",
+    "exit": "1 wegen H1 im selben Gesamtlauf; Mockrunner 0",
+    "result": "pass für diese Teilkriterien. Zehn Prozessfälle und sieben top-level API-Mocks grün; Mockdaten sind kein P2. [helper-independent-results-v2.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/helper-independent-results-v2.json); [helper-command-results.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/helper-command-results.json)"
+  },
+  {
+    "criterion": "Summary liest dieselbe letzte physische Zeile einmal als Bytes und bewahrt UTF8/CRLF/Statuscodes",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.ps1'",
+    "exit": "1 wegen H1 im selben Gesamtlauf",
+    "result": "pass für diese Teilkriterien. Bytes, Offset, CRLF, letzte defekte Zeile, mehrbyteiges UTF8 und Statuscodes geprüft. [helper-independent-results-v2.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/helper-independent-results-v2.json)"
+  },
+  {
+    "criterion": "Summary-Helfer verweigert historische und fremde Livebelege",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-HelperCommands.ps1'",
+    "exit": "Runner 0; beide tatsächlichen Helfer 2 erwartet",
+    "result": "pass. Alte Buildzeile PID 72288 und fremde Fixturedatei erhalten keine R3-Abnahme. [actual-last-log.stdout.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/actual-last-log.stdout.json); [fixture-file-not-live.stdout.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/fixture-file-not-live.stdout.json)"
+  },
+  {
+    "criterion": "Gemessene variable Toolbarhöhen, Wrap, Clamps, Flip und Crop im Helfer",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Run-ProducerFixture.ps1' -Attempt 3; & 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Test-Helpers.ps1'",
+    "exit": "Producer 0; Helfersuite 1 wegen H1",
+    "result": "pass für 15 Geometriefälle aus ausgelieferter WPF-Implementierung. Höhen 54, 90, 162; Größen 480 bis 2400; keine terminalen Bounds verwendet. [helper-fixtures-v2\\measured-layout-results.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/helper-fixtures-v2/measured-layout-results.json)"
+  },
+  {
+    "criterion": "Gültiger abgeschlossener Mark neben unabhängigem Unknown/Closed-Last-Slot",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Reproduce-PartialSummary.ps1'",
+    "exit": "1",
+    "result": "FAIL H1. Reale Producerverträge erlauben null Kontexte der abgebrochenen Zusatzprobe; Helfer weist gesamte Zeile zurück. Kontrollzeile grün. [FINDING-H1.md](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/FINDING-H1.md); [partial-producer-repro.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/partial-producer-repro.json)"
+  },
+  {
+    "criterion": "Unveränderte 22 Dateien, 54 Quellen, Release/Standard/Backups, Settings, Index und fremde Evidenz",
+    "command": "& 'C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\post-deploy-verifier\\Verify-Identity.ps1' -Phase after",
+    "exit": "0",
+    "result": "pass. Alle 17 Vergleichsfelder true, 1933 bestehende R3-Evidenzdateien unverändert, P1-Identität unverändert. [unchanged.json](C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-29-toolbar-r3/post-deploy-verifier/unchanged.json)"
+  },
+  {
+    "criterion": "Nutzerabnahmegruppe 1. Echter Tray-Klick/Neustart und zugehörige Livebeobachtung",
+    "command": "Echter Nutzerklick laut ANLEITUNG, danach Test-TrayRestart.ps1",
+    "exit": "nicht ausgeführt",
+    "result": "pending user acceptance. Neuer einzelner Prozess am Standardpfad, sichtbares Tray-Icon, erhaltene Einstellungen und zugehörige Livebeobachtung bleiben offen. Kein simulierter Klick."
+  },
+  {
+    "criterion": "Nutzerabnahmegruppe 2. Echtes Overlay einschließlich F12, Renderwerte und tatsächlicher Summarygröße",
+    "command": "Echter Aufnahmehotkey, Mixed-DPI-Rechtsausrichtung/Clamps/Flip/Crop, Ctrl+Shift+F12 offen, Aufnahme beenden, Summary lesen",
+    "exit": "nicht ausgeführt",
+    "result": "pending user acceptance. Einschließlich echtem HWND, gruppiertem SnapshotRequested, Kontextzuordnung, echten Renderwerten, tatsächlichen R3-UTF8-Bytes sowie ergänzenden Textfeld-/Modifierkontrollen. Fixturewerte sind kein realer Pass."
+  }
+]

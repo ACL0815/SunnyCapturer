@@ -1,0 +1,28 @@
+{
+  "state": "Pending",
+  "error": "Pending input gate",
+  "hostEffects": {
+    "stopAttempted": false,
+    "stopStatus": "not-attempted",
+    "stoppedIdentity": null,
+    "startAttempted": false,
+    "startedIdentity": null
+  },
+  "releaseBinding": {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verified-release.json",
+    "sha256": "a6d475fb1ac04be15839d489ec18006db1a143f74b3e19251442033fce267516",
+    "verifierReceipt": {
+      "kind": "independent-final-verifier",
+      "status": "PASS",
+      "verifier": "codex/gpt-6.1-sol xhigh; fresh independent final verifier after fixround 3; no delegates",
+      "verifiedUtc": "2026-10-29T18:09:11.824Z",
+      "matrixPath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\final-verifier-r2\\MATRIX.md",
+      "matrixSha256": "1c7ba630947ff25d5798dc7b5c0f81bccbfd9fff3e02627b7fd7da7115e968b1",
+      "scope": "safe product and operational readiness only"
+    },
+    "buildInputsSha256": "f7ee180943317f43148af23b0d1badf8c31147da85cce6f0665b72690c50c3f0",
+    "filesSha256": "2a9257961bd708dadcc2f4ae59aa8e92202caf0d905947675eb73300711c5810"
+  },
+  "receipt": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\runs\\live-2026-10-29T18-17-34-578Z-38438343-cde1-412c-80a3-e6223ed697a8\\receipt.json",
+  "endedUtc": "2026-10-29T18:17:35.524Z"
+}

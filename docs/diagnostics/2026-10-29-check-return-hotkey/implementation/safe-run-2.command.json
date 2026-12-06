@@ -1,0 +1,13 @@
+{
+  "exe": "C:\\Users\\Axel_desktop\\.t3\\projects\\clockify\\.dotnet\\dotnet.exe",
+  "args": [
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\src\\KairosCapture\\bin\\Release\\net10.0-windows\\KairosCapture.dll",
+    "--self-test-safe",
+    "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-2"
+  ],
+  "cwd": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133",
+  "exitCode": 0,
+  "error": null,
+  "temp": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\artifacts\\check-return-work\\temp",
+  "diagnosticLogs": "C:\\Users\\Axel_desktop\\.t3\\worktrees\\kapture\\t3-34d52133\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\implementation\\safe-run-2\\logs"
+}

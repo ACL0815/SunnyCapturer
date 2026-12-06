@@ -1,0 +1,139 @@
+{
+  "utc": "2026-10-24T01:18:18.4406392+00:00",
+  "conditionVerdict": "PASS",
+  "preservationVerdict": "FAIL",
+  "verificationExit": 0,
+  "harnessExit": 0,
+  "evidenceCommand": "& 'docs/diagnostics/2026-10-24-toolbar-r2/off-proof/write-evidence.ps1'; exit $LASTEXITCODE",
+  "evidenceExit": 2,
+  "missingHandoffLinks": [],
+  "allIndexRemovedPathsAreDocs": true,
+  "artifacts": [
+    {
+      "path": "after.json",
+      "sha256": "19547B5F8129FEC4ADB6BD3437689A7D905FC91F184F22F5D1FA70E90D817DF0"
+    },
+    {
+      "path": "before.json",
+      "sha256": "2825276D2AF447B93AD23914EE34AB0839002B8413FB97D46B06B80D02031FDE"
+    },
+    {
+      "path": "code-pointers.json",
+      "sha256": "DECE3E54CAEAFDA9C4BAFF56D0743F9F4B829870297326411BA9DCECB3047389"
+    },
+    {
+      "path": "current-index-stage.txt",
+      "sha256": "1E7881E6B86038E5D64B367C8E32118835815938107EEE55EC946778A9FCCF36"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "270369D418C6E97720AC3972A7DB1586232E6540EEA68AD6611C5F20D9763060"
+    },
+    {
+      "path": "harness-run.json",
+      "sha256": "FA35742E176E0B103C0F39B83DE9A40B3F6942919C607235C353693F04DBBBD6"
+    },
+    {
+      "path": "index-change.json",
+      "sha256": "5FB8CA72747C828DEC26557D70E083E198EB0C907DB94CFA4EF37CDF176A07B4"
+    },
+    {
+      "path": "off-close-dragging.json",
+      "sha256": "2F121145B5215A1CF2BBCCCA7EC3EE1882837B1378C30C6457766C3C629847D2"
+    },
+    {
+      "path": "off-close-dragging.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "off-close-dragging.stdout.log",
+      "sha256": "07453B26FE080A8683539ADCAC51E25B3CFDC958506A2D28F843A2A8591D911B"
+    },
+    {
+      "path": "off-close.json",
+      "sha256": "E2A752037647692607B50B05F11CFDCADAB7F2F70A018B730C2337ED998165D2"
+    },
+    {
+      "path": "off-close.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "off-close.stdout.log",
+      "sha256": "4566DDDF606EB4E5ECFA15270326CDAE9663AF410C94639E2FCE2D8265881CE8"
+    },
+    {
+      "path": "off-never-ready.json",
+      "sha256": "E093F0F919FC6F8350E060BBE32BD90C8E1499EC30AC05C10D697F9B9648B6F9"
+    },
+    {
+      "path": "off-never-ready.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "off-never-ready.stdout.log",
+      "sha256": "5986E09160B1CF3B50C3B2B01BD1BD7D6FF3B66E12BE2B06A22663AB1B77D26C"
+    },
+    {
+      "path": "off-shutdown.json",
+      "sha256": "DB11E7E5F2C3DC9D191CD37319B67AC95C85A4397F7D56F9A148E2636B7DFFD0"
+    },
+    {
+      "path": "off-shutdown.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "off-shutdown.stdout.log",
+      "sha256": "D7174C4566A7FE1DDBEC4C6227A0859BF4EC1D4119F4BFC4DCDD90B41D0AD516"
+    },
+    {
+      "path": "on-control.json",
+      "sha256": "A46339CEC58B70026BEBACB52F7496D46A278653F60354A5CA15F4666440F5FE"
+    },
+    {
+      "path": "on-control.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "on-control.stdout.log",
+      "sha256": "F237A724E83E4D9279102EA23296500C1CA4CEE450F615193C88761CD519EB5B"
+    },
+    {
+      "path": "on-shutdown.json",
+      "sha256": "B62624A4EF6FDA479811F8D458DB9F808573F636A6FA7E8579DCE089B663F1D4"
+    },
+    {
+      "path": "on-shutdown.stderr.log",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "on-shutdown.stdout.log",
+      "sha256": "9D2653C6CCBDF7F93656FF3514EE44FC8706827DC8AB86A8BFBC930D48792E45"
+    },
+    {
+      "path": "run-harness.ps1",
+      "sha256": "6E456A52839335760C745424D3F947BD42F92A1C20F2E0EB605F3407EA6B0398"
+    },
+    {
+      "path": "source-sha256.txt",
+      "sha256": "61D65CECE9D5E4C39C662F64CA60A4D9FBA09BDEDABA34B1A629AA3E3369409C"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "8A851DF823B92BBC6C61F1CDB3B440B7B9F405CCBA8F203F481335C4F387814E"
+    },
+    {
+      "path": "write-evidence.ps1",
+      "sha256": "9278F855C5D44BCCAEB914BE4AA70FAD94D745D18FA466EBA45352FC63A30559"
+    }
+  ],
+  "harnessSources": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\harness\\OffProof.csproj",
+      "sha256": "75A79D009AA7F59711D504C3B929637FA85F5CF1C4C5FF38F180C33C6C0B8CA7"
+    },
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\harness\\Program.cs",
+      "sha256": "35E192A31CA9CD0E0CC9DC097BBA3686E9E1B49A26F7ED47183F4FEB7DD3DE7C"
+    }
+  ]
+}

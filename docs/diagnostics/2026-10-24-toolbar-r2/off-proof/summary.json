@@ -1,0 +1,186 @@
+{
+  "verdict": "PASS",
+  "condition": 1,
+  "head": "b44a54a279f267f6e4c2305e6cae462c992f0665",
+  "branch": "dev",
+  "dirtySourceSha256": "0d35ee864b40c245468f42556a35f91ea8829f6caa12eb30294dd3e70a882e47",
+  "preservationVerdict": "FAIL",
+  "preservationException": "The shared index changed logical staging. See index-change.json. No source, test, runner, installed binary, setting or user log changed. The writer was not traced. This worker issued no explicit git mutation.",
+  "product": {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-24-toolbar-r2\\off-proof\\build\\bin\\KairosCapture.dll",
+    "sha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+  },
+  "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+  "verificationCommand": "& 'docs/diagnostics/2026-10-22-toolbar-implementation/run-verification.ps1' -DotnetPath 'C:/Users/Axel_desktop/.t3/projects/clockify/.dotnet/dotnet.exe' -ExpectedHead 'b44a54a279f267f6e4c2305e6cae462c992f0665' -OutputDirectory 'C:/Users/Axel_desktop/.t3/projects/kapture/docs/diagnostics/2026-10-24-toolbar-r2/off-proof/build'",
+  "verificationExit": 0,
+  "selfTestChecks": [
+    {
+      "name": "capture",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "overlay",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "toolbar-probe",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "openai",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "shell",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "settings",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "hotkey",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "ocr-result",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "name": "tray",
+      "status": "passed",
+      "errors": []
+    }
+  ],
+  "sourceUnchanged": true,
+  "harnessCommand": "& 'docs/diagnostics/2026-10-24-toolbar-r2/off-proof/run-harness.ps1'",
+  "harnessExit": 0,
+  "scenarios": [
+    {
+      "mode": "off-never-ready",
+      "exitCode": 0,
+      "checks": 122,
+      "failed": [],
+      "calls": {},
+      "diagnosticDispatcherPosts": 0,
+      "checkpoints": 5,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "mode": "off-close",
+      "exitCode": 0,
+      "checks": 503,
+      "failed": [],
+      "calls": {
+        "modifierGuardRead": 1
+      },
+      "diagnosticDispatcherPosts": 0,
+      "checkpoints": 21,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "mode": "off-close-dragging",
+      "exitCode": 0,
+      "checks": 528,
+      "failed": [],
+      "calls": {
+        "modifierGuardRead": 1,
+        "legacyAnomalyLog": 1
+      },
+      "diagnosticDispatcherPosts": 0,
+      "checkpoints": 22,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "mode": "off-shutdown",
+      "exitCode": 0,
+      "checks": 504,
+      "failed": [],
+      "calls": {
+        "modifierGuardRead": 1
+      },
+      "diagnosticDispatcherPosts": 0,
+      "checkpoints": 21,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "mode": "on-control",
+      "exitCode": 0,
+      "checks": 40,
+      "failed": [],
+      "calls": {
+        "nativeSnapshot": 85,
+        "traceSink": 39,
+        "modifierGuardRead": 1,
+        "referenceFactory": 2,
+        "captureRunner": 1,
+        "sessionSink": 1
+      },
+      "diagnosticDispatcherPosts": 23,
+      "checkpoints": 20,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    },
+    {
+      "mode": "on-shutdown",
+      "exitCode": 0,
+      "checks": 44,
+      "failed": [],
+      "calls": {
+        "nativeSnapshot": 90,
+        "traceSink": 42,
+        "modifierGuardRead": 1,
+        "referenceFactory": 2,
+        "captureRunner": 1,
+        "sessionSink": 1
+      },
+      "diagnosticDispatcherPosts": 25,
+      "checkpoints": 21,
+      "moduleVersionId": "2147e59b-abf5-4d09-8831-6cc296723023",
+      "assemblySha256": "3911AD62B2803EF5EDE1C1229D54B720D91F765408B44AC6B8F59CA18E6883B6"
+    }
+  ],
+  "processPreserved": true,
+  "protectedFileCount": 192,
+  "protectedDifferences": [
+    {
+      "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\.git\\index",
+      "beforeSha256": "E6F6BB2C5452C858037C259C646D090D9F753E4A12655BD0DC2E2F057AF117A3",
+      "afterSha256": "1BF8A9CF04C95414086E8BB38B95F164E5DEB5626549C3EF0549752349ADB76D",
+      "beforeWriteUtc": "2026-10-22T19:45:43.2615637Z",
+      "afterWriteUtc": "2026-10-24T01:12:52.3779489Z"
+    }
+  ],
+  "protectedPathChanges": [],
+  "guardWork": [
+    "One modifier delegate read per synthetic OFF PreviewKeyDown",
+    "The existing OFF anomaly logger is called once when closing a live gesture"
+  ],
+  "coverageLimits": [
+    "Unshown WPF components, no real overlay HWND",
+    "SourceInitialized diagnostic trace is simulated with a private fake handle, never OnSourceInitialized or OnContentRendered",
+    "No native screen capture, clipboard write, foreground activation or global input",
+    "Enabled reference and capture controls use synthetic injected data",
+    "Static source analysis establishes the unreachable native builder and capture call graph",
+    "Dispatcher hook evidence classifies origin using stack frames and Release PDB paths",
+    "File hashes, write times and directory inventories establish final preservation, not an OS-wide transient I/O trace",
+    "No performance measurement or optimization"
+  ]
+}

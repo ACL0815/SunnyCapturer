@@ -1,0 +1,860 @@
+[
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\actual-old-overlay-line.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\actual-old-overlay-line.stdout.log",
+    "bytes": 1771,
+    "sha256": "3E364B7AB3437844BD7BF8FBFF41563ADE7B21FEEF0F7FE876C79C6FF42A243C",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\actual-restart-before-user-click.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\actual-restart-before-user-click.stdout.log",
+    "bytes": 1238,
+    "sha256": "F9796219162D39B7B390427F8636048E48F18FFECDEF05B9868ECA31E0D09B88",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\after-git-status.txt",
+    "bytes": 5795,
+    "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\after-protected.json",
+    "bytes": 44954,
+    "sha256": "B9E4E5D58FE332A80248251B2A9096F3619172337FD9E9FAC15C72E87DDA8F3B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\attempt1-diagnosis.json",
+    "bytes": 808,
+    "sha256": "D50A5C4C0213EE6609E9D428A0E4174B50210E0DE0AE739FF16A568D54A7F6AE",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Audit-WindowGuards.ps1",
+    "bytes": 1885,
+    "sha256": "668C8D7989BB27232D6DCB020C525B0F96C122157F30A6DB48CD93481ED75851",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\backup-files.json",
+    "bytes": 2267,
+    "sha256": "A8936AEAD7590A40AB18F7BF3A824E7C9AB844481C4858325F79E9404CB51AD4",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\before-git-status.txt",
+    "bytes": 5795,
+    "sha256": "83F1D44419EDEAF2A3D1C88ECCA0A61A5CC34252B6C35950A10EA1D6C4DDEDAE",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\before-protected.json",
+    "bytes": 44954,
+    "sha256": "B9E4E5D58FE332A80248251B2A9096F3619172337FD9E9FAC15C72E87DDA8F3B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Common.ps1",
+    "bytes": 4847,
+    "sha256": "18E7F48F0373D29440B089EE2BAC8D54615C5D5AE5219386AC031E4C53249EE4",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deploy-attempt2-command.json",
+    "bytes": 209,
+    "sha256": "F5FCDD321C509D9FAD2B60CBEF97B8D6D7DCC91B3EA9B450CDA938AE8D62D04B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deploy-attempt2-console.log",
+    "bytes": 179,
+    "sha256": "FB48DDB81D4174FA2B351F7E4BC586DD00A78110B4D13611BE8B54C6BA2562CF",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deploy-command.json",
+    "bytes": 198,
+    "sha256": "7C235D6116B87A6B6BAE09BBB5618583BF62DEA07477C786E7DC0F39F564886B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deploy-error.log",
+    "bytes": 334,
+    "sha256": "B67C8272200DCE28F73C83FBF9FE7AE888B32056E50555AA20277342B8E12A24",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Deploy.ps1",
+    "bytes": 9949,
+    "sha256": "EE00E320CAE0A424186E57C336BF2691AD7C284D15BBB6DB49E26A2E7C22B762",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deployment-attempt2.json",
+    "bytes": 19540,
+    "sha256": "258995426AC7285D190E4691DF5DB643BABFE8B59F869386864FDB5FC0EE1504",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\deployment.json",
+    "bytes": 8226,
+    "sha256": "59B222BA3C97A633CEC952039EBAAA41D345A6A98C9F349E65DE8A20ED4BC0D7",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\diff-check.stderr.log",
+    "bytes": 151,
+    "sha256": "3A9AB0130CE00AF4BC57FEECA2F0D4B37E4A13140DBE7E2DA787F16DE4D2DDA9",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\diff-check.stdout.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\final-checks.json",
+    "bytes": 355,
+    "sha256": "826D33D554905ADC79659ADE76A48DEC4F3951E0C868A09C38B9F35145F930A8",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Finish-Evidence.ps1",
+    "bytes": 3879,
+    "sha256": "4EC8AD90E425D2F874A0591A1E846A84FE82F1781204F14D45EF51A4963CE29B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixture-file-cannot-claim-live-pass.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixture-file-cannot-claim-live-pass.stdout.log",
+    "bytes": 95404,
+    "sha256": "7AF274CBB8B39EE28DF1B2D72A6AD0C34C925745D708358C37598C96FE42E2A2",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixture-suite.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixture-suite.stdout.log",
+    "bytes": 93,
+    "sha256": "CAC386EA6B269D49F5B3D354E8FE3FE3CB0BD0403838114C2A0AEF2B3582EBDE",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\empty.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\invalid-json.log",
+    "bytes": 10,
+    "sha256": "39E1E567C0FE9CED4A84DE83884AC9582107B6EE1FEB1026AC17DCB5D43AA387",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\invalid-utf8.log",
+    "bytes": 3,
+    "sha256": "1320B5DC13AA91DBAC6EABC346CB655592AEF8244A8ED04B8C4B3BDD59B8AF4C",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-duplicate.json",
+    "bytes": 817,
+    "sha256": "1C46F544ADAA109EC1EDAFD56FFDB70DD5F1895BDC0297AB7AA23CF7A4B66909",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-native-cim-mismatch.json",
+    "bytes": 514,
+    "sha256": "BB06BD2B921D183D8EFBC45C6D8E1C4296E8A5B6AEA1B86EB1DC22830164A72F",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-native-path-disagreement.json",
+    "bytes": 464,
+    "sha256": "9DA52ABA12E3ABBEAC3A33F65A2FD8730928D49B8DEB1C7EDEE82BFED814A064",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-new-single-standard.json",
+    "bytes": 452,
+    "sha256": "6B624607CAF27ED8E3FCE183EBE698E44227D3C00FCDE7897A7A04972AEC3F30",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-none.json",
+    "bytes": 61,
+    "sha256": "892246A6AEC3618FC58C0888676F8D81C5654D562C80E3E307A5EBEAB23C45C8",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-old-start.json",
+    "bytes": 510,
+    "sha256": "9FB122842AEE2D543EF4151E0E9E7D8C58029C7F568D2A3A31000CB6950ADA4B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-same-pid.json",
+    "bytes": 479,
+    "sha256": "AA0E8BB5041A3E6620D777BE384AFCA9E25552054484A831782A53F06EF822CD",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\process-wrong-path.json",
+    "bytes": 444,
+    "sha256": "07C6EECDF7ADF8C2A0BC68C2BB525912C655AF185BE371144A555F48371FB88B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-closed-context-result.json",
+    "bytes": 89891,
+    "sha256": "FC9A832FE285BDCC8C3B7BCD0CCD0227B73C078D4215388AA5EB8CCE3049F755",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-closed-context.log",
+    "bytes": 142660,
+    "sha256": "DD8769BA15DA7304221ED50232883BD52F5B8C9CC381789FD932BDE625844D28",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-future-line-result.json",
+    "bytes": 95323,
+    "sha256": "7B70D22572BDDC22174B55D57D52B4824312D498C901D972F9CE605ACC59E0D5",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-future-line.log",
+    "bytes": 142656,
+    "sha256": "A14250AEA386ABA468B299C0F38E377A1909C9D94FA2FC02C6DDE959C9D21EC7",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-left-clamp-result.json",
+    "bytes": 95078,
+    "sha256": "7AA0FDF48F6FE4AFCAFFAD07B1260D3B01AD88B5BFA76FCA0968347CE39A0B2C",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-left-clamp.log",
+    "bytes": 142529,
+    "sha256": "0F8D379248A262294451392EE112296A312DE056328A1BFF687308A72BEDB729",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-same-phase-with-unusable-terminal-result.json",
+    "bytes": 95222,
+    "sha256": "3F6731DF1A579C2BB4F68FD957FBF27BBF824C076F44B947CCF708ABBDAADA12",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-same-phase-with-unusable-terminal.log",
+    "bytes": 142661,
+    "sha256": "7E53FCEE11CA8DFD803D2BD85AB6421E615DD1F0DA683910E285C6ECDE711B75",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-vertical-clamp-result.json",
+    "bytes": 94982,
+    "sha256": "CBF0AA6A923B83BC76559907BAAA0479BF68E100BA51EAF647D3D5EC24C9812E",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-vertical-clamp.log",
+    "bytes": 142529,
+    "sha256": "9269F37A38ADCF1CCAA230465371FF8750022518448876B53FCD192B3500881E",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-vertical-flip-result.json",
+    "bytes": 95190,
+    "sha256": "E2FD1592D1A3BAE4F483BBA9B51C6C1A3C4B4C89A6204BF91CECC6C3135D95E3",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-good-vertical-flip.log",
+    "bytes": 142639,
+    "sha256": "67B25591A08842D6A9A3B0B11062CD7BDBDD498498AD631B31728376CFE87690",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-incomplete-line-result.json",
+    "bytes": 95285,
+    "sha256": "7EA4A2B73A2F253FAA32AC90E641C022844FA3AABFA501FE8F67A2A604A922ED",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-incomplete-line.log",
+    "bytes": 142659,
+    "sha256": "87FDAFA0174FD60FD495B67FD8639746ED5CD4CC84710D58D634A2C7D0CC4BDA",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-invalid-context-result.json",
+    "bytes": 89857,
+    "sha256": "44FB1EAC8B69FF454D9F53C49C66825F9B156301A44D1A749B48F7670FCD4024",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-invalid-context.log",
+    "bytes": 142662,
+    "sha256": "D115C01628F242193641C9F1EBEE23BFF282B4A132BEC761F9B539FFA2A9BAEF",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-lf-is-not-crlf-result.json",
+    "bytes": 95283,
+    "sha256": "B7B6325E4D14151B545278DEDF18BE53C185AD33103F1100A4ABC9F248027F37",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-lf-is-not-crlf.log",
+    "bytes": 142660,
+    "sha256": "603DC4E4398B6B5DDDA5801FB0BB769DA9BD097838E85759337B0F5CA6463856",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-mark-result-mismatch-result.json",
+    "bytes": 84484,
+    "sha256": "28990D16FADD235005A64DD53DD6390EF8B04128B7FAFAC9A4198955094B3C77",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-mark-result-mismatch.log",
+    "bytes": 142661,
+    "sha256": "FDE81F3C45AFDE5A8F07516BD0FB88F958EDB052856371DC59037CA88B0AAC25",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-missing-evidence-result.json",
+    "bytes": 84425,
+    "sha256": "0BC1264C9A895C348F9A0BE5B46C841631211A392A7B3D751D14757C92CB6A06",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-missing-evidence.log",
+    "bytes": 142653,
+    "sha256": "8696BDCBB299C583CBA658A4F400F3D9C18A5893D8C45CBC680D52D85561C3E1",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-no-f12-mark-result.json",
+    "bytes": 81736,
+    "sha256": "9BC05BB74E2366DD66B88710B30FD8A4B9F63954CE61B3CF13D03C31243564DF",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-no-f12-mark.log",
+    "bytes": 140989,
+    "sha256": "DA3F7CAACDF119D4D610D9748DF42D1F821A5D7B22FBB9773ED6842AFA2FFB37",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-build-result.json",
+    "bytes": 95268,
+    "sha256": "23825D51E4647FFDDC528515B2CAD33F383C1006FFD458AB4E4EDCCB7A7E2B98",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-build.log",
+    "bytes": 142661,
+    "sha256": "99C5AC4A60E998EBB3A6D6E4CA51C60F35FC69279925B0CE30616A74773EDA54",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-pid-result.json",
+    "bytes": 95293,
+    "sha256": "8BC778E3D76DE33284C31E463253A885A7928FD996EFC3FC307FCDED94F9B918",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-pid.log",
+    "bytes": 142661,
+    "sha256": "CECDAB649CA6563BB16DD48C8FA889132A588967C3B0B478AB473E810D402340",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-process-creation-result.json",
+    "bytes": 95285,
+    "sha256": "8EA93BD54B7F8465058CAB8E6A1FB51A1E74E8A069FCE961DBEE26369BA95909",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-process-creation.log",
+    "bytes": 142653,
+    "sha256": "BA7E8DD3B98B230674A064CAC22463B3B60EF0A9DF4C26848028B89B854794C3",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-r3-line-same-process-result.json",
+    "bytes": 95324,
+    "sha256": "044018E66E8E0D439D00DBA354ED00DF7109EAEAD5C2E9C3DC8F74A139E5C327",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-old-r3-line-same-process.log",
+    "bytes": 142656,
+    "sha256": "8BF0C88FD969926BB1A9600EBF4FA155A25696306E05BBB0DBFB412409256427",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-oversized-result.json",
+    "bytes": 95285,
+    "sha256": "E2E87E0CA6DC5B336943DA46701BF27C9D95945D0F6A83F3C0A8D7A3D002C40C",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-oversized.log",
+    "bytes": 325043,
+    "sha256": "105F474320F8B7E225247D26E39517755310C2D851F995470ACA5F8C1DCF0679",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-render-status-preserved-result.json",
+    "bytes": 95221,
+    "sha256": "B9DF6E6757D1CA4815FF95151C02A0704C9CA6C05DFA290B40CC2D3F59E744E6",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-render-status-preserved.log",
+    "bytes": 142660,
+    "sha256": "B8238C47F9E2EE04D0800AFFC5A3807FC3B2DC97D35512CC83133CAF8442ED3B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-two-f12-marks-result.json",
+    "bytes": 108833,
+    "sha256": "497D7994A41D90C6DCFE1B8828A7C7ED233FBD0AE297FBB1C06DD1DE00ED5787",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-two-f12-marks.log",
+    "bytes": 144334,
+    "sha256": "8171B252AEAC505C50B9FF7505A8E7185E230063BF7642C82DD382CCC56B5A17",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-crop-result.json",
+    "bytes": 95312,
+    "sha256": "0E4DFB97574D1E0F65E6DF79B5ADC418D9396D070FD79927E29B0B45B8232E4C",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-crop.log",
+    "bytes": 142661,
+    "sha256": "ACD274232F0113DD87CC96658FEB012AE4B280E78D2DF90B6D25CBC77FE4ADE3",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-phase-timing-result.json",
+    "bytes": 84444,
+    "sha256": "1E7DBC08FCC17771B48FD2DBA5637DF65EAAD649265A29111FF75D81E4C982D6",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-phase-timing.log",
+    "bytes": 142668,
+    "sha256": "6B5F9267C3B7615B24CD8A9AE8E50F7CFF0A061EA9733263A1D7FD2C0A54C039",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-right-alignment-result.json",
+    "bytes": 95398,
+    "sha256": "CDFF270C630A81C05CB5800CE8DADD53E9A704DB6E559D5D62F8A19879A0F9CC",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\fixtures\\summary-wrong-right-alignment.log",
+    "bytes": 142661,
+    "sha256": "BACE8B6A9E78A1545D23D7DD2A7E1ABBFF8490798EDFE6A3C9DBFB106FC0CFD5",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\guard-before-backup.json",
+    "bytes": 303978,
+    "sha256": "022B9D37D8FACA3F022810D765A86F00FED574FC050F672BF15B34ACE3700FBD",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\guard-before-stop-1.json",
+    "bytes": 304016,
+    "sha256": "9479BFFD19A92230C11FC19552149E76518A370B97EB4166244976405AE0D239",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\guard-before-stop-2.json",
+    "bytes": 304016,
+    "sha256": "0A055F42C4BA1486532337182B407DBE981F17C0A6FC8E274CB151DC0E14F6BC",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\guard-initial.json",
+    "bytes": 303193,
+    "sha256": "390813459282245CC69958F18D4111572B69C150992856D208912DA9F66C527A",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\helper-command-results.json",
+    "bytes": 3173,
+    "sha256": "2C28293C95EE1A77AC324CBCF418FE16C608B9A2F7667AC21C3C68BF5AAC922F",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\helper-fixture-tests-attempt1.json",
+    "bytes": 1376,
+    "sha256": "ECB2894C3BD6860409DF608532BD804F227A07FC1AE4B4D0A75CC41A0288972E",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\helper-fixture-tests.json",
+    "bytes": 16358,
+    "sha256": "AEEB951A5B457EF0F5A5A615A021F39241EAB2B76800E25E0094DDA9C4BC1E3E",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\live-old-summary-check.json",
+    "bytes": 1577,
+    "sha256": "CC86F696513CB19A88D36ECCBD1738168A0DAED7B379FE9DE9772D7CDDBF7982",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\missing-overlay-log.stderr.log",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\missing-overlay-log.stdout.log",
+    "bytes": 406,
+    "sha256": "05DEFEADD327A3D8B9224E9613E9C831D447F9DC0F4A9163A381F9F724201956",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\NativeWindows.cs",
+    "bytes": 4977,
+    "sha256": "8F7B24AA877AF06DD4AF85008E3FC4B14D80E701B572681568F6A1954F951587",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\post-deployment.json",
+    "bytes": 306070,
+    "sha256": "E066257538E4843B569DFC34D50760014418E509B5106FB5DE36D187A75BCDA5",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\PostDeployment.ps1",
+    "bytes": 3017,
+    "sha256": "5CAB19D7B5EADCC33438312C421A45C558976AFCB3B4A24A175F8F346FD45FDD",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\protected-unchanged.json",
+    "bytes": 249,
+    "sha256": "2F40094537211B684DFE09210779F03E49BAC92047BCDBD0795C4D7666239B47",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\ProtectedIdentity.ps1",
+    "bytes": 2090,
+    "sha256": "449F382382AD6389702EAE0B25DA0E802DE0469E5E01B535DEC1ACC3EA55996B",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\REPORT.md",
+    "bytes": 12138,
+    "sha256": "8988C736B7B07C7B29E318510B881DA88A8F7F5AA6E6DE37A3B8C5D31D92ABEC",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Run-HelperChecks.ps1",
+    "bytes": 2446,
+    "sha256": "6DEC77A686D1446DB8E57FF7BA0735B22938A9BBFEE6692A46139A337A64FCB8",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\standard-before-files.json",
+    "bytes": 2267,
+    "sha256": "A8936AEAD7590A40AB18F7BF3A824E7C9AB844481C4858325F79E9404CB51AD4",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\Test-AcceptanceHelpers.ps1",
+    "bytes": 8679,
+    "sha256": "3441F1F506B8C48ED134E94EE59FF4DF34E57FD777456FC9592C3B1693142CBA",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\shell-deploy\\window-guard-audit.json",
+    "bytes": 1052,
+    "sha256": "D04340E6EB7EE75B27F01B8170B45A05B671FA50783058C7E180EDF5845B7DFA",
+    "kind": "LocalDeploymentEvidence"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\ANLEITUNG.md",
+    "bytes": 2552,
+    "sha256": "8796D51A62A074C516EED67DB71EDBC4BFB5F7392FAB3D42965112A70A629967",
+    "kind": "AcceptanceSource"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Show-OverlaySession.ps1",
+    "bytes": 11426,
+    "sha256": "9952E19469ABC45B86178732DA97E04389096FC063C86DF26F5C30A2737655DC",
+    "kind": "AcceptanceSource"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-toolbar-r3\\user-acceptance\\Test-TrayRestart.ps1",
+    "bytes": 3223,
+    "sha256": "C1CD2762326575878CEA4FA8C06B3B7E367C94310F71383CFC9CA57C42A0341A",
+    "kind": "AcceptanceSource"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.deps.json",
+    "bytes": 5584,
+    "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.dll",
+    "bytes": 1148928,
+    "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "bytes": 262656,
+    "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.pdb",
+    "bytes": 205012,
+    "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Bcl.Cryptography.dll",
+    "bytes": 19248,
+    "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "bytes": 64288,
+    "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.Extensions.Logging.Abstractions.dll",
+    "bytes": 65184,
+    "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Abstractions.dll",
+    "bytes": 19264,
+    "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.JsonWebTokens.dll",
+    "bytes": 174384,
+    "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Logging.dll",
+    "bytes": 38192,
+    "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\Microsoft.IdentityModel.Tokens.dll",
+    "bytes": 416024,
+    "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\KairosCapture.deps.json",
+    "bytes": 5584,
+    "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\KairosCapture.dll",
+    "bytes": 915968,
+    "sha256": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\KairosCapture.exe",
+    "bytes": 262656,
+    "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\KairosCapture.pdb",
+    "bytes": 160712,
+    "sha256": "C6870923641820D027A210D68BA612C5D0E6F840E5AE1737D9F97B4C1978DCED",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\KairosCapture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.Bcl.Cryptography.dll",
+    "bytes": 19248,
+    "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "bytes": 64288,
+    "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.Extensions.Logging.Abstractions.dll",
+    "bytes": 65184,
+    "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.IdentityModel.Abstractions.dll",
+    "bytes": 19264,
+    "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.IdentityModel.JsonWebTokens.dll",
+    "bytes": 174384,
+    "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.IdentityModel.Logging.dll",
+    "bytes": 38192,
+    "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415\\Microsoft.IdentityModel.Tokens.dll",
+    "bytes": 416024,
+    "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-settings-before-r3-20261029-131428-5827415\\settings.json",
+    "bytes": 784,
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\KairosCapture.deps.json",
+    "bytes": 5584,
+    "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\KairosCapture.dll",
+    "bytes": 915968,
+    "sha256": "4C0130D79853FDFEC375E0CFE35383603CA49DFB6CB4F6A1C6AF7DCD5E9D0C18",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\KairosCapture.exe",
+    "bytes": 262656,
+    "sha256": "345C382DE0C1666A1E3C20DA91B112BBA7202AEE52F95DF526010266B9B92F10",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\KairosCapture.pdb",
+    "bytes": 160712,
+    "sha256": "C6870923641820D027A210D68BA612C5D0E6F840E5AE1737D9F97B4C1978DCED",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\KairosCapture.runtimeconfig.json",
+    "bytes": 519,
+    "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.Bcl.Cryptography.dll",
+    "bytes": 19248,
+    "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "bytes": 64288,
+    "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.Extensions.Logging.Abstractions.dll",
+    "bytes": 65184,
+    "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.IdentityModel.Abstractions.dll",
+    "bytes": 19264,
+    "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.IdentityModel.JsonWebTokens.dll",
+    "bytes": 174384,
+    "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.IdentityModel.Logging.dll",
+    "bytes": 38192,
+    "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131342-2028816\\Microsoft.IdentityModel.Tokens.dll",
+    "bytes": 416024,
+    "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  },
+  {
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-settings-before-r3-20261029-131342-2028816\\settings.json",
+    "bytes": 784,
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "kind": "ArtifactOrPrivateBackupDoNotCommit"
+  }
+]

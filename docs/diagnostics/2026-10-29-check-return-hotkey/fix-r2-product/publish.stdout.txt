@@ -1,0 +1,4 @@
+  Wiederherzustellende Projekte werden ermittelt...
+  "C:\Users\Axel_desktop\.t3\projects\kapture\src\KairosCapture\KairosCapture.csproj" wiederhergestellt (in 2,54 Sek.).
+  KairosCapture -> C:\Users\Axel_desktop\.t3\projects\kapture\src\KairosCapture\bin\Release\net10.0-windows\win-x64\KairosCapture.dll
+  KairosCapture -> C:\Users\Axel_desktop\.t3\projects\kapture\artifacts\check-return-ready\

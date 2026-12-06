@@ -1,0 +1,10 @@
+88:        RunCheck(results, "capture", () => { CaptureSelfChecks.Run(); return Array.Empty<string>(); });
+89:        RunCheck(results, "editor", () => { EditorSelfChecks.Run(); return Array.Empty<string>(); });
+90:        RunCheck(results, "overlay", () => { OverlaySelfChecks.Run(); return Array.Empty<string>(); });
+91:        RunCheck(results, "toolbar-probe", () => { ToolbarProbeSelfChecks.Run(); return Array.Empty<string>(); });
+92:        RunCheck(results, "openai", OpenAiSelfChecks.Run);
+93:        RunCheck(results, "shell", CheckShell);
+94:        RunCheck(results, "settings", CheckSettings);
+95:        RunCheck(results, "hotkey", CheckHotkey);
+96:        RunCheck(results, "ocr-result", CheckOcrResult);
+97:        RunCheck(results, "tray", CheckTray);

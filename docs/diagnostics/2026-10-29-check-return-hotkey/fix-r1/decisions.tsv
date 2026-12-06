@@ -1,0 +1,10 @@
+decision	evidence	outcome
+Reviewed input first	baseline.json	review-r1.patch applied to 627f9e6, original implementation patch not substituted
+Minimal capture boundary	implementation-notes.md	unchanged caller, capture-local synthetic inputs, default real modal owner
+One return budget	CheckDelayedDestinationAsync	500 ms includes cancellable settle and destination observation, no resend
+Settings preserve raw invalid values	CheckSettings and CheckUi	return disabled, other preferences retained, persisted diagnostic visible
+All normal suite aliases safe	ready-self-test, ready-self-check, ready-self-test-safe	12 passed groups each, no native Pin path
+Native and deployment deferred	USER-SAFETY.md from consolidated assignment	no idle probe, native run, activation, deployment or user-instance access
+Patch replay	source-identity.json	HEAD plus total patch and reviewed tree plus fix patch reproduce identical final tree
+Independent reviews	worker no-delegates contract	runner must dispatch fresh reviewers and verifier
+Artifact identity	verification.json	final ready SHA verified before and after every alias, all subprocess exits collected

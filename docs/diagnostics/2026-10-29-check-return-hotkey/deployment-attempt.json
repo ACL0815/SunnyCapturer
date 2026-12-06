@@ -1,0 +1,32 @@
+{
+  "start": "2026-10-29T18:17:34.374Z",
+  "end": "2026-10-29T18:17:35.585Z",
+  "command": "C:\\Program Files\\nodejs\\node.exe",
+  "args": [
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment\\Deploy-CheckReturn.cjs",
+    "--deploy",
+    "--manifest",
+    "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\check-return-deployment-prep\\verified-release.json"
+  ],
+  "exit": 2,
+  "error": null,
+  "before": {
+    "bytes": 784,
+    "sha256": "66d71e58c392d08a6f109f4e2cc740db14e7840da2b3f3b1a06547070aaa4671",
+    "OverlayDiagnosticsEnabled": true,
+    "WelcomeShown": true,
+    "CheckReturnHotkeyPresent": false,
+    "CheckReturnHotkey": null
+  },
+  "after": {
+    "bytes": 784,
+    "sha256": "66d71e58c392d08a6f109f4e2cc740db14e7840da2b3f3b1a06547070aaa4671",
+    "OverlayDiagnosticsEnabled": true,
+    "WelcomeShown": true,
+    "CheckReturnHotkeyPresent": false,
+    "CheckReturnHotkey": null
+  },
+  "settingsByteIdentical": true,
+  "output": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment-attempt.stdout.txt",
+  "stderr": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\docs\\diagnostics\\2026-10-29-check-return-hotkey\\deployment-attempt.stderr.txt"
+}

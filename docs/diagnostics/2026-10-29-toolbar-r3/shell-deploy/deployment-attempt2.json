@@ -1,0 +1,504 @@
+{
+  "startedUtc": "2026-10-29T12:14:25.7744364Z",
+  "shellPid": 21792,
+  "state": "PASS",
+  "commands": [
+    {
+      "utc": "2026-10-29T12:14:26.4818291Z",
+      "command": "Read normal installed runtime; no environment override or runtime change",
+      "exit": 0,
+      "data": {
+        "processOverrides": [],
+        "frameworks": [
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\3.1.32"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\5.0.11"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\5.0.17"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\6.0.18"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\6.0.33"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\6.0.36"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\7.0.20"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\7.0.7"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.20"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.8"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\10.0.12"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\3.1.32"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\5.0.11"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\5.0.17"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\6.0.33"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\6.0.36"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\7.0.20"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\7.0.7"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\8.0.20"
+          },
+          {
+            "FullName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\8.0.8"
+          }
+        ],
+        "runtimeConfig": {
+          "runtimeOptions": {
+            "tfm": "net10.0",
+            "frameworks": [
+              {
+                "name": "Microsoft.NETCore.App",
+                "version": "10.0.0"
+              },
+              {
+                "name": "Microsoft.WindowsDesktop.App",
+                "version": "10.0.0"
+              }
+            ],
+            "configProperties": {
+              "System.Reflection.Metadata.MetadataUpdater.IsSupported": false,
+              "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+              "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "utc": "2026-10-29T12:14:28.5481342Z",
+      "command": "Assert-P0; complete native window guard before backup",
+      "exit": 0,
+      "data": "PASS"
+    },
+    {
+      "utc": "2026-10-29T12:14:29.0727795Z",
+      "command": "Copy entire standard directory to unique sibling; compare every path, size and SHA256",
+      "exit": 0,
+      "data": {
+        "exact": true,
+        "entries": 12,
+        "backup": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415"
+      }
+    },
+    {
+      "utc": "2026-10-29T12:14:29.4921998Z",
+      "command": "Copy settings separately without displaying contents; compare SHA256",
+      "exit": 0,
+      "data": {
+        "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+        "bytes": 784,
+        "diagnosticsEnabled": true,
+        "hotkey": "Strg+Alt+A"
+      }
+    },
+    {
+      "utc": "2026-10-29T12:14:32.2863517Z",
+      "command": "Kill held P0 process handle after second immediate native guard; WaitForExit(10000)",
+      "exit": 0,
+      "data": {
+        "remainingProcesses": 0,
+        "p0": {
+          "pid": 33224,
+          "parentPid": 13928,
+          "creationUtc": "2026-10-28T21:10:52.7014740Z",
+          "creationTicks": 639288186527014740,
+          "nativeCreationUtc": "2026-10-28T21:10:52.7014749Z",
+          "nativeCreationTicks": 639288186527014749,
+          "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+          "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+          "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+          "sessionId": 1,
+          "executionState": null
+        },
+        "requestedUtc": "2026-10-29T12:14:31.6785112Z",
+        "endedUtc": "2026-10-29T12:14:31.8154160Z",
+        "exitCode": -1
+      }
+    },
+    {
+      "utc": "2026-10-29T12:14:37.1240028Z",
+      "command": "Copy twelve release files, no deletion; exact standard list, SHA256 and disk MVID",
+      "exit": 0,
+      "data": {
+        "mvid": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+        "files": 12,
+        "dllSha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+      }
+    },
+    {
+      "utc": "2026-10-29T12:14:43.0664254Z",
+      "command": "Start-Process standard EXE once, no arguments, inherited environment; inspect live P1 and loaded system runtime",
+      "exit": 0,
+      "data": {
+        "pid": 26460,
+        "parentPid": 21792,
+        "creationUtc": "2026-10-29T12:14:37.6170040Z",
+        "creationTicks": 639288728776170040,
+        "nativeCreationUtc": "2026-10-29T12:14:37.6170047Z",
+        "nativeCreationTicks": 639288728776170047,
+        "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+        "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+        "sessionId": 1,
+        "executionState": null
+      }
+    }
+  ],
+  "startAttempts": 1,
+  "p0": {
+    "pid": 33224,
+    "parentPid": 13928,
+    "creationUtc": "2026-10-28T21:10:52.7014740Z",
+    "creationTicks": 639288186527014740,
+    "nativeCreationUtc": "2026-10-28T21:10:52.7014749Z",
+    "nativeCreationTicks": 639288186527014749,
+    "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+    "sessionId": 1,
+    "executionState": null
+  },
+  "releaseFiles": [
+    {
+      "path": "KairosCapture.deps.json",
+      "directory": false,
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "KairosCapture.dll",
+      "directory": false,
+      "bytes": 1148928,
+      "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+    },
+    {
+      "path": "KairosCapture.exe",
+      "directory": false,
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "KairosCapture.pdb",
+      "directory": false,
+      "bytes": 205012,
+      "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93"
+    },
+    {
+      "path": "KairosCapture.runtimeconfig.json",
+      "directory": false,
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "Microsoft.Bcl.Cryptography.dll",
+      "directory": false,
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "directory": false,
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "directory": false,
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Abstractions.dll",
+      "directory": false,
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+      "directory": false,
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Logging.dll",
+      "directory": false,
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Tokens.dll",
+      "directory": false,
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "backup": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64-before-r3-20261029-131428-5827415",
+  "settingsBackupDirectory": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-settings-before-r3-20261029-131428-5827415",
+  "settingsBefore": {
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "bytes": 784,
+    "diagnosticsEnabled": true,
+    "hotkey": "Strg+Alt+A"
+  },
+  "standardFiles": [
+    {
+      "path": "KairosCapture.deps.json",
+      "directory": false,
+      "bytes": 5584,
+      "sha256": "A8969B7229D7AF3F8FBF12C3007DE1287DF4F7C5E04E7E25019BA2C0EA180223"
+    },
+    {
+      "path": "KairosCapture.dll",
+      "directory": false,
+      "bytes": 1148928,
+      "sha256": "1A575E248EF77D060B22BE2B7E6B296A1BA2118734862A2AC15919141B18EABA"
+    },
+    {
+      "path": "KairosCapture.exe",
+      "directory": false,
+      "bytes": 262656,
+      "sha256": "E8D63C8B56BEBA1FFF2F8E0CFD17B20DF17B52398CD45F2D08A56D995E5CC94B"
+    },
+    {
+      "path": "KairosCapture.pdb",
+      "directory": false,
+      "bytes": 205012,
+      "sha256": "C901E0FE0F3ED2506C619A706129771691E3F23F5A1C57D52B8EAF9D31026C93"
+    },
+    {
+      "path": "KairosCapture.runtimeconfig.json",
+      "directory": false,
+      "bytes": 519,
+      "sha256": "96BC2946DFF8790400D652EC7F8DE7BB043E954980D59470C112788B68A1FBD3"
+    },
+    {
+      "path": "Microsoft.Bcl.Cryptography.dll",
+      "directory": false,
+      "bytes": 19248,
+      "sha256": "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+    },
+    {
+      "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "directory": false,
+      "bytes": 64288,
+      "sha256": "A0106A638FACAE621F870EDA720CB6C980C1D5D49C2F4351134E3FE043B9291B"
+    },
+    {
+      "path": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "directory": false,
+      "bytes": 65184,
+      "sha256": "29E6BFAF5CE079AD4D70DC547D966038992A7428DF6E726084EB9010EC837715"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Abstractions.dll",
+      "directory": false,
+      "bytes": 19264,
+      "sha256": "46F14D67DFC1894EB24D80282895526DB25A854AF227EEE2FA06A0383FD09E4C"
+    },
+    {
+      "path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+      "directory": false,
+      "bytes": 174384,
+      "sha256": "B48515AEAA4A8FADC5FCACB45978C808A4D5BBFFAF74F8894CC57C0769A9FB9E"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Logging.dll",
+      "directory": false,
+      "bytes": 38192,
+      "sha256": "90B6FA70F28A3B7711FE95AA30A0C5551F1E6AA28565187AA7B3681194215C84"
+    },
+    {
+      "path": "Microsoft.IdentityModel.Tokens.dll",
+      "directory": false,
+      "bytes": 416024,
+      "sha256": "84409B8C3A52313FE4F4F621FCE39544F42074109E870AC2631E627C8B70210F"
+    }
+  ],
+  "mvid": "23ec07d3-d7e0-4662-bf5c-864f9b78c6ae",
+  "p1": {
+    "pid": 26460,
+    "parentPid": 21792,
+    "creationUtc": "2026-10-29T12:14:37.6170040Z",
+    "creationTicks": 639288728776170040,
+    "nativeCreationUtc": "2026-10-29T12:14:37.6170047Z",
+    "nativeCreationTicks": 639288728776170047,
+    "nativePath": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "path": "C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe",
+    "commandLine": "\"C:\\Users\\Axel_desktop\\.t3\\projects\\kapture\\artifacts\\KairosCapture-win-x64\\KairosCapture.exe\" ",
+    "sessionId": 1,
+    "executionState": null
+  },
+  "runtimeModules": [
+    {
+      "ModuleName": "hostfxr.dll",
+      "FileName": "C:\\Program Files\\dotnet\\host\\fxr\\10.0.12\\hostfxr.dll",
+      "FileVersionInfo": {
+        "Comments": "",
+        "CompanyName": "Microsoft Corporation",
+        "FileBuildPart": 1226,
+        "FileDescription": ".NET Host Resolver -",
+        "FileMajorPart": 10,
+        "FileMinorPart": 0,
+        "FileName": "C:\\Program Files\\dotnet\\host\\fxr\\10.0.12\\hostfxr.dll",
+        "FilePrivatePart": 42308,
+        "FileVersion": "10,0,1226,42308 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "InternalName": ".NET Host Resolver -",
+        "IsDebug": false,
+        "IsPatched": false,
+        "IsPrivateBuild": false,
+        "IsPreRelease": false,
+        "IsSpecialBuild": false,
+        "Language": "Englisch (Vereinigte Staaten)",
+        "LegalCopyright": "© Microsoft Corporation. All rights reserved.",
+        "LegalTrademarks": "",
+        "OriginalFilename": ".NET Host Resolver -",
+        "PrivateBuild": "",
+        "ProductBuildPart": 1226,
+        "ProductMajorPart": 10,
+        "ProductMinorPart": 0,
+        "ProductName": ".NET",
+        "ProductPrivatePart": 42308,
+        "ProductVersion": "10.0.12 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "SpecialBuild": ""
+      }
+    },
+    {
+      "ModuleName": "hostpolicy.dll",
+      "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\hostpolicy.dll",
+      "FileVersionInfo": {
+        "Comments": "",
+        "CompanyName": "Microsoft Corporation",
+        "FileBuildPart": 1226,
+        "FileDescription": ".NET Host Policy -",
+        "FileMajorPart": 10,
+        "FileMinorPart": 0,
+        "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\hostpolicy.dll",
+        "FilePrivatePart": 42308,
+        "FileVersion": "10,0,1226,42308 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "InternalName": ".NET Host Policy -",
+        "IsDebug": false,
+        "IsPatched": false,
+        "IsPrivateBuild": false,
+        "IsPreRelease": false,
+        "IsSpecialBuild": false,
+        "Language": "Englisch (Vereinigte Staaten)",
+        "LegalCopyright": "© Microsoft Corporation. All rights reserved.",
+        "LegalTrademarks": "",
+        "OriginalFilename": ".NET Host Policy -",
+        "PrivateBuild": "",
+        "ProductBuildPart": 1226,
+        "ProductMajorPart": 10,
+        "ProductMinorPart": 0,
+        "ProductName": ".NET",
+        "ProductPrivatePart": 42308,
+        "ProductVersion": "10.0.12 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "SpecialBuild": ""
+      }
+    },
+    {
+      "ModuleName": "coreclr.dll",
+      "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\coreclr.dll",
+      "FileVersionInfo": {
+        "Comments": "Flavor=Retail",
+        "CompanyName": "Microsoft Corporation",
+        "FileBuildPart": 1226,
+        "FileDescription": ".NET Runtime",
+        "FileMajorPart": 10,
+        "FileMinorPart": 0,
+        "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\10.0.12\\coreclr.dll",
+        "FilePrivatePart": 42308,
+        "FileVersion": "10,0,1226,42308 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "InternalName": "CoreCLR.dll",
+        "IsDebug": false,
+        "IsPatched": false,
+        "IsPrivateBuild": false,
+        "IsPreRelease": false,
+        "IsSpecialBuild": false,
+        "Language": "Englisch (Vereinigte Staaten)",
+        "LegalCopyright": "© Microsoft Corporation. All rights reserved.",
+        "LegalTrademarks": "",
+        "OriginalFilename": "CoreCLR.dll",
+        "PrivateBuild": "",
+        "ProductBuildPart": 1226,
+        "ProductMajorPart": 10,
+        "ProductMinorPart": 0,
+        "ProductName": "Microsoft® .NET",
+        "ProductPrivatePart": 42308,
+        "ProductVersion": "10,0,1226,42308 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "SpecialBuild": ""
+      }
+    },
+    {
+      "ModuleName": "wpfgfx_cor3.dll",
+      "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\10.0.12\\wpfgfx_cor3.dll",
+      "FileVersionInfo": {
+        "Comments": "",
+        "CompanyName": "",
+        "FileBuildPart": 1226,
+        "FileDescription": "wpfgfx",
+        "FileMajorPart": 10,
+        "FileMinorPart": 0,
+        "FileName": "C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App\\10.0.12\\wpfgfx_cor3.dll",
+        "FilePrivatePart": 42308,
+        "FileVersion": "10,0,1226,42308 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "InternalName": "wpfgfx",
+        "IsDebug": true,
+        "IsPatched": false,
+        "IsPrivateBuild": false,
+        "IsPreRelease": false,
+        "IsSpecialBuild": false,
+        "Language": "Englisch (Vereinigte Staaten)",
+        "LegalCopyright": "© Microsoft Corporation. All rights reserved.",
+        "LegalTrademarks": "",
+        "OriginalFilename": "wpfgfx",
+        "PrivateBuild": "",
+        "ProductBuildPart": 1226,
+        "ProductMajorPart": 10,
+        "ProductMinorPart": 0,
+        "ProductName": ".NET",
+        "ProductPrivatePart": 42308,
+        "ProductVersion": "10.0.12-servicing.26422.108 @Commit: 95017c711e6afc1085133d440e42b4bd78155701",
+        "SpecialBuild": ""
+      }
+    }
+  ],
+  "settingsAfter": {
+    "sha256": "66D71E58C392D08A6F109F4E2CC740DB14E7840DA2B3F3B1A06547070AAA4671",
+    "bytes": 784,
+    "diagnosticsEnabled": true,
+    "hotkey": "Strg+Alt+A"
+  },
+  "completedUtc": "2026-10-29T12:14:43.0882083Z"
+}
